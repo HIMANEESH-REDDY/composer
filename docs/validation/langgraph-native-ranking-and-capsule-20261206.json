@@ -1,0 +1,58 @@
+{
+  "scope": "Fresh native intelligence build, unchanged pinned LangGraph selection benchmark and real extracted capsule diagnostic. No executable upstream application.",
+  "upstream_revision": "1947e3b58703d9a1f62db6a29af3376c44ad0c25",
+  "baseline_commit": "79bda77",
+  "root_cause": "Explicit exclusion terms were treated as positive lexical evidence; candidate path exclusion was absent.",
+  "fix": "Separate sentence-level explicit exclusion lists from positive terms and exclude exact token sequences in candidate source paths; no repository-specific ranking rules.",
+  "red": {
+    "passed": 0,
+    "failed": 2,
+    "cargo_exit": 101,
+    "excluded_cli_examples": 12,
+    "real_core_candidates": 0
+  },
+  "green": {
+    "passed": 2,
+    "failed": 0,
+    "cargo_exit": 0,
+    "excluded_cli_examples": 0,
+    "real_core_candidates": 5,
+    "test_candidates": 7,
+    "seconds": 11.25,
+    "real_core_file": "libs/langgraph/langgraph/graph/state.py"
+  },
+  "crate_suite": {
+    "passed": 32,
+    "failed": 0,
+    "ignored_at_run": 1,
+    "cargo_exit": 0
+  },
+  "capsule_diagnostic": {
+    "cargo_exit": 0,
+    "manifest_files_hash_verified": 8,
+    "source_files": 6,
+    "test_source_files": 4,
+    "unresolved_imports": 88,
+    "unfollowed_references": 918,
+    "scheduler_included": false,
+    "checkpoint_core_included": false,
+    "source_checkout_unchanged": true,
+    "manifest_sha256": "75296bc521b40757e969d6eb12228a05c68f34bb6036111f1db847febed5ee24",
+    "source_paths": [
+      "libs/langgraph/langgraph/graph/__init__.py",
+      "libs/langgraph/langgraph/graph/state.py",
+      "libs/langgraph/tests/__init__.py",
+      "libs/langgraph/tests/test_checkpoint_migration.py",
+      "libs/langgraph/tests/test_delta_channel_exit_mode.py",
+      "libs/langgraph/tests/test_delta_channel_update_state.py"
+    ],
+    "standalone_build": false,
+    "behavioral_execution": false
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "workspace_tests_run": false,
+  "unfamiliar_source_acceptance_credit": 0,
+  "independent_release_certified": false,
+  "next_gate": "Core scheduler and checkpoint source identification, exclusion of test-only seeds, package-aware transitive import closure, reviewed dependencies, isolated standalone behavioral verification."
+}

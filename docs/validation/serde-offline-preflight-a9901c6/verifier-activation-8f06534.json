@@ -1,0 +1,23 @@
+﻿{
+    "base_revision":  "8f06534eea4760d5fc0086e681265fff4b650559",
+    "verifier_source_sha256":  "136d6b927e06dc9ae5846685a340e6c2e7ec38a6b2bfafb33463b6a8ca113cc8",
+    "trial06_receipt_sha256":  "334535938b581a25fb8b93709856b9c620c715a9ee4f2fba34325735b17aa561",
+    "fixture_archive_sha256":  "3c412747bf2681e57236010d4034617634fdd76cc308b2ab791e5c00b23de5b6",
+    "image_id":  "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7",
+    "test_build_seconds":  36.76,
+    "discovery_tests_passed":  13,
+    "path_tests_passed":  1,
+    "owned_docker_tests_passed":  1,
+    "owned_docker_test_seconds":  9.87,
+    "targeted_tests_failed":  0,
+    "log_sha256":  {
+                       "current-discovery-tests.log":  "9d2025e778471257c6ad43e56e58b8efc2643b9aa57283b09fa0e56ef66cf9f4",
+                       "current-path-test.log":  "ef57dcd386b09f3a7725a6393e6c1911dfef7086f325ee5121c5216b881b6f40",
+                       "current-cold-registry-test.log":  "098e8233c86207ef80afd9af064397c3025d5efa02f2d32ddc4eba5132b6fab9"
+                   },
+    "full_suite_verified":  false,
+    "current_revision_upstream_acceptance":  false,
+    "additional_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

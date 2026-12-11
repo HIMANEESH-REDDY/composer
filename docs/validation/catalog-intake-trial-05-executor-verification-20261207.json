@@ -1,0 +1,69 @@
+{
+  "scope": "Rebuild and fail-closed verification of replacement native executor. No new authorized application construction.",
+  "source_commit": "d24aca625c1a13943abc7dd7136e455e81e730b3",
+  "executor_sha256": "a08f6e3e843cddd47997a23bbb69e743c395fabc4c782b23b9f211fdc8f27ac4",
+  "executor_bytes": 18003968,
+  "review_packet_sha256": "ba2c75afbeef0d2adfebb7a04643b18d329c83d04abb1b2b2cfa28d8dca89448",
+  "constructor_build": {
+    "command": "cargo build -p composer-cli --bin composer-discovered-graph --locked --offline -j 1",
+    "exit": 0,
+    "log_sha256": "0e7d15cce2c600fb644aeaad891c05f1a0e872b0fc5ea0a67fb70ce90d6b760d",
+    "profile": "dev; debug=0; incremental=false"
+  },
+  "build_note": "First PowerShell logging wrapper aborted on normal compiler stderr; reran using native CMD redirection and obtained cargo exit 0. Executable was copied from the successful build. CLI --help is unsupported and exits 1 with usage text.",
+  "source_bytes_verified": 26,
+  "source_integrity_method": "Rehashed retained reviewed source bytes, including reviewed root launcher, and compared each SHA-256 with the frozen previous review packet; no new source acquisition or execution.",
+  "source_integrity_sha256": "0fcec4f25dbeece39ef75adf630d14d4e7d915bcf06ff9ca093295776b2b6bfc",
+  "runtime_image_ids": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d"
+  },
+  "runner_sha256": "f92a6992d69abacb3eca209cb656dd3af039d343ccba323481a0789392c58cf2",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "reviews_sha256": "ef95afaf3a13e6dc474cff2003fde7ee1b15d9e7618cc5aa2057901c76d9fdad",
+  "refusal_checks": {
+    "old-authority": {
+      "exit": 1,
+      "reason": "owner decision must identify exact review packet digest",
+      "published": false,
+      "report_sha256": "5f1ad2f22df937333e682b0542a8d70c0b0cf1be61e78f30634fb689d934741c"
+    },
+    "missing-authority": {
+      "exit": 1,
+      "reason": "Missing authorization file",
+      "published": false,
+      "report_sha256": "e1613e0245179c550937afd9b76b6bfc1968d1fcf150ec4ff868a0ffae1f89f2"
+    },
+    "old-binary": {
+      "exit": 1,
+      "reason": "reviewed executable mismatch",
+      "published": false,
+      "report_sha256": null
+    },
+    "native-empty-approval": {
+      "exit": 1,
+      "reason": "exact approved sources, pinned runtimes and independent component/graph contracts required",
+      "published": false
+    }
+  },
+  "refusal_checks_passed": 4,
+  "prior_provenance_and_workspace_validation": {
+    "scope": "Prior verified provenance red-green and workspace evidence, not new behavioral construction",
+    "commit": "d24aca625c1a13943abc7dd7136e455e81e730b3",
+    "workspace_passed": 491,
+    "workspace_ignored": 104
+  },
+  "catalog_trials_consumed": 4,
+  "catalog_applications_published": 0,
+  "remaining_authorized_trials": 0,
+  "next": "One fresh explicit owner decision for exact replacement packet before trial 5.",
+  "limitations": [
+    "Rebuild and refusal checks only in this run; earlier 491-test suite is not a fresh workspace run.",
+    "No full application behavior tested in this run; previous trial failed.",
+    "No reproducible bit-for-bit independent second build or release certification."
+  ]
+}

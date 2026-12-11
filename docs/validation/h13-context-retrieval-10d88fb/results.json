@@ -1,0 +1,49 @@
+{
+  "base_commit": "10d88fbaf86dce4da60034002c44f5d283c563fa",
+  "original_h13_failure": "reviewed JavaScript identity absent from bounded pool",
+  "original_query_count": 8,
+  "original_target_in_first_50": false,
+  "context_query": "escape html",
+  "target_rank": 9,
+  "wider_window": 16,
+  "production_search_query_budget": 8,
+  "live_read_only_seam": {
+    "test": "discovered_polyglot_graph::live_h13_reviewed_context_retrieval",
+    "executable_sha256": "3d9812e0f5cb68921b088f67e3f9f660d97646a2a282c32315f0508191b16358",
+    "status": "passed",
+    "elapsed_seconds": 11.11,
+    "candidate": {
+      "repository": "https://github.com/jstransformers/jstransformer-escape-html.git",
+      "commit": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+      "language": "JavaScript",
+      "entrypoint": "index.js",
+      "declared_license": "MIT",
+      "description": "npm jstransformer-escape-html@1.1.0: escape-html support for JSTransformers."
+    },
+    "rejection_counts": {},
+    "wrong_entrypoint_approval_rejected": true
+  },
+  "regression": {
+    "passed": 35,
+    "failed": 0,
+    "ignored": 16
+  },
+  "strict_clippy": {
+    "packages": [
+      "composer-orchestration",
+      "composer-integration"
+    ],
+    "elapsed_seconds": 58.99,
+    "status": "passed"
+  },
+  "format_check": "passed",
+  "diff_check": "passed",
+  "new_application_construction": false,
+  "same_constructor_gate": "2/3 on prior executable; new executable not qualified for full applications",
+  "limitations": [
+    "Read-only seam, not full production discovery rerun or end-to-end behavior.",
+    "Known failed workload informed new query shape; broader generalization unverified.",
+    "Historical H13 authorization consumed; no further construction authorized.",
+    "Production certification outstanding."
+  ]
+}

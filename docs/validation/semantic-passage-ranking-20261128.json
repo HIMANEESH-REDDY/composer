@@ -1,0 +1,1143 @@
+{
+    "splits":  [
+                   1,
+                   8,
+                   7
+               ],
+    "candidate_count":  13,
+    "strategies":  {
+                       "bm25_enriched":  {
+                                             "development_top1":  0,
+                                             "regression_top1":  3,
+                                             "fresh_top1":  2,
+                                             "rows":  [
+                                                          {
+                                                              "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                              "expected":  "textdistance::str::jaro_winkler",
+                                                              "top":  "textdistance::str::ratcliff_obershelp",
+                                                              "rank":  2
+                                                          },
+                                                          {
+                                                              "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                              "expected":  "textdistance::str::jaro_winkler",
+                                                              "top":  "textdistance::str::ratcliff_obershelp",
+                                                              "rank":  2
+                                                          },
+                                                          {
+                                                              "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                              "expected":  "textdistance::str::jaro_winkler",
+                                                              "top":  "textdistance::str::jaro_winkler",
+                                                              "rank":  1
+                                                          },
+                                                          {
+                                                              "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                              "expected":  "strsim::normalized_levenshtein",
+                                                              "top":  "textdistance::str::ratcliff_obershelp",
+                                                              "rank":  3
+                                                          },
+                                                          {
+                                                              "query":  "Use adjacent character pair overlap to compare two strings",
+                                                              "expected":  "strsim::sorensen_dice",
+                                                              "top":  "textdistance::str::jaro",
+                                                              "rank":  9
+                                                          },
+                                                          {
+                                                              "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                              "expected":  "adler2::adler32_slice",
+                                                              "top":  "adler2::adler32_slice",
+                                                              "rank":  1
+                                                          },
+                                                          {
+                                                              "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                              "expected":  "crc32fast::hash",
+                                                              "top":  "adler2::adler32_slice",
+                                                              "rank":  2
+                                                          },
+                                                          {
+                                                              "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                              "expected":  "unicode-ident::is_xid_start",
+                                                              "top":  "unicode-ident::is_xid_continue",
+                                                              "rank":  2
+                                                          },
+                                                          {
+                                                              "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                              "expected":  "unicode-ident::is_xid_continue",
+                                                              "top":  "unicode-ident::is_xid_continue",
+                                                              "rank":  1
+                                                          },
+                                                          {
+                                                              "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                              "expected":  "textdistance::str::jaro_winkler",
+                                                              "top":  "textdistance::str::ratcliff_obershelp",
+                                                              "rank":  7
+                                                          },
+                                                          {
+                                                              "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                              "expected":  "strsim::sorensen_dice",
+                                                              "top":  "textdistance::str::ratcliff_obershelp",
+                                                              "rank":  7
+                                                          },
+                                                          {
+                                                              "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                              "expected":  "strsim::normalized_levenshtein",
+                                                              "top":  "textdistance::str::ratcliff_obershelp",
+                                                              "rank":  2
+                                                          },
+                                                          {
+                                                              "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                              "expected":  "adler2::adler32_slice",
+                                                              "top":  "adler2::adler32_slice",
+                                                              "rank":  1
+                                                          },
+                                                          {
+                                                              "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                              "expected":  "crc32fast::hash",
+                                                              "top":  "adler2::adler32_slice",
+                                                              "rank":  2
+                                                          },
+                                                          {
+                                                              "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                              "expected":  "unicode-ident::is_xid_start",
+                                                              "top":  "unicode-ident::is_xid_continue",
+                                                              "rank":  2
+                                                          },
+                                                          {
+                                                              "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                              "expected":  "unicode-ident::is_xid_continue",
+                                                              "top":  "unicode-ident::is_xid_continue",
+                                                              "rank":  1
+                                                          }
+                                                      ]
+                                         },
+                       "code_source":  {
+                                           "development_top1":  0,
+                                           "regression_top1":  5,
+                                           "fresh_top1":  5,
+                                           "rows":  [
+                                                        {
+                                                            "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "strsim::normalized_levenshtein",
+                                                            "rank":  5
+                                                        },
+                                                        {
+                                                            "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "strsim::jaro",
+                                                            "rank":  4
+                                                        },
+                                                        {
+                                                            "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  3
+                                                        },
+                                                        {
+                                                            "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                            "expected":  "strsim::normalized_levenshtein",
+                                                            "top":  "strsim::normalized_levenshtein",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Use adjacent character pair overlap to compare two strings",
+                                                            "expected":  "strsim::sorensen_dice",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  8
+                                                        },
+                                                        {
+                                                            "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                            "expected":  "adler2::adler32_slice",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                            "expected":  "crc32fast::hash",
+                                                            "top":  "crc32fast::hash",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                            "expected":  "unicode-ident::is_xid_start",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                            "expected":  "unicode-ident::is_xid_continue",
+                                                            "top":  "unicode-ident::is_xid_continue",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  6
+                                                        },
+                                                        {
+                                                            "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                            "expected":  "strsim::sorensen_dice",
+                                                            "top":  "strsim::sorensen_dice",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                            "expected":  "strsim::normalized_levenshtein",
+                                                            "top":  "textdistance::str::jaro_winkler",
+                                                            "rank":  6
+                                                        },
+                                                        {
+                                                            "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                            "expected":  "adler2::adler32_slice",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                            "expected":  "crc32fast::hash",
+                                                            "top":  "crc32fast::hash",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                            "expected":  "unicode-ident::is_xid_start",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                            "expected":  "unicode-ident::is_xid_continue",
+                                                            "top":  "unicode-ident::is_xid_continue",
+                                                            "rank":  1
+                                                        }
+                                                    ]
+                                       },
+                       "code_passage_max":  {
+                                                "development_top1":  0,
+                                                "regression_top1":  3,
+                                                "fresh_top1":  5,
+                                                "rows":  [
+                                                             {
+                                                                 "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  4
+                                                             },
+                                                             {
+                                                                 "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "strsim::sorensen_dice",
+                                                                 "rank":  6
+                                                             },
+                                                             {
+                                                                 "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  3
+                                                             },
+                                                             {
+                                                                 "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                                 "expected":  "strsim::normalized_levenshtein",
+                                                                 "top":  "textdistance::str::jaro",
+                                                                 "rank":  2
+                                                             },
+                                                             {
+                                                                 "query":  "Use adjacent character pair overlap to compare two strings",
+                                                                 "expected":  "strsim::sorensen_dice",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  7
+                                                             },
+                                                             {
+                                                                 "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                 "expected":  "adler2::adler32_slice",
+                                                                 "top":  "adler2::adler32_slice",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                 "expected":  "crc32fast::hash",
+                                                                 "top":  "crc32fast::hash",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                 "expected":  "unicode-ident::is_xid_start",
+                                                                 "top":  "unicode-ident::is_xid_start",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                 "expected":  "unicode-ident::is_xid_continue",
+                                                                 "top":  "unicode-ident::is_xid_start",
+                                                                 "rank":  2
+                                                             },
+                                                             {
+                                                                 "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  7
+                                                             },
+                                                             {
+                                                                 "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                                 "expected":  "strsim::sorensen_dice",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  2
+                                                             },
+                                                             {
+                                                                 "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                                 "expected":  "strsim::normalized_levenshtein",
+                                                                 "top":  "strsim::normalized_levenshtein",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                                 "expected":  "adler2::adler32_slice",
+                                                                 "top":  "adler2::adler32_slice",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                                 "expected":  "crc32fast::hash",
+                                                                 "top":  "crc32fast::hash",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                                 "expected":  "unicode-ident::is_xid_start",
+                                                                 "top":  "unicode-ident::is_xid_start",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                                 "expected":  "unicode-ident::is_xid_continue",
+                                                                 "top":  "unicode-ident::is_xid_continue",
+                                                                 "rank":  1
+                                                             }
+                                                         ]
+                                            },
+                       "code_passage_mean":  {
+                                                 "development_top1":  0,
+                                                 "regression_top1":  3,
+                                                 "fresh_top1":  5,
+                                                 "rows":  [
+                                                              {
+                                                                  "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "strsim::jaro",
+                                                                  "rank":  6
+                                                              },
+                                                              {
+                                                                  "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                                  "expected":  "strsim::normalized_levenshtein",
+                                                                  "top":  "textdistance::str::yujian_bo",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Use adjacent character pair overlap to compare two strings",
+                                                                  "expected":  "strsim::sorensen_dice",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  6
+                                                              },
+                                                              {
+                                                                  "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                  "expected":  "adler2::adler32_slice",
+                                                                  "top":  "adler2::adler32_slice",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                  "expected":  "crc32fast::hash",
+                                                                  "top":  "crc32fast::hash",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                  "expected":  "unicode-ident::is_xid_start",
+                                                                  "top":  "unicode-ident::is_xid_start",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                  "expected":  "unicode-ident::is_xid_continue",
+                                                                  "top":  "unicode-ident::is_xid_start",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  5
+                                                              },
+                                                              {
+                                                                  "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                                  "expected":  "strsim::sorensen_dice",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                                  "expected":  "strsim::normalized_levenshtein",
+                                                                  "top":  "strsim::normalized_levenshtein",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                                  "expected":  "adler2::adler32_slice",
+                                                                  "top":  "adler2::adler32_slice",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                                  "expected":  "crc32fast::hash",
+                                                                  "top":  "crc32fast::hash",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                                  "expected":  "unicode-ident::is_xid_start",
+                                                                  "top":  "unicode-ident::is_xid_start",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                                  "expected":  "unicode-ident::is_xid_continue",
+                                                                  "top":  "unicode-ident::is_xid_continue",
+                                                                  "rank":  1
+                                                              }
+                                                          ]
+                                             },
+                       "code_passage_blend":  {
+                                                  "development_top1":  0,
+                                                  "regression_top1":  4,
+                                                  "fresh_top1":  6,
+                                                  "rows":  [
+                                                               {
+                                                                   "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "strsim::normalized_levenshtein",
+                                                                   "rank":  4
+                                                               },
+                                                               {
+                                                                   "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "strsim::jaro",
+                                                                   "rank":  7
+                                                               },
+                                                               {
+                                                                   "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "textdistance::str::ratcliff_obershelp",
+                                                                   "rank":  3
+                                                               },
+                                                               {
+                                                                   "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                                   "expected":  "strsim::normalized_levenshtein",
+                                                                   "top":  "strsim::normalized_levenshtein",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Use adjacent character pair overlap to compare two strings",
+                                                                   "expected":  "strsim::sorensen_dice",
+                                                                   "top":  "textdistance::str::ratcliff_obershelp",
+                                                                   "rank":  7
+                                                               },
+                                                               {
+                                                                   "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                   "expected":  "adler2::adler32_slice",
+                                                                   "top":  "adler2::adler32_slice",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                   "expected":  "crc32fast::hash",
+                                                                   "top":  "crc32fast::hash",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                   "expected":  "unicode-ident::is_xid_start",
+                                                                   "top":  "unicode-ident::is_xid_start",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                   "expected":  "unicode-ident::is_xid_continue",
+                                                                   "top":  "unicode-ident::is_xid_start",
+                                                                   "rank":  2
+                                                               },
+                                                               {
+                                                                   "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "textdistance::str::ratcliff_obershelp",
+                                                                   "rank":  7
+                                                               },
+                                                               {
+                                                                   "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                                   "expected":  "strsim::sorensen_dice",
+                                                                   "top":  "strsim::sorensen_dice",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                                   "expected":  "strsim::normalized_levenshtein",
+                                                                   "top":  "strsim::normalized_levenshtein",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                                   "expected":  "adler2::adler32_slice",
+                                                                   "top":  "adler2::adler32_slice",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                                   "expected":  "crc32fast::hash",
+                                                                   "top":  "crc32fast::hash",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                                   "expected":  "unicode-ident::is_xid_start",
+                                                                   "top":  "unicode-ident::is_xid_start",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                                   "expected":  "unicode-ident::is_xid_continue",
+                                                                   "top":  "unicode-ident::is_xid_continue",
+                                                                   "rank":  1
+                                                               }
+                                                           ]
+                                              },
+                       "text_source":  {
+                                           "development_top1":  1,
+                                           "regression_top1":  4,
+                                           "fresh_top1":  4,
+                                           "rows":  [
+                                                        {
+                                                            "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::jaro_winkler",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::jaro",
+                                                            "rank":  2
+                                                        },
+                                                        {
+                                                            "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::jaro_winkler",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                            "expected":  "strsim::normalized_levenshtein",
+                                                            "top":  "textdistance::str::lig3",
+                                                            "rank":  9
+                                                        },
+                                                        {
+                                                            "query":  "Use adjacent character pair overlap to compare two strings",
+                                                            "expected":  "strsim::sorensen_dice",
+                                                            "top":  "textdistance::str::jaro_winkler",
+                                                            "rank":  8
+                                                        },
+                                                        {
+                                                            "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                            "expected":  "adler2::adler32_slice",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                            "expected":  "crc32fast::hash",
+                                                            "top":  "crc32fast::hash",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                            "expected":  "unicode-ident::is_xid_start",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                            "expected":  "unicode-ident::is_xid_continue",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  2
+                                                        },
+                                                        {
+                                                            "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::jaro_winkler",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                            "expected":  "strsim::sorensen_dice",
+                                                            "top":  "textdistance::str::jaro",
+                                                            "rank":  7
+                                                        },
+                                                        {
+                                                            "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                            "expected":  "strsim::normalized_levenshtein",
+                                                            "top":  "textdistance::str::lig3",
+                                                            "rank":  9
+                                                        },
+                                                        {
+                                                            "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                            "expected":  "adler2::adler32_slice",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                            "expected":  "crc32fast::hash",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  2
+                                                        },
+                                                        {
+                                                            "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                            "expected":  "unicode-ident::is_xid_start",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                            "expected":  "unicode-ident::is_xid_continue",
+                                                            "top":  "unicode-ident::is_xid_continue",
+                                                            "rank":  1
+                                                        }
+                                                    ]
+                                       },
+                       "text_passage_max":  {
+                                                "development_top1":  1,
+                                                "regression_top1":  4,
+                                                "fresh_top1":  2,
+                                                "rows":  [
+                                                             {
+                                                                 "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "textdistance::str::jaro_winkler",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  3
+                                                             },
+                                                             {
+                                                                 "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  2
+                                                             },
+                                                             {
+                                                                 "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                                 "expected":  "strsim::normalized_levenshtein",
+                                                                 "top":  "strsim::normalized_levenshtein",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Use adjacent character pair overlap to compare two strings",
+                                                                 "expected":  "strsim::sorensen_dice",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  8
+                                                             },
+                                                             {
+                                                                 "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                 "expected":  "adler2::adler32_slice",
+                                                                 "top":  "adler2::adler32_slice",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                 "expected":  "crc32fast::hash",
+                                                                 "top":  "crc32fast::hash",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                 "expected":  "unicode-ident::is_xid_start",
+                                                                 "top":  "unicode-ident::is_xid_start",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                 "expected":  "unicode-ident::is_xid_continue",
+                                                                 "top":  "unicode-ident::is_xid_start",
+                                                                 "rank":  2
+                                                             },
+                                                             {
+                                                                 "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                                 "expected":  "textdistance::str::jaro_winkler",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  2
+                                                             },
+                                                             {
+                                                                 "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                                 "expected":  "strsim::sorensen_dice",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  7
+                                                             },
+                                                             {
+                                                                 "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                                 "expected":  "strsim::normalized_levenshtein",
+                                                                 "top":  "textdistance::str::ratcliff_obershelp",
+                                                                 "rank":  5
+                                                             },
+                                                             {
+                                                                 "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                                 "expected":  "adler2::adler32_slice",
+                                                                 "top":  "adler2::adler32_slice",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                                 "expected":  "crc32fast::hash",
+                                                                 "top":  "adler2::adler32_slice",
+                                                                 "rank":  2
+                                                             },
+                                                             {
+                                                                 "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                                 "expected":  "unicode-ident::is_xid_start",
+                                                                 "top":  "unicode-ident::is_xid_start",
+                                                                 "rank":  1
+                                                             },
+                                                             {
+                                                                 "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                                 "expected":  "unicode-ident::is_xid_continue",
+                                                                 "top":  "unicode-ident::is_xid_start",
+                                                                 "rank":  2
+                                                             }
+                                                         ]
+                                            },
+                       "text_passage_mean":  {
+                                                 "development_top1":  1,
+                                                 "regression_top1":  3,
+                                                 "fresh_top1":  3,
+                                                 "rows":  [
+                                                              {
+                                                                  "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "textdistance::str::jaro_winkler",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  4
+                                                              },
+                                                              {
+                                                                  "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                                  "expected":  "strsim::normalized_levenshtein",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  5
+                                                              },
+                                                              {
+                                                                  "query":  "Use adjacent character pair overlap to compare two strings",
+                                                                  "expected":  "strsim::sorensen_dice",
+                                                                  "top":  "textdistance::str::lig3",
+                                                                  "rank":  8
+                                                              },
+                                                              {
+                                                                  "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                  "expected":  "adler2::adler32_slice",
+                                                                  "top":  "adler2::adler32_slice",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                  "expected":  "crc32fast::hash",
+                                                                  "top":  "crc32fast::hash",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                  "expected":  "unicode-ident::is_xid_start",
+                                                                  "top":  "unicode-ident::is_xid_start",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                  "expected":  "unicode-ident::is_xid_continue",
+                                                                  "top":  "unicode-ident::is_xid_start",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                                  "expected":  "textdistance::str::jaro_winkler",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                                  "expected":  "strsim::sorensen_dice",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  8
+                                                              },
+                                                              {
+                                                                  "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                                  "expected":  "strsim::normalized_levenshtein",
+                                                                  "top":  "textdistance::str::ratcliff_obershelp",
+                                                                  "rank":  6
+                                                              },
+                                                              {
+                                                                  "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                                  "expected":  "adler2::adler32_slice",
+                                                                  "top":  "adler2::adler32_slice",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                                  "expected":  "crc32fast::hash",
+                                                                  "top":  "adler2::adler32_slice",
+                                                                  "rank":  2
+                                                              },
+                                                              {
+                                                                  "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                                  "expected":  "unicode-ident::is_xid_start",
+                                                                  "top":  "unicode-ident::is_xid_start",
+                                                                  "rank":  1
+                                                              },
+                                                              {
+                                                                  "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                                  "expected":  "unicode-ident::is_xid_continue",
+                                                                  "top":  "unicode-ident::is_xid_continue",
+                                                                  "rank":  1
+                                                              }
+                                                          ]
+                                             },
+                       "text_passage_blend":  {
+                                                  "development_top1":  1,
+                                                  "regression_top1":  3,
+                                                  "fresh_top1":  2,
+                                                  "rows":  [
+                                                               {
+                                                                   "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "textdistance::str::jaro_winkler",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "textdistance::str::jaro",
+                                                                   "rank":  3
+                                                               },
+                                                               {
+                                                                   "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "textdistance::str::ratcliff_obershelp",
+                                                                   "rank":  2
+                                                               },
+                                                               {
+                                                                   "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                                   "expected":  "strsim::normalized_levenshtein",
+                                                                   "top":  "textdistance::str::lig3",
+                                                                   "rank":  3
+                                                               },
+                                                               {
+                                                                   "query":  "Use adjacent character pair overlap to compare two strings",
+                                                                   "expected":  "strsim::sorensen_dice",
+                                                                   "top":  "textdistance::str::jaro_winkler",
+                                                                   "rank":  8
+                                                               },
+                                                               {
+                                                                   "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                   "expected":  "adler2::adler32_slice",
+                                                                   "top":  "adler2::adler32_slice",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                   "expected":  "crc32fast::hash",
+                                                                   "top":  "crc32fast::hash",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                   "expected":  "unicode-ident::is_xid_start",
+                                                                   "top":  "unicode-ident::is_xid_start",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                   "expected":  "unicode-ident::is_xid_continue",
+                                                                   "top":  "unicode-ident::is_xid_start",
+                                                                   "rank":  2
+                                                               },
+                                                               {
+                                                                   "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                                   "expected":  "textdistance::str::jaro_winkler",
+                                                                   "top":  "textdistance::str::ratcliff_obershelp",
+                                                                   "rank":  2
+                                                               },
+                                                               {
+                                                                   "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                                   "expected":  "strsim::sorensen_dice",
+                                                                   "top":  "textdistance::str::ratcliff_obershelp",
+                                                                   "rank":  7
+                                                               },
+                                                               {
+                                                                   "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                                   "expected":  "strsim::normalized_levenshtein",
+                                                                   "top":  "textdistance::str::lig3",
+                                                                   "rank":  7
+                                                               },
+                                                               {
+                                                                   "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                                   "expected":  "adler2::adler32_slice",
+                                                                   "top":  "adler2::adler32_slice",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                                   "expected":  "crc32fast::hash",
+                                                                   "top":  "adler2::adler32_slice",
+                                                                   "rank":  2
+                                                               },
+                                                               {
+                                                                   "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                                   "expected":  "unicode-ident::is_xid_start",
+                                                                   "top":  "unicode-ident::is_xid_start",
+                                                                   "rank":  1
+                                                               },
+                                                               {
+                                                                   "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                                   "expected":  "unicode-ident::is_xid_continue",
+                                                                   "top":  "unicode-ident::is_xid_start",
+                                                                   "rank":  2
+                                                               }
+                                                           ]
+                                              },
+                       "passage_rrf":  {
+                                           "development_top1":  1,
+                                           "regression_top1":  4,
+                                           "fresh_top1":  3,
+                                           "rows":  [
+                                                        {
+                                                            "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::jaro_winkler",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  3
+                                                        },
+                                                        {
+                                                            "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  2
+                                                        },
+                                                        {
+                                                            "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                            "expected":  "strsim::normalized_levenshtein",
+                                                            "top":  "strsim::normalized_levenshtein",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Use adjacent character pair overlap to compare two strings",
+                                                            "expected":  "strsim::sorensen_dice",
+                                                            "top":  "textdistance::str::jaro_winkler",
+                                                            "rank":  9
+                                                        },
+                                                        {
+                                                            "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                            "expected":  "adler2::adler32_slice",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                            "expected":  "crc32fast::hash",
+                                                            "top":  "crc32fast::hash",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                            "expected":  "unicode-ident::is_xid_start",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                            "expected":  "unicode-ident::is_xid_continue",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  2
+                                                        },
+                                                        {
+                                                            "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                            "expected":  "textdistance::str::jaro_winkler",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  5
+                                                        },
+                                                        {
+                                                            "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                            "expected":  "strsim::sorensen_dice",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  4
+                                                        },
+                                                        {
+                                                            "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                            "expected":  "strsim::normalized_levenshtein",
+                                                            "top":  "textdistance::str::ratcliff_obershelp",
+                                                            "rank":  2
+                                                        },
+                                                        {
+                                                            "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                            "expected":  "adler2::adler32_slice",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                            "expected":  "crc32fast::hash",
+                                                            "top":  "adler2::adler32_slice",
+                                                            "rank":  2
+                                                        },
+                                                        {
+                                                            "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                            "expected":  "unicode-ident::is_xid_start",
+                                                            "top":  "unicode-ident::is_xid_start",
+                                                            "rank":  1
+                                                        },
+                                                        {
+                                                            "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                            "expected":  "unicode-ident::is_xid_continue",
+                                                            "top":  "unicode-ident::is_xid_continue",
+                                                            "rank":  1
+                                                        }
+                                                    ]
+                                       },
+                       "baseline_rrf":  {
+                                            "development_top1":  1,
+                                            "regression_top1":  5,
+                                            "fresh_top1":  3,
+                                            "rows":  [
+                                                         {
+                                                             "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                                             "expected":  "textdistance::str::jaro_winkler",
+                                                             "top":  "textdistance::str::jaro_winkler",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Give extra weight to the identical initial characters in two approximately matching names",
+                                                             "expected":  "textdistance::str::jaro_winkler",
+                                                             "top":  "textdistance::str::ratcliff_obershelp",
+                                                             "rank":  3
+                                                         },
+                                                         {
+                                                             "query":  "Boost the similarity of partially matching words when they start with the same letters",
+                                                             "expected":  "textdistance::str::jaro_winkler",
+                                                             "top":  "textdistance::str::jaro_winkler",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Normalize edit distance by the longer input, allowing insertion deletion and substitution",
+                                                             "expected":  "strsim::normalized_levenshtein",
+                                                             "top":  "textdistance::str::lig3",
+                                                             "rank":  3
+                                                         },
+                                                         {
+                                                             "query":  "Use adjacent character pair overlap to compare two strings",
+                                                             "expected":  "strsim::sorensen_dice",
+                                                             "top":  "textdistance::str::jaro_winkler",
+                                                             "rank":  9
+                                                         },
+                                                         {
+                                                             "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                             "expected":  "adler2::adler32_slice",
+                                                             "top":  "adler2::adler32_slice",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                             "expected":  "crc32fast::hash",
+                                                             "top":  "crc32fast::hash",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                             "expected":  "unicode-ident::is_xid_start",
+                                                             "top":  "unicode-ident::is_xid_start",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                             "expected":  "unicode-ident::is_xid_continue",
+                                                             "top":  "unicode-ident::is_xid_continue",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Reward a shared leading substring when estimating how alike two spellings are",
+                                                             "expected":  "textdistance::str::jaro_winkler",
+                                                             "top":  "textdistance::str::ratcliff_obershelp",
+                                                             "rank":  2
+                                                         },
+                                                         {
+                                                             "query":  "Estimate matching based on common consecutive pairs of characters rather than single characters",
+                                                             "expected":  "strsim::sorensen_dice",
+                                                             "top":  "textdistance::str::jaro",
+                                                             "rank":  4
+                                                         },
+                                                         {
+                                                             "query":  "Compare strings by the minimum number of character edits divided by the maximum length",
+                                                             "expected":  "strsim::normalized_levenshtein",
+                                                             "top":  "textdistance::str::jaro",
+                                                             "rank":  8
+                                                         },
+                                                         {
+                                                             "query":  "Calculate the integrity value from two cumulative modular sums",
+                                                             "expected":  "adler2::adler32_slice",
+                                                             "top":  "adler2::adler32_slice",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Compute the IEEE cyclic redundancy checksum of raw bytes",
+                                                             "expected":  "crc32fast::hash",
+                                                             "top":  "adler2::adler32_slice",
+                                                             "rank":  2
+                                                         },
+                                                         {
+                                                             "query":  "Check whether a Unicode code point is legal at the beginning of an identifier",
+                                                             "expected":  "unicode-ident::is_xid_start",
+                                                             "top":  "unicode-ident::is_xid_start",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "query":  "Test a Unicode character for validity in the remainder of an identifier",
+                                                             "expected":  "unicode-ident::is_xid_continue",
+                                                             "top":  "unicode-ident::is_xid_continue",
+                                                             "rank":  1
+                                                         }
+                                                     ]
+                                        }
+                   }
+}

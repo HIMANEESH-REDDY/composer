@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "recorded": 4,
+    "published": 2,
+    "http_cases": 12,
+    "total_seconds": 233.21
+  },
+  "corrected": {
+    "recorded": 4,
+    "published": 4,
+    "http_cases": 24,
+    "total_seconds": 234.62
+  }
+}

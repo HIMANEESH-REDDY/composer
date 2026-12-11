@@ -1,0 +1,18 @@
+{
+  "acceptance_sha256": "31a3c62f6d40eca2ea65ba80966108774e65c78dd28ec5f4da5ebb2f88238c98",
+  "runtime": {
+    "all_operations_exercised": true,
+    "database_verified": true,
+    "http_cases": 3,
+    "restart_verified": true
+  },
+  "source_sha256": {
+    "client.mts": "ad62a31d8f6dce67140462fcccad2bd8a4e01999340be9213438c512ef999551",
+    "component_0.py": "111149a459361ba980d6ed6ac20ce3ef2bded1e48c3c17a1347cbb2f89d3738b",
+    "component_1.py": "4e9ebaa246405119c714b0a3f147d468bf5d95ff7cd79a00eeca99c07213d7ac",
+    "openapi.json": "21271147c8b397cf30678a489643c7346a34aa92b0c1731f1eb599e41b76823b",
+    "schema.json": "75a1e5d45f5bd955ce901450cf8349bde25c336f4db08d8a1e75092a1dd63fbe",
+    "schema.sql": "b42afd36129b8f1478df2ab7800139312467267cca1a3aac437cd9c5a31a32cc",
+    "server.py": "f5cba5c74c0aea95d5ba4fceb9c7a069011ca1c6c956735729bc2dd4487bd792"
+  }
+}

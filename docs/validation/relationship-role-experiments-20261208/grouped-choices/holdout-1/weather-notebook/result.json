@@ -1,0 +1,13 @@
+{
+  "round": "holdout-1",
+  "app": "weather-notebook",
+  "model": "qwen2.5:3b-instruct",
+  "requirement_sha256": "86636f24714e42ac7a528c6adc58697f604e5dfc60f6b0dbe5d23d8db7f40391",
+  "oracle_sha256": "9e212ebfa4eb3e8d1886accfb02d6134cfc49796aaf6b5f462272673326bb88d",
+  "published": false,
+  "oracle_cases": 14,
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "error": "independent HTTP case 5 failed",
+  "elapsed_seconds": 37.2
+}

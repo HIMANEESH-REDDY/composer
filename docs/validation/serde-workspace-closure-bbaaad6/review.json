@@ -1,0 +1,604 @@
+{
+  "scope": "read-only archive integrity and static file comparison; no upstream code execution, no approval or release certification",
+  "base_commit": "bbaaad6ac80ef79ef3ae88e2d66d9e34326e3bbe",
+  "candidate_family": [
+    {
+      "name": "serde",
+      "old_version": "1.0.229",
+      "new_version": "1.0.230",
+      "old_archive_sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+      "new_archive_sha256": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9",
+      "old_files": 33,
+      "new_files": 33,
+      "changes": [
+        {
+          "path": ".cargo_vcs_info.json",
+          "before_sha256": "a5356e10a935346365e8744c75a7a6eb0ee0edbfb8074b712b19953c6e02e57e",
+          "after_sha256": "46a9e85429b56f9f9230553178ce1cac18c4b753caa66dce5cb6e85478969910"
+        },
+        {
+          "path": "Cargo.lock",
+          "before_sha256": "27e973a8db87258e9d422ae4b72bfccbb55f2e91393f447b5943a45b90b3f9f2",
+          "after_sha256": "1208dc0258ea7e78c9c1c8eb069e1541bf7b2c01048b9f08c3c2ccbf881d15f7"
+        },
+        {
+          "path": "Cargo.toml",
+          "before_sha256": "6883caefd46e86eb15d22d3a6d274ad304c5e7934ab70eb58d81b7c4a29ef9db",
+          "after_sha256": "e9bd81091f24a6854c6bc8660e4dd93c3162606334e70020898b2bca981744fe"
+        },
+        {
+          "path": "Cargo.toml.orig",
+          "before_sha256": "137d4b56580e6b18d0cad4a86aea12a8b83b8f985a931b089de553161c35af56",
+          "after_sha256": "8914fbfef02c29a6527cf96b0499b5866112323c65569ec33e0407f2d127fd87"
+        },
+        {
+          "path": "README.md",
+          "before_sha256": "0a33359b87747c0ae2437374c1dd4fc4d151ae3122b3931e2757b45d0ed519b8",
+          "after_sha256": "e17048dc4d1a702fdd9b66be0f3ef76260dcfe94ddf56554981643accac242bb"
+        },
+        {
+          "path": "build.rs",
+          "before_sha256": "e2ea6a7a82f5404c3e28cb055883c737ee7903367a10206fbb47b75c009f0eb3",
+          "after_sha256": "227f2cba0fd20ae91813662f12ce2c41d9d17fafa5e5951d218decea7449712b"
+        },
+        {
+          "path": "src/core/crate_root.rs",
+          "before_sha256": "157ca402e23c32f11a4f1797c81afb5e9f08df96768012cf3e3199153aafb2dd",
+          "after_sha256": "252df0d41f3bbd00cfd53aac85281575c15870a0d93a1154a116301e32ed8b84"
+        },
+        {
+          "path": "src/core/de/impls.rs",
+          "before_sha256": "2f8e2ef9d343875bb996319e69feae0dee2287e2548cedd8d3c752b64812331c",
+          "after_sha256": "ca01083563011d4653f9d63702df8a31289ca4815dcfcfccdfd88ea6b6f78618"
+        },
+        {
+          "path": "src/core/de/mod.rs",
+          "before_sha256": "5ec8602d593915e0cf480b0ce67b02f6ab066dac34725237d2c7b4a6ef12a845",
+          "after_sha256": "d5c18faaa78e1f0feab1ed43ca4a0fc8fcdc6c28ea4fd4b18fb0f89d165281f6"
+        },
+        {
+          "path": "src/core/lib.rs",
+          "before_sha256": "4e5c396d38ff5d9abf45b826a67ec3444654ed0802d057f46400ebe26f5879f8",
+          "after_sha256": "b32a75a30578fb12b9ad0120626710d2237035c2493f3d63f833e89e6c216e65"
+        },
+        {
+          "path": "src/core/private/mod.rs",
+          "before_sha256": "3bb3427ec80077b9df1853aa17681de796de0179d74871a96b88b72469de6cfc",
+          "after_sha256": "b8b9df82ea6916f4365b0a28044276bc6ad1d2bc73b9c30c5136cdf7536c85f8"
+        },
+        {
+          "path": "src/core/ser/impls.rs",
+          "before_sha256": "5ee7efc439345e8665da0bd79bc06c02a0506e5fd0f3a4cf11af0c7197eaa643",
+          "after_sha256": "de6186b29fc20951b4a5befc75ffaecd7a5a0a8117f32bc2e38edc727167ccc5"
+        },
+        {
+          "path": "src/integer128.rs",
+          "before_sha256": "a5ca321ace6b11b71f637397cf4ea41992545a9c297a23230c8a9e8b92db71fa",
+          "after_sha256": "3b316606089dc84501da06c005c2ea09624750611dc79a7c26d21c7ce8daf83e"
+        },
+        {
+          "path": "src/lib.rs",
+          "before_sha256": "9fcd921cee5dc64077f4027a3b42347253fdc3f3d9b88660e8c872c316db3620",
+          "after_sha256": "12a449f196d1b0b07b904de65676a6665498357f2de56b2202311ff698b3fda3"
+        },
+        {
+          "path": "src/private/de.rs",
+          "before_sha256": "68ee17774d3bbc693d9f19803747fa2c3afdb7046482e6d94ac6cf7db5a4fe20",
+          "after_sha256": "5961db0299ebb21efde4a2ffb75dceeda0e0de7d3e9d60f4a21c4c3cfaa3710e"
+        },
+        {
+          "path": "src/private/mod.rs",
+          "before_sha256": "52cc5b33364b13724ea4c2989f3ccd8ba02a2ef903761499e15264835ff76388",
+          "after_sha256": "077c52e88442d94ffb80b014e47723f2fbec036586721e24fc85c1bfcf5e343d"
+        },
+        {
+          "path": "src/private/ser.rs",
+          "before_sha256": "bea364a6199b57c2aa5a96a6bb0530176850dbeaaee908a6307fe610c873c8e3",
+          "after_sha256": "95d4bb979c2a5fd54925fc06dd1ea007497502623f76f81413c0fe81d943bea9"
+        }
+      ],
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "unchanged": true
+        },
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "unchanged": true
+        }
+      ],
+      "repository": "https://github.com/serde-rs/serde",
+      "vcs_info": {
+        "git": {
+          "sha1": "0233d417233589e5429d6235cacdb93d738d543a"
+        },
+        "path_in_vcs": "serde"
+      },
+      "build_scripts": [
+        "build.rs"
+      ],
+      "build_script_changes": [
+        "build.rs"
+      ],
+      "proc_macro": false,
+      "dependencies": {
+        "serde_core": {
+          "version": "=1.0.230",
+          "features": [
+            "result"
+          ],
+          "default-features": false
+        },
+        "serde_derive": {
+          "version": "1",
+          "optional": true
+        }
+      },
+      "build_dependencies": {},
+      "rust_version": "1.71",
+      "source_changes": [
+        {
+          "path": "build.rs",
+          "before_sha256": "e2ea6a7a82f5404c3e28cb055883c737ee7903367a10206fbb47b75c009f0eb3",
+          "after_sha256": "227f2cba0fd20ae91813662f12ce2c41d9d17fafa5e5951d218decea7449712b"
+        },
+        {
+          "path": "src/core/crate_root.rs",
+          "before_sha256": "157ca402e23c32f11a4f1797c81afb5e9f08df96768012cf3e3199153aafb2dd",
+          "after_sha256": "252df0d41f3bbd00cfd53aac85281575c15870a0d93a1154a116301e32ed8b84"
+        },
+        {
+          "path": "src/core/de/impls.rs",
+          "before_sha256": "2f8e2ef9d343875bb996319e69feae0dee2287e2548cedd8d3c752b64812331c",
+          "after_sha256": "ca01083563011d4653f9d63702df8a31289ca4815dcfcfccdfd88ea6b6f78618"
+        },
+        {
+          "path": "src/core/de/mod.rs",
+          "before_sha256": "5ec8602d593915e0cf480b0ce67b02f6ab066dac34725237d2c7b4a6ef12a845",
+          "after_sha256": "d5c18faaa78e1f0feab1ed43ca4a0fc8fcdc6c28ea4fd4b18fb0f89d165281f6"
+        },
+        {
+          "path": "src/core/lib.rs",
+          "before_sha256": "4e5c396d38ff5d9abf45b826a67ec3444654ed0802d057f46400ebe26f5879f8",
+          "after_sha256": "b32a75a30578fb12b9ad0120626710d2237035c2493f3d63f833e89e6c216e65"
+        },
+        {
+          "path": "src/core/private/mod.rs",
+          "before_sha256": "3bb3427ec80077b9df1853aa17681de796de0179d74871a96b88b72469de6cfc",
+          "after_sha256": "b8b9df82ea6916f4365b0a28044276bc6ad1d2bc73b9c30c5136cdf7536c85f8"
+        },
+        {
+          "path": "src/core/ser/impls.rs",
+          "before_sha256": "5ee7efc439345e8665da0bd79bc06c02a0506e5fd0f3a4cf11af0c7197eaa643",
+          "after_sha256": "de6186b29fc20951b4a5befc75ffaecd7a5a0a8117f32bc2e38edc727167ccc5"
+        },
+        {
+          "path": "src/integer128.rs",
+          "before_sha256": "a5ca321ace6b11b71f637397cf4ea41992545a9c297a23230c8a9e8b92db71fa",
+          "after_sha256": "3b316606089dc84501da06c005c2ea09624750611dc79a7c26d21c7ce8daf83e"
+        },
+        {
+          "path": "src/lib.rs",
+          "before_sha256": "9fcd921cee5dc64077f4027a3b42347253fdc3f3d9b88660e8c872c316db3620",
+          "after_sha256": "12a449f196d1b0b07b904de65676a6665498357f2de56b2202311ff698b3fda3"
+        },
+        {
+          "path": "src/private/de.rs",
+          "before_sha256": "68ee17774d3bbc693d9f19803747fa2c3afdb7046482e6d94ac6cf7db5a4fe20",
+          "after_sha256": "5961db0299ebb21efde4a2ffb75dceeda0e0de7d3e9d60f4a21c4c3cfaa3710e"
+        },
+        {
+          "path": "src/private/mod.rs",
+          "before_sha256": "52cc5b33364b13724ea4c2989f3ccd8ba02a2ef903761499e15264835ff76388",
+          "after_sha256": "077c52e88442d94ffb80b014e47723f2fbec036586721e24fc85c1bfcf5e343d"
+        },
+        {
+          "path": "src/private/ser.rs",
+          "before_sha256": "bea364a6199b57c2aa5a96a6bb0530176850dbeaaee908a6307fe610c873c8e3",
+          "after_sha256": "95d4bb979c2a5fd54925fc06dd1ea007497502623f76f81413c0fe81d943bea9"
+        }
+      ]
+    },
+    {
+      "name": "serde_core",
+      "old_version": "1.0.229",
+      "new_version": "1.0.230",
+      "old_archive_sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+      "new_archive_sha256": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28",
+      "old_files": 27,
+      "new_files": 27,
+      "changes": [
+        {
+          "path": ".cargo_vcs_info.json",
+          "before_sha256": "7ca00590d04aedf8f24c48a1d56f7201cc12fb884918496f43534e766d406ae6",
+          "after_sha256": "31d5e448fe6279f008e525c61e48536240422cee2519ee400a20f5b2d05948a8"
+        },
+        {
+          "path": "Cargo.lock",
+          "before_sha256": "f40b34bbb302517161d24864b7792615547087146efa895ce811d27d8a30e363",
+          "after_sha256": "697cf0a5ff78f1b54b8e8c2df3819dcec6c0d8d49c7dfc4030805166d92b3df9"
+        },
+        {
+          "path": "Cargo.toml",
+          "before_sha256": "c6049e170e4f7c2b48749fefab59db583bfac4e466cde6d0c53e4f49bc5044f7",
+          "after_sha256": "20b20dba96c5a7df893c0e0c7c636dafe8188dd762c08b4312044d83b98eee3a"
+        },
+        {
+          "path": "Cargo.toml.orig",
+          "before_sha256": "2f3b7354d4f734e80c0e01ea399fb43c87cb393a84666f43d597f66af5450409",
+          "after_sha256": "aea447983d7d494e7b15253b581292f401bc662d019fd387660e280b7950c2a6"
+        },
+        {
+          "path": "build.rs",
+          "before_sha256": "7bc6b1eec8913ff4cd8e4b9b92cd04a82a4f38beb30a0b73a64c1e6e49f07b5f",
+          "after_sha256": "c3dff961dafbd3c57b57667b3a0305c8e2bae648699cbf2db672eec7bbd02944"
+        },
+        {
+          "path": "src/crate_root.rs",
+          "before_sha256": "157ca402e23c32f11a4f1797c81afb5e9f08df96768012cf3e3199153aafb2dd",
+          "after_sha256": "252df0d41f3bbd00cfd53aac85281575c15870a0d93a1154a116301e32ed8b84"
+        },
+        {
+          "path": "src/de/impls.rs",
+          "before_sha256": "2f8e2ef9d343875bb996319e69feae0dee2287e2548cedd8d3c752b64812331c",
+          "after_sha256": "ca01083563011d4653f9d63702df8a31289ca4815dcfcfccdfd88ea6b6f78618"
+        },
+        {
+          "path": "src/de/mod.rs",
+          "before_sha256": "5ec8602d593915e0cf480b0ce67b02f6ab066dac34725237d2c7b4a6ef12a845",
+          "after_sha256": "d5c18faaa78e1f0feab1ed43ca4a0fc8fcdc6c28ea4fd4b18fb0f89d165281f6"
+        },
+        {
+          "path": "src/lib.rs",
+          "before_sha256": "4e5c396d38ff5d9abf45b826a67ec3444654ed0802d057f46400ebe26f5879f8",
+          "after_sha256": "b32a75a30578fb12b9ad0120626710d2237035c2493f3d63f833e89e6c216e65"
+        },
+        {
+          "path": "src/private/mod.rs",
+          "before_sha256": "3bb3427ec80077b9df1853aa17681de796de0179d74871a96b88b72469de6cfc",
+          "after_sha256": "b8b9df82ea6916f4365b0a28044276bc6ad1d2bc73b9c30c5136cdf7536c85f8"
+        },
+        {
+          "path": "src/ser/impls.rs",
+          "before_sha256": "5ee7efc439345e8665da0bd79bc06c02a0506e5fd0f3a4cf11af0c7197eaa643",
+          "after_sha256": "de6186b29fc20951b4a5befc75ffaecd7a5a0a8117f32bc2e38edc727167ccc5"
+        }
+      ],
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "unchanged": true
+        },
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "unchanged": true
+        }
+      ],
+      "repository": "https://github.com/serde-rs/serde",
+      "vcs_info": {
+        "git": {
+          "sha1": "0233d417233589e5429d6235cacdb93d738d543a"
+        },
+        "path_in_vcs": "serde_core"
+      },
+      "build_scripts": [
+        "build.rs"
+      ],
+      "build_script_changes": [
+        "build.rs"
+      ],
+      "proc_macro": false,
+      "dependencies": {},
+      "build_dependencies": {},
+      "rust_version": "1.71",
+      "source_changes": [
+        {
+          "path": "build.rs",
+          "before_sha256": "7bc6b1eec8913ff4cd8e4b9b92cd04a82a4f38beb30a0b73a64c1e6e49f07b5f",
+          "after_sha256": "c3dff961dafbd3c57b57667b3a0305c8e2bae648699cbf2db672eec7bbd02944"
+        },
+        {
+          "path": "src/crate_root.rs",
+          "before_sha256": "157ca402e23c32f11a4f1797c81afb5e9f08df96768012cf3e3199153aafb2dd",
+          "after_sha256": "252df0d41f3bbd00cfd53aac85281575c15870a0d93a1154a116301e32ed8b84"
+        },
+        {
+          "path": "src/de/impls.rs",
+          "before_sha256": "2f8e2ef9d343875bb996319e69feae0dee2287e2548cedd8d3c752b64812331c",
+          "after_sha256": "ca01083563011d4653f9d63702df8a31289ca4815dcfcfccdfd88ea6b6f78618"
+        },
+        {
+          "path": "src/de/mod.rs",
+          "before_sha256": "5ec8602d593915e0cf480b0ce67b02f6ab066dac34725237d2c7b4a6ef12a845",
+          "after_sha256": "d5c18faaa78e1f0feab1ed43ca4a0fc8fcdc6c28ea4fd4b18fb0f89d165281f6"
+        },
+        {
+          "path": "src/lib.rs",
+          "before_sha256": "4e5c396d38ff5d9abf45b826a67ec3444654ed0802d057f46400ebe26f5879f8",
+          "after_sha256": "b32a75a30578fb12b9ad0120626710d2237035c2493f3d63f833e89e6c216e65"
+        },
+        {
+          "path": "src/private/mod.rs",
+          "before_sha256": "3bb3427ec80077b9df1853aa17681de796de0179d74871a96b88b72469de6cfc",
+          "after_sha256": "b8b9df82ea6916f4365b0a28044276bc6ad1d2bc73b9c30c5136cdf7536c85f8"
+        },
+        {
+          "path": "src/ser/impls.rs",
+          "before_sha256": "5ee7efc439345e8665da0bd79bc06c02a0506e5fd0f3a4cf11af0c7197eaa643",
+          "after_sha256": "de6186b29fc20951b4a5befc75ffaecd7a5a0a8117f32bc2e38edc727167ccc5"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "old_version": "1.0.229",
+      "new_version": "1.0.230",
+      "old_archive_sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+      "new_archive_sha256": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e",
+      "old_files": 36,
+      "new_files": 36,
+      "changes": [
+        {
+          "path": ".cargo_vcs_info.json",
+          "before_sha256": "0b5d17eb470ba78f4d915159f7545c9178e21e63b52e1c033f6c4cb97a0f188a",
+          "after_sha256": "15ca2a68f5512f6378a18589e71f225349e5c6e7655ab74dde745ff09837bcf4"
+        },
+        {
+          "path": "Cargo.lock",
+          "before_sha256": "745122d422b997c60bdae98ca48376f2fa2e8817fb02ba6b2db4160ae1fb0088",
+          "after_sha256": "a320d2b3125083ef8d75f0d1ca1257b85c15d8e7f4e5a4ee8d8da3bb8b69f33d"
+        },
+        {
+          "path": "Cargo.toml",
+          "before_sha256": "d2581160ffa61baa386f882e08b0db20051dc3c782a82268d6473998b61c926e",
+          "after_sha256": "32c9c216ca8c09939914a32e058fef2e127e43999be768e0e71132da024ca621"
+        },
+        {
+          "path": "Cargo.toml.orig",
+          "before_sha256": "c8e1a7cff52301a94da8bb1a1eeff9e729bf0c5cab63945a1633b7808f82c91c",
+          "after_sha256": "e8abba63288f32e5dfe0345d24199ede731cc60acdbe43ba4ab5cb7c0cbb24fe"
+        },
+        {
+          "path": "README.md",
+          "before_sha256": "0a33359b87747c0ae2437374c1dd4fc4d151ae3122b3931e2757b45d0ed519b8",
+          "after_sha256": "e17048dc4d1a702fdd9b66be0f3ef76260dcfe94ddf56554981643accac242bb"
+        },
+        {
+          "path": "src/de.rs",
+          "before_sha256": "a04fdb321ce47b479b42b2dd0ca1cfd57db88e06451d7dc95303c582fedc135c",
+          "after_sha256": "2e4acbab4008fd905de219cb8e815d13af23b91b7709f994d46fcb952747331a"
+        },
+        {
+          "path": "src/lib.rs",
+          "before_sha256": "9c8efaaaad77caa41178ca4316bff1ccbb7a864673d88639d258b7c5619a4ad4",
+          "after_sha256": "55add6e8a7255d2869b710da0e7c480e8d05f452d8ad53ac7088dac944d6bcf5"
+        },
+        {
+          "path": "src/ser.rs",
+          "before_sha256": "18b3a4d06cd721c402835b17f008a63fdbaad379734f0fd4132aa28d8ea5c1de",
+          "after_sha256": "c3cecf7506edf6120a267dec1dbf640190ea5cc10c1dcbe3c33c0d51ee297b78"
+        }
+      ],
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "unchanged": true
+        },
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "unchanged": true
+        }
+      ],
+      "repository": "https://github.com/serde-rs/serde",
+      "vcs_info": {
+        "git": {
+          "sha1": "0233d417233589e5429d6235cacdb93d738d543a"
+        },
+        "path_in_vcs": "serde_derive"
+      },
+      "build_scripts": [],
+      "build_script_changes": [],
+      "proc_macro": true,
+      "dependencies": {
+        "proc-macro2": {
+          "version": "1.0.74",
+          "features": [
+            "proc-macro"
+          ],
+          "default-features": false
+        },
+        "quote": {
+          "version": "1.0.35",
+          "features": [
+            "proc-macro"
+          ],
+          "default-features": false
+        },
+        "syn": {
+          "version": "3",
+          "features": [
+            "clone-impls",
+            "derive",
+            "parsing",
+            "printing",
+            "proc-macro"
+          ],
+          "default-features": false
+        }
+      },
+      "build_dependencies": {},
+      "rust_version": "1.71",
+      "source_changes": [
+        {
+          "path": "src/de.rs",
+          "before_sha256": "a04fdb321ce47b479b42b2dd0ca1cfd57db88e06451d7dc95303c582fedc135c",
+          "after_sha256": "2e4acbab4008fd905de219cb8e815d13af23b91b7709f994d46fcb952747331a"
+        },
+        {
+          "path": "src/lib.rs",
+          "before_sha256": "9c8efaaaad77caa41178ca4316bff1ccbb7a864673d88639d258b7c5619a4ad4",
+          "after_sha256": "55add6e8a7255d2869b710da0e7c480e8d05f452d8ad53ac7088dac944d6bcf5"
+        },
+        {
+          "path": "src/ser.rs",
+          "before_sha256": "18b3a4d06cd721c402835b17f008a63fdbaad379734f0fd4132aa28d8ea5c1de",
+          "after_sha256": "c3cecf7506edf6120a267dec1dbf640190ea5cc10c1dcbe3c33c0d51ee297b78"
+        }
+      ]
+    }
+  ],
+  "target": {
+    "repository": "https://github.com/dtolnay/thiserror.git",
+    "commit": "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+    "manifests": {
+      "Cargo.toml": {
+        "sha256": "65b7c76428d73a51ddcb9a0c73f6362baa4437bc926718f7b2303fd1d73e4c2f",
+        "manifest": {
+          "package": {
+            "name": "thiserror",
+            "version": "2.0.21",
+            "authors": [
+              "David Tolnay <dtolnay@gmail.com>"
+            ],
+            "categories": [
+              "rust-patterns",
+              "no-std"
+            ],
+            "description": "derive(Error)",
+            "documentation": "https://docs.rs/thiserror",
+            "edition": "2021",
+            "keywords": [
+              "error",
+              "error-handling",
+              "derive"
+            ],
+            "license": "MIT OR Apache-2.0",
+            "repository": "https://github.com/dtolnay/thiserror",
+            "rust-version": "1.77",
+            "metadata": {
+              "docs": {
+                "rs": {
+                  "targets": [
+                    "x86_64-unknown-linux-gnu"
+                  ],
+                  "rustdoc-args": [
+                    "--generate-link-to-definition",
+                    "--generate-macro-expansion",
+                    "--extern-html-root-url=core=https://doc.rust-lang.org",
+                    "--extern-html-root-url=alloc=https://doc.rust-lang.org",
+                    "--extern-html-root-url=std=https://doc.rust-lang.org"
+                  ]
+                }
+              }
+            }
+          },
+          "features": {
+            "default": [
+              "std"
+            ],
+            "std": []
+          },
+          "dependencies": {
+            "thiserror-impl": {
+              "version": "=2.0.21",
+              "path": "impl"
+            }
+          },
+          "dev-dependencies": {
+            "anyhow": "1.0.73",
+            "ref-cast": "1.0.18",
+            "rustversion": "1.0.13",
+            "trybuild": {
+              "version": "1.0.125",
+              "features": [
+                "diff"
+              ]
+            }
+          },
+          "workspace": {
+            "members": [
+              "impl",
+              "tests/no-std"
+            ]
+          }
+        }
+      },
+      "impl/Cargo.toml": {
+        "sha256": "b3f30cbae52e798773512c04ea98b72b248d8da7651ea31e062873260dbbc042",
+        "manifest": {
+          "package": {
+            "name": "thiserror-impl",
+            "version": "2.0.21",
+            "authors": [
+              "David Tolnay <dtolnay@gmail.com>"
+            ],
+            "description": "Implementation detail of the `thiserror` crate",
+            "edition": "2021",
+            "license": "MIT OR Apache-2.0",
+            "repository": "https://github.com/dtolnay/thiserror",
+            "rust-version": "1.77",
+            "metadata": {
+              "docs": {
+                "rs": {
+                  "targets": [
+                    "x86_64-unknown-linux-gnu"
+                  ],
+                  "rustdoc-args": [
+                    "--generate-link-to-definition",
+                    "--generate-macro-expansion",
+                    "--extern-html-root-url=core=https://doc.rust-lang.org",
+                    "--extern-html-root-url=alloc=https://doc.rust-lang.org",
+                    "--extern-html-root-url=std=https://doc.rust-lang.org",
+                    "--extern-html-root-url=proc_macro=https://doc.rust-lang.org"
+                  ]
+                }
+              }
+            }
+          },
+          "lib": {
+            "proc-macro": true
+          },
+          "dependencies": {
+            "proc-macro2": "1.0.74",
+            "quote": "1.0.35",
+            "syn": "3"
+          }
+        }
+      },
+      "tests/no-std/Cargo.toml": {
+        "sha256": "d7b0cedc4cd4469fd3da9ee6cae827c1e57fefb317eed936308e90d580f0cf3a",
+        "manifest": {
+          "package": {
+            "name": "thiserror_no_std_test",
+            "version": "0.0.0",
+            "authors": [
+              "David Tolnay <dtolnay@gmail.com>"
+            ],
+            "edition": "2021",
+            "publish": false
+          },
+          "lib": {
+            "path": "test.rs"
+          },
+          "dependencies": {
+            "thiserror": {
+              "path": "../..",
+              "default-features": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "fixture_changed": false,
+  "execution_authorized": false
+}

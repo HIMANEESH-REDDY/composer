@@ -1,0 +1,118 @@
+{
+  "app": "two-counter-flow",
+  "model": "gemma3:4b",
+  "binary_sha256": "cfd68602c65fe46a768f1b1f3fbf08ff50fa2d12b8d68f35fc188b0320c14e28",
+  "input_sha256": "4eb32788da4cf5132cd3cd1aaff2b0c8230fd2380061c0b08f72c3c679dbfedd",
+  "published": true,
+  "supplied_candidate_catalog": true,
+  "exit_code": 0,
+  "verification": {
+    "adapter_sha256": {
+      "http-adapter-1.py": "1ecc53bc6f6eba748aa8f410d3539e729416ea1040b6dfcb4360262637bcf036"
+    },
+    "driver_sha256": "e79322dfed872f5d5b113de08d3371a7f654a76d766c95ea75514567c50a64f2",
+    "http_calls": 4,
+    "http_cases_passed": 2,
+    "independent_end_to_end_verified": true,
+    "manifest_sha256": "e1856cb568359c4b29e9ccd8db1cff643dd38d02b7a90271d841a8c9883088a8",
+    "max_wave_width": 1,
+    "oracle_sha256": "893dca656804c16f572be3b4dfe73997a9b8899e9d0183d64cdcdf191d1a4bcf",
+    "recovery_attempts": 0,
+    "recovery_scope": "discard isolated batch and replay once on transient transport failure",
+    "routes": [
+      {
+        "adapter": null,
+        "bundle": "scalar-application",
+        "dependencies": [],
+        "mapping": [],
+        "origins": {},
+        "route": {
+          "operation": "add_producer",
+          "path": "/api/add_producer",
+          "request": [
+            {
+              "description": "amount in add producer",
+              "kind": "integer",
+              "name": "amount"
+            }
+          ],
+          "response": [
+            {
+              "description": "result in add producer",
+              "kind": "integer",
+              "name": "result"
+            },
+            {
+              "description": "units in add producer",
+              "kind": "integer",
+              "name": "units"
+            }
+          ]
+        },
+        "service": "inferred-counter-producer",
+        "wave": 0
+      },
+      {
+        "adapter": "http-adapter-1.py",
+        "bundle": "scalar-application",
+        "dependencies": [
+          "inferred-counter-producer"
+        ],
+        "mapping": [
+          {
+            "kind": "integer",
+            "source": "units",
+            "target": "amount"
+          }
+        ],
+        "origins": {
+          "result": [
+            "inferred-counter-producer",
+            "result"
+          ],
+          "units": [
+            "inferred-counter-producer",
+            "units"
+          ]
+        },
+        "route": {
+          "operation": "add_consumer",
+          "path": "/api/add_consumer",
+          "request": [
+            {
+              "description": "amount in add consumer",
+              "kind": "integer",
+              "name": "amount"
+            }
+          ],
+          "response": [
+            {
+              "description": "result in add consumer",
+              "kind": "integer",
+              "name": "result"
+            },
+            {
+              "description": "units in add consumer",
+              "kind": "integer",
+              "name": "units"
+            }
+          ]
+        },
+        "service": "inferred-counter-consumer",
+        "wave": 1
+      }
+    ],
+    "service_count": 2,
+    "waves": [
+      [
+        "inferred-counter-producer"
+      ],
+      [
+        "inferred-counter-consumer"
+      ]
+    ]
+  },
+  "whole_architecture_verified": false,
+  "elapsed_seconds": 112.41,
+  "bundle_exists": true
+}

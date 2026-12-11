@@ -1,0 +1,51 @@
+{
+  "schema": {
+    "tables": {
+      "instructors": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "name": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      },
+      "workshops": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "instructor_id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "open": {
+            "kind": "boolean",
+            "nullable": false
+          },
+          "topic": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": [
+    {
+      "table": "workshops",
+      "column": "instructor_id",
+      "references": "instructors"
+    }
+  ]
+}

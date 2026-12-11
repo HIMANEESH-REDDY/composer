@@ -1,0 +1,1 @@
+Build a resource balances register. Manage balances (integer id, integer received, integer used). Create, retrieve by id, update and remove records. Compute total for balances as received plus used. Compute remaining for balances as received minus used. Call the resource balances.

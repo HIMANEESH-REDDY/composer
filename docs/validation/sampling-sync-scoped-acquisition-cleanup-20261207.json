@@ -1,0 +1,127 @@
+{
+  "scope": "Full workspace verification plus real Git interruption, failed fetch, and static capsule cleanup regressions; no upstream execution or construction",
+  "verified_base_commit": "335fa8a485ce56df8d9cbf0faec478d4f0cee17d",
+  "prior_acquisition_report_sha256": "f7c32f26b90e77f48a9514716821fb9ea23fbe550b2052882503d7cb0ded0e5a",
+  "production_code_changed": false,
+  "test_source_sha256": {
+    "crates/repository/src/lib.rs": "a319af303dbeb64b8b28475016b13a1bcf5baa641b510ece14c1684f5bbe1912",
+    "crates/orchestration/src/discovered_polyglot_graph.rs": "3003c27147b429cf4d15f5f848edfa71971b36f63cc4eff3c1da0c4b0c656350",
+    "tests/reproduce_scoped_acquisition_interruption.py": "565fcd09a4d23579da21aaf5ff4451c85d6f64af2bf63fafa1c0b529231ae94a"
+  },
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 494,
+    "failed": 0,
+    "ignored": 110,
+    "suite_results": 52,
+    "log_sha256": "b370c98b259e720ab77aa3512c43aca903b2ec1ea484408fa187cdd981fd2911"
+  },
+  "failed_pinned_fetch": {
+    "passed": true,
+    "exit": 0,
+    "elapsed_seconds": 2.33,
+    "leftover_workspaces": 0,
+    "log_sha256": "950ce2aabdb02e4e4fa2c87832c268b7ad28c247c625f26f489a182abdf1a4f8"
+  },
+  "capsule_lifetime": {
+    "passed": true,
+    "exit": 0,
+    "elapsed_seconds": 15.55,
+    "capsules": [
+      {
+        "repository": "https://github.com/NitroBrain/gcd-calculator.git",
+        "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+        "files_verified_before_and_after_checkout_cleanup": 4,
+        "source_executed": false
+      },
+      {
+        "repository": "https://github.com/trekhleb/javascript-algorithms.git",
+        "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+        "tree": "3e70a82e1655c0c2ef1659bde094f94cc55eaf4f",
+        "files_verified_before_and_after_checkout_cleanup": 3,
+        "source_executed": false
+      }
+    ],
+    "files_verified": 7,
+    "log_sha256": "93c62a00e536a3924522e3adce211d3ce8dc7326b6bb27f15589e7fb395ebf80"
+  },
+  "interruption_experiments": [
+    {
+      "label": "cleanup-interrupted-valid-fetch-335fa8a",
+      "raw_report_sha256": "47b979f0d1bd66f45d5834ea917b536fbd14cc83bd57a77b5fb49a2cb6a068a7",
+      "scope": "Deliberate interruption of HTTPS helper descendant of isolated Rust test process during a valid pinned fetch; no upstream execution",
+      "test_executable_sha256": "0c42f42d9f8520c0fe3e173e561ac8e6d919a5e547484defd132ff555ad55cf7",
+      "interruption": {
+        "kind": "git-remote-https.exe",
+        "operation": "fetch exact valid pinned Python revision",
+        "owned_test_process": true
+      },
+      "test_exit": 0,
+      "observed_fetch_failure": false,
+      "leftover_workspace_count": 0,
+      "log_sha256": "7e9d2979f89a4ed9806fdfbf9ee91d50c44ae29f9a1e3ed3bef5e3896b66be59",
+      "elapsed_seconds": 9.063,
+      "passed": false
+    },
+    {
+      "label": "cleanup-interrupted-clone-335fa8a",
+      "raw_report_sha256": "acab7cb25acd8e1a882cb99ff3a8a2d221c9004565dd404587b2f4dfa31c4685",
+      "scope": "Interrupt owned Git clone while partial .git/config exists, using real scoped Rust acquisition test; no upstream execution",
+      "test_executable_sha256": "7bec7e3ad054d106810881d2492a0db7e53568c4afe5c5a47b8c048adeaed2ff",
+      "interruption": {
+        "kind": "git.exe",
+        "operation": "clone exact reviewed repository",
+        "owned_test_process": true,
+        "partial_git_config_observed": true,
+        "terminated_descendants": 1
+      },
+      "test_exit": 101,
+      "observed_clone_failure": true,
+      "leftover_workspace_count": 0,
+      "log_sha256": "382788e23fda9311e4d5b624815e07f5f8bf4c16f27b292f35a0ef50b82d69f0",
+      "elapsed_seconds": 2.86,
+      "passed": true
+    },
+    {
+      "label": "cleanup-interruption-reproducible-335fa8a",
+      "raw_report_sha256": "974318354969c45fef09b87685cbc0885be7b96befc50e08d75725df2aa029f6",
+      "scope": "Interrupted real Git clone through scoped acquisition test; no source execution",
+      "test_executable_sha256": "7bec7e3ad054d106810881d2492a0db7e53568c4afe5c5a47b8c048adeaed2ff",
+      "interruption": {
+        "kind": "git.exe",
+        "operation": "clone reviewed repository",
+        "owned_test_process": true,
+        "partial_git_config_observed": true,
+        "terminated_descendants": 1
+      },
+      "test_exit": 101,
+      "observed_clone_failure": true,
+      "leftover_workspace_count": 0,
+      "log_sha256": "e240b79f00ee8a35e7c33a1fba24d1cfe8ac04cac73fabea7efef6a64a56bd3b",
+      "elapsed_seconds": 2.734,
+      "passed": true
+    }
+  ],
+  "controlled_partial_clone_interruptions_verified": 2,
+  "strict_workspace_clippy": {
+    "exit": 0,
+    "command": "cargo clippy --workspace --all-targets --locked --offline -j 1 -- -D warnings",
+    "log_sha256": "05aef71ca360a45efddd9ca9b87a811167a0f3ec7a193502cea45cde83c6fadf"
+  },
+  "format_exit": 0,
+  "combined_gate_exit": 0,
+  "combined_gate_elapsed_seconds": 377.04,
+  "new_construction_attempts": 0,
+  "previous_authorization_consumed": true,
+  "independent_release_certified": false,
+  "limitations": [
+    "Two newly added opt-in tests executed separately from default workspace results; the 110 ignored tests are not counted as default passes.",
+    "First helper interruption was inconclusive because Git still returned success; two subsequent actual partial-clone interruptions verified error recovery and no workspace leaks.",
+    "Forced termination of Composer itself or power loss may bypass Rust cleanup; orphan reclamation after such events remains unverified.",
+    "Capsule tests verify extraction, byte integrity and provenance after checkout cleanup, not callable execution or new application publication.",
+    "Interruption runner requires Windows, psutil, and the built repository test executable.",
+    "No production changes or additional construction authorization in this turn."
+  ]
+}

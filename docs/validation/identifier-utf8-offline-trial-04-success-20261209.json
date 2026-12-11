@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 4,
+  "constructor_revision": "25f011002c099c671df98d7d8324d9344dc1ace9",
+  "executor_sha256": "3f92bea2239a4625ae15c5bab36ca66eed22fa2ab75aa8b158db157ad6ab8734",
+  "packet_sha256": "dd1e3bd241caa1209a3b3a4bc545cde2de812890cba542f8ef2195b03c5ef831",
+  "owner_authorization_sha256": "bc70bd3fd990363deb8a1255b2cfd01d67da095da93bf5a8a391889b04542641",
+  "authorization_consumed": true,
+  "construction_attempts": 1,
+  "exit_code": 0,
+  "elapsed_seconds": 245.109,
+  "raw_report_sha256": "dca7e9259d99ed74fdb7ac1c7e0bbe8f83fa07b55607b071b5c254f622ead0c6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "receipt_sha256": "7ac8545634ed78f73be144a9492b0abb4107c6f795d3f61d0374929e8aa4cdf5",
+  "published_evidence_sha256": "f8e8ca3e5e837fc90a803293595a2314719e4a5e3daf33997b38edb3e9967c77",
+  "fixture_sha256": "bdfd0058fa951649bdc021721decb851ef7c9bb8275e95bbd648930e700fa788",
+  "component_contract_sha256": "66e512f47667847c47eaba09a5304a79511bc4863b7c25edcdaa25fd0998fbb9",
+  "retained_bundle": "id5/bundles/identifier-utf8-xe89ffun/published",
+  "retained_audit": "idq5/retained-audit.json",
+  "stage_timing_ms": {
+    "architecture_inference": 21570,
+    "graph_binding": 18028,
+    "discovery": 111705,
+    "source_acquisition": [
+      1551,
+      991
+    ],
+    "materialization": [
+      43126,
+      15450
+    ],
+    "component_preflight": [
+      5495,
+      7280
+    ],
+    "graph_verification": 18005,
+    "atomic_publication": 1
+  },
+  "recovered_failure": {
+    "stage": "Python callable preflight",
+    "elapsed_ms": 18020,
+    "subsequent_preflight_passed": true
+  },
+  "acceptance": {
+    "python": 3,
+    "javascript": 7,
+    "graph": 5,
+    "total": 15,
+    "required": 15,
+    "graph_node_outputs": 10
+  },
+  "observed_graph_cases": [
+    [
+      "camelCase",
+      "camel_case",
+      10
+    ],
+    [
+      "already_snake",
+      "already_snake",
+      13
+    ],
+    [
+      "simple",
+      "simple",
+      6
+    ],
+    [
+      "longVariableName",
+      "long_variable_name",
+      18
+    ],
+    [
+      "twoWords",
+      "two_words",
+      9
+    ]
+  ],
+  "observed_js_edge_cases": [
+    [
+      "",
+      0
+    ],
+    [
+      "café",
+      5
+    ],
+    [
+      "😀",
+      4
+    ],
+    [
+      "中文",
+      6
+    ]
+  ],
+  "capsules": [
+    {
+      "repository": "https://github.com/dmlls/python-casefy.git",
+      "commit": "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+      "manifest_sha256": "5002ac37e953d96e56d49785f943d757e3387e3c46cd4e6f45cb0c22ff4b6e29",
+      "files_verified": 5,
+      "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    {
+      "repository": "https://github.com/miktam/sizeof.git",
+      "commit": "eea97ce853db3820e55eb219d41510698b72fca3",
+      "manifest_sha256": "a6ff9adceb63cff365dcd95cf42dd1a5d44892d60373c345530112607974ee78",
+      "files_verified": 4,
+      "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+    }
+  ],
+  "read_only_reaudit": {
+    "passed": true,
+    "component_outputs": 10,
+    "graph_node_outputs": 10,
+    "manifest_files": 9,
+    "runtime_images_present": 2,
+    "tamper_controls": [
+      {
+        "mutation": "output mismatch",
+        "rejected": true
+      },
+      {
+        "mutation": "input mismatch",
+        "rejected": true
+      },
+      {
+        "mutation": "capsule bytes mismatch",
+        "rejected": true
+      },
+      {
+        "mutation": "raw report digest mismatch",
+        "rejected": true
+      }
+    ],
+    "initial_audit_script_failure": "Executable exceeded 16 MiB artifact reader budget; corrected to stream hash the verified regular executable, no upstream execution."
+  },
+  "whole_architecture_verified": false,
+  "architecture_decisions": 136,
+  "architecture_decisions_verified": 0,
+  "independent_release_certified": false,
+  "local_application_published": true,
+  "additional_construction_attempts": 0,
+  "additional_upstream_execution": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "One successful bounded application construction, not repeated independent success or generalization to other applications.",
+    "Read-only audit independently rechecks retained inputs, outputs, evidence and bytes; does not constitute a second behavioral execution.",
+    "Manifest byte reproducibility and whole architecture verification remain open. No production release certification."
+  ]
+}

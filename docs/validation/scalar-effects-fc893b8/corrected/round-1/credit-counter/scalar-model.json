@@ -1,0 +1,6 @@
+{
+  "initial": {
+    "credits": 10
+  },
+  "specification": "State credits as integer.\nComponent add_credits.\nAccept amount as integer.\nResult as integer.\nUpdate credits to add(credits,amount).\nReturn add(credits,amount).\nEnd.\nComponent subtract_credits.\nAccept amount as integer.\nResult as integer.\nUpdate credits to sub(credits,amount).\nReturn sub(credits,amount).\nEnd.\nComponent read_credits.\nResult as integer.\nReturn credits.\nEnd."
+}

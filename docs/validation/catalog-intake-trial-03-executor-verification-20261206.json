@@ -1,0 +1,57 @@
+{
+  "scope": "Clean final replacement build, fresh direct source behavior and fail-closed authorization checks. No full trial consumed.",
+  "review_packet_sha256": "534691eb452fb481ed299ab59ce56b939fec6b64a5a685c36a351bef7787fc9f",
+  "executor_sha256": "dd99a6d59f375df71cfa8f5808475c24d5bb9c753ad68ce25b0cb990d83d05c7",
+  "source_commit": "0cbc4b54ab8c338461c81d3bce32aec8f8da2de7",
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 488,
+    "failed": 0,
+    "ignored": 101,
+    "groups": 51,
+    "log_sha256": "ced05a2a99760a58be47be85627708c71f9da0581cfd40dd6f312cae84404937"
+  },
+  "refusal_checks": {
+    "native_empty_approval": {
+      "exit": 1,
+      "reason": "Error: Custom { kind: Other, error: \"exact approved sources, pinned runtimes and independent component/graph contracts required\" }",
+      "published": false,
+      "executor_sha256": "dd99a6d59f375df71cfa8f5808475c24d5bb9c753ad68ce25b0cb990d83d05c7"
+    },
+    "old_authorization": {
+      "exit": 1,
+      "reason": "owner decision must identify exact review packet digest",
+      "published": false,
+      "report_sha256": "c1ab74edf3a444beaebf8771be4141b323575e7403b214f6023433ced96bd2ae"
+    },
+    "missing_authorization": {
+      "exit": 1,
+      "reason": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\himan\\\\catalog-intake-review-20261206\\\\final-executor-refusal-checks\\\\absent-authorization.json'",
+      "published": false,
+      "report_sha256": "0e6b9c11b04917fdc7bd1bcc245d658cdf0b0969802fff613626e36b0a1d1017"
+    },
+    "old_executor": {
+      "exit": 1,
+      "reason": "reviewed executable mismatch",
+      "published": false
+    }
+  },
+  "direct_probes": {
+    "report_sha256": "aa43961ae56a3af7fbe687de05eec3fd47295e18ed9dce4bdf49451712a3277f",
+    "actual_contracts_passed": 12,
+    "scope": "Direct known callable execution in reviewed isolated Docker runtimes, not native graph construction"
+  },
+  "prior_live_model_recovery": {
+    "report_sha256": "46f4ab33b1971d35af18bff5fec6030ed99ccb8f590ed82854cf4dada66dc481",
+    "model": "qwen2.5:3b-instruct",
+    "exit": 0,
+    "actual_contracts": 6,
+    "wrong_oracle_rejected": true,
+    "tested_isolated_source_sha256": "18c2baf7696a43e54c7862f7d2ac858ae58c44305486e5a8f4a1d1058ee3720e",
+    "committed_reconciled_source_sha256": "9d4d7213e966ce6e6c2fb3dc90b71033834c9c141644876a10d47c28591ebdd7"
+  },
+  "remaining_trials": 1,
+  "successful_full_constructions": 0,
+  "independent_release_certified": false
+}

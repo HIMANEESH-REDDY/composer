@@ -1,0 +1,43 @@
+{
+  "base_commit": "a9901c6ddb639b51e25723192dfdeae3b9fee218",
+  "candidate_inventory_sha256": "185d5ee5cd43c51b077e2bafb6919a0d50d8f8482382f96455910fd13318daca",
+  "original_fixture_sha256": "6ee2acdaac10f042d90ce3b6810146119fe480c52d5ea9c077933d4d50ea0cd0",
+  "candidate_lock_sha256": "66365ab892aa0fd1d7ff92053d8ab7660b7cab9d7928860a4f7b107c6dcefb87",
+  "candidate_git_revision": "0233d417233589e5429d6235cacdb93d738d543a",
+  "source_and_original_manifest_blob_matches": 76,
+  "archive_digest_matches": 34,
+  "archive_total_bytes": 4344352,
+  "registry_retry_order_replay": {
+    "attempts": 3,
+    "budget": 4,
+    "passed": true,
+    "scope": "metadata replay, not production path"
+  },
+  "locked_fetch_exit": 0,
+  "offline_metadata_exit": 0,
+  "local_members": [
+    "thiserror",
+    "thiserror-impl",
+    "thiserror_no_std_test"
+  ],
+  "lock_unchanged": true,
+  "candidate_only": true,
+  "approval_received": false,
+  "source_compiled_or_executed": false,
+  "behavioral_acceptance": false,
+  "active_fixture_changed": false,
+  "docker_available": false,
+  "runtime_oci_digest": "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7",
+  "runtime_local_image_identity_verified": false,
+  "ci": {
+    "commit": "a9901c6ddb639b51e25723192dfdeae3b9fee218",
+    "success": 25,
+    "failure": 1,
+    "main_run": 48218081059,
+    "installer_run": 48218081092,
+    "portable_run": 48218081258,
+    "external_failure_run": 48218081250,
+    "external_failure_job": 148010945150,
+    "diagnostic": "failed to select serde_core =1.0.229; no publication"
+  }
+}

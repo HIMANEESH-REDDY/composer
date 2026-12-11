@@ -1,0 +1,269 @@
+{
+  "closures": [
+    {
+      "ecosystem": "cargo",
+      "package_count": 1,
+      "packages": [
+        {
+          "identity": "itoa",
+          "version": "1.0.18"
+        }
+      ],
+      "recovery": {
+        "attempts": 2,
+        "constraints_changed": false,
+        "recovered": true,
+        "strategy": "alternate_operator_reviewed_cache"
+      },
+      "requirements": {
+        "itoa": "=1.0.18"
+      },
+      "resolution_sha256": "03c657965cfecd0980e7a5be62e949f7d034a6cc300793f171869a56979e1686"
+    },
+    {
+      "ecosystem": "python",
+      "package_count": 5,
+      "packages": [
+        {
+          "identity": "requests",
+          "version": "2.32.5"
+        },
+        {
+          "identity": "charset-normalizer",
+          "version": "3.5.3"
+        },
+        {
+          "identity": "idna",
+          "version": "3.20"
+        },
+        {
+          "identity": "urllib3",
+          "version": "2.8.0"
+        },
+        {
+          "identity": "certifi",
+          "version": "2026.11.20"
+        }
+      ],
+      "recovery": {
+        "attempts": 1,
+        "constraints_changed": false,
+        "recovered": false,
+        "strategy": "primary_cache"
+      },
+      "requirements": {
+        "requests": "==2.32.5"
+      },
+      "resolution_sha256": "8c5b3a548ac22fe19c731eb6a30c73f25c241b3bad403aec9baf94e9e4d0a06b"
+    },
+    {
+      "ecosystem": "npm",
+      "package_count": 2,
+      "packages": [
+        {
+          "identity": "node_modules/is-number",
+          "version": "6.0.0"
+        },
+        {
+          "identity": "node_modules/is-odd",
+          "version": "3.0.1"
+        }
+      ],
+      "recovery": {
+        "attempts": 1,
+        "constraints_changed": false,
+        "recovered": false,
+        "strategy": "primary_cache"
+      },
+      "requirements": {
+        "is-odd": "3.0.1"
+      },
+      "resolution_sha256": "2fd257296f783995a9555c47bfa07940bb0cc4801f25f581a83a8ee1c59bf8f8"
+    },
+    {
+      "ecosystem": "go",
+      "package_count": 1,
+      "packages": [
+        {
+          "identity": "github.com/google/uuid",
+          "version": "v1.6.0"
+        }
+      ],
+      "recovery": {
+        "attempts": 1,
+        "constraints_changed": false,
+        "recovered": false,
+        "strategy": "primary_cache"
+      },
+      "requirements": {
+        "github.com/google/uuid": "v1.6.0"
+      },
+      "resolution_sha256": "63400dada33d4e9cceeac0299b029ce73cac02bdac22d295bea0fb72cd5c5c17"
+    },
+    {
+      "ecosystem": "cpp",
+      "package_count": 1,
+      "packages": [
+        {
+          "identity": "zlib",
+          "version": "1.3.1"
+        }
+      ],
+      "recovery": {
+        "attempts": 1,
+        "constraints_changed": false,
+        "recovered": false,
+        "strategy": "primary_cache"
+      },
+      "requirements": {
+        "zlib": "= 1.3.1"
+      },
+      "resolution_sha256": "7037334a3b15532ad62362ae4669aaf04b8cf413cfe23607d5e2072f9461ba2b"
+    }
+  ],
+  "component_cases_passed": 5,
+  "component_images": {
+    "cpp": "sha256:169ad652c36ea40af75d6a66682f527dbf0ad02982295d0a8c76f2ee803efeae",
+    "go": "sha256:1ae0735f00daffa3aaf1363a5184c0d2dc55c78e3db4ec70241cdac97bf84b59",
+    "python": "sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90",
+    "rust": "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7",
+    "type_script": "sha256:0e1754758c2df4cfa3e68d59e2e1b7374bb7fd9ea6328eaaacf15cc934af8202"
+  },
+  "graph": {
+    "edge_counts": {
+      "npm_locked_dependency": 1,
+      "pipeline_order": 4,
+      "python_selected_requirement": 4,
+      "resolved_closure_member": 10
+    },
+    "node_count": 15,
+    "package_edges_normalized": false,
+    "unresolved_native_references": [
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:0",
+        "native_reference": "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:0",
+        "native_reference": "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:2",
+        "native_reference": "ruff >= 0.16.0 ; extra == \"all\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:2",
+        "native_reference": "mypy >= 1.11.2 ; extra == \"all\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:2",
+        "native_reference": "ty >= 0.0.37 ; extra == \"all\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:2",
+        "native_reference": "pytest >= 8.3.2 ; extra == \"all\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:2",
+        "native_reference": "hypothesis >= 6.141.1 ; extra == \"all\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:2",
+        "native_reference": "coverage >= 7.10.0 ; extra == \"all\"",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:3",
+        "native_reference": "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:3",
+        "native_reference": "brotlicffi>=1.2.0.0; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:3",
+        "native_reference": "h2<5,>=4; extra == 'h2'",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:3",
+        "native_reference": "pysocks!=1.5.7,<2.0,>=1.5.6; extra == 'socks'",
+        "reason": "unselected_or_unsupported"
+      },
+      {
+        "component_index": 1,
+        "ecosystem": "python",
+        "from": "package:1:3",
+        "native_reference": "backports-zstd>=1.0.0; (python_version < '3.14') and extra == 'zstd'",
+        "reason": "unselected_or_unsupported"
+      }
+    ]
+  },
+  "integration_regression": {
+    "failed": 0,
+    "ignored": 19,
+    "passed": 140
+  },
+  "limitations": [
+    "authored fixture, not autonomous discovery",
+    "conditional references remain unresolved",
+    "operator-reviewed fallback cache required",
+    "no independent publisher-authenticity or sandbox security audit"
+  ],
+  "live_test_seconds": 228.94,
+  "observed_date": "2026-12-01",
+  "pipeline_cases_passed": 2,
+  "python_targeted_regression": {
+    "failed": 0,
+    "passed": 3
+  },
+  "raw_evidence_sha256": "54bd23dfc433991006b945279053d58ff1efd0978344b45cb8beedd2d49d0e5f",
+  "sandbox": {
+    "capabilities": "all_dropped",
+    "cpus": 1,
+    "memory_mb": 512,
+    "network": "none",
+    "no_new_privileges": true,
+    "pids": 64,
+    "read_only_root": true,
+    "runtime_images": "exact_local_sha256_ids",
+    "timeout_seconds_per_case": 60
+  },
+  "source_target_unchanged_test_passed": true,
+  "test": "polyglot_dependencies::live_tests::live_five_ecosystem_pipeline",
+  "test_exit_code": 0,
+  "wrong_oracle_rollback_test_passed": true
+}

@@ -1,0 +1,1 @@
+Build a tool stock ledger. Manage tools, each with an integer id, text label and integer quantity. Staff can create, retrieve by id, update and remove tools. Quantity must be nonnegative. Staff can filter tools by exact quantity. Call the resource tools. No other features are required.

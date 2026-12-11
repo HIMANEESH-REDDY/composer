@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "repository": "KUNDURUHIMANEESHREDDY/composer",
+  "commit": "ec36c969c3949708b803e6232bc7e431ab8cbb4f",
+  "targets": 30,
+  "recorded_successful_trials": 90,
+  "negative_behavior_controls_passed": 30,
+  "job_ids_by_scope": {
+    "all_targets": [
+      140676120189,
+      140676120315,
+      140676120871,
+      140676120724,
+      140676120704,
+      140676121076,
+      140676121078,
+      140676121118,
+      140676121124,
+      140676121165,
+      140676121183,
+      140676121233,
+      140676121243,
+      140676121325,
+      140676121049,
+      140676121383,
+      140676121392,
+      140676121410,
+      140676121453,
+      140676121456,
+      140676121527,
+      140676121560
+    ],
+    "selected_workspace_member_all_targets": [
+      140676121136,
+      140676121483,
+      140676121484,
+      140676121500,
+      140676121501,
+      140676121542,
+      140676121561
+    ],
+    "library_and_integration_tests": [
+      140676119974
+    ]
+  },
+  "method": "Retrieved all thirty hosted job logs and inspected EVIDENCE_JSON trial count, negative_behavior_rejected, and scope; independently retrieving log records is not independent human review.",
+  "limitations": [
+    "One reviewed capability per target, not general autonomous discovery",
+    "Seven selected workspace members, one restricted scope",
+    "Raw evidence for provenance and unchanged inputs is not exhaustively audited",
+    "Not proof for current uncommitted Windows tree or production release"
+  ]
+}

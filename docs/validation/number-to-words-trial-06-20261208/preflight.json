@@ -1,0 +1,15 @@
+{
+  "case": "number-to-words",
+  "trial": "06",
+  "packet_sha256": "ad38f680b684f4e304c289a44e464132c94c5447f3dbc65bb5025eebb1b47ae5",
+  "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "previous_packet_sha256": "3102f3b63216be3d9ceb2e8dc05b0f986bb990e545c7a0b51a2f2e05b2d60b8f",
+  "reviews_sha256": "e390a97d4328b9df8e62ca5a044b31346313f6c82f9f6b6eda1b22ef9c41c2af",
+  "check_only_exit": 0,
+  "verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+  "output_exists": false,
+  "execution_authorized": false,
+  "construction_attempts": 0,
+  "component_contracts": 6,
+  "graph_cases": 5
+}

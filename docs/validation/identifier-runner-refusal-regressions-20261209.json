@@ -1,0 +1,26 @@
+﻿{
+    "base_revision":  "e811bed2092621299789eb0756c20109c2c80761",
+    "scope":  "First-party isolated runner refusal regression tests; no constructor execution",
+    "tests_passed":  23,
+    "new_tests_passed":  3,
+    "failed":  0,
+    "duration_seconds":  0.589,
+    "source_sha256":  "16a6793fff90fcbc9189f336e339629bd3dc76a7f3087dd1c1138c2a45e995ba",
+    "test_log_sha256":  "3820cfcb3f76bb6f224e38bd49731021b8e9695b5c4513980d5ef4d3110942be",
+    "runner_sha256":  "b451fde7a7a4866f037b8b15291b10511a813b7825951dbae5ec184888fd1457",
+    "checks":  [
+                   "Packet changes on executable mutation, exact review bytes, output destination",
+                   "Stale attestation refused before model or process",
+                   "Previously consumed attestation refused without launch or output"
+               ],
+    "limitations":  [
+                        "Synthetic temporary attestations and mocked constructor calls only",
+                        "Fresh constructor build not attempted because a concurrent build is active",
+                        "Real external review and exact owner authorization remain required",
+                        "No live application acceptance or full workspace verification"
+                    ],
+    "upstream_execution_count":  0,
+    "production_code_changed":  false,
+    "dependency_changes":  false,
+    "deployment":  false
+}

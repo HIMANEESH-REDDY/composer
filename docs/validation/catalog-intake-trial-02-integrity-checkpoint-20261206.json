@@ -1,0 +1,110 @@
+{
+  "scope": "Catalog trial 2 pre-build integrity checkpoint; retained output recheck, no fresh construction",
+  "status": "pending_clean_workspace_and_executor_verification",
+  "review_packet_sha256": "0b98618c2504d406e3118cb6c162be11653951e059ae99f916bc003322d32899",
+  "authorization_sha256": "25a5352130471b769b7c1193b4d0fa740c90ddeb863a5d6fc84a9e60a387aba1",
+  "source_inventory_sha256": "6562d99d953e28ee84701eb2a83f2a0307ba7c9bbe75be86ac4416b45b1ee7cb",
+  "closure_sha256": "783929f36760bdac505001fa7149437cfdbfdd23be3bd0860afa7b7e8f8575ef",
+  "reviewed_sources": 4,
+  "reviewed_files_revalidated": 25,
+  "root_launcher_revalidated": true,
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d"
+  },
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "runner_sha256": "f92a6992d69abacb3eca209cb656dd3af039d343ccba323481a0789392c58cf2",
+  "unchanged_acceptance_and_provisioning_paths": [
+    "tests/run_catalog_intake_acceptance.py",
+    "tests/catalog_intake_upstream_cases.json",
+    "tests/run_cross_registry_remaining.py",
+    "scripts/provision-discovered-manifest.py",
+    "scripts/provision-library-runtime.py",
+    "scripts/resolve-native-dependencies.py"
+  ],
+  "retained_trimmer_observations": [
+    {
+      "case": 1,
+      "input": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "actual": {
+        "trimmed": "Tea & Coffee"
+      }
+    },
+    {
+      "case": 2,
+      "input": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "actual": {
+        "trimmed": "Caf\u00e9  Beans"
+      }
+    },
+    {
+      "case": 3,
+      "input": {
+        "decoded": "  Red Blue "
+      },
+      "actual": {
+        "trimmed": "Red Blue"
+      }
+    },
+    {
+      "case": 4,
+      "input": {
+        "decoded": " One "
+      },
+      "actual": {
+        "trimmed": "One"
+      }
+    },
+    {
+      "case": 5,
+      "input": {
+        "decoded": "    "
+      },
+      "actual": {
+        "trimmed": ""
+      }
+    },
+    {
+      "case": 6,
+      "input": {
+        "decoded": "  A-B  Box  "
+      },
+      "actual": {
+        "trimmed": "A-B  Box"
+      }
+    }
+  ],
+  "retained_wrong_oracle_actual": {
+    "trimmed": "Tea & Coffee"
+  },
+  "old_executor_sha256": "08fc34a345d247ed6893ad2167ad9ab17b8c3ebf9474f4a598bc328ef58cb5c0",
+  "isolated_source_commit": "8b304275c37a858dc2d67493a45c5d45a957897d",
+  "clean_snapshot_verified": true,
+  "snapshot_format_exit": 0,
+  "boundary_diff_exit": 0,
+  "build_prelaunch_free_kib": 3442076,
+  "workspace_build_started": true,
+  "workspace_exit": null,
+  "new_executor_verified": false,
+  "new_executor_exists_at_checkpoint": false,
+  "new_authorization_prepared": false,
+  "new_execution_authorized": false,
+  "remaining_authorized_trials": 2,
+  "new_full_construction_trials": 0,
+  "successful_full_constructions": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Actual outputs were re-read from prior isolated diagnostic, not re-executed in this checkpoint.",
+    "Initial build blocked by memory and concurrent changes in the original checkout; clean detached worktree and separate build directory used.",
+    "Workspace exit and new executable digest have not been verified. Original authorization pins the old executable. No authorization bypass, no additional upstream construction.",
+    "Manual scoped review only; no independent release certification."
+  ]
+}

@@ -1,0 +1,35 @@
+﻿{
+    "base_revision":  "231a9c19aa4ae18717d1a5c94a93889c021eaba0",
+    "scope":  "Bounded JavaScript text array to integer or Boolean; nonempty eligibility requires an explicit bounded existence phrase and Boolean output; independent preflight required",
+    "operations":  [
+                       "list_length",
+                       "list_nonempty"
+                   ],
+    "source_sha256":  "608ec90f9dfb3babf42817c45ec430569d7a220f51e53d19d6b33f7fa1be28fe",
+    "unit_log_sha256":  "c12dd6e5c9d8e431cf7b75c2e4090ba715fa0d1c50b8b12c9e4115ad0bfdad98",
+    "runtime_log_sha256":  "32918cd40bf2dee91ecb6505a655047eabcf53319ceeebed3fcf5167cec1383f",
+    "distinct_tests_passed":  7,
+    "unit_tests_passed":  3,
+    "live_tests_passed":  4,
+    "failed":  0,
+    "local_node_positive_cases":  8,
+    "local_node_negative_cases":  14,
+    "docker_positive_cases":  6,
+    "incorrect_oracles_rejected":  2,
+    "docker_image_id":  "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+    "parent_capsules_unchanged":  true,
+    "selector":  "First-party deterministic fixture selector",
+    "compile_and_unit_seconds":  102.9168617,
+    "live_suite_seconds":  17.73,
+    "max_items":  4096,
+    "limitations":  [
+                        "Lexical existence heuristic is advisory, not general semantic proof",
+                        "Only JavaScript unary text-array projections qualify",
+                        "Python and record-field bridges remain unintegrated",
+                        "Live model and unfamiliar upstream source acceptance not verified",
+                        "Full workspace and release gates not verified"
+                    ],
+    "upstream_execution_count":  0,
+    "dependency_changes":  false,
+    "production_deployment":  false
+}

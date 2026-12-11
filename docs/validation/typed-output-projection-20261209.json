@@ -1,0 +1,33 @@
+﻿{
+    "base_revision":  "39dc533a739892e2fcc60205d8e1f4325d619b32",
+    "operations":  [
+                       "list_length",
+                       "list_nonempty",
+                       "record_field"
+                   ],
+    "scope":  "Portable decoded value projection, not an executable wrapper or discovered callable selector",
+    "core_tests_passed":  57,
+    "new_projection_tests_passed":  7,
+    "failed":  0,
+    "ignored":  0,
+    "core_test_elapsed_seconds":  54.3349643,
+    "source_sha256":  {
+                          "crates/core/src/capability_projection.rs":  "434b32d813c125f148a63760996e07a20161606d29b0b1a30183eb413d230a61",
+                          "crates/core/src/capability_values.rs":  "29ad806afb3f4e6e6237be617026622bedc5101f7288dbfe67642607557691a7",
+                          "crates/core/src/lib.rs":  "5498e7e85c80d860204f439489c4417b4da5c43f6131d840f258e473af532832"
+                      },
+    "test_log_sha256":  "a1078a5550e4903d74d554e16b7e39b63e7a1165ed511b53beec83ef8083f469",
+    "collection_limit":  16384,
+    "full_source_validation":  true,
+    "destination_validation":  true,
+    "explicit_dependency_required":  true,
+    "limitations":  [
+                        "Projection supports one scalar destination output and identical declared input interfaces",
+                        "Collection projection accepts nonnullable lists and unitless source/destination fields only",
+                        "No integration with callable selection, bridge generation or behavioral acceptance",
+                        "Full workspace and live upstream construction not verified"
+                    ],
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

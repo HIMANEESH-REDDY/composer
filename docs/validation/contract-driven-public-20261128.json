@@ -1,0 +1,163 @@
+{
+  "cases": [
+    {
+      "kind": "scalar",
+      "query": "jaro similarity",
+      "selected": "jaro_winkler",
+      "attempts": [
+        {
+          "package": "strsim",
+          "version": "0.11.1",
+          "public_symbol": "jaro",
+          "isolated_dependency": false,
+          "status": "rejected",
+          "explanation": "docker_verification: Docker execution failed: Docker execution failed: isolated Cargo resolution/build/tests exited with exited 101\nContainer output:\nCOMPOSER_REPAIR: lockfile_regenerated\n\nrunning 2 tests\ntest tests::it_works ... ok\ntest tests::test_usage_within_a_function ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrun"
+        },
+        {
+          "package": "strsim",
+          "version": "0.11.1",
+          "public_symbol": "jaro_winkler",
+          "isolated_dependency": false,
+          "status": "verified",
+          "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+        }
+      ],
+      "discovery_candidates": 5,
+      "unreviewed_candidates": 4,
+      "reviewed_candidates": [
+        {
+          "package": "strsim",
+          "version_requirement": "0.11.1",
+          "public_symbol": "jaro",
+          "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+          "upstream_commit": "dacc84c0dc61eff0ee0ff66962bcf2e17018ad26"
+        },
+        {
+          "package": "strsim",
+          "version_requirement": "0.11.1",
+          "public_symbol": "jaro_winkler",
+          "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+          "upstream_commit": "dacc84c0dc61eff0ee0ff66962bcf2e17018ad26"
+        }
+      ],
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "review_gate": true,
+      "original_preserved": true
+    },
+    {
+      "kind": "macro",
+      "query": "hex-literal",
+      "selected": "hex",
+      "attempts": [
+        {
+          "package": "hex-literal",
+          "version": "1.1.0",
+          "public_symbol": "hex",
+          "isolated_dependency": false,
+          "status": "verified",
+          "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+        }
+      ],
+      "discovery_candidates": 2,
+      "unreviewed_candidates": 1,
+      "reviewed_candidates": [
+        {
+          "package": "hex-literal",
+          "version_requirement": "1.1.0",
+          "public_symbol": "hex",
+          "upstream_repository": "https://github.com/RustCrypto/utils",
+          "upstream_commit": "5c88fe4aa935251bb8285b9e8f8c7433c464e833"
+        }
+      ],
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "review_gate": true,
+      "original_preserved": true
+    }
+  ],
+  "limits": "Reviewed cached API inventory; host Linux tests; no general semantic or freestanding compatibility claim.",
+  "integration_unit_tests_final": 74,
+  "first_live_suite_exit": 0,
+  "limitations": [
+    "One pinned target repository (cfg-if), two capability domains; initial fallback between APIs in the same upstream package, not across independent repositories.",
+    "Source inventory is manually reviewed and exactly versioned, but Git commit to registry artifact correspondence remains unauthenticated.",
+    "Live discovery ranking is lexical; compiler and independent tests determine acceptance, not general semantic inference.",
+    "Host Linux test environment only; no bare-metal compatibility claim."
+  ],
+  "final_live_suite_exit": 0,
+  "final_live_cases": [
+    {
+      "kind": "scalar",
+      "query": "jaro similarity",
+      "selected": "jaro_winkler",
+      "attempts": [
+        {
+          "package": "strsim",
+          "version": "0.11.1",
+          "public_symbol": "jaro",
+          "isolated_dependency": false,
+          "status": "rejected",
+          "explanation": "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion failed: ported_similarity(\"MARTHA\", \"MARHTA\") > 0.96"
+        },
+        {
+          "package": "strsim",
+          "version": "0.11.1",
+          "public_symbol": "jaro_winkler",
+          "isolated_dependency": false,
+          "status": "verified",
+          "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+        }
+      ],
+      "discovery_candidates": 5,
+      "unreviewed_candidates": 4,
+      "reviewed_candidates": [
+        {
+          "package": "strsim",
+          "version_requirement": "0.11.1",
+          "public_symbol": "jaro",
+          "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+          "upstream_commit": "dacc84c0dc61eff0ee0ff66962bcf2e17018ad26"
+        },
+        {
+          "package": "strsim",
+          "version_requirement": "0.11.1",
+          "public_symbol": "jaro_winkler",
+          "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+          "upstream_commit": "dacc84c0dc61eff0ee0ff66962bcf2e17018ad26"
+        }
+      ],
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "review_gate": true,
+      "original_preserved": true
+    },
+    {
+      "kind": "macro",
+      "query": "hex-literal",
+      "selected": "hex",
+      "attempts": [
+        {
+          "package": "hex-literal",
+          "version": "1.1.0",
+          "public_symbol": "hex",
+          "isolated_dependency": false,
+          "status": "verified",
+          "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+        }
+      ],
+      "discovery_candidates": 2,
+      "unreviewed_candidates": 1,
+      "reviewed_candidates": [
+        {
+          "package": "hex-literal",
+          "version_requirement": "1.1.0",
+          "public_symbol": "hex",
+          "upstream_repository": "https://github.com/RustCrypto/utils",
+          "upstream_commit": "5c88fe4aa935251bb8285b9e8f8c7433c464e833"
+        }
+      ],
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "review_gate": true,
+      "original_preserved": true
+    }
+  ],
+  "successful_full_suite_runs": 2
+}

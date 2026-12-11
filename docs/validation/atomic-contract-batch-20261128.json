@@ -1,0 +1,238 @@
+{
+  "regression_tests": 77,
+  "cli_build_and_help_passed": true,
+  "rollback_control": true,
+  "positive_trials": [
+    {
+      "trial": 1,
+      "target": "https://github.com/rust-lang/cfg-if.git",
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "compiler_rejection": {
+        "explanation": "docker_verification: compilation_failure_reported: error[E0308]: mismatched types",
+        "isolated_dependency": false,
+        "package": "strsim",
+        "public_symbol": "levenshtein",
+        "status": "rejected",
+        "version": "0.11.1"
+      },
+      "selected": [
+        "jaro",
+        "equal"
+      ],
+      "closure": {
+        "local_roots": 1,
+        "lock_package_count": 5,
+        "registry_packages": [
+          {
+            "matched_files": 15,
+            "package": "either",
+            "sha256": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+            "version": "1.19.0"
+          },
+          {
+            "matched_files": 91,
+            "package": "itertools",
+            "sha256": "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc",
+            "version": "0.15.0"
+          },
+          {
+            "matched_files": 4,
+            "package": "rustc-std-workspace-core",
+            "sha256": "aa9c45b374136f52f2d6311062c7146bff20fec063c3f5d46a410bd937746955",
+            "version": "1.0.1"
+          },
+          {
+            "matched_files": 13,
+            "package": "strsim",
+            "sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+            "version": "0.11.1"
+          }
+        ]
+      },
+      "all_contracts_passed": true,
+      "original_preserved": true
+    },
+    {
+      "trial": 2,
+      "target": "https://github.com/rust-lang/cfg-if.git",
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "compiler_rejection": {
+        "explanation": "docker_verification: compilation_failure_reported: error[E0308]: mismatched types",
+        "isolated_dependency": false,
+        "package": "strsim",
+        "public_symbol": "levenshtein",
+        "status": "rejected",
+        "version": "0.11.1"
+      },
+      "selected": [
+        "jaro",
+        "equal"
+      ],
+      "closure": {
+        "local_roots": 1,
+        "lock_package_count": 5,
+        "registry_packages": [
+          {
+            "matched_files": 15,
+            "package": "either",
+            "sha256": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+            "version": "1.19.0"
+          },
+          {
+            "matched_files": 91,
+            "package": "itertools",
+            "sha256": "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc",
+            "version": "0.15.0"
+          },
+          {
+            "matched_files": 4,
+            "package": "rustc-std-workspace-core",
+            "sha256": "aa9c45b374136f52f2d6311062c7146bff20fec063c3f5d46a410bd937746955",
+            "version": "1.0.1"
+          },
+          {
+            "matched_files": 13,
+            "package": "strsim",
+            "sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+            "version": "0.11.1"
+          }
+        ]
+      },
+      "all_contracts_passed": true,
+      "original_preserved": true
+    },
+    {
+      "trial": 3,
+      "target": "https://github.com/rust-lang/cfg-if.git",
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "compiler_rejection": {
+        "explanation": "docker_verification: compilation_failure_reported: error[E0308]: mismatched types",
+        "isolated_dependency": false,
+        "package": "strsim",
+        "public_symbol": "levenshtein",
+        "status": "rejected",
+        "version": "0.11.1"
+      },
+      "selected": [
+        "jaro",
+        "equal"
+      ],
+      "closure": {
+        "local_roots": 1,
+        "lock_package_count": 5,
+        "registry_packages": [
+          {
+            "matched_files": 15,
+            "package": "either",
+            "sha256": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+            "version": "1.19.0"
+          },
+          {
+            "matched_files": 91,
+            "package": "itertools",
+            "sha256": "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc",
+            "version": "0.15.0"
+          },
+          {
+            "matched_files": 4,
+            "package": "rustc-std-workspace-core",
+            "sha256": "aa9c45b374136f52f2d6311062c7146bff20fec063c3f5d46a410bd937746955",
+            "version": "1.0.1"
+          },
+          {
+            "matched_files": 13,
+            "package": "strsim",
+            "sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+            "version": "0.11.1"
+          }
+        ]
+      },
+      "all_contracts_passed": true,
+      "original_preserved": true
+    }
+  ],
+  "required_trials": 3,
+  "full_suite_exit_0": true,
+  "public_index_pins": [
+    {
+      "package": "strsim@0.11.1",
+      "sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+      "registry_index_match": true,
+      "yanked": false
+    },
+    {
+      "package": "itertools@0.15.0",
+      "sha256": "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc",
+      "registry_index_match": true,
+      "yanked": false
+    },
+    {
+      "package": "either@1.19.0",
+      "sha256": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+      "registry_index_match": true,
+      "yanked": false
+    },
+    {
+      "package": "rustc-std-workspace-core@1.0.1",
+      "sha256": "aa9c45b374136f52f2d6311062c7146bff20fec063c3f5d46a410bd937746955",
+      "registry_index_match": true,
+      "yanked": false
+    }
+  ],
+  "transitive_source_correspondence": [
+    {
+      "package": "either@1.19.0",
+      "commit": "1e4326df5972eb4a0ced66cb3b67fa0c5aca8493",
+      "archive_sha256": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+      "matching_files": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "Cargo.toml.orig",
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "README.md",
+        "RELEASES.md",
+        "src/into_either.rs",
+        "src/iterator.rs",
+        "src/lib.rs",
+        "src/serde_untagged.rs",
+        "src/serde_untagged_optional.rs"
+      ],
+      "generated_exclusions": [
+        ".cargo_vcs_info.json",
+        "Cargo.lock",
+        "Cargo.toml"
+      ],
+      "unmatched": [],
+      "source_match": true
+    },
+    {
+      "package": "rustc-std-workspace-core@1.0.1",
+      "commit": "82c24eccadc216cac4365ce83ac6a36ef72ff1a3",
+      "archive_sha256": "aa9c45b374136f52f2d6311062c7146bff20fec063c3f5d46a410bd937746955",
+      "matching_files": [
+        "Cargo.toml.orig",
+        "src/lib.rs"
+      ],
+      "generated_exclusions": [
+        ".cargo_vcs_info.json",
+        "Cargo.toml"
+      ],
+      "unmatched": [],
+      "source_match": true
+    }
+  ],
+  "initial_failures": [
+    "Windows stack overflow before command dispatch; corrected bounded dispatch and batch worker stack.",
+    "Temporary exe lock after crashed help; rebuilt after release.",
+    "Legacy Cargo.lock V1 checksum metadata unsupported in initial strict verifier; reused existing checksum resolver."
+  ],
+  "limits": [
+    "Strict registry closure and compiler pool only in new batch command; original commands retained.",
+    "Typed candidate pool includes approved functions without lexical overlap, but ordering still lexical and bounded, not arbitrary semantic ranking.",
+    "Strict closure verifies every lockfile registry package, including inactive optional dependencies, before and after tests; not publisher authentication or immutable host cache snapshot.",
+    "All tests in final stage; only future independent contracts withheld in intermediate private copies. Standalone packages with auto-discovered tests only; no multi-workspace, process-crash recovery or hostile-code isolation claim.",
+    "One pinned target, query deliberately mismatches expected behavior in stress test."
+  ],
+  "legacy_cli_help_smoke_passed": true
+}

@@ -1,0 +1,73 @@
+{
+  "source_sha256": "9acad84ddd0acebe56d39af14054b32d782474b85ea704634935b70624b358a1",
+  "fields": [
+    {
+      "table": "instructors",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 55,
+      "end_byte": 57,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "instructors",
+      "column": "name",
+      "kind": "text",
+      "start_byte": 64,
+      "end_byte": 68,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "workshops",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 93,
+      "end_byte": 95,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "workshops",
+      "column": "instructor_id",
+      "kind": "integer",
+      "start_byte": 105,
+      "end_byte": 118,
+      "reference": "instructors",
+      "reference_start": 119,
+      "reference_end": 153
+    },
+    {
+      "table": "workshops",
+      "column": "topic",
+      "kind": "text",
+      "start_byte": 160,
+      "end_byte": 165,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "workshops",
+      "column": "open",
+      "kind": "boolean",
+      "start_byte": 175,
+      "end_byte": 179,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "audit": {
+    "r0_26": "supported",
+    "r182_260": "supported",
+    "r261_370": "supported",
+    "r27_181": "supported",
+    "r371_449": "supported",
+    "r450_495": "supported"
+  }
+}

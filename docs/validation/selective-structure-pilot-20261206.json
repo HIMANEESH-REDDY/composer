@@ -1,0 +1,1131 @@
+{
+  "scope": "live local inference on retained actual parser graphs, not fresh parsing or application acceptance",
+  "model": "qwen3.5:0.8b",
+  "model_digest": "de63045f29755d4721c09d54c9b45c2dadb644f4fd7d604d4cac90d96049971c",
+  "baseline_sha256": "7986c4903690c2adb0cb2b7a75c2e448cb1d590533100da57b3e45e021dbec48",
+  "observations": [
+    {
+      "source": "Borrowers browse tools and request reservations.",
+      "group": "replay",
+      "expected": {
+        "actor": "Borrowers",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Borrowers",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "action"
+      }
+    },
+    {
+      "source": "Librarians inspect drills and saws.",
+      "group": "replay",
+      "expected": {
+        "actor": "Librarians",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Librarians",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "When an item is overdue, staff send a notice.",
+      "group": "replay",
+      "expected": {
+        "actor": "staff",
+        "predicate": "send",
+        "condition": "When an item is overdue",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "staff",
+        "predicate": "send",
+        "condition": "When an item is overdue",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Coordinators distribute seeds and compost.",
+      "group": "replay",
+      "expected": {
+        "actor": "Coordinators",
+        "predicate": "distribute",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Coordinators",
+        "predicate": "distribute",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "If stock is depleted, staff record a shortage.",
+      "group": "replay",
+      "expected": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If stock is depleted",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If stock is depleted",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Visitors browse albums and tracks.",
+      "group": "replay",
+      "expected": {
+        "actor": "Visitors",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Visitors",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "When an import fails, editors log an error.",
+      "group": "replay",
+      "expected": {
+        "actor": "editors",
+        "predicate": "log",
+        "condition": "When an import fails",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "editors",
+        "predicate": "log",
+        "condition": "When an import fails",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Technicians register garments and issue collection tickets.",
+      "group": "replay",
+      "expected": {
+        "actor": "Technicians",
+        "predicate": "register",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Technicians",
+        "predicate": "register",
+        "condition": null,
+        "coordination": "action"
+      }
+    },
+    {
+      "source": "Customers choose colours and fabrics.",
+      "group": "replay",
+      "expected": {
+        "actor": "Customers",
+        "predicate": "choose",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Customers",
+        "predicate": "choose",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "When a machine fails, technicians record the fault.",
+      "group": "replay",
+      "expected": {
+        "actor": "technicians",
+        "predicate": "record",
+        "condition": "When a machine fails",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "technicians",
+        "predicate": "record",
+        "condition": "When a machine fails",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Coordinators catalog lenses and filters.",
+      "group": "replay",
+      "expected": {
+        "actor": "Coordinators",
+        "predicate": "catalog",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ],
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "missing_roles",
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 7.116403399995761
+    },
+    {
+      "source": "If clouds obstruct the sky, staff record a cancellation.",
+      "group": "replay",
+      "expected": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If clouds obstruct the sky",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If clouds obstruct the sky",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Dispatchers validate permits and notify drivers.",
+      "group": "fresh",
+      "expected": {
+        "actor": "Dispatchers",
+        "predicate": "validate",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Dispatchers",
+        "predicate": "validate",
+        "condition": null,
+        "coordination": "action"
+      }
+    },
+    {
+      "source": "Engineers inspect pumps and pressure valves.",
+      "group": "fresh",
+      "expected": {
+        "actor": "Engineers",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "ambiguous_compound"
+      ],
+      "result": {
+        "actor": "Engineers",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "proposal": {
+        "actor": "Engineers",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "seconds": 0.5993432999966899
+    },
+    {
+      "source": "When a shipment arrives, receivers scan the manifest.",
+      "group": "fresh",
+      "expected": {
+        "actor": "receivers",
+        "predicate": "scan",
+        "condition": "When a shipment arrives",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "receivers",
+        "predicate": "scan",
+        "condition": "When a shipment arrives",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "The archive opened in 1998.",
+      "group": "fresh",
+      "expected": {
+        "actor": "The archive",
+        "predicate": "opened",
+        "condition": null,
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The archive",
+        "predicate": "opened",
+        "condition": null,
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "The observatory is located on a hill.",
+      "group": "fresh",
+      "expected": {
+        "actor": "The observatory",
+        "predicate": "is",
+        "condition": null,
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The observatory",
+        "predicate": "is",
+        "condition": null,
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Field officers measure rainfall and report flooding.",
+      "group": "fresh",
+      "expected": {
+        "actor": "Field officers",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [
+        "coordination"
+      ],
+      "errors": [
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": "Field officers",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": "Field officers",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 19.224270400001842
+    },
+    {
+      "source": "If a reading exceeds the limit, analysts review it.",
+      "group": "fresh",
+      "expected": {
+        "actor": "analysts",
+        "predicate": "review",
+        "condition": "If a reading exceeds the limit",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "analysts",
+        "predicate": "review",
+        "condition": "If a reading exceeds the limit",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Members select books and maps.",
+      "group": "fresh",
+      "expected": {
+        "actor": "Members",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Members",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "Operators pause and resume.",
+      "group": "fresh",
+      "expected": {
+        "actor": "Operators",
+        "predicate": "pause",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [
+        "predicate",
+        "coordination"
+      ],
+      "errors": [
+        "predicate",
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "missing_roles",
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": "Operators",
+        "predicate": "pause and resume",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": "Operators",
+        "predicate": "pause and resume",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 0.6737838000044576
+    },
+    {
+      "source": "The warehouse stores paper and ink.",
+      "group": "fresh",
+      "expected": {
+        "actor": "The warehouse",
+        "predicate": "stores",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The warehouse",
+        "predicate": "stores",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "Volunteers photograph exhibits and upload images.",
+      "group": "fresh",
+      "expected": {
+        "actor": "Volunteers",
+        "predicate": "photograph",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Volunteers",
+        "predicate": "photograph",
+        "condition": null,
+        "coordination": "action"
+      }
+    },
+    {
+      "source": "The association has three branches.",
+      "group": "fresh",
+      "expected": {
+        "actor": "The association",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The association",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Survey teams measure slopes and document cracks.",
+      "group": "new",
+      "expected": {
+        "actor": "Survey teams",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [
+        "coordination"
+      ],
+      "errors": [
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "ambiguous_compound"
+      ],
+      "result": {
+        "actor": "Survey teams",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "object"
+      },
+      "proposal": {
+        "actor": "Survey teams",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "object"
+      },
+      "seconds": 0.6759587999986252
+    },
+    {
+      "source": "Curators catalog pottery and antique furniture.",
+      "group": "new",
+      "expected": {
+        "actor": "Curators",
+        "predicate": "catalog",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [
+        "actor",
+        "predicate"
+      ],
+      "errors": [
+        "actor"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "missing_roles"
+      ],
+      "result": {
+        "actor": null,
+        "predicate": "catalog",
+        "condition": null,
+        "coordination": "object"
+      },
+      "proposal": {
+        "actor": null,
+        "predicate": "catalog",
+        "condition": null,
+        "coordination": "object"
+      },
+      "seconds": 0.6714461000010488
+    },
+    {
+      "source": "Operators pause and restart.",
+      "group": "new",
+      "expected": {
+        "actor": "Operators",
+        "predicate": "pause",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [
+        "predicate",
+        "coordination"
+      ],
+      "errors": [
+        "predicate",
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "missing_roles",
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": "Operators",
+        "predicate": "pause and restart",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": "Operators",
+        "predicate": "pause and restart",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 0.6557834999985062
+    },
+    {
+      "source": "If the freezer warms, staff inspect the samples.",
+      "group": "new",
+      "expected": {
+        "actor": "staff",
+        "predicate": "inspect",
+        "condition": "If the freezer warms",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "staff",
+        "predicate": "inspect",
+        "condition": "If the freezer warms",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "When a reservation expires, attendants release the seat.",
+      "group": "new",
+      "expected": {
+        "actor": "attendants",
+        "predicate": "release",
+        "condition": "When a reservation expires",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "attendants",
+        "predicate": "release",
+        "condition": "When a reservation expires",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "The museum was founded in 1974.",
+      "group": "new",
+      "expected": {
+        "actor": "The museum",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The museum",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "The workshop has two storage rooms.",
+      "group": "new",
+      "expected": {
+        "actor": "The workshop",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The workshop",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Gardeners select pots and ceramic trays.",
+      "group": "new",
+      "expected": {
+        "actor": "Gardeners",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Gardeners",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "Reviewers approve drafts and editors publish summaries.",
+      "group": "new",
+      "expected": {
+        "actor": "Reviewers",
+        "predicate": "approve",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "Reviewers",
+        "predicate": "approve",
+        "condition": null,
+        "coordination": "action"
+      }
+    },
+    {
+      "source": "The supervisor must not disclose private records.",
+      "group": "new",
+      "expected": {
+        "actor": "The supervisor",
+        "predicate": "must",
+        "condition": null,
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The supervisor",
+        "predicate": "must",
+        "condition": null,
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Unless approval arrives, staff hold the shipment.",
+      "group": "new",
+      "expected": {
+        "actor": "staff",
+        "predicate": "hold",
+        "condition": "Unless approval arrives",
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "staff",
+        "predicate": "hold",
+        "condition": "Unless approval arrives",
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Nurses and technicians review schedules.",
+      "group": "new",
+      "expected": {
+        "actor": "Nurses and technicians",
+        "predicate": "review",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "baseline_errors": [
+        "actor",
+        "predicate"
+      ],
+      "errors": [
+        "actor"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "missing_roles",
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": null,
+        "predicate": "review",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": null,
+        "predicate": "review",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 1.0263323999970453
+    },
+    {
+      "source": "Archivists label cartons and scan receipts.",
+      "group": "holdout",
+      "expected": {
+        "actor": "Archivists",
+        "predicate": "label",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ],
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "missing_roles",
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 1.3430778999972972
+    },
+    {
+      "source": "Mechanics replace worn belts and damaged hoses.",
+      "group": "holdout",
+      "expected": {
+        "actor": "Mechanics",
+        "predicate": "replace",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [
+        "coordination"
+      ],
+      "errors": [
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": "Mechanics",
+        "predicate": "replace",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": "Mechanics",
+        "predicate": "replace",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 1.1734079000016209
+    },
+    {
+      "source": "When the scanner stalls, clerks record the error.",
+      "group": "holdout",
+      "expected": {
+        "actor": "clerks",
+        "predicate": "record",
+        "condition": "When the scanner stalls",
+        "coordination": "none"
+      },
+      "baseline_errors": [
+        "actor",
+        "condition"
+      ],
+      "errors": [
+        "actor",
+        "condition"
+      ],
+      "called": true,
+      "accepted": false,
+      "reasons": [
+        "missing_condition"
+      ],
+      "result": {
+        "actor": "the scanner stalls, clerks",
+        "predicate": "record",
+        "condition": null,
+        "coordination": "none"
+      },
+      "proposal": {
+        "actor": "the scanner stalls, clerks",
+        "predicate": "record",
+        "condition": null,
+        "coordination": "none"
+      },
+      "error": "initial condition not preserved",
+      "seconds": 0.7852299000005587
+    },
+    {
+      "source": "If a delivery arrives, staff unload crates and update stock.",
+      "group": "holdout",
+      "expected": {
+        "actor": "staff",
+        "predicate": "unload",
+        "condition": "If a delivery arrives",
+        "coordination": "action"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "staff",
+        "predicate": "unload",
+        "condition": "If a delivery arrives",
+        "coordination": "action"
+      }
+    },
+    {
+      "source": "The collection contains pottery and glassware.",
+      "group": "holdout",
+      "expected": {
+        "actor": "The collection",
+        "predicate": "contains",
+        "condition": null,
+        "coordination": "object"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The collection",
+        "predicate": "contains",
+        "condition": null,
+        "coordination": "object"
+      }
+    },
+    {
+      "source": "Editors review articles and designers prepare layouts.",
+      "group": "holdout",
+      "expected": {
+        "actor": "Editors",
+        "predicate": "review",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [
+        "coordination"
+      ],
+      "errors": [
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": "Editors",
+        "predicate": "review",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": "Editors",
+        "predicate": "review",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 0.6115930000014487
+    },
+    {
+      "source": "The old terminal was closed in 2001.",
+      "group": "holdout",
+      "expected": {
+        "actor": "The old terminal",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none"
+      },
+      "baseline_errors": [],
+      "errors": [],
+      "called": false,
+      "accepted": false,
+      "reasons": [],
+      "result": {
+        "actor": "The old terminal",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none"
+      }
+    },
+    {
+      "source": "Assistants sort and label.",
+      "group": "holdout",
+      "expected": {
+        "actor": "Assistants",
+        "predicate": "sort",
+        "condition": null,
+        "coordination": "action"
+      },
+      "baseline_errors": [
+        "predicate",
+        "coordination"
+      ],
+      "errors": [
+        "predicate",
+        "coordination"
+      ],
+      "called": true,
+      "accepted": true,
+      "reasons": [
+        "missing_roles",
+        "unresolved_coordination"
+      ],
+      "result": {
+        "actor": "Assistants",
+        "predicate": "sort and label",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "proposal": {
+        "actor": "Assistants",
+        "predicate": "sort and label",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "seconds": 0.6306858999960241
+    }
+  ],
+  "summary": {
+    "cases": 44,
+    "called": 13,
+    "accepted": 12,
+    "baseline_complete": 32,
+    "complete": 32,
+    "missed_failures": 0,
+    "regressions": 0
+  }
+}

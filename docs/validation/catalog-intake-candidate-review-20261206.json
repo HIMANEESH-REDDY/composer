@@ -1,0 +1,358 @@
+{
+  "scope": "Static suitability and partial exact dependency review; no upstream source execution",
+  "status": "blocked_unsuitable_word_count_candidates",
+  "discovery_sha256": "2f698de8c00f8a46f6bab5d00bc6619ea8bb0db7d4dc2c7b64ad2d54808adb9f",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "source_and_manifest_records": [
+    {
+      "slot": 0,
+      "repository": "https://github.com/vrakts/decode-transliterate.git",
+      "commit": "559bb5075613664b93b01e1f29ccbc1c1824eb95",
+      "entrypoint": "decode_transliterate/decoder.py",
+      "git_blob": "476a1f005a4812a71efa6d81f5bbae1cf2bb98c0",
+      "sha256": "41afcae0523495168b6a629113ffba12cc8491e10d9faf95b2de96f6755e03c0",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "29834aab0b9fe46a3337869cebcd3b96d9666d7477acf1ca8ce2ebfec2d89a66",
+          "git_blob": "ffbd3f30ad29becc72c68ff6e717deab55d7e359"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "2bfad4f1a7111653f7d41b3f5d0eaa7779aa15ef7ef5d8be310c43b4c5a34143",
+          "git_blob": "70a76a3f2e0ae6cde2cc06561541af47aefa5414"
+        }
+      ]
+    },
+    {
+      "slot": 0,
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "entrypoint": "codecrafter/modules/html_module.py",
+      "git_blob": "c38130e27d10440df376f5c93fb80c25654c38fd",
+      "sha256": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435",
+          "git_blob": "06955dc40f3b178e670f96c327b4d888eab6bb9d"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a",
+          "git_blob": "2f0934bc151cba950845d6ae6d0b650a1971d9f7"
+        },
+        {
+          "path": "setup.py",
+          "sha256": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8",
+          "git_blob": "628dffaa5ae54b441b46716dfb73516fb2060e8b"
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/jridgewell/trimmest.git",
+      "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "entrypoint": "index.js",
+      "git_blob": "2049dcb70efedda44cbc3ba83524a0e47268bc74",
+      "sha256": "6c35b5a0a6d982864362d98732478128be6e5f898407e523de2670ff49f26897",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "92e9a9fbb8f898bb6683b77bd63c6e5c84763ae497b77f79ac848e7410fc0e45",
+          "git_blob": "8675e794e151109b23fb3f4fa6f1172d1b049503"
+        },
+        {
+          "path": "package.json",
+          "sha256": "1988f35df03834361ef9f3c5efb4803b7535b95098b426e1c1206f4578aa96d5",
+          "git_blob": "5103d19f0ccbbf6c6a8ceb839bba5e2edb41f2f1"
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/es-shims/String.prototype.trim.git",
+      "commit": "81993cc9f134d72f778bea27d77a4b1ac0e98244",
+      "entrypoint": "index.js",
+      "git_blob": "ce41c888ce172e8b900b10bb690ff25ded2754f9",
+      "sha256": "515a0585afeae72143fe6633f8453eebafa536325d19508ffcd276a0722abbb9",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "c16d06f1808d8d8c6ec0f6b6fb7e951126c46730fbb67320863a81f8aa8ca033",
+          "git_blob": "fcf5754efe64aba538886b63ea4640a2c80457af"
+        },
+        {
+          "path": "package.json",
+          "sha256": "b152a39e333b265cb9963f3aba473aa82daf3eaa03cdb97a7ed4f5ee58ce1226",
+          "git_blob": "28cedb0f6a49a9efac5043dcdd6f39f061146426"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "entrypoint": "larzslugify/core.py",
+      "git_blob": "728fdae0e0f6bbaf401a8c8acf920c4ca3005ead",
+      "sha256": "a24b6cc8b13fd211a6fc82ccb05ad53028ece682b5020749645fd84fe38eda2d",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "c6cc299a1b6df64ff9ec7222d0299e914b002b5cfcf79cb977adb5a18e75a158",
+          "git_blob": "b419ceb2ee05ff11f465806f5e3615f3a7c56b17"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "e13757367059e1922171c8029b4e4b5c3c5bc2e19de49ae35e846fcdf8f0851c",
+          "git_blob": "a7fd736bed9636a80d785d22e57fd76d430f518b"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "repository": "https://github.com/un33k/python-slugify.git",
+      "commit": "061663bad46b2b2f765a7f46c9a3fb8e3bddf288",
+      "entrypoint": "slugify/slugify.py",
+      "git_blob": "2ee66a5b6f36a231b87c2ddd59ad295fc299a819",
+      "sha256": "6b3adda579f7ddf50abda67b5ab8238f525502b69b42553c63b26b1c8311c41d",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "30ba4dc69a9f4dce132dd703937c7a93b573e2524604d2d5f92c5066514c0d4f",
+          "git_blob": "82af695f594e8c1e83ee98db0bcae758620f1b63"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "d47284c8519ed123aeb1e080eaf6620cbe49e37814c311a5ca45d49e721df2b3",
+          "git_blob": "eb11a4901817485e7485f0bb78e358a48da2a17f"
+        },
+        {
+          "path": "setup.py",
+          "sha256": "500a09846dc1773bd95e495c381d0ac412803779b8b30dbf1621e39f993bbcd1",
+          "git_blob": "24f872ac76678e430c251109e94e1839e69db2e1"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "repository": "https://github.com/ycjcl868/wordcount.git",
+      "commit": "841da1d0796b1b6fa8b24e029f4fd6462d944018",
+      "entrypoint": "index.js",
+      "git_blob": "3115b49c6744ed46e132ede6d449398214c5b5bf",
+      "sha256": "d02c289d852eedb21fac1bc3b818c0ee6f9da1a84d1834dbd93526e4b59d0ea2",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "a91e1093d7fb934a4982016df082ddbf0d715549f0c94e2c878f8613bd7044e2",
+          "git_blob": "6525171722f64f3eac73072cca8e50d323e3056f"
+        },
+        {
+          "path": "package.json",
+          "sha256": "8f708c03f23ac6a6316eb5f053579a296a4b8b5420fe44a62b5ee9f7ee34dd2f",
+          "git_blob": "d0298ad2997c9d74ef644db91fb924a7a0ba8ea9"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "repository": "https://github.com/jonschlinkert/wordcount.git",
+      "commit": "10d40a727abf802a2c9b549412f72d7015344843",
+      "entrypoint": "index.js",
+      "git_blob": "6e1036033e5b7184bfd9871ab7ab1e2225accdb5",
+      "sha256": "5902d5cadfc1f3cc32d1aabd19d75d0059d4d892a087b34fc4b41bffcdd31778",
+      "metadata": [
+        {
+          "path": "LICENSE",
+          "sha256": "001d4ad6e5d9052890fa72033472fdb53c5a183ac105cb91882cd09751eedec0",
+          "git_blob": "5f0fee3ef38337f558d7f3e21b36e9b0e3e5feae"
+        },
+        {
+          "path": "package.json",
+          "sha256": "475d39f7258957840e741d0e609e12d1eb736d424e56a94710a0be9b07e735c7",
+          "git_blob": "d9678d45ffd427da6ad9adf41330e15d3d2e0067"
+        }
+      ]
+    }
+  ],
+  "dependency_and_additional_source_records": [
+    {
+      "package": "is-whitespace-code-point",
+      "version": "1.0.1",
+      "sha512": "8a14b71cd68882cf7e08aaf75787af56ef802dd71019cef5faef4c9cf4b5a6cb36f5680478765c124c417f46a595f8dd49fb749ea851d88014b0cb24ef831341",
+      "registry_integrity": "sha512-ihS3HNaIgs9+CKr3V4evVu+ALdcQGc71+u9MnPS1pss29WgEeHZcEkxBf0allfjdSft0nqhR2IAUsMsk74MTQQ==",
+      "dependencies": {},
+      "license": "MIT",
+      "files": {
+        "package/package.json": "679efb448b1bff22eba074f2304056d76f377c0bf27dc1f90fad69c56d113c23",
+        "package/index.js": "ec7853b81ca8fae09e16f81a4920da72eda9f2f5120e04157cc12b71e76cd9cc",
+        "package/LICENSE": "92e9a9fbb8f898bb6683b77bd63c6e5c84763ae497b77f79ac848e7410fc0e45",
+        "package/readme.md": "f1bbf60e96bd13d27f686c5e602c42a5987a5f95e6f00eaa199f71fd20b0537a"
+      }
+    },
+    {
+      "package": "word-regex",
+      "version": "0.1.2",
+      "sha512": "e232bf3a26cf7a29dd47da3fb2bc8e6e15563600f62c908c245584304ebda78f2c118a44f5ac5fca31caf91a9870e7a8128a9ca8910f13d88c762885a571e8d1",
+      "registry_integrity": "sha512-4jK/OibPeindR9o/sryObhVWNgD2LJCMJFWEME69p48sEYpE9axfyjHK+RqYcOeoEoqcqJEPE9iMdiiFpXHo0Q==",
+      "dependencies": {},
+      "license": "MIT",
+      "files": {
+        "package/package.json": "95687e86650f3855219c2fb912a592e7d5c74470627c2d28a58f72905e62c614",
+        "package/README.md": "d1d990b1871c0fd595d2ad60a60399435c0c6f322d3a32a63fdd205cf5ad125b",
+        "package/LICENSE": "a91e1093d7fb934a4982016df082ddbf0d715549f0c94e2c878f8613bd7044e2",
+        "package/index.js": "3bb9bd21c32d3f495d91cd88b9f01ef983196fefefe973701b63d581e97af060"
+      }
+    },
+    {
+      "package": "match-words",
+      "version": "0.1.0",
+      "sha512": "762df380f3c0ae12032231e8d9bf6d9538f87f5ec4316a1b95d39731ee650d40b45ac7db5cd6c4c75fc3f2717683c0fe7e0597a51a2d8e382b3622516159ea6e",
+      "registry_integrity": "sha512-di3zgPPArhIDIjHo2b9tlTj4f17EMWobldOXMe5lDUC0WsfbXNbEx1/D8nF2g8D+fgWXpRotjjgrNiJRYVnqbg==",
+      "dependencies": {
+        "word-regex": "^0.1.0"
+      },
+      "license": "MIT",
+      "files": {
+        "package/package.json": "38a35fd6263a34f69424dc13c289d05df8ae0910ba2b73020d5d88281319c5dc",
+        "package/README.md": "4d38b9a5a536f7d0aab3d8acabeeda9e59dd467d757c2cf54fd534ddaa1f01dd",
+        "package/LICENSE": "0798f37cff4a3f438c071316e41f94ffe110116a313ab0fc4f8caa07218f1f0f",
+        "package/index.js": "320d2adfe9c0a81579ad8adb9b87644b4c94c92cce39a02d300cca168d82847f"
+      }
+    },
+    {
+      "repository": "https://github.com/ngryman/reading-time.git",
+      "commit": "b814bb1d7555a1e5a8146a763c7013fb8eb12202",
+      "entrypoint": "index.js",
+      "git_blob": "943594d06ce7d2a2f3dc6fb6fa5c5236426c46da",
+      "sha256": "78dcff8c95793e9b00c00136ab7410a6abfffc96921b32b0a297ddabb1520330"
+    },
+    {
+      "repository": "https://github.com/wooorm/space-separated-tokens.git",
+      "commit": "faaabb2a4d24bf5c61cc7125484ca805ad0aae67",
+      "entrypoint": "index.js",
+      "git_blob": "18810b1a4c778a2ef2726f9fc54b786a7fb65b06",
+      "sha256": "080bce26a6623cdb189d1cd62c6bdd27fe9984b40f19d81abe113a20dae3c379"
+    },
+    {
+      "repository": "https://github.com/jon-heard/obsidian-wordcount-md.git",
+      "commit": "0f335394b1848f8dba30136281f9534cb4a6ab75",
+      "entrypoint": "main.js",
+      "git_blob": "1870176a32a1df3cfacb698a955532e60bd76e75",
+      "sha256": "658e8cb12e990cd267e18f55c9ab31153e9b68fe7c12002019f4481a11fc5a01"
+    }
+  ],
+  "trimmer_offline_resolution": {
+    "exit": 0,
+    "package_count": 1,
+    "cache_sha256": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d",
+    "lock_sha256": "7caf490e690da0f223061166b619f46c6f8f53d12f84cc991e6fdd54386e00f7",
+    "evidence_sha256": "f7008d2cf4bf3cbd52660fd65c8dbd1358e22ce5ab978f5a6c7390d4eb2dfee8",
+    "lifecycle_scripts_disabled": true
+  },
+  "dependency_advisory": {
+    "queries": [
+      {
+        "package": {
+          "name": "is-whitespace-code-point",
+          "ecosystem": "npm"
+        },
+        "version": "1.0.1"
+      },
+      {
+        "package": {
+          "name": "word-regex",
+          "ecosystem": "npm"
+        },
+        "version": "0.1.2"
+      },
+      {
+        "package": {
+          "name": "match-words",
+          "ecosystem": "npm"
+        },
+        "version": "0.1.0"
+      }
+    ],
+    "results": [
+      {},
+      {},
+      {}
+    ],
+    "status": "queried"
+  },
+  "findings": [
+    {
+      "slot": 0,
+      "candidate": "vrakts/decode-transliterate",
+      "status": "partial_review",
+      "reason": "Selected decoder calls html.unescape, but root requirements include transliterate and tkinterdnd2; exact closure not reviewed."
+    },
+    {
+      "slot": 0,
+      "candidate": "PtechAmanja/codecrafter",
+      "status": "partial_review",
+      "reason": "Selected decoder calls html.unescape; root requirements comment-only; setup.py and package initializer/import closure require review."
+    },
+    {
+      "slot": 1,
+      "candidate": "jridgewell/trimmest",
+      "status": "partial_review",
+      "reason": "Optional indices default to complete string; exact dependency is-whitespace-code-point 1.0.1 offline lock-only resolution verified; full callable extraction and runtime acceptance not verified."
+    },
+    {
+      "slot": 2,
+      "candidate": "larz-scripter/larzslugify",
+      "status": "partial_review",
+      "reason": "No declared runtime dependencies; limited Latin transliteration and default 70-character truncation require suitability review against original requirement."
+    },
+    {
+      "slot": 2,
+      "candidate": "un33k/python-slugify",
+      "status": "partial_review",
+      "reason": "Dynamic metadata, legacy internal dependency and text-unidecode runtime closure remain to be reviewed."
+    },
+    {
+      "slot": 3,
+      "candidate": "ycjcl868/wordcount and jonschlinkert/wordcount",
+      "status": "rejected_static_semantic_mismatch",
+      "reason": "Both ultimately use word-regex ^0.1.0; reviewed 0.1.2 regex excludes standalone ampersand; frozen Tea & Coffee case requires three whitespace tokens, not two alphabetic words. No upstream execution."
+    },
+    {
+      "slot": 3,
+      "candidate": "wooorm/space-separated-tokens",
+      "status": "rejected_interface_mismatch",
+      "reason": "parse returns array, not integer; existing scalar bridge cannot assume array length conversion."
+    },
+    {
+      "slot": 3,
+      "candidate": "ngryman/reading-time",
+      "status": "rejected_interface_and_semantic_mismatch",
+      "reason": "Returns record, not scalar integer; CJK per-character and ANSI boundary rules differ from general whitespace counting."
+    },
+    {
+      "slot": 3,
+      "candidate": "jon-heard/obsidian-wordcount-md",
+      "status": "rejected_host_plugin",
+      "reason": "Obsidian and CodeMirror host integration; counts non-Markdown words using punctuation-sensitive rules."
+    }
+  ],
+  "counterexample": {
+    "input": "Tea & Coffee",
+    "required": 3,
+    "statically_predicted_word_regex_count": 2,
+    "actual_upstream_execution": false
+  },
+  "execution_authorized": false,
+  "application_published": false,
+  "live_application_cases_passed": 0,
+  "component_contracts_executed": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Inspected selected candidates, not all 86 entries. No assertion that every candidate in the inventory is unsuitable.",
+    "Offline lock resolution is not installation or behavioral acceptance. No new approval issued.",
+    "Prior source discovery predates recovery fixes.",
+    "No full four-source closure, independent security review or owner authorization.",
+    "No benchmark contract changes."
+  ]
+}

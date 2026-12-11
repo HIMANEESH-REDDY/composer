@@ -1,0 +1,80 @@
+{
+    "cases":  [
+                  {
+                      "target":  "scopeguard",
+                      "target_sha":  "bb988222848d39b0b9037b29da3a3a1eb05ebf4b",
+                      "filter":  true,
+                      "seconds":  31.154398999991827,
+                      "exit":  0,
+                      "admission":  [
+                                        {
+                                            "package":  "itertools",
+                                            "symbol":  "assert_equal",
+                                            "admitted":  false,
+                                            "elapsed_seconds":  3.1504193,
+                                            "explanation":  "docker_verification: compilation_failure_reported: error[E0308]: mismatched types"
+                                        },
+                                        {
+                                            "package":  "itertools",
+                                            "symbol":  "equal",
+                                            "admitted":  true,
+                                            "elapsed_seconds":  3.6369496,
+                                            "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                        }
+                                    ],
+                      "admission_seconds":  6.7873689,
+                      "ranking":  [
+                                      "equal"
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "verified":  true,
+                      "unchanged":  true,
+                      "stderr":  ""
+                  },
+                  {
+                      "target":  "scopeguard",
+                      "target_sha":  "bb988222848d39b0b9037b29da3a3a1eb05ebf4b",
+                      "filter":  false,
+                      "seconds":  23.73069769999711,
+                      "exit":  0,
+                      "admission":  [
+
+                                    ],
+                      "admission_seconds":  0,
+                      "ranking":  [
+                                      "assert_equal",
+                                      "equal"
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "assert_equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: compilation_failure_reported: error[E0308]: mismatched types"
+                                       },
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "verified":  true,
+                      "unchanged":  true,
+                      "stderr":  ""
+                  }
+              ]
+}

@@ -1,0 +1,117 @@
+{
+    "cases":  [
+                  {
+                      "kind":  "trait",
+                      "query":  "Multiply an integer by a second integer and add a third value",
+                      "expected":  "ops::mul_add::MulAdd::mul_add",
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "num-traits",
+                                          "symbol":  "ops::mul_add::MulAdd::mul_add",
+                                          "score":  0.43401986360549927,
+                                          "embedding_score":  0.43401986360549927,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "num-traits",
+                                          "symbol":  "ops::mul_add::MulAddAssign::mul_add_assign",
+                                          "score":  0.4263456463813782,
+                                          "embedding_score":  0.4263456463813782,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "num-traits",
+                                           "version":  "0.2.19",
+                                           "public_symbol":  "ops::mul_add::MulAdd::mul_add",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ]
+                  },
+                  {
+                      "kind":  "generic",
+                      "query":  "Check whether two iterators yield matching elements without requiring identical collection types",
+                      "expected":  "equal",
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking_pass":  false,
+                      "integration_pass":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "itertools",
+                                          "symbol":  "assert_equal",
+                                          "score":  0.5189441442489624,
+                                          "embedding_score":  0.5189441442489624,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "itertools",
+                                          "symbol":  "equal",
+                                          "score":  0.5152375102043152,
+                                          "embedding_score":  0.5152375102043152,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "assert_equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: compilation_failure_reported: error[E0308]: mismatched types"
+                                       },
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ]
+                  },
+                  {
+                      "kind":  "macro",
+                      "query":  "Convert hexadecimal character sequences into a fixed byte array during compilation",
+                      "expected":  "hex",
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "hex-literal",
+                                          "symbol":  "hex",
+                                          "score":  0.6633449196815491,
+                                          "embedding_score":  0.6633449196815491,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "hex-literal",
+                                           "version":  "1.1.0",
+                                           "public_symbol":  "hex",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ]
+                  }
+              ],
+    "top1":  2,
+    "verified":  3
+}

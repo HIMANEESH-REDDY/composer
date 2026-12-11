@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "scope": "Ten newly authored holdout requirements; independent pipeline cases must not be exposed to source selection or generation.",
+  "applications": [
+    {
+      "id": "normalized-digest",
+      "requirement": "Build a text digest application with two components: a Python text normalization component that trims whitespace and lowercases ASCII text, and a Rust digest component that depends on text normalization and returns the lowercase hexadecimal SHA-256 digest of the normalized UTF-8 string. Accept one JSON string and return one JSON string.",
+      "languages": [
+        "Python",
+        "Rust"
+      ],
+      "cases": [
+        {
+          "input": " ABC ",
+          "expected_output": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+        },
+        {
+          "input": " ",
+          "expected_output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "id": "base64-roundtrip",
+      "requirement": "Build a binary-safe text transformation application. A Go encoding component converts a JSON string's UTF-8 bytes to standard padded Base64. A TypeScript decoding component depends on encoding and decodes the Base64 back to the original UTF-8 JSON string.",
+      "languages": [
+        "Go",
+        "TypeScript"
+      ],
+      "cases": [
+        {
+          "input": "hello",
+          "expected_output": "hello"
+        },
+        {
+          "input": "café",
+          "expected_output": "café"
+        }
+      ]
+    },
+    {
+      "id": "uri-segment",
+      "requirement": "Build a URL segment processing application. A TypeScript component percent-encodes a string as a URI component. A Python component depends on the encoder, decodes the percent escapes, and returns the original JSON string.",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "cases": [
+        {
+          "input": "a/b c?",
+          "expected_output": "a/b c?"
+        },
+        {
+          "input": "é & +",
+          "expected_output": "é & +"
+        }
+      ]
+    },
+    {
+      "id": "normalized-crc",
+      "requirement": "Build a checksum application. A Python component removes ASCII spaces from a JSON string. A C++ component depends on it and returns the unsigned IEEE CRC32 of the resulting UTF-8 bytes as a JSON integer.",
+      "languages": [
+        "Python",
+        "C++"
+      ],
+      "cases": [
+        {
+          "input": "123 456 789",
+          "expected_output": 3421780262
+        },
+        {
+          "input": "  ",
+          "expected_output": 0
+        }
+      ]
+    },
+    {
+      "id": "uuid-validation",
+      "requirement": "Build a UUID validation application. A Rust component trims ASCII whitespace from a JSON string. A Go component depends on trimming and returns a JSON boolean indicating whether the resulting string is a valid canonical 36-character UUID.",
+      "languages": [
+        "Rust",
+        "Go"
+      ],
+      "cases": [
+        {
+          "input": " 550e8400-e29b-41d4-a716-446655440000 ",
+          "expected_output": true
+        },
+        {
+          "input": " invalid ",
+          "expected_output": false
+        }
+      ]
+    },
+    {
+      "id": "date-year",
+      "requirement": "Build a date processing application. A Python component parses a valid ISO calendar date from a JSON string and returns its Gregorian year. A TypeScript component depends on date parsing and returns a boolean indicating whether that year is a leap year.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "cases": [
+        {
+          "input": "2000-02-29",
+          "expected_output": true
+        },
+        {
+          "input": "1900-03-01",
+          "expected_output": false
+        }
+      ]
+    },
+    {
+      "id": "numeric-gcd",
+      "requirement": "Build an integer arithmetic application. A Go component accepts a JSON array of two nonnegative integers and computes their greatest common divisor. A C++ component depends on the divisor component and returns its decimal representation as a JSON string.",
+      "languages": [
+        "Go",
+        "C++"
+      ],
+      "cases": [
+        {
+          "input": [
+            48,
+            18
+          ],
+          "expected_output": "6"
+        },
+        {
+          "input": [
+            0,
+            9
+          ],
+          "expected_output": "9"
+        }
+      ]
+    },
+    {
+      "id": "unicode-length",
+      "requirement": "Build a Unicode text analysis application. A Rust component normalizes the input JSON string to Unicode NFC. A Python component depends on normalization and returns the number of Unicode code points in the normalized string.",
+      "languages": [
+        "Rust",
+        "Python"
+      ],
+      "cases": [
+        {
+          "input": "é",
+          "expected_output": 1
+        },
+        {
+          "input": "abc",
+          "expected_output": 3
+        }
+      ]
+    },
+    {
+      "id": "csv-total",
+      "requirement": "Build a CSV totals application. A Python component parses a single comma-separated row of decimal integers supplied as a JSON string into a JSON integer array. A Go component depends on the parser and returns the sum as a JSON integer.",
+      "languages": [
+        "Python",
+        "Go"
+      ],
+      "cases": [
+        {
+          "input": "1,2,3",
+          "expected_output": 6
+        },
+        {
+          "input": "-4,5,0",
+          "expected_output": 1
+        }
+      ]
+    },
+    {
+      "id": "hex-parity",
+      "requirement": "Build a hexadecimal number classification application. A Rust component decodes a valid nonnegative hexadecimal JSON string into an integer. A TypeScript component depends on decoding and returns a JSON boolean indicating whether the integer is odd.",
+      "languages": [
+        "Rust",
+        "TypeScript"
+      ],
+      "cases": [
+        {
+          "input": "ff",
+          "expected_output": true
+        },
+        {
+          "input": "10",
+          "expected_output": false
+        }
+      ]
+    }
+  ]
+}

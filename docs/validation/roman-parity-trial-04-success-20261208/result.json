@@ -1,0 +1,371 @@
+{
+  "base_commit": "60da27d3511c8b3013d417dc94b1ea247a218f0b",
+  "packet_commit": "42188dd698825d39f97ea5bcd68e0a6678283c48",
+  "constructor_source_commit": "5c1d59f1d2e4c2fd0179e33da33282cc8f0d6fc7",
+  "packet_sha256": "ab38ca62a1948fae5b3ca39c14ed1dda18b6a4d7ae7672fd199b98e25343835f",
+  "authorization_sha256": "336197c9e0868f7ad7c45c99de3879661d6174d55a4d5621364a1a1d63b1c373",
+  "executor_sha256": "2d799e83d7d103490313452077a430bdf1769ea38d69a932b6245e83a2945633",
+  "reviews_sha256": "16c4d1c055f0cb32f71c28391b3634161d272127e5b5800bba7f763c7c8eebba",
+  "raw_report_sha256": "739878364ca9715daaccaf5bbf7742f3442c4fb1315ce754f265848ade49f2ea",
+  "guard_report_sha256": "b09e60f5aa5169b6e8d9c21a361d48df15fbc02a62215d1faf2eed51629cc07d",
+  "summary_sha256": "6fa7ab74dddc7d004480a19e91c8527e9cc5af42515e1f773b783b87ba684637",
+  "guard_exit": 0,
+  "construction_attempts": 1,
+  "authorization_consumed": true,
+  "further_execution_authorized": false,
+  "production_deployment_authorized": false,
+  "status": "passed",
+  "elapsed_seconds": 340.485,
+  "fixture_sha256": "1a7dbec8f699e5b1fcedb9550b834e6dbaa6d83006ac9fbfb2fc8b65eb8973f2",
+  "component_contract_sha256": "8be5ba862ceb4f1b27c14205723f234cdab1f9ec46e45f1285172d6515530b7e",
+  "sources": [
+    {
+      "repository": "https://github.com/jcarbaugh/python-serpente.git",
+      "commit": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+      "entrypoint": "serpente.py"
+    },
+    {
+      "repository": "https://github.com/i-voted-for-trump/is-even.git",
+      "commit": "a94a9be2783fdd77fa37195e4fabb22fc51e573e",
+      "entrypoint": "index.js"
+    }
+  ],
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "cb72e2d1f742c9650a4c802dadccc4a411beaa1477d587456c27cfee930cfde8"
+  },
+  "base_runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "derived_node_image_id": "sha256:01df54172834f7334cc6f3599387efa60fb4cad87fe48695010a740adaa2587f",
+  "component_contracts_passed": [
+    3,
+    6
+  ],
+  "graph_cases_passed": 5,
+  "graph_node_outputs_verified": 10,
+  "published": true,
+  "retained_bundle": "bundles/roman-parity-ryr24lr0/published",
+  "retained_file_count": 98,
+  "retained_bytes": 212762,
+  "post_trial_file_hash_audit": "98/98",
+  "stage_timing": {
+    "scope": "completed native spans; inclusive, nested durations are not additive",
+    "events": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 9904,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 9926,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4766,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4783,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4745,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 14299,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4604,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 1438,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 616,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 774,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 800,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 971,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 685,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 672,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 666,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 829,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 597,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 605,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 658,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 638,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 755,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 684,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 638,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5529,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2310,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 802,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 578,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 700,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 648,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 805,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 779,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 598,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 691,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 619,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 805,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 660,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 762,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 740,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 683,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 819,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 718,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 597,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 234592,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 2712,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 14,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 8761,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6160,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 4964,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 22918,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 4575,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 3116,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 30,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 13633,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5383,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 5729,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 28183,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 5416,
+        "ok": true
+      },
+      {
+        "stage": "graph_verification",
+        "elapsed_ms": 15335,
+        "ok": true
+      },
+      {
+        "stage": "atomic_publication",
+        "elapsed_ms": 1,
+        "ok": true
+      }
+    ]
+  },
+  "local_model": "qwen2.5:3b-instruct",
+  "local_model_digest_observed_preflight": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "independent_release_certified": false,
+  "same_constructor_multi_application_acceptance": false,
+  "base_main_ci": {
+    "run": 48109255114,
+    "conclusion": "success"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Replacement executor owner-authorized isolated development",
+  "decision": "I authorize the replacement executor and exact unchanged reviewed artifacts in commit 2d165fc for the two remaining isolated catalog-intake construction trials. Proceed with trial 2.",
+  "review_commit": "2d165fc57f35333a4dd57f8c73cbfc5281575d49",
+  "review_packet_sha256": "11549139760b8d2b8b6966ece3b8da2ef0e60d7463a04bc1e48979f50e46512a",
+  "source_commit": "8b304275c37a858dc2d67493a45c5d45a957897d",
+  "executor_sha256": "1c4ffda70b83467db1afe15dd344458ffe899751208c2dc9418dcbe540174f7c",
+  "reviews_sha256": "ef95afaf3a13e6dc474cff2003fde7ee1b15d9e7618cc5aa2057901c76d9fdad",
+  "owner_authorization_sha256": "1f41c0225684d642bc82801ec49cc9fc9aac6f44a63bab5f590cef9cc09e0786",
+  "previous_owner_authorization_sha256": "25a5352130471b769b7c1193b4d0fa740c90ddeb863a5d6fc84a9e60a387aba1",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "runner_sha256": "f92a6992d69abacb3eca209cb656dd3af039d343ccba323481a0789392c58cf2",
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d"
+  },
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "source_revisions_verified": 4,
+  "consumed_trials": 1,
+  "remaining_authorized_trials": 2,
+  "successful_trials": 0,
+  "new_trial_started": false,
+  "independent_release_certified": false
+}

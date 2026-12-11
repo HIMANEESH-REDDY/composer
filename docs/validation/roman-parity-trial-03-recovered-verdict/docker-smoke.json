@@ -1,0 +1,26 @@
+{
+  "server": "29.10.1",
+  "wsl_backend_running": true,
+  "tests": [
+    {
+      "image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+      "runtime": "python",
+      "observed_output": "42",
+      "exit_code": 0
+    },
+    {
+      "image": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+      "runtime": "node",
+      "observed_output": "42",
+      "exit_code": 0
+    }
+  ],
+  "scope": "isolated arithmetic smoke, no upstream application executed",
+  "network": "none",
+  "read_only": true,
+  "cap_drop": "ALL",
+  "no_new_privileges": true,
+  "memory": "128m",
+  "pids_limit": 32,
+  "host_mounts": false
+}

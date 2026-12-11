@@ -1,0 +1,63 @@
+{
+  "scope": "Live local model reproduction and full workspace verification; test-only change; no upstream execution or construction",
+  "verified_base_commit": "50fe086b0535f592264e8c3f8f43374226fe5fed",
+  "prior_reproduction_sha256": "f28fea390a93bba59a03641154a9130fa6bdf524f34c719bd25cd76f667516c5",
+  "test_source_path": "crates/orchestration/src/discovered_polyglot_graph.rs",
+  "test_source_sha256": "e8d4f2073a479e9c7788eba2876afdab654e2cbf2b41dccc9675725727cb9da1",
+  "live_model": {
+    "model": "qwen2.5:3b-instruct",
+    "command": "cargo test -p composer-orchestration --lib --locked --offline -j 1 live_model_nested_default_export_materialization_reproduction -- --ignored --nocapture --test-threads=1",
+    "exit": 0,
+    "elapsed_seconds": 39.91,
+    "completed_model_calls": 3,
+    "observed_runtime_exports": {
+      "default": "function",
+      "named": "undefined"
+    },
+    "reproduced_failure_case": 1,
+    "explicit_default_contracts_passed": 6,
+    "named_export_contracts_passed": 6,
+    "first_party_fixture": true,
+    "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 494,
+    "failed": 0,
+    "ignored": 112,
+    "suite_results": 52
+  },
+  "strict_clippy": {
+    "command": "cargo clippy --workspace --all-targets --locked --offline -j 1 -- -D warnings",
+    "exit": 0
+  },
+  "format_exit": 0,
+  "logs": {
+    "esm-live-model-50fe086": {
+      "log_sha256": "f1f396326d11473bba285649b002b5a5ebdc05cee70223b0a9feb0e6a1fc30e3",
+      "exit_marker_sha256": "9aca8dfce962538fb8131d73f84cada05e4dc79f5a0d3612c511b1150f3e33e2",
+      "exit": 0
+    },
+    "esm-full-workspace-50fe086": {
+      "log_sha256": "209c0a11cdb9ef1f4c8a79592cd8cab4ecb19d5eb8566b96ce41916baa63da68",
+      "exit_marker_sha256": "9aca8dfce962538fb8131d73f84cada05e4dc79f5a0d3612c511b1150f3e33e2",
+      "exit": 0
+    },
+    "esm-strict-clippy-50fe086": {
+      "log_sha256": "2d8c6a0a5d2a9a18994a62b50e4fbd8c15cebf582c58c0a1ba157edb706c2d5c",
+      "exit_marker_sha256": "9aca8dfce962538fb8131d73f84cada05e4dc79f5a0d3612c511b1150f3e33e2",
+      "exit": 0
+    }
+  },
+  "production_code_changed": false,
+  "construction_attempts": 0,
+  "remaining_authorized_trials": 0,
+  "limitations": [
+    "Actual prior trial 02 exception and generated adapter were discarded; not retrospectively recovered.",
+    "Live model receives enumerated candidates in a first-party fixture; not a new unfamiliar-source construction.",
+    "Both positive controls passed, but automatic export normalization has not been implemented.",
+    "112 ignored workspace tests are not counted as default passes; the selected live test ran separately.",
+    "No new upstream callable execution or independent release certification."
+  ]
+}

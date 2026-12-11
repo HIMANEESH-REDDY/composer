@@ -1,0 +1,378 @@
+{
+    "initial_workspace_acceptance":  {
+                                         "trials":  [
+                                                        {
+                                                            "trial":  1,
+                                                            "target":  "https://github.com/dtolnay/thiserror.git",
+                                                            "target_sha":  "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+                                                            "selected":  [
+                                                                             "jaro",
+                                                                             "hex"
+                                                                         ],
+                                                            "workspace_all_targets":  true,
+                                                            "local_packages":  [
+                                                                                   "thiserror",
+                                                                                   "thiserror-impl",
+                                                                                   "thiserror_no_std_test"
+                                                                               ],
+                                                            "lock_packages":  37,
+                                                            "registry_packages":  34,
+                                                            "archive_files":  1365,
+                                                            "seconds":  [
+                                                                            58.3609625,
+                                                                            42.6622687
+                                                                        ],
+                                                            "original_preserved":  true,
+                                                            "both_contracts_preserved":  true
+                                                        }
+                                                    ],
+                                         "passed":  1
+                                     },
+    "mixed_existing_git_acceptance":  {
+                                          "target":  "https://github.com/rust-lang/cfg-if.git",
+                                          "target_sha":  "14432a28e180ec717933714aed7828fc7ed2fd29",
+                                          "git_package":  {
+                                                              "commit":  "1e4326df5972eb4a0ced66cb3b67fa0c5aca8493",
+                                                              "matched_files":  12,
+                                                              "package":  "either",
+                                                              "reviewed_tree":  "3b3cb7b45cfb483df4dff14daa17fc2140efc3ff",
+                                                              "source":  "git+https://github.com/rayon-rs/either.git?rev=1e4326df5972eb4a0ced66cb3b67fa0c5aca8493#1e4326df5972eb4a0ced66cb3b67fa0c5aca8493",
+                                                              "version":  "1.19.0"
+                                                          },
+                                          "registry_packages":  3,
+                                          "all_contracts_passed":  true,
+                                          "wrong_tree_rejected":  true,
+                                          "original_preserved":  true,
+                                          "scope":  "Existing pinned Git dependency with two newly discovered registry APIs"
+                                      },
+    "integration_regression_tests":  79,
+    "final_workspace_trials":  [
+                                   {
+                                       "trial":  1,
+                                       "target":  "https://github.com/dtolnay/thiserror.git",
+                                       "target_sha":  "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+                                       "selected":  [
+                                                        "jaro",
+                                                        "hex"
+                                                    ],
+                                       "workspace_all_targets":  true,
+                                       "local_packages":  [
+                                                              "thiserror",
+                                                              "thiserror-impl",
+                                                              "thiserror_no_std_test"
+                                                          ],
+                                       "lock_packages":  37,
+                                       "registry_packages":  34,
+                                       "archive_files":  1365,
+                                       "seconds":  [
+                                                       40.6746329,
+                                                       36.1134429
+                                                   ],
+                                       "original_preserved":  true,
+                                       "both_contracts_preserved":  true
+                                   },
+                                   {
+                                       "trial":  2,
+                                       "target":  "https://github.com/dtolnay/thiserror.git",
+                                       "target_sha":  "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+                                       "selected":  [
+                                                        "jaro",
+                                                        "hex"
+                                                    ],
+                                       "workspace_all_targets":  true,
+                                       "local_packages":  [
+                                                              "thiserror",
+                                                              "thiserror-impl",
+                                                              "thiserror_no_std_test"
+                                                          ],
+                                       "lock_packages":  37,
+                                       "registry_packages":  34,
+                                       "archive_files":  1365,
+                                       "seconds":  [
+                                                       34.9923209,
+                                                       35.5333028
+                                                   ],
+                                       "original_preserved":  true,
+                                       "both_contracts_preserved":  true
+                                   },
+                                   {
+                                       "trial":  3,
+                                       "target":  "https://github.com/dtolnay/thiserror.git",
+                                       "target_sha":  "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+                                       "selected":  [
+                                                        "jaro",
+                                                        "hex"
+                                                    ],
+                                       "workspace_all_targets":  true,
+                                       "local_packages":  [
+                                                              "thiserror",
+                                                              "thiserror-impl",
+                                                              "thiserror_no_std_test"
+                                                          ],
+                                       "lock_packages":  37,
+                                       "registry_packages":  34,
+                                       "archive_files":  1365,
+                                       "seconds":  [
+                                                       37.3256833,
+                                                       36.048373
+                                                   ],
+                                       "original_preserved":  true,
+                                       "both_contracts_preserved":  true
+                                   }
+                               ],
+    "final_workspace_required":  3,
+    "final_workspace_exit_0":  true,
+    "limitations":  [
+                        "Workspace membership paths explicitly listed; no glob expansion, custom selected library paths, workspace patch/replace, or explicit selected test targets.",
+                        "The initial workspace trial passed before the final Cargo metadata path guard; final retest separately recorded.",
+                        "Existing exact-rev Git dependencies only, not automatic import of newly discovered Git-only capabilities. Git cache tree files bounded to 512, no symlinks/submodules, exact reviewed tree pin. No publisher signature claim.",
+                        "Git test uses a disposable cfg-if target modified to contain an existing Git dependency; it is not an unchanged real project\u0027s native Git graph.",
+                        "Registry lock pins record exact releases, not human-reviewed supply-chain attestation. Cargo metadata is no-code resolution; nested build/test-created dependencies are outside lock closure evidence.",
+                        "Host cache remains mutable between checks; not a hostile-code or crash-proof guarantee.",
+                        "Only one newly exercised workspace target so far; no claim arbitrary workspaces are supported."
+                    ],
+    "registry_index_crosscheck":  {
+                                      "packages":  [
+                                                       {
+                                                           "package":  "anyhow@1.0.105",
+                                                           "sha256":  "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "dissimilar@1.0.11",
+                                                           "sha256":  "aeda16ab4059c5fd2a83f2b9c9e9c981327b18aa8e3b313f7e6563799d4f093e",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "equivalent@1.0.3",
+                                                           "sha256":  "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "Apache-2.0 OR MIT"
+                                                       },
+                                                       {
+                                                           "package":  "glob@0.3.4",
+                                                           "sha256":  "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "hashbrown@0.17.2",
+                                                           "sha256":  "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "hex-literal@1.1.0",
+                                                           "sha256":  "e712f64ec3850b98572bffac52e2c6f282b29fe6c5fa6d42334b30be438d95c1",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "indexmap@2.14.2",
+                                                           "sha256":  "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "Apache-2.0 OR MIT"
+                                                       },
+                                                       {
+                                                           "package":  "itoa@1.0.19",
+                                                           "sha256":  "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "memchr@2.8.3",
+                                                           "sha256":  "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "Unlicense OR MIT"
+                                                       },
+                                                       {
+                                                           "package":  "proc-macro2@1.0.107",
+                                                           "sha256":  "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "quote@1.0.47",
+                                                           "sha256":  "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "ref-cast-impl@1.0.27",
+                                                           "sha256":  "92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "ref-cast@1.0.27",
+                                                           "sha256":  "7e440fb4e4b4147295338efb76001ab9e4efc0e5839df2c47fc5ac2381d365c3",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "rustversion@1.0.23",
+                                                           "sha256":  "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "serde@1.0.229",
+                                                           "sha256":  "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "serde_core@1.0.229",
+                                                           "sha256":  "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "serde_derive@1.0.229",
+                                                           "sha256":  "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "serde_json@1.0.154",
+                                                           "sha256":  "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "serde_spanned@1.1.3",
+                                                           "sha256":  "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "strsim@0.11.1",
+                                                           "sha256":  "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT"
+                                                       },
+                                                       {
+                                                           "package":  "syn@3.0.10",
+                                                           "sha256":  "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "target-tuple@1.0.2",
+                                                           "sha256":  "876fef147edbcbddc8ac5cbbba92c7b86519e314e86638596c09673b2ed01e7f",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "termcolor@1.4.1",
+                                                           "sha256":  "06794f8f6c5c898b3275aebefa6b8a1cb24cd2c6c79397ab15774837a0bc5755",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "Unlicense OR MIT"
+                                                       },
+                                                       {
+                                                           "package":  "toml@1.2.3+spec-1.1.0",
+                                                           "sha256":  "26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "toml_datetime@1.1.3+spec-1.1.0",
+                                                           "sha256":  "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "toml_parser@1.1.7+spec-1.1.0",
+                                                           "sha256":  "0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "toml_writer@1.2.0+spec-1.1.0",
+                                                           "sha256":  "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "trybuild@1.0.125",
+                                                           "sha256":  "9838b494ee14d28f1eeea490e8f4f10248fa6dd371d4bc874b635de499408245",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "unicode-ident@1.0.27",
+                                                           "sha256":  "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "(MIT OR Apache-2.0) AND Unicode-3.0"
+                                                       },
+                                                       {
+                                                           "package":  "winapi-util@0.1.11",
+                                                           "sha256":  "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "Unlicense OR MIT"
+                                                       },
+                                                       {
+                                                           "package":  "windows-link@0.2.1",
+                                                           "sha256":  "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "windows-sys@0.61.2",
+                                                           "sha256":  "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT OR Apache-2.0"
+                                                       },
+                                                       {
+                                                           "package":  "winnow@1.0.5",
+                                                           "sha256":  "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT"
+                                                       },
+                                                       {
+                                                           "package":  "zmij@1.0.23",
+                                                           "sha256":  "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+                                                           "index_match":  true,
+                                                           "yanked":  false,
+                                                           "declared_license":  "MIT"
+                                                       }
+                                                   ],
+                                      "verified":  34,
+                                      "scope":  "Public registry index digest and declared license only; not a legal or supply-chain audit."
+                                  }
+}

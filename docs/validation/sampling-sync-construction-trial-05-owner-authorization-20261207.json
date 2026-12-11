@@ -1,0 +1,14 @@
+{
+  "scope": "owner-authorized-development",
+  "decision": "authorize-isolated-development",
+  "owner": "Repository owner (current chat user)",
+  "date": "2026-12-07",
+  "reviews_sha256": "f696ee638b72825dc5f56f742628dfefa79d0d23180c78b3ed4f3d148c5b10e7",
+  "evidence": "I authorize one isolated requirements-driven construction trial 05 using the exact reviewed sources, dependency caches, fixtures, unchanged corrected constructor, runner and short output directory specified in Composer commit a69f8aa and authorization packet SHA256 3dab43591b6af80323e47aed54ee831f47e5b1b9adcced84caabf390b0907bf5. No additional construction attempts or production deployment authorized.",
+  "cache_sha256": {
+    "sampling-sync": {
+      "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "npm_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  }
+}

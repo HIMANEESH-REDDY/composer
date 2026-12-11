@@ -1,0 +1,50 @@
+{
+  "base_commit": "bbaaad6ac80ef79ef3ae88e2d66d9e34326e3bbe",
+  "candidate_only": true,
+  "original_fixture_sha256": "6ee2acdaac10f042d90ce3b6810146119fe480c52d5ea9c077933d4d50ea0cd0",
+  "candidate_lock_sha256": "66365ab892aa0fd1d7ff92053d8ab7660b7cab9d7928860a4f7b107c6dcefb87",
+  "full_lock_package_count": 37,
+  "registry_identity_checksum_matches": 34,
+  "local_workspace_members": [
+    "thiserror",
+    "thiserror-impl",
+    "thiserror_no_std_test"
+  ],
+  "new_archive_checksums_verified": 3,
+  "archive_rust_source_changes": {
+    "serde": 12,
+    "serde_core": 7,
+    "serde_derive": 3
+  },
+  "osv_exact_queries": 3,
+  "osv_advisories_returned": 0,
+  "approval_received": false,
+  "source_compiled_or_executed": false,
+  "fixture_updated": false,
+  "actual_strict_verifier_acceptance": false,
+  "packaging": {
+    "tested_commit": "7325a9fe7977fb5be5fd87061bdb5fdfe4c3b056",
+    "main_ci": 48216687674,
+    "installer_run": 48216687712,
+    "installer_build_job": 148006208492,
+    "clean_install_job": 148009244540,
+    "portable_run": 48216687980,
+    "fresh_extract_job": 148008987290,
+    "conclusion": "success",
+    "both_executables_packaged": true,
+    "graph_rejection_checks": 5,
+    "fresh_install_uninstall": true,
+    "unrelated_file_preservation": true,
+    "installed_valid_construction_verified": false,
+    "release_cli_performance": {
+      "sha256": "b0ef58845324c0f0c595fc4e6986f9bf11f79a37504c03cea1b2681da37201c0",
+      "startup_p95_ms": 36.539,
+      "analysis_p95_ms": 77.803
+    },
+    "latest_adapter_commit_ci": {
+      "run": 48216966028,
+      "conclusion": "success",
+      "packaging_not_yet_verified": true
+    }
+  }
+}

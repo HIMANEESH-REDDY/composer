@@ -1,0 +1,41 @@
+{
+  "schema": {
+    "tables": {
+      "observations": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "note": {
+            "kind": "text",
+            "nullable": false
+          },
+          "temperature": {
+            "kind": "integer",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      },
+      "stations": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "name": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": []
+}

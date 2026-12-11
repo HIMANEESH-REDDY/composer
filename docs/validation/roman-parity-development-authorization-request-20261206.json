@@ -1,0 +1,259 @@
+{
+  "case": "roman-parity",
+  "status": "exact_static_review_complete_owner_decision_pending",
+  "execution_authorized": false,
+  "independent_release_certified": false,
+  "candidate_sources": {
+    "jcarbaugh/python-serpente": {
+      "revision": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+      "files": {
+        "LICENSE": "94a472b5ed45d51564722384a2185578e8c189a6f44ee12f73e5dddcc513fe14",
+        "pyproject.toml": "f6ab37e105c4ca340800ba4b027a8edba5008b34b97c00f589a3897d90e0f4a8",
+        "serpente.py": "bd456b2c3e7ac526a1b0ca54da9612ad64cbc546ccc04a4bdd9a94a8f0a52382"
+      },
+      "notices": [
+        "LICENSE"
+      ],
+      "tree_paths": [
+        ".github/workflows/pythonpackage.yml",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "poetry.lock",
+        "pyproject.toml",
+        "serpente.py",
+        "test_serpente.py"
+      ]
+    },
+    "i-voted-for-trump/is-even": {
+      "revision": "a94a9be2783fdd77fa37195e4fabb22fc51e573e",
+      "files": {
+        "LICENSE": "aab63d733edfbb74393d94d75ece4ca89577d9f4a852a4cb18fb25cc8e254209",
+        "index.js": "64519b86efad583e56927b2aa13c5bf1891a38194c9140ae7f9eb086ee738236",
+        "package.json": "950a1f9b2f6002e46447b4d944f4e93273cddce0a97994512d2c1e4841c59a2c"
+      },
+      "notices": [
+        "LICENSE"
+      ],
+      "tree_paths": [
+        ".editorconfig",
+        ".eslintrc.json",
+        ".gitattributes",
+        ".gitignore",
+        ".travis.yml",
+        ".verb.md",
+        "LICENSE",
+        "README.md",
+        "index.js",
+        "package.json",
+        "test.js"
+      ]
+    }
+  },
+  "root_npm": {
+    "version": "1.0.0",
+    "integrity": "sha512-LEhnkAdJqic4Dbqn58A0y52IXoHWlsueqQkKfMfdEnIYG8A1sm/GHidKkS6yvXlMoRrkM34csHnXQtOqcb+Jzg==",
+    "git_head": "e87c060bb1c3f5353cd49c45afbe98d1a6c22b89",
+    "comparisons": {
+      "index.js": true,
+      "package.json": true
+    },
+    "files": {
+      "LICENSE": "aab63d733edfbb74393d94d75ece4ca89577d9f4a852a4cb18fb25cc8e254209",
+      "README.md": "e0b54de53f36180bebfb2129a6bcadd081cf33e6e9215867142db031f37144f1",
+      "index.js": "64519b86efad583e56927b2aa13c5bf1891a38194c9140ae7f9eb086ee738236",
+      "package.json": "950a1f9b2f6002e46447b4d944f4e93273cddce0a97994512d2c1e4841c59a2c"
+    }
+  },
+  "python_wheel": {
+    "filename": "python_serpente-2.0-py3-none-any.whl",
+    "sha256": "e35d81717e98591111d3078e008c8b18469f0c1e76fb644956acc521c6dd097e",
+    "source_matches": true,
+    "requires_dist_count": 0
+  },
+  "npm_dependencies": [
+    {
+      "name": "is-buffer",
+      "version": "1.1.6",
+      "integrity": "sha512-NcdALwpXkTm5Zvvbk7owOUSvVvBKDgKP5/ewfXEznmQFfs4ZRmanOeKBTjRVjka3QFoN6XJ+9F3USqfHqTaU5w==",
+      "sha512": "35c7402f0a579139b966fbdb93ba303944af56f04a0e028fe7f7b07d71339e64057ece194666a739e2814e34558e46b7405a0de9727ef45dd44aa7c7a93694e7",
+      "requires": {},
+      "files": {
+        "LICENSE": "c7cc929b57080f4b9d0c6cf57669f0463fc5b39906344dfc8d3bc43426b30eac",
+        "README.md": "33069316d7c498af3024becae7e9071054cdf88059c7033d2b1cdbdd9f8b82d8",
+        "index.js": "1586b3e7b873a07da02630b4d173d131c0798995d85fcc37199507ad3ef4e603",
+        "package.json": "c3f4ad9709465baf192e2ee4ae1a113addc1843e044eee520c71eb5fd3c9ec85",
+        "test/basic.js": "6d1b101b01d166a2d43ade6f45005e642c8a0be3635389aa315c2a41e07bbbe2"
+      },
+      "notices": [
+        "LICENSE"
+      ],
+      "git_head": "1e84e7ee31cf6b660b12500f3111a05501da387f",
+      "lifecycle_scripts": {}
+    },
+    {
+      "name": "is-number",
+      "version": "3.0.0",
+      "integrity": "sha512-4cboCqIpliH+mAvFNegjZQ4kgKc3ZUhQVr3HvWbSh5q3WH2v82ct+T2Y1hdU5Gdtorx/cLifQjqCbL7bpznLTg==",
+      "sha512": "e1c6e80aa2299621fe980bc535e823650e2480a73765485056bdc7bd66d2879ab7587daff3672df93d98d61754e4676da2bc7f70b89f423a826cbedba739cb4e",
+      "requires": {
+        "kind-of": "^3.0.2"
+      },
+      "files": {
+        "LICENSE": "73b5283588baa142c5baaef5f56d3e8fdea7a30b214e8c5737e87640f882453a",
+        "README.md": "ca4b1fda79e0318660cb0b7babc0bcc4f8ef265b5413fef6532a6c2a97397791",
+        "index.js": "bf53b03a8f7fac25a37395e31c6947b0b5ff05b82a24e5eceb7f232377382042",
+        "package.json": "c0f47a24ff52fabe0bbaa316994e2a828a56f2cb0f94bf031bd9884e320cfd0b"
+      },
+      "notices": [
+        "LICENSE"
+      ],
+      "git_head": "af885e2e890b9ef0875edd2b117305119ee5bdc5",
+      "lifecycle_scripts": {}
+    },
+    {
+      "name": "is-odd",
+      "version": "0.1.2",
+      "integrity": "sha512-Ri7C2K7o5IrUU9UEI8losXJCCD/UtsaIrkR5sxIcFg4xQ9cRJXlWA5DQvTE0yDc0krvSNLsRGXN11UPS6KyfBw==",
+      "sha512": "462ec2d8aee8e48ad453d50423c968b17242083fd4b6c688ae4479b3121c160e3143d7112579560390d0bd3134c8373492bbd234bb11197375d543d2e8ac9f07",
+      "requires": {
+        "is-number": "^3.0.0"
+      },
+      "files": {
+        "LICENSE": "f9f40678b97b1a6aa62cb1f2166d8169bd7ee0616e48db2cdc4618feea9f97f6",
+        "README.md": "14eb963ca202d6b8e543244b288bf11a9c66027da38e025a16f75df658adf7d6",
+        "index.js": "76debdbcfe7826b2902108930a8d8bc31f1408ba7b814230088cbd1ed99ff859",
+        "package.json": "d94e57b9e06d3aa6c703ef1339021ae10a81d4212e81782bb5b3d2a1587a3d45"
+      },
+      "notices": [
+        "LICENSE"
+      ],
+      "git_head": "59270f5a05b03bdeb0b06c95d922deb59ae31923",
+      "lifecycle_scripts": {}
+    },
+    {
+      "name": "kind-of",
+      "version": "3.2.2",
+      "integrity": "sha512-NOW9QQXMoZGg/oqnVNoNTTIFEIid1627WCffUBJEdMxYApq7mNE7CpzucIPc+ZQg25Phej7IJSmX3hO+oblOtQ==",
+      "sha512": "34e5bd4105cca191a0fe8aa754da0d4d320510889dd7adbb5827df50124474cc58029abb98d13b0a9cee7083dcf99420db93e17a3ec8252997de13bea1b94eb5",
+      "requires": {
+        "is-buffer": "^1.1.5"
+      },
+      "files": {
+        "LICENSE": "f4a48aa8354a257785aa534bab2ac5ff2c2a98cd59cdf4a637bb68ee185683f7",
+        "README.md": "cb137461712cbd44841bcf77aa2d588fa518e19d2c40d4acdc7715a7caf90b18",
+        "index.js": "ec4683456935489937994c6071c8efc7441c8b44111075c406cfd87c49bd702b",
+        "package.json": "4fbd705c00cde2b9b29cf368f9accf1a057065ab8a349f1a5d27e5f10eee36ff"
+      },
+      "notices": [
+        "LICENSE"
+      ],
+      "git_head": "0ffe67cf12f5396047c1bacf04232b7deeb24063",
+      "lifecycle_scripts": {
+        "prepublish": "browserify -o browser.js -e index.js -s index --bare"
+      }
+    }
+  ],
+  "advisory": {
+    "status": "queried",
+    "queries": [
+      {
+        "package": {
+          "name": "is-buffer",
+          "ecosystem": "npm"
+        },
+        "version": "1.1.6"
+      },
+      {
+        "package": {
+          "name": "is-number",
+          "ecosystem": "npm"
+        },
+        "version": "3.0.0"
+      },
+      {
+        "package": {
+          "name": "is-odd",
+          "ecosystem": "npm"
+        },
+        "version": "0.1.2"
+      },
+      {
+        "package": {
+          "name": "kind-of",
+          "ecosystem": "npm"
+        },
+        "version": "3.2.2"
+      },
+      {
+        "package": {
+          "name": "is-even",
+          "ecosystem": "npm"
+        },
+        "version": "1.0.0"
+      },
+      {
+        "package": {
+          "name": "python-serpente",
+          "ecosystem": "PyPI"
+        },
+        "version": "2.0"
+      }
+    ],
+    "results": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "static_manifest_requirements": {
+    "python": {},
+    "npm": {
+      "is-odd": "^0.1.2"
+    }
+  },
+  "manifest_evidence": {
+    "python": {
+      "path": "pyproject.toml",
+      "sha256": "f6ab37e105c4ca340800ba4b027a8edba5008b34b97c00f589a3897d90e0f4a8",
+      "python_requires": ">=3.8,<4.0.0"
+    },
+    "npm": {
+      "path": "package.json",
+      "sha256": "950a1f9b2f6002e46447b4d944f4e93273cddce0a97994512d2c1e4841c59a2c"
+    }
+  },
+  "root_license_correspondence": {
+    "python_wheel_to_git": true,
+    "npm_archive_to_git": true
+  },
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "reviewed_cache_digests": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "cb72e2d1f742c9650a4c802dadccc4a411beaa1477d587456c27cfee930cfde8"
+  },
+  "pending_reviews_sha256": "74576740894a3c6ac99405b4961be45f1a692e23b7398de1c415528406be234b",
+  "offline_resolution_sha256": "4f7746a2dad2b48b201e2bb86ef1cdd530624d89eb28fc74fe074d7ca20e45ab",
+  "offline_lock_sha256": "411dfb63a6a054bca27e6d11325f8c91c5037d075ec3b6659e96e3ef9e5bf169",
+  "offline_resolved_package_count": 4,
+  "static_review_sha256": "823c72c0784b91238eb98edd4c43fc18cc15577af4795078db7b598e7389c2ec",
+  "fixture_sha256": "5e984fe4b54c247f9653dc238a4b4884c9b109e827855ecaa2c28fd77b251558",
+  "component_contract_sha256": "394ce29226a4c6aa0f545958d36f401466471913efd779ba3793cc6164fe42e2",
+  "authorized_trials_requested": 3,
+  "limitations": [
+    "kind-of prepublish hook must never run; existing resolver and installer use --ignore-scripts and offline installation.",
+    "Roman parser is scoped to valid canonical numerals; invalid strings are not rejected reliably.",
+    "Parity is scoped to safe integers; old is-odd uses 32-bit bitwise parity.",
+    "No upstream code executed, no independent certification.",
+    "Registry is-even gitHead differs from the selected tag pin; entry and manifest bytes and license verified identical. Transitive package identities are pinned registry archives, not claims of complete Git source correspondence.",
+    "Offline lock-only resolution is not installation or behavioral verification; fresh native discovery must surface these exact reviewed pins.",
+    "The scoped valid Roman input contract and safe-integer parity contract remain unchanged.",
+    "No production certification; explicit owner consent required before creating attestation or executing upstream source."
+  ]
+}

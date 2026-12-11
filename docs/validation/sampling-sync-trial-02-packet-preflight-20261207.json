@@ -1,0 +1,76 @@
+{
+  "scope": "Trial 02 read-only preparation, no new owner authorization or upstream execution",
+  "verified_base_commit": "9db47c36f369a853efbae6f8b49e6407bb66bdba",
+  "packet_sha256": "376fca937d085600ea454aaf6d8eba1f8401f7fdc48b50765e441df950b6fa71",
+  "executor_sha256": "dba04ec2d57697f5c7f8b73ed500c843de516c349975f0c4621360eddd47c479",
+  "native_discovery_report_sha256": "47e4e48011b13f98e00a4e3d81d81df46754fcb3010d625ebf00e579fd1a4f6b",
+  "source_files_rechecked": 7,
+  "empty_dependency_caches_rechecked": 2,
+  "pinned_runtime_startup_verified": {
+    "python": "3.13.18",
+    "node": "22.23.5"
+  },
+  "graph_cases": 15,
+  "component_contracts": 30,
+  "graph_node_checks": 30,
+  "controls": {
+    "exact_packet": {
+      "exit": 0,
+      "observed_reason": null,
+      "stdout_sha256": "3720d57157c847af2c138a4da551b8ca9c22606a6e3e087024cb43ccde381566",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "missing_authorization": {
+      "exit": 1,
+      "observed_reason": "explicit construction authorization required",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "8a371cd501f9dc06c2828a1b98840548efee3db1cc5f39512991901d3ab85976"
+    },
+    "consumed_trial01_receipt": {
+      "exit": 1,
+      "observed_reason": "owner receipt must identify the exact construction packet",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3064be037ae1bf1f83c157d8ce6f919b55e7de5949553e36ddff6d3b44ae1553"
+    },
+    "qualification_only_receipt": {
+      "exit": 1,
+      "observed_reason": "invalid owner authorization fields",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "0528adcfc49b596138875491b8a45e12c546424f18322482da3988684024df72"
+    },
+    "old_constructor": {
+      "exit": 1,
+      "observed_reason": "executor mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5a3e75954e6c35b02078737ef81d35fdf1683a0e8938bd1a8af2d351455d91ad"
+    },
+    "tampered_entrypoint": {
+      "exit": 1,
+      "observed_reason": "review bytes mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "84d7a87f02e01048357a1badaecd74319b6ac161c4b047051cabbf3a3ef401c8"
+    },
+    "tampered_fixture": {
+      "exit": 1,
+      "observed_reason": "original fixture mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e7652448379e69fadf1d3a43c43b50f010c29097080f5506b1322845bdf522ec"
+    },
+    "tampered_cache": {
+      "exit": 1,
+      "observed_reason": "reviewed cache mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "806a73a77ff9d4a265514ae9f924c0b08288051c38a1fc0e195d6c8c68b90670"
+    }
+  },
+  "negative_controls_passed": 7,
+  "prior_receipt_still_consumed": true,
+  "output_directory_created": false,
+  "execution_authorized": false,
+  "limitations": [
+    "No new upstream callable execution or autonomous construction; read-only discovery and preflight only.",
+    "Constructor built before the subsequent test-only commit; production source prefix verified byte-equivalent in Git.",
+    "Initial packet preparation stopped on a diff-header assertion before writing files; corrected by verifying actual test-module boundaries.",
+    "No parallel independent reviewer or production certification."
+  ]
+}

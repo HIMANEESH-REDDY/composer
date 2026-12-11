@@ -1,0 +1,10 @@
+{
+  "mode": "fingerprint_ffi",
+  "signature": {
+    "header": "math.hpp",
+    "function": "twice",
+    "parameters": ["i64"],
+    "result": "i64"
+  },
+  "translation_units": ["math.cpp"]
+}

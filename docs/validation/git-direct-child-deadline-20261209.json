@@ -1,0 +1,39 @@
+﻿{
+    "base_revision":  "7cff53f78911e9a41ac72080a2c3de61cd8431ef",
+    "scope":  "Bounded direct-child Git subprocess execution within repository crate",
+    "clone_deadline_seconds":  180,
+    "metadata_deadline_seconds":  120,
+    "direct_child_cleanup_seconds":  2,
+    "stdout_limit_bytes":  8388608,
+    "stderr_limit_bytes":  1048576,
+    "tree_stdout_limit_bytes":  1048576,
+    "repository_tests_passed":  27,
+    "failed":  0,
+    "ignored":  3,
+    "standalone_tests_passed":  4,
+    "standalone_tests_overlap":  true,
+    "strict_repository_clippy_exit":  0,
+    "initial_clippy_failure":  "Two existing err_expect test lints; both corrected concurrently and retested",
+    "test_log_sha256":  "ccd0cb9a87f614f84b8267a10fd39e96c48e61e1cf0f57d546452c5f19f2eb12",
+    "clippy_log_sha256":  "a4a8827f276069a29e6d5004f649a12f263250486cbb5cd8ea239eddd7008f50",
+    "source_sha256":  {
+                          "crates/repository/src/lib.rs":  "ba168d7da9120cf0557d5fd8f04c53e48664b5726f2cc446d3888117302dc1a8",
+                          "crates/repository/src/git_process.rs":  "f0044f16983b8aa0b3b2a530b0863df8f7d58df30b559f8e3355ba530973afc7",
+                          "crates/repository/src/bundle_budget.rs":  "9c651d7e450928c34622abd79467c1fd5d533fc8eb780bedaf841e64447f5231"
+                      },
+    "full_workspace_rerun":  false,
+    "descendant_containment_verified":  false,
+    "decompression_resource_limits_verified":  false,
+    "additional_construction_attempts":  0,
+    "upstream_execution":  false,
+    "authorization_consumed":  false,
+    "dependency_changes":  false,
+    "deployment":  false,
+    "limitations":  [
+                        "Timeout covers direct child and pipe capture after spawn, not OS-level descendant containment",
+                        "Inherited descendant pipes and detached readers may outlive failure; not a sandbox",
+                        "Budgets are policy defaults and not measured whole-acquisition limits",
+                        "Other crates using hardened_git_command directly are outside this change",
+                        "Windows repository tests only; opt-in network tests skipped"
+                    ]
+}

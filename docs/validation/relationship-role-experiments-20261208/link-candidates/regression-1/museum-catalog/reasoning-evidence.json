@@ -1,0 +1,86 @@
+{
+  "atoms": {
+    "source": "Build a museum catalog. Curators manage galleries (integer id, text title) and artifacts (integer id, integer gallery_id identifying an existing gallery, text label). They can create, retrieve by id, edit and remove records of either kind. Refuse an artifact with an absent gallery; refuse deleting a gallery while it contains an artifact. Curators can also view artifacts matching a label exactly. Call the resources galleries and artifacts. No other features are required.",
+    "source_sha256": "71e4e1c2227b313f32ba207fb188e97ac7d627e79dce2b5575a40bd19672330d",
+    "atoms": [
+      {
+        "kind": "functional",
+        "start_byte": 0,
+        "end_byte": 23,
+        "text": "Build a museum catalog."
+      },
+      {
+        "kind": "dependency",
+        "start_byte": 24,
+        "end_byte": 166,
+        "text": "Curators manage galleries (integer id, text title) and artifacts (integer id, integer gallery_id identifying an existing gallery, text label)."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 167,
+        "end_byte": 239,
+        "text": "They can create, retrieve by id, edit and remove records of either kind."
+      },
+      {
+        "kind": "constraint",
+        "start_byte": 240,
+        "end_byte": 339,
+        "text": "Refuse an artifact with an absent gallery; refuse deleting a gallery while it contains an artifact."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 340,
+        "end_byte": 398,
+        "text": "Curators can also view artifacts matching a label exactly."
+      },
+      {
+        "kind": "dependency",
+        "start_byte": 399,
+        "end_byte": 442,
+        "text": "Call the resources galleries and artifacts."
+      },
+      {
+        "kind": "optional",
+        "start_byte": 443,
+        "end_byte": 474,
+        "text": "No other features are required."
+      }
+    ],
+    "independently_verified": false,
+    "execution_authorized": false
+  },
+  "capability_matches": {
+    "r0_23": "built_in",
+    "r167_239": "built_in",
+    "r240_339": "built_in",
+    "r24_166": "built_in",
+    "r340_398": "built_in",
+    "r399_442": "built_in",
+    "r443_474": "optional"
+  },
+  "coverage": {
+    "r0_23": "covered",
+    "r167_239": "covered",
+    "r240_339": "covered",
+    "r24_166": "covered",
+    "r340_398": "covered",
+    "r399_442": "covered",
+    "r443_474": "not_required"
+  },
+  "relationship_candidates": [
+    {
+      "id": "link_0",
+      "key": {
+        "table": "artifacts",
+        "column": "gallery_id",
+        "references": "galleries"
+      },
+      "evidence_ids": [
+        "r24_166"
+      ]
+    }
+  ],
+  "relationship_decisions": {
+    "link_0": "linked"
+  }
+}

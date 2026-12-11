@@ -1,0 +1,1 @@
+Build a persistent integer credits counter. The state field credits starts at 10. Operation add_credits accepts integer amount, increases credits by amount and returns the new credits. Operation subtract_credits accepts integer amount, decreases credits by amount and returns the new credits. Operation read_credits accepts no arguments, changes no state and returns credits.

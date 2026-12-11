@@ -1,0 +1,15 @@
+{
+  "scope": "owner-authorized-development",
+  "owner": "Repository owner (current chat user)",
+  "decision": "authorize-isolated-development",
+  "date": "2026-12-06",
+  "reviews_sha256": "133b452103f990cb1ef11fcfb9059773adfa34ff51b1e9b018a3f2214e9949e8",
+  "evidence": "Explicit user response: \"Yes, authorize\" to isolated Docker execution of exact LangGraph source and 36 pinned dependencies documented in commit b076842, under documented security restrictions. Recorded from conversation; not independent security certification.",
+  "cache_sha256": {
+    "langgraph-runtime-parity": {
+      "wheelhouse": "207477a56b6058d70b341595e5c3a08a07a87ee69d22100b07eb4d25ff166d66",
+      "upstream": "ed76b354697a3e2b5fd4e2c8724a3ca832936ea678f3887bc5bb22f4c8ce8962",
+      "extracted": "723575659107b07d7f54aa54e1cb2196ad1ef3d0917edb021865c15cd6c58a2e"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "commit": "a3741cab89dc90de5913d4cd9d16ad9460a1e658",
+  "workflow_run": 48062516439,
+  "job_id": 147463984990,
+  "step": "Five-language requirements-driven application",
+  "direct_reviewed_go_cargo_pipeline": {
+    "status": "passed",
+    "independent_records": 2
+  },
+  "requirements_driven_five_family_application": {
+    "status": "failed",
+    "stage": "open discovery and registry-backed recovery",
+    "open_proposal_error": "stage 3 candidate 1: expected an exact lower-case github.com/owner/repository module path, not an API, URL or version constraint",
+    "recovery_error": "No reviewed registry match for s4 in rust. Proposed names: uuid, levenshtein, nil, distance, calculation.",
+    "publication_verified": false
+  },
+  "diagnosis": "Open model proposal failed Go module identity validation. Registry-backed recovery did not retrieve/admit the reviewed Rust package. Exact reason for missing Rust package in the public candidate pool requires further stage-local evidence; do not infer dependency failure or missing upstream implementation.",
+  "fix_verified": false,
+  "new_constructor_ci": {
+    "commit": "5c1d59f1d2e4c2fd0179e33da33282cc8f0d6fc7",
+    "main_workflow": 48064918274,
+    "observed": "queued",
+    "workflow_counts": {
+      "success": 7,
+      "in_progress": 14,
+      "queued": 7
+    }
+  }
+}

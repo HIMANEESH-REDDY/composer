@@ -1,0 +1,40 @@
+name: Bevy workspace topology acceptance
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - crates/integration/src/strict_workspace.rs
+      - tests/test_bevy_workspace_public.py
+      - .github/workflows/bevy-workspace.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bevy-workspace:
+    if: github.repository == 'KUNDURUHIMANEESHREDDY/composer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out Composer
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Set up stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+        with:
+          components: rustfmt
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Verify pinned Bevy 101-member workspace topology
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -u tests/test_bevy_workspace_public.py 2>&1 | tee bevy-workspace-evidence.log
+      - name: Retain Bevy evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: bevy-workspace-topology-evidence
+          path: bevy-workspace-evidence.log
+          if-no-files-found: warn

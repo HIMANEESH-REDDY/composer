@@ -1,0 +1,13 @@
+{
+  "round": "holdout-1",
+  "app": "tutoring-schedule",
+  "model": "qwen2.5:3b-instruct",
+  "requirement_sha256": "085cbf2977f79dc6fcfddf732eee6b26d3986ca6e950e2a06fbec1c151321322",
+  "oracle_sha256": "e09289be375a4cca38dad4c229a14c160e22b2acd1db5bfc83af0f54156329e2",
+  "published": false,
+  "oracle_cases": 17,
+  "inference_exit": 1,
+  "error": "inference rejected: Error: Custom { kind: Other, error: \"architecture/coverage: model proposal rejected after three attempts: invalid primary key in sessions\" }\n",
+  "stage": "inference",
+  "elapsed_seconds": 45.36
+}

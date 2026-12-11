@@ -1,0 +1,185 @@
+﻿[
+  {
+    "id": "text-trim",
+    "purpose": "Remove leading and trailing whitespace",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "strip"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "lstrip"
+      },
+      {
+        "candidate_id": "call-2",
+        "symbol": "rstrip"
+      }
+    ],
+    "expected": "call-0"
+  },
+  {
+    "id": "numeric-gcd",
+    "purpose": "Greatest common divisor of two integers",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "lcm"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "gcd"
+      },
+      {
+        "candidate_id": "call-2",
+        "symbol": "isqrt"
+      }
+    ],
+    "expected": "call-1"
+  },
+  {
+    "id": "path-parent",
+    "purpose": "Get parent directory of a path",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "basename"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "splitext"
+      },
+      {
+        "candidate_id": "call-2",
+        "symbol": "dirname"
+      }
+    ],
+    "expected": "call-2"
+  },
+  {
+    "id": "url-query",
+    "purpose": "Parse URL query string into key-value pairs",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "parse_qsl"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "urlsplit"
+      },
+      {
+        "candidate_id": "call-2",
+        "symbol": "quote"
+      }
+    ],
+    "expected": "call-0"
+  },
+  {
+    "id": "date-weekday",
+    "purpose": "Compute weekday from a date",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "isoformat"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "weekday"
+      },
+      {
+        "candidate_id": "call-2",
+        "symbol": "replace"
+      }
+    ],
+    "expected": "call-1"
+  },
+  {
+    "id": "unicode-case",
+    "purpose": "Case-insensitive Unicode comparison using case folding",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "upper"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "capitalize"
+      },
+      {
+        "candidate_id": "call-2",
+        "symbol": "casefold"
+      }
+    ],
+    "expected": "call-2"
+  },
+  {
+    "id": "binary-hex",
+    "purpose": "Convert bytes into hexadecimal representation",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "hex"
+      }
+    ],
+    "expected": "call-0"
+  },
+  {
+    "id": "number-ceil",
+    "purpose": "Round toward positive infinity",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "ceil"
+      }
+    ],
+    "expected": "call-0"
+  },
+  {
+    "id": "text-prefix",
+    "purpose": "Check whether a string starts with a prefix",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "startswith"
+      }
+    ],
+    "expected": "call-0"
+  },
+  {
+    "id": "no-parser",
+    "purpose": "Parse TOML configuration",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "capitalize"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "strip"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "no-compression",
+    "purpose": "Compress bytes with gzip",
+    "candidates": [
+      {
+        "candidate_id": "call-0",
+        "symbol": "hex"
+      },
+      {
+        "candidate_id": "call-1",
+        "symbol": "decode"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "empty-pool",
+    "purpose": "Calculate a median",
+    "candidates": [],
+    "expected": null
+  }
+]

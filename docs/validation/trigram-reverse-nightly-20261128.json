@@ -1,0 +1,29 @@
+{
+  "source": "45af254dcd7b5c8aac4feb336192204791cd1e2f",
+  "target": "dacc84c0dc61eff0ee0ff66962bcf2e17018ad26",
+  "trials": [
+    {
+      "case": "reverse-dependencies-1",
+      "status": "verified",
+      "seconds": 27.64,
+      "image": "docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab",
+      "memory_limit": "1024m"
+    },
+    {
+      "case": "reverse-dependencies-2",
+      "status": "verified",
+      "seconds": 22.32,
+      "image": "docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab",
+      "memory_limit": "1024m"
+    },
+    {
+      "case": "reverse-dependencies-3",
+      "status": "verified",
+      "seconds": 22.23,
+      "image": "docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab",
+      "memory_limit": "1024m"
+    }
+  ],
+  "scope": "Pinned public-source reverse transfer, independent contract and full target suite in offline Docker; three disposable target copies; manually reviewed APIs, not general autonomous discovery.",
+  "previous_failure": "Stable Rust rejected target nightly-only benches. No scope reduction."
+}

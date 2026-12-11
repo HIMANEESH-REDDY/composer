@@ -1,0 +1,43 @@
+name: Nushell full dependency and Git provenance acceptance
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - crates/integration/src/registry_provenance.rs
+      - crates/integration/src/strict_git.rs
+      - crates/integration/src/strict_workspace.rs
+      - crates/integration/src/contract_driven.rs
+      - tests/test_nushell_git_provenance_public.py
+      - .github/workflows/nushell-provenance.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  nushell-provenance:
+    if: github.repository == 'KUNDURUHIMANEESHREDDY/composer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out Composer
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Set up stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+        with:
+          components: rustfmt
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Verify pinned Nushell full dependency and Git provenance
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -u tests/test_nushell_git_provenance_public.py 2>&1 | tee nushell-provenance-evidence.log
+      - name: Retain Nushell evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nushell-full-provenance-evidence
+          path: nushell-provenance-evidence.log
+          if-no-files-found: warn

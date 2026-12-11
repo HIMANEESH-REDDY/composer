@@ -1,0 +1,27 @@
+﻿{
+    "base_revision":  "3010c131f743059951fc0796f6968e6c6c22abf9",
+    "defects":  [
+                    "Unrelated foreign-language model hints admitted to unary slot",
+                    "Counted technical subject truncated before meaningful numeric terms"
+                ],
+    "corrections":  [
+                        "Filter unrelated explicit foreign-language tokens while preserving named technologies in reviewed requirements",
+                        "Prioritize bounded literal counted subject before model hints"
+                    ],
+    "query_limit":  8,
+    "standalone_tests_passed":  14,
+    "integrated_tests_passed":  14,
+    "distinct_tests_passed":  14,
+    "failed":  0,
+    "live_tests_ignored":  2,
+    "integrated_total_seconds":  99.8515092,
+    "standalone_log_sha256":  "28fed5d1fcb0d34c80c087bc5506da62b7c19e7c9d1b35809c545536f255c816",
+    "integrated_log_sha256":  "e8bc13c34f8cba2127d309cbf01faa45e8253e020652cc5a7ea33a77d1bff5a5",
+    "query_source_sha256":  "91b2e426febe794aa8cb2333d761061efeea0867fcbe3df186fbe03cdba08593",
+    "graph_source_sha256":  "065edd36dd86c99d9344682157bd6ecf456a5ef43d68d59fa19b29fa384b69e0",
+    "fresh_live_discovery_verified":  false,
+    "full_suite_verified":  false,
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

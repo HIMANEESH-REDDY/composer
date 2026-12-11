@@ -1,0 +1,44 @@
+{
+  "source_sha256": "a93ad5bcb22bf8e68c542e51905c12fb706af2ca657453f26a7bb38d275338bf",
+  "fields": [
+    {
+      "table": "plants",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 65,
+      "end_byte": 67,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "plants",
+      "column": "name",
+      "kind": "text",
+      "start_byte": 76,
+      "end_byte": 80,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "plants",
+      "column": "watered",
+      "kind": "boolean",
+      "start_byte": 95,
+      "end_byte": 102,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "audit": {
+    "r0_34": "supported",
+    "r110_203": "supported",
+    "r204_233": "supported",
+    "r234_263": "supported",
+    "r264_289": "supported",
+    "r290_321": "supported",
+    "r35_109": "supported"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "app": "tool-stock",
+  "cohort": "regression",
+  "model": "qwen2.5:3b-instruct",
+  "requirement_sha256": "62d4514f76549b489aee3115db52b5cfa387e0f8e40a4c25c9fe895e73175b61",
+  "oracle_sha256": "f8dc815a5c3fd0642538c95b74c271559a693b3d836cdc5166aba626951e6a79",
+  "oracle_cases": 11,
+  "published": false,
+  "inference_exit": 1,
+  "error": "inference rejected: Error: Custom { kind: Other, error: \"semantic audit: model proposal rejected after three attempts: audit did not establish support for r0_26: unsupported\" }\n",
+  "stage": "inference",
+  "elapsed_seconds": 21.14
+}

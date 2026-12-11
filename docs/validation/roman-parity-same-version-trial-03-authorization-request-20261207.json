@@ -1,0 +1,180 @@
+{
+  "scope": "Request one isolated Roman parity same-constructor construction trial 03; exact reviewed roots and dependency closure, immutable images, unchanged packet-bound guard and acceptance runner; no further attempts or deployment",
+  "case": "roman-parity",
+  "execution_authorized": false,
+  "independent_release_certified": false,
+  "requested_construction_attempts": 1,
+  "report_directory": "rp3",
+  "executor_sha256": "dd15a26966d837c8fb43eef1939717172edf9fe4721ef189255eb2068550d7ac",
+  "repository_files_sha256": {
+    "tests/run_exact_cross_registry_trial.py": "471561a10c2f9d1ca140b9cf4a98104f7a4d621e0158af33f3b836d9e168a0d7",
+    "tests/run_cross_registry_remaining.py": "71ab54556e72f0ba1645b669d519a06fbe0c44a9ff0ea5509068cbdc2ce4c10f",
+    "tests/run_retained_publication_audit.py": "e31403f56523432685ec54d21cd60428abc5a0038cf345f85a4497f0bedf9dc3",
+    "tests/test_live_discovered_dependency_graph.py": "7a58371edcdec78158835eb77305a1b4186e0c33ac722f8f697f89adffd29af7",
+    "tests/cross_registry_remaining_cases.json": "5e984fe4b54c247f9653dc238a4b4884c9b109e827855ecaa2c28fd77b251558",
+    "tests/cross_registry_remaining_component_edges.json": "394ce29226a4c6aa0f545958d36f401466471913efd779ba3793cc6164fe42e2",
+    "docs/validation/roman-parity-development-authorization-request-20261206.json": "dd681d74bdb90d8330920c1e082787f8a9e3332a47b85db101ff32d029e4319c",
+    "docs/validation/roman-parity-trial-02-success-20261206.json": "854c128dd1e0e4f7d59ab219d39267ba0fa46cb8ef53089a457cbb534f9862e3"
+  },
+  "reviews_sha256": "16c4d1c055f0cb32f71c28391b3634161d272127e5b5800bba7f763c7c8eebba",
+  "sources": [
+    {
+      "repository": "https://github.com/jcarbaugh/python-serpente.git",
+      "commit": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+      "entrypoint": "serpente.py"
+    },
+    {
+      "repository": "https://github.com/i-voted-for-trump/is-even.git",
+      "commit": "a94a9be2783fdd77fa37195e4fabb22fc51e573e",
+      "entrypoint": "index.js"
+    }
+  ],
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "cb72e2d1f742c9650a4c802dadccc4a411beaa1477d587456c27cfee930cfde8"
+  },
+  "fixture_sha256": "1a7dbec8f699e5b1fcedb9550b834e6dbaa6d83006ac9fbfb2fc8b65eb8973f2",
+  "component_contract_sha256": "8be5ba862ceb4f1b27c14205723f234cdab1f9ec46e45f1285172d6515530b7e",
+  "component_contracts": 9,
+  "graph_cases": 5,
+  "review_root_temp_relative": "composer-roman-same-version-review-20261207",
+  "reviewed_local_files": [
+    {
+      "path": "python-serpente/LICENSE",
+      "sha256": "94a472b5ed45d51564722384a2185578e8c189a6f44ee12f73e5dddcc513fe14"
+    },
+    {
+      "path": "python-serpente/pyproject.toml",
+      "sha256": "f6ab37e105c4ca340800ba4b027a8edba5008b34b97c00f589a3897d90e0f4a8"
+    },
+    {
+      "path": "python-serpente/serpente.py",
+      "sha256": "bd456b2c3e7ac526a1b0ca54da9612ad64cbc546ccc04a4bdd9a94a8f0a52382"
+    },
+    {
+      "path": "is-even/LICENSE",
+      "sha256": "aab63d733edfbb74393d94d75ece4ca89577d9f4a852a4cb18fb25cc8e254209"
+    },
+    {
+      "path": "is-even/index.js",
+      "sha256": "64519b86efad583e56927b2aa13c5bf1891a38194c9140ae7f9eb086ee738236"
+    },
+    {
+      "path": "is-even/package.json",
+      "sha256": "950a1f9b2f6002e46447b4d944f4e93273cddce0a97994512d2c1e4841c59a2c"
+    },
+    {
+      "path": "static-review.json",
+      "sha256": "823c72c0784b91238eb98edd4c43fc18cc15577af4795078db7b598e7389c2ec"
+    },
+    {
+      "path": "offline-resolution.json",
+      "sha256": "4f7746a2dad2b48b201e2bb86ef1cdd530624d89eb28fc74fe074d7ca20e45ab"
+    },
+    {
+      "path": "python_serpente-2.0-py3-none-any.whl",
+      "sha256": "e35d81717e98591111d3078e008c8b18469f0c1e76fb644956acc521c6dd097e"
+    },
+    {
+      "path": "is-even.tgz",
+      "sha256": "d77c6aeabdfb84feed20106b7533975fe68d17d1fa7969672ddf8efb2c37b60c"
+    },
+    {
+      "path": "is-buffer.tgz",
+      "sha256": "3d1ad8c0a086873150d3dc69e6c6e628a3729e04e954f90ba6c0f7407272880e"
+    },
+    {
+      "path": "is-number.tgz",
+      "sha256": "c4ad5fbaebeb2e367b73366a71016c31d7f0554a955f0017127e749f4b5c37a7"
+    },
+    {
+      "path": "is-odd.tgz",
+      "sha256": "24cf488e63ef149d0e2450ed083bdf33d4b01ea21557f57532f43b603ea2ddc8"
+    },
+    {
+      "path": "kind-of.tgz",
+      "sha256": "78a42e34fb8ba2b9459207e6003bd3cb082333591b488f2071c5d93086b65d47"
+    }
+  ],
+  "capsule_source_inventory": [
+    {
+      "context/manifests/pyproject.toml": "f6ab37e105c4ca340800ba4b027a8edba5008b34b97c00f589a3897d90e0f4a8",
+      "licenses/LICENSE": "94a472b5ed45d51564722384a2185578e8c189a6f44ee12f73e5dddcc513fe14",
+      "source/serpente.py": "bd456b2c3e7ac526a1b0ca54da9612ad64cbc546ccc04a4bdd9a94a8f0a52382"
+    },
+    {
+      "context/manifests/package.json": "950a1f9b2f6002e46447b4d944f4e93273cddce0a97994512d2c1e4841c59a2c",
+      "licenses/LICENSE": "aab63d733edfbb74393d94d75ece4ca89577d9f4a852a4cb18fb25cc8e254209",
+      "source/index.js": "64519b86efad583e56927b2aa13c5bf1891a38194c9140ae7f9eb086ee738236"
+    }
+  ],
+  "provisioning_inventory": [
+    {
+      "ecosystem": "python",
+      "manifest_sha256": "f6ab37e105c4ca340800ba4b027a8edba5008b34b97c00f589a3897d90e0f4a8",
+      "manifest_requirements": {}
+    },
+    {
+      "ecosystem": "npm",
+      "manifest_sha256": "950a1f9b2f6002e46447b4d944f4e93273cddce0a97994512d2c1e4841c59a2c",
+      "manifest_requirements": {
+        "is-odd": "^0.1.2"
+      },
+      "packages": [
+        {
+          "archive_sha512": "35c7402f0a579139b966fbdb93ba303944af56f04a0e028fe7f7b07d71339e64057ece194666a739e2814e34558e46b7405a0de9727ef45dd44aa7c7a93694e7",
+          "integrity": "sha512-NcdALwpXkTm5Zvvbk7owOUSvVvBKDgKP5/ewfXEznmQFfs4ZRmanOeKBTjRVjka3QFoN6XJ+9F3USqfHqTaU5w==",
+          "optional": false,
+          "path": "node_modules/is-buffer",
+          "requires": {},
+          "version": "1.1.6"
+        },
+        {
+          "archive_sha512": "e1c6e80aa2299621fe980bc535e823650e2480a73765485056bdc7bd66d2879ab7587daff3672df93d98d61754e4676da2bc7f70b89f423a826cbedba739cb4e",
+          "integrity": "sha512-4cboCqIpliH+mAvFNegjZQ4kgKc3ZUhQVr3HvWbSh5q3WH2v82ct+T2Y1hdU5Gdtorx/cLifQjqCbL7bpznLTg==",
+          "optional": false,
+          "path": "node_modules/is-number",
+          "requires": {
+            "kind-of": "^3.0.2"
+          },
+          "version": "3.0.0"
+        },
+        {
+          "archive_sha512": "462ec2d8aee8e48ad453d50423c968b17242083fd4b6c688ae4479b3121c160e3143d7112579560390d0bd3134c8373492bbd234bb11197375d543d2e8ac9f07",
+          "integrity": "sha512-Ri7C2K7o5IrUU9UEI8losXJCCD/UtsaIrkR5sxIcFg4xQ9cRJXlWA5DQvTE0yDc0krvSNLsRGXN11UPS6KyfBw==",
+          "optional": false,
+          "path": "node_modules/is-odd",
+          "requires": {
+            "is-number": "^3.0.0"
+          },
+          "version": "0.1.2"
+        },
+        {
+          "archive_sha512": "34e5bd4105cca191a0fe8aa754da0d4d320510889dd7adbb5827df50124474cc58029abb98d13b0a9cee7083dcf99420db93e17a3ec8252997de13bea1b94eb5",
+          "integrity": "sha512-NOW9QQXMoZGg/oqnVNoNTTIFEIid1627WCffUBJEdMxYApq7mNE7CpzucIPc+ZQg25Phej7IJSmX3hO+oblOtQ==",
+          "optional": false,
+          "path": "node_modules/kind-of",
+          "requires": {
+            "is-buffer": "^1.1.5"
+          },
+          "version": "3.2.2"
+        }
+      ],
+      "lock_sha256": "411dfb63a6a054bca27e6d11325f8c91c5037d075ec3b6659e96e3ef9e5bf169"
+    }
+  ],
+  "prior_review_report": "docs/validation/roman-parity-development-authorization-request-20261206.json",
+  "prior_success_report": "docs/validation/roman-parity-trial-02-success-20261206.json",
+  "prior_successful_trials": 1,
+  "same_constructor_verified_on_sampling_sync_and_number_to_words": true,
+  "limitations": [
+    "Previously reviewed canonical Roman numerals and bounded integer parity; invalid Roman input is not reliably rejected.",
+    "Historical archive review and current integrity checks, not fresh vulnerability scan or independent human certification.",
+    "Canonical fixture hashes match prior successful runner; older request digests differ and are not reused as current consent.",
+    "No upstream execution or new construction during preparation."
+  ]
+}

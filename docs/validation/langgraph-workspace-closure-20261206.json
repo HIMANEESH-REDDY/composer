@@ -1,0 +1,99 @@
+{
+  "scope": "Pinned upstream LangGraph source boundary acceptance plus independent first-party multi-package workflow execution; not upstream runtime parity",
+  "base_commit": "1db9c5a",
+  "upstream_revision": "1947e3b58703d9a1f62db6a29af3376c44ad0c25",
+  "red": {
+    "ranking_and_package_resolution": {
+      "passed": 1,
+      "failed": 2,
+      "exit": 101
+    },
+    "strict_real_boundary": {
+      "source_files": 161,
+      "unrelated_files": 26,
+      "exit": 101
+    }
+  },
+  "green": {
+    "strict_real_boundary": {
+      "source_files": 128,
+      "unrelated_test_benchmark_conformance_example_files": 0,
+      "exit": 0,
+      "seconds": 12.8,
+      "required_core_files_present": [
+        "libs/langgraph/langgraph/graph/state.py",
+        "libs/langgraph/langgraph/pregel/_loop.py",
+        "libs/langgraph/langgraph/pregel/_runner.py",
+        "libs/checkpoint/langgraph/checkpoint/base/__init__.py"
+      ],
+      "source_package_counts": {
+        "langgraph": 70,
+        "checkpoint": 13,
+        "sdk-py": 45
+      },
+      "manifest_files_byte_verified": 132,
+      "manifest_sha256": "5f331b120b7f811e2e3268b17528c38af17a1107f362fe08561ca0622200f122",
+      "source_bytes": 1926123,
+      "unresolved_import_references": 629,
+      "host_python_stdlib_name_references": 461,
+      "other_import_references": 168,
+      "unresolved_langgraph_namespace_or_relative_targets": 0,
+      "unfollowed_references": 5478,
+      "upstream_checkout_unchanged": true
+    },
+    "intelligence_crate": {
+      "passed": 34,
+      "failed": 0,
+      "ignored_at_run": 3,
+      "exit": 0
+    }
+  },
+  "authored_live_application": {
+    "fixture": "crates/intelligence/tests/live_namespace_workflow.rs",
+    "scope": "first-party namespace workflow; runtime search paths provided by test harness; not autonomous application discovery or LangGraph parity",
+    "source_files": 3,
+    "manifest_files_hash_verified": 6,
+    "manifest_sha256": "eb0f3282beb5eabfa361b7313fbb4a7fb0a5cc6ce5ec4da1d50ca7677d99439b",
+    "runtime_image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "positive_cases_passed": 4,
+    "interruption_exit": 73,
+    "resume_replay_idempotent": true,
+    "database_rows": [
+      [
+        "boundary",
+        100,
+        "discount",
+        90
+      ],
+      [
+        "interrupted",
+        120,
+        "discount",
+        108
+      ],
+      [
+        "normal",
+        75,
+        "standard",
+        75
+      ]
+    ],
+    "database_integrity": "ok",
+    "seconds": 14.35,
+    "test_exit": 0
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "workspace_tests_run": false,
+  "external_dependencies_reviewed": false,
+  "upstream_runtime_executed": false,
+  "parallel_branch_parity_tested": false,
+  "independent_release_certified": false,
+  "unfamiliar_source_acceptance_credit": 0,
+  "limitations": [
+    "Package roots inferred from nearby manifests and conventional flat/src layout, not exact packaging backend configuration or installed workspace membership.",
+    "Test/benchmark/conformance source-role classification is a heuristic; explicitly requested test capabilities may still select test sources.",
+    "SDK is retained due to static imports; minimality and dynamic import closure are not proven.",
+    "168 non-stdlib-name import references need classification, package resolution, exact artifact review and authorization; source integrity does not confer permission to execute."
+  ]
+}

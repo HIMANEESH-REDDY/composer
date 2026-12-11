@@ -1,0 +1,6 @@
+{
+  "initial": {
+    "enabled": false
+  },
+  "specification": "State enabled as boolean.\nComponent set_enabled.\nAccept value as boolean.\nResult as boolean.\nUpdate enabled to value.\nReturn value.\nEnd.\nComponent read_enabled.\nResult as boolean.\nReturn enabled.\nEnd."
+}

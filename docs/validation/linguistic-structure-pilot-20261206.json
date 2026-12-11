@@ -1,0 +1,1652 @@
+{
+  "scope": "isolated syntactic pilot; neither semantic acceptance nor application construction",
+  "textblob_version": "0.19.0",
+  "parser_resource_sha256": {
+    "en-context.txt": "d78dc6807bdaacc8e69e3a3635ce2cee548a243eacce8aacbf1fe65093980131",
+    "en-entities.txt": "568873e0ab9a807ad69640e5f0504e733983c424a3665425e07c24c8fa5bb51e",
+    "en-lexicon.txt": "9545c71faf16e4461d0bff1d9948fe92b2cf94766af118a6c69c37b43363d5d2",
+    "en-morphology.txt": "4032100aab324739d0f26fd32d13e2e0f58018066e9b76a0e4cd065bbfc0b248",
+    "en-sentiment.xml": "0ca603db55570bab9b2865716a3696ede01e3da02b570c47628a9dbcc3b37d1e",
+    "en-spelling.txt": "eade91558167fe09a481abf59e176af8643ad78678cc53dd5aeaf2a8b30fa332"
+  },
+  "groups": {
+    "replay": {
+      "cases": 12,
+      "complete": 4,
+      "fields": {
+        "actor": 7,
+        "predicate": 7,
+        "condition": 12,
+        "coordination": 4
+      }
+    },
+    "fresh": {
+      "cases": 12,
+      "complete": 6,
+      "fields": {
+        "actor": 6,
+        "predicate": 6,
+        "condition": 12,
+        "coordination": 6
+      }
+    }
+  },
+  "observations": [
+    {
+      "group": "replay",
+      "source": "Borrowers browse tools and request reservations.",
+      "expected": {
+        "actor": "Borrowers",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Borrowers",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          [
+            "Borrowers",
+            "NNS",
+            0,
+            9
+          ],
+          [
+            "browse",
+            "VB",
+            10,
+            16
+          ],
+          [
+            "tools",
+            "NNS",
+            17,
+            22
+          ],
+          [
+            "and",
+            "CC",
+            23,
+            26
+          ],
+          [
+            "request",
+            "NN",
+            27,
+            34
+          ],
+          [
+            "reservations",
+            "NNS",
+            35,
+            47
+          ],
+          [
+            ".",
+            ".",
+            47,
+            48
+          ]
+        ]
+      },
+      "errors": [
+        "coordination"
+      ]
+    },
+    {
+      "group": "replay",
+      "source": "Librarians inspect drills and saws.",
+      "expected": {
+        "actor": "Librarians",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Librarians",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          [
+            "Librarians",
+            "NNS",
+            0,
+            10
+          ],
+          [
+            "inspect",
+            "VB",
+            11,
+            18
+          ],
+          [
+            "drills",
+            "NNS",
+            19,
+            25
+          ],
+          [
+            "and",
+            "CC",
+            26,
+            29
+          ],
+          [
+            "saws",
+            "NNS",
+            30,
+            34
+          ],
+          [
+            ".",
+            ".",
+            34,
+            35
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "replay",
+      "source": "When an item is overdue, staff send a notice.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "send",
+        "condition": "When an item is overdue",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "staff",
+        "predicate": "send",
+        "condition": "When an item is overdue",
+        "coordination": "none",
+        "tokens": [
+          [
+            "When",
+            "WRB",
+            0,
+            4
+          ],
+          [
+            "an",
+            "DT",
+            5,
+            7
+          ],
+          [
+            "item",
+            "NN",
+            8,
+            12
+          ],
+          [
+            "is",
+            "VBZ",
+            13,
+            15
+          ],
+          [
+            "overdue",
+            "JJ",
+            16,
+            23
+          ],
+          [
+            ",",
+            ",",
+            23,
+            24
+          ],
+          [
+            "staff",
+            "NN",
+            25,
+            30
+          ],
+          [
+            "send",
+            "VB",
+            31,
+            35
+          ],
+          [
+            "a",
+            "DT",
+            36,
+            37
+          ],
+          [
+            "notice",
+            "NN",
+            38,
+            44
+          ],
+          [
+            ".",
+            ".",
+            44,
+            45
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "replay",
+      "source": "Coordinators distribute seeds and compost.",
+      "expected": {
+        "actor": "Coordinators",
+        "predicate": "distribute",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Coordinators",
+        "predicate": "distribute",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          [
+            "Coordinators",
+            "NNS",
+            0,
+            12
+          ],
+          [
+            "distribute",
+            "VB",
+            13,
+            23
+          ],
+          [
+            "seeds",
+            "NNS",
+            24,
+            29
+          ],
+          [
+            "and",
+            "CC",
+            30,
+            33
+          ],
+          [
+            "compost",
+            "NN",
+            34,
+            41
+          ],
+          [
+            ".",
+            ".",
+            41,
+            42
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "replay",
+      "source": "If stock is depleted, staff record a shortage.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If stock is depleted",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": "If stock is depleted",
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "If",
+            "IN",
+            0,
+            2
+          ],
+          [
+            "stock",
+            "NN",
+            3,
+            8
+          ],
+          [
+            "is",
+            "VBZ",
+            9,
+            11
+          ],
+          [
+            "depleted",
+            "VBN",
+            12,
+            20
+          ],
+          [
+            ",",
+            ",",
+            20,
+            21
+          ],
+          [
+            "staff",
+            "NN",
+            22,
+            27
+          ],
+          [
+            "record",
+            "NN",
+            28,
+            34
+          ],
+          [
+            "a",
+            "DT",
+            35,
+            36
+          ],
+          [
+            "shortage",
+            "NN",
+            37,
+            45
+          ],
+          [
+            ".",
+            ".",
+            45,
+            46
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "replay",
+      "source": "Visitors browse albums and tracks.",
+      "expected": {
+        "actor": "Visitors",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Visitors",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "action",
+        "tokens": [
+          [
+            "Visitors",
+            "NNS",
+            0,
+            8
+          ],
+          [
+            "browse",
+            "VB",
+            9,
+            15
+          ],
+          [
+            "albums",
+            "NNS",
+            16,
+            22
+          ],
+          [
+            "and",
+            "CC",
+            23,
+            26
+          ],
+          [
+            "tracks",
+            "VBZ",
+            27,
+            33
+          ],
+          [
+            ".",
+            ".",
+            33,
+            34
+          ]
+        ]
+      },
+      "errors": [
+        "coordination"
+      ]
+    },
+    {
+      "group": "replay",
+      "source": "When an import fails, editors log an error.",
+      "expected": {
+        "actor": "editors",
+        "predicate": "log",
+        "condition": "When an import fails",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": "When an import fails",
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "When",
+            "WRB",
+            0,
+            4
+          ],
+          [
+            "an",
+            "DT",
+            5,
+            7
+          ],
+          [
+            "import",
+            "NN",
+            8,
+            14
+          ],
+          [
+            "fails",
+            "VBZ",
+            15,
+            20
+          ],
+          [
+            ",",
+            ",",
+            20,
+            21
+          ],
+          [
+            "editors",
+            "NNS",
+            22,
+            29
+          ],
+          [
+            "log",
+            "NN",
+            30,
+            33
+          ],
+          [
+            "an",
+            "DT",
+            34,
+            36
+          ],
+          [
+            "error",
+            "NN",
+            37,
+            42
+          ],
+          [
+            ".",
+            ".",
+            42,
+            43
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "replay",
+      "source": "Technicians register garments and issue collection tickets.",
+      "expected": {
+        "actor": "Technicians",
+        "predicate": "register",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Technicians",
+        "predicate": "register",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          [
+            "Technicians",
+            "NNPS",
+            0,
+            11
+          ],
+          [
+            "register",
+            "VB",
+            12,
+            20
+          ],
+          [
+            "garments",
+            "NNS",
+            21,
+            29
+          ],
+          [
+            "and",
+            "CC",
+            30,
+            33
+          ],
+          [
+            "issue",
+            "NN",
+            34,
+            39
+          ],
+          [
+            "collection",
+            "NN",
+            40,
+            50
+          ],
+          [
+            "tickets",
+            "NNS",
+            51,
+            58
+          ],
+          [
+            ".",
+            ".",
+            58,
+            59
+          ]
+        ]
+      },
+      "errors": [
+        "coordination"
+      ]
+    },
+    {
+      "group": "replay",
+      "source": "Customers choose colours and fabrics.",
+      "expected": {
+        "actor": "Customers",
+        "predicate": "choose",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Customers",
+        "predicate": "choose",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          [
+            "Customers",
+            "NNS",
+            0,
+            9
+          ],
+          [
+            "choose",
+            "VB",
+            10,
+            16
+          ],
+          [
+            "colours",
+            "NNS",
+            17,
+            24
+          ],
+          [
+            "and",
+            "CC",
+            25,
+            28
+          ],
+          [
+            "fabrics",
+            "NNS",
+            29,
+            36
+          ],
+          [
+            ".",
+            ".",
+            36,
+            37
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "replay",
+      "source": "When a machine fails, technicians record the fault.",
+      "expected": {
+        "actor": "technicians",
+        "predicate": "record",
+        "condition": "When a machine fails",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": "When a machine fails",
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "When",
+            "WRB",
+            0,
+            4
+          ],
+          [
+            "a",
+            "DT",
+            5,
+            6
+          ],
+          [
+            "machine",
+            "NN",
+            7,
+            14
+          ],
+          [
+            "fails",
+            "VBZ",
+            15,
+            20
+          ],
+          [
+            ",",
+            ",",
+            20,
+            21
+          ],
+          [
+            "technicians",
+            "NNS",
+            22,
+            33
+          ],
+          [
+            "record",
+            "NN",
+            34,
+            40
+          ],
+          [
+            "the",
+            "DT",
+            41,
+            44
+          ],
+          [
+            "fault",
+            "NN",
+            45,
+            50
+          ],
+          [
+            ".",
+            ".",
+            50,
+            51
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "replay",
+      "source": "Coordinators catalog lenses and filters.",
+      "expected": {
+        "actor": "Coordinators",
+        "predicate": "catalog",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "Coordinators",
+            "NNS",
+            0,
+            12
+          ],
+          [
+            "catalog",
+            "NN",
+            13,
+            20
+          ],
+          [
+            "lenses",
+            "NNS",
+            21,
+            27
+          ],
+          [
+            "and",
+            "CC",
+            28,
+            31
+          ],
+          [
+            "filters",
+            "NNS",
+            32,
+            39
+          ],
+          [
+            ".",
+            ".",
+            39,
+            40
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "replay",
+      "source": "If clouds obstruct the sky, staff record a cancellation.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If clouds obstruct the sky",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": "If clouds obstruct the sky",
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "If",
+            "IN",
+            0,
+            2
+          ],
+          [
+            "clouds",
+            "NNS",
+            3,
+            9
+          ],
+          [
+            "obstruct",
+            "VB",
+            10,
+            18
+          ],
+          [
+            "the",
+            "DT",
+            19,
+            22
+          ],
+          [
+            "sky",
+            "NN",
+            23,
+            26
+          ],
+          [
+            ",",
+            ",",
+            26,
+            27
+          ],
+          [
+            "staff",
+            "NN",
+            28,
+            33
+          ],
+          [
+            "record",
+            "NN",
+            34,
+            40
+          ],
+          [
+            "a",
+            "DT",
+            41,
+            42
+          ],
+          [
+            "cancellation",
+            "NN",
+            43,
+            55
+          ],
+          [
+            ".",
+            ".",
+            55,
+            56
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "fresh",
+      "source": "Dispatchers validate permits and notify drivers.",
+      "expected": {
+        "actor": "Dispatchers",
+        "predicate": "validate",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Dispatchers",
+        "predicate": "validate",
+        "condition": null,
+        "coordination": "action",
+        "tokens": [
+          [
+            "Dispatchers",
+            "NNS",
+            0,
+            11
+          ],
+          [
+            "validate",
+            "VB",
+            12,
+            20
+          ],
+          [
+            "permits",
+            "VBZ",
+            21,
+            28
+          ],
+          [
+            "and",
+            "CC",
+            29,
+            32
+          ],
+          [
+            "notify",
+            "VB",
+            33,
+            39
+          ],
+          [
+            "drivers",
+            "NNS",
+            40,
+            47
+          ],
+          [
+            ".",
+            ".",
+            47,
+            48
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "fresh",
+      "source": "Engineers inspect pumps and pressure valves.",
+      "expected": {
+        "actor": "Engineers",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Engineers",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          [
+            "Engineers",
+            "NNPS",
+            0,
+            9
+          ],
+          [
+            "inspect",
+            "VB",
+            10,
+            17
+          ],
+          [
+            "pumps",
+            "NNS",
+            18,
+            23
+          ],
+          [
+            "and",
+            "CC",
+            24,
+            27
+          ],
+          [
+            "pressure",
+            "NN",
+            28,
+            36
+          ],
+          [
+            "valves",
+            "NNS",
+            37,
+            43
+          ],
+          [
+            ".",
+            ".",
+            43,
+            44
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "fresh",
+      "source": "When a shipment arrives, receivers scan the manifest.",
+      "expected": {
+        "actor": "receivers",
+        "predicate": "scan",
+        "condition": "When a shipment arrives",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": "When a shipment arrives",
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "When",
+            "WRB",
+            0,
+            4
+          ],
+          [
+            "a",
+            "DT",
+            5,
+            6
+          ],
+          [
+            "shipment",
+            "NN",
+            7,
+            15
+          ],
+          [
+            "arrives",
+            "VBZ",
+            16,
+            23
+          ],
+          [
+            ",",
+            ",",
+            23,
+            24
+          ],
+          [
+            "receivers",
+            "NNS",
+            25,
+            34
+          ],
+          [
+            "scan",
+            "NN",
+            35,
+            39
+          ],
+          [
+            "the",
+            "DT",
+            40,
+            43
+          ],
+          [
+            "manifest",
+            "JJ",
+            44,
+            52
+          ],
+          [
+            ".",
+            ".",
+            52,
+            53
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "fresh",
+      "source": "The archive opened in 1998.",
+      "expected": {
+        "actor": "The archive",
+        "predicate": "opened",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The archive",
+        "predicate": "opened",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          [
+            "The",
+            "DT",
+            0,
+            3
+          ],
+          [
+            "archive",
+            "NN",
+            4,
+            11
+          ],
+          [
+            "opened",
+            "VBD",
+            12,
+            18
+          ],
+          [
+            "in",
+            "IN",
+            19,
+            21
+          ],
+          [
+            "1998",
+            "CD",
+            22,
+            26
+          ],
+          [
+            ".",
+            ".",
+            26,
+            27
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "fresh",
+      "source": "The observatory is located on a hill.",
+      "expected": {
+        "actor": "The observatory",
+        "predicate": "is",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The observatory",
+        "predicate": "is",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          [
+            "The",
+            "DT",
+            0,
+            3
+          ],
+          [
+            "observatory",
+            "NN",
+            4,
+            15
+          ],
+          [
+            "is",
+            "VBZ",
+            16,
+            18
+          ],
+          [
+            "located",
+            "VBN",
+            19,
+            26
+          ],
+          [
+            "on",
+            "IN",
+            27,
+            29
+          ],
+          [
+            "a",
+            "DT",
+            30,
+            31
+          ],
+          [
+            "hill",
+            "NN",
+            32,
+            36
+          ],
+          [
+            ".",
+            ".",
+            36,
+            37
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "fresh",
+      "source": "Field officers measure rainfall and report flooding.",
+      "expected": {
+        "actor": "Field officers",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "Field",
+            "NNP",
+            0,
+            5
+          ],
+          [
+            "officers",
+            "NNS",
+            6,
+            14
+          ],
+          [
+            "measure",
+            "NN",
+            15,
+            22
+          ],
+          [
+            "rainfall",
+            "NN",
+            23,
+            31
+          ],
+          [
+            "and",
+            "CC",
+            32,
+            35
+          ],
+          [
+            "report",
+            "NN",
+            36,
+            42
+          ],
+          [
+            "flooding",
+            "VBG",
+            43,
+            51
+          ],
+          [
+            ".",
+            ".",
+            51,
+            52
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "fresh",
+      "source": "If a reading exceeds the limit, analysts review it.",
+      "expected": {
+        "actor": "analysts",
+        "predicate": "review",
+        "condition": "If a reading exceeds the limit",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": "If a reading exceeds the limit",
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "If",
+            "IN",
+            0,
+            2
+          ],
+          [
+            "a",
+            "DT",
+            3,
+            4
+          ],
+          [
+            "reading",
+            "NN",
+            5,
+            12
+          ],
+          [
+            "exceeds",
+            "VBZ",
+            13,
+            20
+          ],
+          [
+            "the",
+            "DT",
+            21,
+            24
+          ],
+          [
+            "limit",
+            "NN",
+            25,
+            30
+          ],
+          [
+            ",",
+            ",",
+            30,
+            31
+          ],
+          [
+            "analysts",
+            "NNS",
+            32,
+            40
+          ],
+          [
+            "review",
+            "NN",
+            41,
+            47
+          ],
+          [
+            "it",
+            "PRP",
+            48,
+            50
+          ],
+          [
+            ".",
+            ".",
+            50,
+            51
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "fresh",
+      "source": "Members select books and maps.",
+      "expected": {
+        "actor": "Members",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Members",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          [
+            "Members",
+            "NNS",
+            0,
+            7
+          ],
+          [
+            "select",
+            "VB",
+            8,
+            14
+          ],
+          [
+            "books",
+            "NNS",
+            15,
+            20
+          ],
+          [
+            "and",
+            "CC",
+            21,
+            24
+          ],
+          [
+            "maps",
+            "NNS",
+            25,
+            29
+          ],
+          [
+            ".",
+            ".",
+            29,
+            30
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "group": "fresh",
+      "source": "Operators pause and resume.",
+      "expected": {
+        "actor": "Operators",
+        "predicate": "pause",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "Operators",
+            "NNP",
+            0,
+            9
+          ],
+          [
+            "pause",
+            "NN",
+            10,
+            15
+          ],
+          [
+            "and",
+            "CC",
+            16,
+            19
+          ],
+          [
+            "resume",
+            "VB",
+            20,
+            26
+          ],
+          [
+            ".",
+            ".",
+            26,
+            27
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "fresh",
+      "source": "The warehouse stores paper and ink.",
+      "expected": {
+        "actor": "The warehouse",
+        "predicate": "stores",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "The",
+            "DT",
+            0,
+            3
+          ],
+          [
+            "warehouse",
+            "NN",
+            4,
+            13
+          ],
+          [
+            "stores",
+            "NNS",
+            14,
+            20
+          ],
+          [
+            "paper",
+            "NN",
+            21,
+            26
+          ],
+          [
+            "and",
+            "CC",
+            27,
+            30
+          ],
+          [
+            "ink",
+            "NN",
+            31,
+            34
+          ],
+          [
+            ".",
+            ".",
+            34,
+            35
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "fresh",
+      "source": "Volunteers photograph exhibits and upload images.",
+      "expected": {
+        "actor": "Volunteers",
+        "predicate": "photograph",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          [
+            "Volunteers",
+            "NNPS",
+            0,
+            10
+          ],
+          [
+            "photograph",
+            "NN",
+            11,
+            21
+          ],
+          [
+            "exhibits",
+            "NNS",
+            22,
+            30
+          ],
+          [
+            "and",
+            "CC",
+            31,
+            34
+          ],
+          [
+            "upload",
+            "NN",
+            35,
+            41
+          ],
+          [
+            "images",
+            "NNS",
+            42,
+            48
+          ],
+          [
+            ".",
+            ".",
+            48,
+            49
+          ]
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ]
+    },
+    {
+      "group": "fresh",
+      "source": "The association has three branches.",
+      "expected": {
+        "actor": "The association",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The association",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          [
+            "The",
+            "DT",
+            0,
+            3
+          ],
+          [
+            "association",
+            "NN",
+            4,
+            15
+          ],
+          [
+            "has",
+            "VBZ",
+            16,
+            19
+          ],
+          [
+            "three",
+            "CD",
+            20,
+            25
+          ],
+          [
+            "branches",
+            "NNS",
+            26,
+            34
+          ],
+          [
+            ".",
+            ".",
+            34,
+            35
+          ]
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

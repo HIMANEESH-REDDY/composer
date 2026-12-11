@@ -1,0 +1,35 @@
+﻿{
+    "base_revision":  "10528b9f414043a1d4902a8186cde5874b380e21",
+    "scope":  "Bound the reviewed offline bundle metadata and declared pack object count before Git import",
+    "max_header_bytes":  1048576,
+    "max_declared_pack_objects":  100000,
+    "repository_tests_passed":  20,
+    "failed":  0,
+    "ignored":  3,
+    "standalone_tests_passed":  3,
+    "standalone_tests_overlap":  true,
+    "integrated_log_sha256":  "94d3919d99aaf493bd12bc966f0dc5556a361a7bd64e5bf9273013d61981185a",
+    "source_sha256":  {
+                          "module":  "66b0e94fa283914d432beb1c5479b04250da92a721739bb84bcbc43a69223fce",
+                          "repository":  "871b806233fba1854cd3bc1dd9b0595e05928d4711669c6d9560b371966432de"
+                      },
+    "observed_prior_reviewed_bundle_pack_counts":  [
+                                                       252,
+                                                       429
+                                                   ],
+    "reviewed_bundle_counts_static_only":  true,
+    "real_first_party_fixture_excessive_count_refused":  true,
+    "hard_git_deadlines_verified":  false,
+    "expanded_object_resource_limits_verified":  false,
+    "full_workspace_rerun":  false,
+    "additional_construction_attempts":  0,
+    "upstream_execution":  false,
+    "authorization_consumed":  false,
+    "dependency_changes":  false,
+    "deployment":  false,
+    "limitations":  [
+                        "Header admission limits are policy defaults, not empirical resource guarantees",
+                        "Valid-looking headers still require Git object and commit/tree validation",
+                        "No new upstream behavior verification; concurrent trial 3 already consumed authorization"
+                    ]
+}

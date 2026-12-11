@@ -1,0 +1,426 @@
+{
+  "scope": "First successful owner-authorized Roman parity construction after discovery repair",
+  "status": "passed",
+  "source_commit": "46c0ee6b8beaeb6ba834937f31890b412f355d48",
+  "executor_sha256": "f586643f0cd9ac89c9c0a5175faedfb47ae0c5cc634eb12cee8910b78f7686f6",
+  "elapsed_seconds": 327.719,
+  "published": true,
+  "graph_cases_passed": 5,
+  "component_contract_cases_passed": 9,
+  "independently_checked_node_outputs": 10,
+  "actual_graph_results": [
+    {
+      "node_0_input": {
+        "roman": "IV"
+      },
+      "node_0_output": {
+        "number": 4
+      },
+      "node_1_input": {
+        "number": 4
+      },
+      "node_1_output": {
+        "even": true
+      }
+    },
+    {
+      "node_0_input": {
+        "roman": "IX"
+      },
+      "node_0_output": {
+        "number": 9
+      },
+      "node_1_input": {
+        "number": 9
+      },
+      "node_1_output": {
+        "even": false
+      }
+    },
+    {
+      "node_0_input": {
+        "roman": "XII"
+      },
+      "node_0_output": {
+        "number": 12
+      },
+      "node_1_input": {
+        "number": 12
+      },
+      "node_1_output": {
+        "even": true
+      }
+    },
+    {
+      "node_0_input": {
+        "roman": "XX"
+      },
+      "node_0_output": {
+        "number": 20
+      },
+      "node_1_input": {
+        "number": 20
+      },
+      "node_1_output": {
+        "even": true
+      }
+    },
+    {
+      "node_0_input": {
+        "roman": "XXI"
+      },
+      "node_0_output": {
+        "number": 21
+      },
+      "node_1_input": {
+        "number": 21
+      },
+      "node_1_output": {
+        "even": false
+      }
+    }
+  ],
+  "selected_sources": [
+    {
+      "commit": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+      "declared_license": "MIT",
+      "description": "PyPI python-serpente@2.0 (release-tag hint): Roman numeral encoder and decoder",
+      "entrypoint": "serpente.py",
+      "language": "Python",
+      "repository": "https://github.com/jcarbaugh/python-serpente.git"
+    },
+    {
+      "commit": "a94a9be2783fdd77fa37195e4fabb22fc51e573e",
+      "declared_license": "MIT",
+      "description": "npm is-even@1.0.0 (independently reviewed release-tag source; artifact equivalence unverified): Return true if the given number is even.",
+      "entrypoint": "index.js",
+      "language": "JavaScript",
+      "repository": "https://github.com/i-voted-for-trump/is-even.git"
+    }
+  ],
+  "manual_component_catalog_supplied": false,
+  "runtime_images": [
+    "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "sha256:bc596a994db7edb3e8b523df067be48ce7c5e44ba6b931668d5b3cccdccba60b"
+  ],
+  "raw_report_sha256": "a0784cdf50e5586e96e5134475107efc2e9e1a6d256553bfbcff393871034667",
+  "owner_authorization_sha256": "1c0572b28b709fb0a05096fbfb9940807ba98369860b9f9c736c879c6ebec47f",
+  "fixture_sha256": "1a7dbec8f699e5b1fcedb9550b834e6dbaa6d83006ac9fbfb2fc8b65eb8973f2",
+  "component_contract_sha256": "8be5ba862ceb4f1b27c14205723f234cdab1f9ec46e45f1285172d6515530b7e",
+  "stage_timing": {
+    "scope": "completed native spans; inclusive, nested durations are not additive",
+    "events": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 9127,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 9141,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5358,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4707,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4529,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 14598,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4281,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 1384,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 600,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 724,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 592,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 602,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 599,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 563,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 617,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 557,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 578,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 538,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 575,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 700,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 711,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 638,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 577,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5817,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2286,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 578,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 599,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 595,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 679,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 741,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 640,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 702,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 581,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 599,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 622,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 614,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 618,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 597,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 647,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 578,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 601,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 208817,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 2850,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 33,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 8394,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4584,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 4992,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 21239,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 4809,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 2770,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 36,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 28531,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4269,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 6507,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 42488,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 6229,
+        "ok": true
+      },
+      {
+        "stage": "graph_verification",
+        "elapsed_ms": 16644,
+        "ok": true
+      },
+      {
+        "stage": "atomic_publication",
+        "elapsed_ms": 2,
+        "ok": true
+      }
+    ]
+  },
+  "roman_successful_trials": 1,
+  "distinct_p0_applications_previously_verified": [
+    "number-to-words",
+    "entity-escape"
+  ],
+  "independent_release_certified": false,
+  "limitations": [
+    "First successful Roman parity run, not three independent passes.",
+    "Owner-reviewed sources and independent contracts supplied; no manual component catalog.",
+    "No claim of independent release certification or fresh larger unfamiliar application acceptance."
+  ]
+}

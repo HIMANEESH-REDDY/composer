@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 2,
+  "constructor_revision": "0419528e6c80afaa3a18513408ca921a383ba7e5",
+  "executor_sha256": "a8234cbb86e1c55f1396acf573d0c41315e0ae210dbb69bd52af8ab4252dfd80",
+  "packet_sha256": "81e978d27e8f123a82a7077e9ad5de7c52641eac964e47f1799cc51588640a95",
+  "owner_authorization_sha256": "7ef40fce0fbf0995fd88a619955462ef0c37eb54e5553dd21473e0ede495710c",
+  "authorization_consumed": true,
+  "construction_attempts": 1,
+  "exit_code": 1,
+  "elapsed_seconds": 230.641,
+  "stage_timing": [
+    {
+      "stage": "architecture_inference",
+      "elapsed_ms": 19206,
+      "ok": true
+    },
+    {
+      "stage": "graph_binding",
+      "elapsed_ms": 17589,
+      "ok": true
+    },
+    {
+      "stage": "discovery",
+      "elapsed_ms": 147876,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 0,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 41561,
+      "ok": false
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 41561,
+      "ok": false
+    }
+  ],
+  "failed_candidate": {
+    "slot": 0,
+    "repository": "https://github.com/dmlls/python-casefy.git",
+    "commit": "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+    "entrypoint": "casefy/casefy.py",
+    "selection": "deterministic_singleton",
+    "failure_kind": "unresolved_materialization",
+    "error": "Git clone failed: RPC failed; curl 28 Failed to connect to github.com:443 after 21280 ms: Could not connect to server; fatal: expected flush after ref listing"
+  },
+  "discovery_evidence": {
+    "slot_0_distinct_repositories": 3,
+    "slot_0_approved_candidates": 1,
+    "bounded_search_complete": false,
+    "component_preflight_verified": false,
+    "global_absence_proven": false,
+    "source_review_blocked": true
+  },
+  "report_sha256": "b32f3e4008a2df2361cc236997ce7c0063a173670e378b7d337ffea7daeeb3c",
+  "stderr_sha256": "caa4dd75db5c9a89870b13a76bb40a2764ec1f2733570291555db4fe27250fc8",
+  "receipt_sha256": "3fe644b104f7faba2c6f679a8582974d54b06b80170f8007cff7e25bd4628d62",
+  "component_contracts_verified": 0,
+  "graph_cases_verified": 0,
+  "upstream_execution": false,
+  "application_published": false,
+  "additional_attempts_authorized": false,
+  "production_code_changed": false,
+  "dependency_pins_changed": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Recovered completed receipt after remote connection timeout. Constructor exit code 1, no additional attempt.",
+    "Observed Git transport failure, not an upstream behavioral failure. Root cause of network connectivity loss not determined.",
+    "Discovery completed as a stage but global search coverage was not established.",
+    "Live architecture and binding passed; application behavior remains unverified."
+  ],
+  "next": "Qualify bounded exact-revision source acquisition recovery, including verified local archive/cache reuse without replacing source pins or weakening provenance. Use first-party fixtures and metadata-only checks before fresh explicit authorization."
+}

@@ -1,0 +1,23 @@
+﻿{
+    "base_revision":  "f7e1d55c7d9da2ba5f6fab518953015985521d75",
+    "patch_sha256":  "0670d9965514ad13d8918388baf9863e8051e96db7cd32a5418311d7ea016610",
+    "frozen_cli_sha256":  "a5b08c543c8e425296668095e8b2b512ccc3f35737521c7cf0d515f9baa84a2b",
+    "candidate_inventory_sha256":  "185d5ee5cd43c51b077e2bafb6919a0d50d8f8482382f96455910fd13318daca",
+    "active_inventory_sha256":  "6ee2acdaac10f042d90ce3b6810146119fe480c52d5ea9c077933d4d50ea0cd0",
+    "trial04_receipt_sha256":  "aaeb23b5c7ba7493ca2ccf30978c37f06ec3c189aaec9cc301f1023cdf87911c",
+    "archive_count":  34,
+    "source_files_matched":  1365,
+    "metadata_local_packages":  3,
+    "metadata_registry_packages":  34,
+    "lock_sha256":  "66365ab892aa0fd1d7ff92053d8ab7660b7cab9d7928860a4f7b107c6dcefb87",
+    "image_id":  "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7",
+    "initial_build_timeout_seconds":  320,
+    "resumed_build_seconds":  150.7262534,
+    "runner_build_seconds":  40.157,
+    "runner_build_exit":  0,
+    "runner_log_sha256":  "0314e23d677843230179e857f323596ebfa19b58d7d1a48a4fc27edfb2b65a5e",
+    "provenance_log_sha256":  "fe2cbb39b0b051450afd4910a83ec9cebd000136706b6fe7d28620d5aaf30c8d",
+    "behavioral_acceptance":  false,
+    "new_trials":  0,
+    "deployment":  false
+}

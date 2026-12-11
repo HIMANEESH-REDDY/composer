@@ -1,0 +1,478 @@
+{
+  "fixture_sha256": "6ee2acdaac10f042d90ce3b6810146119fe480c52d5ea9c077933d4d50ea0cd0",
+  "scope": "read-only registry metadata; no version changes or source execution; candidate replacements unreviewed",
+  "rows": [
+    {
+      "package": "anyhow@1.0.105",
+      "expected_sha256": "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "5fec57d4b9c5fe177d51d76659a5270696a8ab98d6751db1a315a04a6c55fe38"
+    },
+    {
+      "package": "dissimilar@1.0.11",
+      "expected_sha256": "aeda16ab4059c5fd2a83f2b9c9e9c981327b18aa8e3b313f7e6563799d4f093e",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "94a4a5b108c7ea6d6a8f5c4b98a702a675d79e9815d3392ff06b576558224f67"
+    },
+    {
+      "package": "equivalent@1.0.3",
+      "expected_sha256": "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "357c762682a097493601e2a51a75e473ab3c1d0e876b543352c67c8a9b3b4152"
+    },
+    {
+      "package": "glob@0.3.4",
+      "expected_sha256": "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "e949ad85a2ba47cfb39558588e52e7287ee600c85f1de1ef095e2b41bcc26a84"
+    },
+    {
+      "package": "hashbrown@0.17.2",
+      "expected_sha256": "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "6660a680368967e39b4e8abf73fb8ef9a5c605858f4bdc6d29fc011e3949d820"
+    },
+    {
+      "package": "hex-literal@1.1.0",
+      "expected_sha256": "e712f64ec3850b98572bffac52e2c6f282b29fe6c5fa6d42334b30be438d95c1",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "e5843538f754e851df1acb5ee1543cff3ac4eb127f84b279c14f44e9e074b599"
+    },
+    {
+      "package": "indexmap@2.14.2",
+      "expected_sha256": "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "40c32ec5860cc3e23155cafc712892fe7b7ac3558b75115d8bb3d70b89247792"
+    },
+    {
+      "package": "itoa@1.0.19",
+      "expected_sha256": "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "0997bac1899829d1597b4e7843de9ddf54d2a1c1059e99e78b1aa94350550cef"
+    },
+    {
+      "package": "memchr@2.8.3",
+      "expected_sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "a6488477eb7506fcbed05b4684ef2ddf2f75d2ea8541ce3888351c5e867ec2d5"
+    },
+    {
+      "package": "proc-macro2@1.0.107",
+      "expected_sha256": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "955448bc91f9c490e3bdc028f9d79a561b4f43142025ec46a99bdacaa140233c"
+    },
+    {
+      "package": "quote@1.0.47",
+      "expected_sha256": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "4359f39471050245ed6788ac1d3ee77f398405fb410433a755435f5ec1adb745"
+    },
+    {
+      "package": "ref-cast-impl@1.0.27",
+      "expected_sha256": "92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "42701a29b57fceb4e376dc5906968eb6bc8197a6a0e050a0f8054960d67fd260"
+    },
+    {
+      "package": "ref-cast@1.0.27",
+      "expected_sha256": "7e440fb4e4b4147295338efb76001ab9e4efc0e5839df2c47fc5ac2381d365c3",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "861c923631ce395a35a41df5524996832221cdf46b9d7b730bc6db8d89a916c1"
+    },
+    {
+      "package": "rustversion@1.0.23",
+      "expected_sha256": "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "d6ea4dfdc92457fa63dd58a0cb66e2ee9246ec50f246782c1eb39007d4ed1f8d"
+    },
+    {
+      "package": "serde@1.0.229",
+      "expected_sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+      "status": "yanked",
+      "checksum_matches": true,
+      "index_response_sha256": "0d491ce5ac38df82be386af8abe00c8ae6a60664ad086eb62ede019ee5a109af",
+      "non_yanked_candidates": [
+        {
+          "version": "1.0.228",
+          "checksum": "9a8e94ea7f378bd32cbbd37198a4a91436180c5bb472411e48b5ec2e2124ae9e",
+          "rust_version": "1.56",
+          "dependencies": [
+            {
+              "name": "serde_core",
+              "req": "=1.0.228",
+              "features": [
+                "result"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            },
+            {
+              "name": "serde_derive",
+              "req": "^1",
+              "features": [],
+              "optional": true,
+              "default_features": true,
+              "target": null,
+              "kind": "normal"
+            }
+          ]
+        },
+        {
+          "version": "1.0.230",
+          "checksum": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9",
+          "rust_version": "1.71",
+          "dependencies": [
+            {
+              "name": "serde_core",
+              "req": "=1.0.230",
+              "features": [
+                "result"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            },
+            {
+              "name": "serde_derive",
+              "req": "^1",
+              "features": [],
+              "optional": true,
+              "default_features": true,
+              "target": null,
+              "kind": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": "serde_core@1.0.229",
+      "expected_sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+      "status": "yanked",
+      "checksum_matches": true,
+      "index_response_sha256": "3daa57b07f5c71b8c9609264e89e4761b2ea7408441ce02fb6693f68b7db8b8d",
+      "non_yanked_candidates": [
+        {
+          "version": "1.0.228",
+          "checksum": "41d385c7d4ca58e59fc732af25c3983b67ac852c1a25000afe1175de458b67ad",
+          "rust_version": "1.56",
+          "dependencies": [
+            {
+              "name": "serde",
+              "req": "^1",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": null,
+              "kind": "dev"
+            },
+            {
+              "name": "serde_derive",
+              "req": "=1.0.228",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": "cfg(any())",
+              "kind": "normal"
+            },
+            {
+              "name": "serde_derive",
+              "req": "^1",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": null,
+              "kind": "dev"
+            }
+          ]
+        },
+        {
+          "version": "1.0.230",
+          "checksum": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28",
+          "rust_version": "1.71",
+          "dependencies": [
+            {
+              "name": "serde",
+              "req": "^1",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": null,
+              "kind": "dev"
+            },
+            {
+              "name": "serde_derive",
+              "req": "=1.0.230",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": "cfg(any())",
+              "kind": "normal"
+            },
+            {
+              "name": "serde_derive",
+              "req": "^1",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": null,
+              "kind": "dev"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": "serde_derive@1.0.229",
+      "expected_sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+      "status": "yanked",
+      "checksum_matches": true,
+      "index_response_sha256": "fdc987a4a6b2116e9424d5cb8f65fee9e6123a0b9cdc1180146d2af90ae64eac",
+      "non_yanked_candidates": [
+        {
+          "version": "1.0.228",
+          "checksum": "d540f220d3187173da220f885ab66608367b6574e925011a9353e4badda91d79",
+          "rust_version": "1.61",
+          "dependencies": [
+            {
+              "name": "proc-macro2",
+              "req": "^1.0.74",
+              "features": [
+                "proc-macro"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            },
+            {
+              "name": "quote",
+              "req": "^1.0.35",
+              "features": [
+                "proc-macro"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            },
+            {
+              "name": "serde",
+              "req": "^1",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": null,
+              "kind": "dev"
+            },
+            {
+              "name": "syn",
+              "req": "^2.0.81",
+              "features": [
+                "clone-impls",
+                "derive",
+                "parsing",
+                "printing",
+                "proc-macro"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            }
+          ]
+        },
+        {
+          "version": "1.0.230",
+          "checksum": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e",
+          "rust_version": "1.71",
+          "dependencies": [
+            {
+              "name": "proc-macro2",
+              "req": "^1.0.74",
+              "features": [
+                "proc-macro"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            },
+            {
+              "name": "quote",
+              "req": "^1.0.35",
+              "features": [
+                "proc-macro"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            },
+            {
+              "name": "serde",
+              "req": "^1",
+              "features": [],
+              "optional": false,
+              "default_features": true,
+              "target": null,
+              "kind": "dev"
+            },
+            {
+              "name": "syn",
+              "req": "^3",
+              "features": [
+                "clone-impls",
+                "derive",
+                "parsing",
+                "printing",
+                "proc-macro"
+              ],
+              "optional": false,
+              "default_features": false,
+              "target": null,
+              "kind": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": "serde_json@1.0.154",
+      "expected_sha256": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "b4f9b0408b017f789a1d0eff4f2b7d07df9989f9d0de25413eb35a8b5c3f52d9"
+    },
+    {
+      "package": "serde_spanned@1.1.3",
+      "expected_sha256": "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "38c1b1daefc06eb0f489d524571925d7b1508c3286756b3da908fa526e4203a6"
+    },
+    {
+      "package": "strsim@0.11.1",
+      "expected_sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "951769435205501fa7e6303d39ca4947c80591094ecafa3aa9abe74c32cde372"
+    },
+    {
+      "package": "syn@3.0.10",
+      "expected_sha256": "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "a5d3865c90ee68ddb71e6b0292a1b2a284d871469857d2248d2d3b56198c5138"
+    },
+    {
+      "package": "target-tuple@1.0.2",
+      "expected_sha256": "876fef147edbcbddc8ac5cbbba92c7b86519e314e86638596c09673b2ed01e7f",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "8941e682e0ff530024d56ad68d93dc339e6b97efc19b5486c9276911e511c24d"
+    },
+    {
+      "package": "termcolor@1.4.1",
+      "expected_sha256": "06794f8f6c5c898b3275aebefa6b8a1cb24cd2c6c79397ab15774837a0bc5755",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "90b53a440be1f862a06afa7361b9c670ae805c09cbb3f44c57425bb1d9662aba"
+    },
+    {
+      "package": "toml@1.2.3+spec-1.1.0",
+      "expected_sha256": "26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "8707343d439f06e4af3cb2f08024a3c1b146043c3d203b3622947a50a1679e94"
+    },
+    {
+      "package": "toml_datetime@1.1.3+spec-1.1.0",
+      "expected_sha256": "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "5c6d81c8215a7430cc96590989096fb2ec2e813c8838f1e8f9d2a27dd19fe61f"
+    },
+    {
+      "package": "toml_parser@1.1.7+spec-1.1.0",
+      "expected_sha256": "0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "e6402e1108c4b50df9d7a063d7f312623150a4fc58cbe706cd09f3b6c2de6907"
+    },
+    {
+      "package": "toml_writer@1.2.0+spec-1.1.0",
+      "expected_sha256": "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "194436fffd97f2f94c0a6b5dd5249b496026bea5182c4df65e2348b06fe2faa9"
+    },
+    {
+      "package": "trybuild@1.0.125",
+      "expected_sha256": "9838b494ee14d28f1eeea490e8f4f10248fa6dd371d4bc874b635de499408245",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "8982aa3caf39d148ea4882bb0c961cce72474b213b05a26daa8cb879ba8da7df"
+    },
+    {
+      "package": "unicode-ident@1.0.27",
+      "expected_sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "4c12cadce7c0428aeaac8dc8f2f607bdc523b42be795c7fda601dd42a0f4cbeb"
+    },
+    {
+      "package": "winapi-util@0.1.11",
+      "expected_sha256": "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "e18521d1f3a004fd5ddd011dde518ba7989bf0397174e0f0e5fba5e5cead023f"
+    },
+    {
+      "package": "windows-link@0.2.1",
+      "expected_sha256": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "be61a0498186bf94141cf3452230d9cf8839338640e4d5b51e1f3d5bf7944f72"
+    },
+    {
+      "package": "windows-sys@0.61.2",
+      "expected_sha256": "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "d7e11a7c2df6ee4722a2793c7b2b65ad4296b7dd18c0a3b1162ac3be07092164"
+    },
+    {
+      "package": "winnow@1.0.5",
+      "expected_sha256": "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "3be1d08d4b14fe381a3e0a62e8f30e3f4f08874a3adced4be7426d3af88d3afa"
+    },
+    {
+      "package": "zmij@1.0.23",
+      "expected_sha256": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+      "status": "available",
+      "checksum_matches": true,
+      "index_response_sha256": "bf81df6dbb5da354e0b03658806f2ab9e549f8ad331cf567de3ad7b06e048b0e"
+    }
+  ]
+}

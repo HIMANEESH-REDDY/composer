@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "capability": "autonomous_application_architecture_and_repair",
+  "requirement": "build a browser with an autonomous agent",
+  "architecture_acceptance": {
+    "status": "passed",
+    "archetypes": [
+      "general_application",
+      "desktop_application",
+      "browser",
+      "autonomous_agent"
+    ],
+    "subsystems": 53,
+    "decisions": 424,
+    "execution_waves": 19,
+    "high_or_critical_risk_decisions": 392,
+    "serialized_plan_bytes": 409891
+  },
+  "repair_acceptance": {
+    "status": "passed",
+    "source_revision": 1,
+    "repair_revision": 2,
+    "failures": [
+      {
+        "decision_id": "content-isolation-security",
+        "failure_class": "security",
+        "selected_strategy": "add_guardrail",
+        "transitively_impacted_decisions": 3,
+        "verification_node": "repair-r2-01-verify"
+      },
+      {
+        "decision_id": "agent-recovery-failure",
+        "failure_class": "runtime",
+        "selected_strategy": "change_execution_strategy",
+        "transitively_impacted_decisions": 6,
+        "verification_node": "repair-r2-02-verify"
+      }
+    ],
+    "revised_decisions": 430,
+    "revised_execution_waves": 21,
+    "serialized_repair_bytes": 435567
+  },
+  "negative_controls": {
+    "existing_output_overwrite_rejected": true,
+    "unknown_failure_id_rejected": true,
+    "unknown_failure_created_output": false,
+    "windows_utf8_bom_failure_report_accepted": true
+  },
+  "regression": {
+    "composer_core": {
+      "passed": 12,
+      "failed": 0
+    },
+    "composer_integration_active": {
+      "passed": 98,
+      "failed": 0,
+      "ignored_environment_gated": 6
+    },
+    "composer_cli": {
+      "passed": 10,
+      "failed": 0
+    },
+    "workspace_check": "passed"
+  },
+  "claim_boundary": "This proves deterministic application-level architecture decomposition and failure-driven replanning. It does not prove that all generated implementation decisions have been executed or that a production application has been built."
+}

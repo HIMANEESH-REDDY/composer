@@ -1,0 +1,64 @@
+{
+  "source_sha256": "71e4e1c2227b313f32ba207fb188e97ac7d627e79dce2b5575a40bd19672330d",
+  "fields": [
+    {
+      "table": "galleries",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 59,
+      "end_byte": 61,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "galleries",
+      "column": "title",
+      "kind": "text",
+      "start_byte": 68,
+      "end_byte": 73,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "artifacts",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 98,
+      "end_byte": 100,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "artifacts",
+      "column": "gallery_id",
+      "kind": "integer",
+      "start_byte": 110,
+      "end_byte": 120,
+      "reference": "galleries",
+      "reference_start": 121,
+      "reference_end": 152
+    },
+    {
+      "table": "artifacts",
+      "column": "label",
+      "kind": "text",
+      "start_byte": 159,
+      "end_byte": 164,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "audit": {
+    "r0_23": "supported",
+    "r167_239": "supported",
+    "r240_339": "supported",
+    "r24_166": "supported",
+    "r340_398": "supported",
+    "r399_442": "supported",
+    "r443_474": "supported"
+  }
+}

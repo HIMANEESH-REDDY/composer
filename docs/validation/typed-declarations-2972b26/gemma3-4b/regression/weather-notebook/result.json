@@ -1,0 +1,13 @@
+{
+  "app": "weather-notebook",
+  "cohort": "regression",
+  "model": "gemma3:4b",
+  "requirement_sha256": "86636f24714e42ac7a528c6adc58697f604e5dfc60f6b0dbe5d23d8db7f40391",
+  "oracle_sha256": "9e212ebfa4eb3e8d1886accfb02d6134cfc49796aaf6b5f462272673326bb88d",
+  "oracle_cases": 14,
+  "published": false,
+  "inference_exit": 1,
+  "error": "inference rejected: Error: Custom { kind: Other, error: \"semantic audit: model proposal rejected after three attempts: audit did not establish support for r0_25: unsupported\" }\n",
+  "stage": "inference",
+  "elapsed_seconds": 24.8
+}

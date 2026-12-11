@@ -1,0 +1,403 @@
+{
+  "scope": "second owner-authorized fresh number-to-words construction; first with rebuilt native automatic Python root configuration",
+  "status": "passed",
+  "native_source_commit": "69513176a9bac5c7df391a952cc5f059bcf9351d",
+  "executor_sha256": "79c880f3707bd75e8d0929beedc07ddf930a4074028d204992ca9856e73da0ae",
+  "build_exit": 0,
+  "runner_exit": 0,
+  "elapsed_seconds": 286.203,
+  "outer_process_seconds": 287.32,
+  "published": true,
+  "graph_cases_passed": 5,
+  "component_contract_cases_passed": 6,
+  "independently_checked_node_outputs": 10,
+  "actual_graph_results": [
+    {
+      "node_0_input": {
+        "text": "7"
+      },
+      "node_0_output": {
+        "number": 7
+      },
+      "node_1_input": {
+        "number": 7
+      },
+      "node_1_output": {
+        "words": "seven"
+      }
+    },
+    {
+      "node_0_input": {
+        "text": "42"
+      },
+      "node_0_output": {
+        "number": 42
+      },
+      "node_1_input": {
+        "number": 42
+      },
+      "node_1_output": {
+        "words": "forty-two"
+      }
+    },
+    {
+      "node_0_input": {
+        "text": "100"
+      },
+      "node_0_output": {
+        "number": 100
+      },
+      "node_1_input": {
+        "number": 100
+      },
+      "node_1_output": {
+        "words": "one hundred"
+      }
+    },
+    {
+      "node_0_input": {
+        "text": "19"
+      },
+      "node_0_output": {
+        "number": 19
+      },
+      "node_1_input": {
+        "number": 19
+      },
+      "node_1_output": {
+        "words": "nineteen"
+      }
+    },
+    {
+      "node_0_input": {
+        "text": "81"
+      },
+      "node_0_output": {
+        "number": 81
+      },
+      "node_1_input": {
+        "number": 81
+      },
+      "node_1_output": {
+        "words": "eighty-one"
+      }
+    }
+  ],
+  "python_bridge_spec": {
+    "entry": "src/spelledout/api.py",
+    "fields": [
+      [
+        "number",
+        "integer"
+      ]
+    ],
+    "output": [
+      "words",
+      "text"
+    ],
+    "python_direct": false,
+    "python_module": "spelledout.api",
+    "python_roots": [
+      "src"
+    ],
+    "symbol": "words"
+  },
+  "wrapper_sha256": "22327cd13fe19cef9da68cc601820588d5a5167c6e73c5afe6bbdd5c87f6771c",
+  "report_sha256": "27958b18fdbc7bddbf09f339aa341cffb836dad22b23288ab59e4dc727be673c",
+  "owner_authorization_sha256": "a8b46ef609ed98d2a16eec4a43296d8198cb27eb707e03c666382bd45f94ee44",
+  "fixture_sha256": "305885f81b9e012bbc5196a1d34b7407f976861cd9a7939083f557b32063a33d",
+  "component_contract_sha256": "06c28740422ff6e4da66c80160c4b0721f1ba87f419fd4b4f93d1cc59a2d96cb",
+  "runtime_images": [
+    "sha256:e4fcaa7468f0ebbe2da691d376b83f8dcd77987d1b75769311e2f809712b9d0e",
+    "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+  ],
+  "manual_component_catalog_supplied": false,
+  "stage_timing": {
+    "scope": "completed native spans; inclusive, nested durations are not additive",
+    "events": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 8856,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 8871,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6281,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4588,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4397,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 15270,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4182,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 1359,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 596,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 622,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 597,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 582,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 561,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 607,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 556,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 600,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 644,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 663,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 555,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 618,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 580,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 670,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 579,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 3934,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2106,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 667,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 615,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 705,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 579,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 614,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 594,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 580,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 699,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 601,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 1069,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 176252,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 2725,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 39,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 19773,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4332,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 4096,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 31277,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 3790,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4296,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 4296,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 2807,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 766,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 587,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4033,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 7683,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 16427,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 7755,
+        "ok": true
+      },
+      {
+        "stage": "graph_verification",
+        "elapsed_ms": 18587,
+        "ok": true
+      },
+      {
+        "stage": "atomic_publication",
+        "elapsed_ms": 1,
+        "ok": true
+      }
+    ]
+  },
+  "successful_repeat_trials": 2,
+  "successful_trials_updated_binary": 1,
+  "independent_release_certified": false,
+  "limitations": [
+    "Exact owner-reviewed source and dependency identities supplied, no manual callable catalog.",
+    "Repeated known requirement and independent contract, not another unfamiliar application.",
+    "Unary bridge unchanged; Roman parity and third number-to-words trial remain pending."
+  ]
+}

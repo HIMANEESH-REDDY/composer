@@ -1,0 +1,80 @@
+{
+  "scope": "Production AST-backed normalization of direct named ESM default declarations in verified library materialization, plus advisory runtime phase categories; first-party live Docker tests, no new upstream execution or construction",
+  "verified_base_commit": "cdd918c8e8413515d7366bb79a5567ac92f8d235",
+  "previous_reproduction_report_sha256": "d821a3f6c509b0625ab2ae72b7be61fd530dbc47b73a0e99c60d3154418de326",
+  "previous_trial_report_sha256": "686cc322c7a732a703aa2b12cc6d8df0fbfa93c3178de5d616b6a4976232ca13",
+  "source_sha256": {
+    "crates/intelligence/src/callable_evidence.rs": "2563a9bdcb3309ff132ce28f24678cbfe6535cedca43d8a470121fad9c11ff09",
+    "crates/intelligence/src/lib.rs": "e3973806d0d8c3a6f3fe80bf312b56d658e1314fdf37f7901eaa1fe47986d416",
+    "crates/orchestration/src/library_process.rs": "f52b5080d46709acb4881aa63879145dfef70e6440d0502f941a40c9dd55316b",
+    "crates/orchestration/src/discovered_polyglot_graph.rs": "e6deeef389269c656246926c422691ea858a9fbb36980c231e119244f822231f"
+  },
+  "implementation": {
+    "ast": "Tree-sitter JavaScript; direct named top-level default function declaration; bounded source and top-level statements; ambiguous export clauses declined",
+    "normalization": "source-evidenced declared name replaced with default before model candidate enumeration; existing CommonJS normalization retained",
+    "diagnostics": "fixed request, module_import, export_lookup, call, result_validation or unknown; no raw exception payload in callable preflight reason; advisory because sandbox stderr is untrusted",
+    "pinned_upstream_export_shape_rechecked": {
+      "entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+      "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+      "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+      "executed": false
+    }
+  },
+  "ast_tests": {
+    "passed": 3,
+    "failed": 0
+  },
+  "live_materialization": {
+    "tests_passed": 2,
+    "failed": 0,
+    "elapsed_seconds": 67.45,
+    "first_party": true,
+    "model": "qwen2.5:3b-instruct",
+    "actual_model_calls": 3,
+    "model_contracts_passed": 18,
+    "deterministic_contracts_passed": 18,
+    "default_esm_contracts_passed": 12,
+    "named_esm_contracts_passed": 12,
+    "commonjs_contracts_passed": 12,
+    "missing_export_negative_control_passed": true,
+    "observed_runtime_phase": "export_lookup",
+    "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 496,
+    "failed": 0,
+    "ignored": 112,
+    "suite_results": 52
+  },
+  "strict_workspace_clippy": {
+    "command": "cargo clippy --workspace --all-targets --locked --offline -j 1 -- -D warnings",
+    "exit": 0
+  },
+  "native_build": {
+    "command": "cargo build -p composer-cli --bin composer-discovered-graph --locked --offline -j 1",
+    "exit": 0,
+    "executor_sha256": "dd15a26966d837c8fb43eef1939717172edf9fe4721ef189255eb2068550d7ac"
+  },
+  "format_exit": 0,
+  "combined_gate_exit": 0,
+  "combined_gate_elapsed_seconds": 499.82,
+  "log_sha256": {
+    "ast": "461515172774676e78e7d0993281554bbaf63ec3e1cdcc53a3a0f05d8cfa33da",
+    "live": "28b3dc9a0e22c132c5c71e18db91582a7b2780ed595f8007a0de70112965607b",
+    "workspace": "10cee87d0fed655362ec728d5150f4a6e587b1a85eff11a08aa2d14681fa7689",
+    "clippy": "cd7bfd23130d5a0989f54a6eaae0994c765987a2d38660329620abacef8c66c9",
+    "build": "846d8840435198115e61aa49b645eb44243862653c16fe2b9c0be372dc354185"
+  },
+  "construction_attempts": 0,
+  "remaining_authorized_trials": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Original trial 02 exception and generated adapter cannot be recovered; reproduction and correction establish a defect on first-party fixtures, not the exact historical exception.",
+    "Normalization intentionally declines re-export clauses, anonymous default expressions, and other unsupported export forms; not full JavaScript semantic export resolution.",
+    "Runtime phase categories are advisory, not trusted proof of source behavior.",
+    "112 ignored tests are not counted as passes; two selected live tests executed separately.",
+    "No upstream callable execution or autonomous application publication in this turn; fresh trial 03 authorization required."
+  ]
+}

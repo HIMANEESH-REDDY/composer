@@ -1,0 +1,314 @@
+{
+  "application_bundle_verified": true,
+  "application_kind": "unified-auto",
+  "architecture_decisions": 136,
+  "architecture_decisions_verified": 0,
+  "architecture_sha256": "9b5b106798b30b3052dff6c4a54aab2072b25dfd53ac865d832db298b4459921",
+  "independent_acceptance_sha256": "6a68ed9bcc79cea78bb3100d9ce4b58139d531a35246657ff6132518a48b3dd7",
+  "model_sha256": "342aeca20ca3adae1fba2c52e4bd487e6d7c0a882d23d77a18d6e9ba537b40b1",
+  "published": true,
+  "relational_bundle_verified": false,
+  "requirement_sha256": "e6793bed51f5ba8cb9d593b23dfcdad26b1554baafebe50c4439f9bde97b31da",
+  "runtime": {
+    "all_stages_verified": true,
+    "http_pipeline": {
+      "adapter_sha256": {
+        "http-adapter-1.py": "1ecc53bc6f6eba748aa8f410d3539e729416ea1040b6dfcb4360262637bcf036"
+      },
+      "driver_sha256": "e79322dfed872f5d5b113de08d3371a7f654a76d766c95ea75514567c50a64f2",
+      "http_calls": 4,
+      "http_cases_passed": 2,
+      "independent_end_to_end_verified": true,
+      "manifest_sha256": "e1856cb568359c4b29e9ccd8db1cff643dd38d02b7a90271d841a8c9883088a8",
+      "max_wave_width": 1,
+      "oracle_sha256": "893dca656804c16f572be3b4dfe73997a9b8899e9d0183d64cdcdf191d1a4bcf",
+      "recovery_attempts": 0,
+      "recovery_scope": "discard isolated batch and replay once on transient transport failure",
+      "routes": [
+        {
+          "adapter": null,
+          "bundle": "scalar-application",
+          "dependencies": [],
+          "mapping": [],
+          "origins": {},
+          "route": {
+            "operation": "add_producer",
+            "path": "/api/add_producer",
+            "request": [
+              {
+                "description": "amount in add producer",
+                "kind": "integer",
+                "name": "amount"
+              }
+            ],
+            "response": [
+              {
+                "description": "result in add producer",
+                "kind": "integer",
+                "name": "result"
+              },
+              {
+                "description": "units in add producer",
+                "kind": "integer",
+                "name": "units"
+              }
+            ]
+          },
+          "service": "inferred-counter-producer",
+          "wave": 0
+        },
+        {
+          "adapter": "http-adapter-1.py",
+          "bundle": "scalar-application",
+          "dependencies": [
+            "inferred-counter-producer"
+          ],
+          "mapping": [
+            {
+              "kind": "integer",
+              "source": "units",
+              "target": "amount"
+            }
+          ],
+          "origins": {
+            "result": [
+              "inferred-counter-producer",
+              "result"
+            ],
+            "units": [
+              "inferred-counter-producer",
+              "units"
+            ]
+          },
+          "route": {
+            "operation": "add_consumer",
+            "path": "/api/add_consumer",
+            "request": [
+              {
+                "description": "amount in add consumer",
+                "kind": "integer",
+                "name": "amount"
+              }
+            ],
+            "response": [
+              {
+                "description": "result in add consumer",
+                "kind": "integer",
+                "name": "result"
+              },
+              {
+                "description": "units in add consumer",
+                "kind": "integer",
+                "name": "units"
+              }
+            ]
+          },
+          "service": "inferred-counter-consumer",
+          "wave": 1
+        }
+      ],
+      "service_count": 2,
+      "waves": [
+        [
+          "inferred-counter-producer"
+        ],
+        [
+          "inferred-counter-consumer"
+        ]
+      ]
+    },
+    "independent_acceptance_scope": "all catalog contracts hashed; selected contracts executed",
+    "inferred_adapters": {},
+    "live_interservice_integration_verified": true,
+    "reviewed_catalog_sha256": "786de6c5af70b092745b0fc62c0860ae254a140f2bed2f783ad1b33cd89f316a",
+    "scope": "ordered independent stage verification and typed upstream-to-scalar initial-state handoffs",
+    "selection_mode": "model_selected_reviewed_catalog",
+    "stage_assignments": {
+      "inferred-counter-consumer": "consumer-candidate",
+      "inferred-counter-producer": "producer-candidate"
+    },
+    "stage_order": [
+      "inferred-counter-producer",
+      "inferred-counter-consumer"
+    ],
+    "stage_proofs": {
+      "inferred-counter-consumer": {
+        "acceptance_sha256": "1f22e0f41ecb1976db285de0f5ef178469cbd2b9ffae5e148d0d515c806b4ca4",
+        "runtime": {
+          "all_operations_exercised": true,
+          "database_verified": true,
+          "http_cases": 3,
+          "restart_verified": true
+        },
+        "source_sha256": {
+          "client.mts": "92aa9600b7cc461d304002825724b4601a38aebf9779474656c2629a4910f922",
+          "component_0.py": "111149a459361ba980d6ed6ac20ce3ef2bded1e48c3c17a1347cbb2f89d3738b",
+          "component_1.py": "4e9ebaa246405119c714b0a3f147d468bf5d95ff7cd79a00eeca99c07213d7ac",
+          "openapi.json": "8f634fa0c42f1adc3c45accb3a401fe909d9d7c736b5cdd1d90fab92bc2564f3",
+          "schema.json": "75a1e5d45f5bd955ce901450cf8349bde25c336f4db08d8a1e75092a1dd63fbe",
+          "schema.sql": "b42afd36129b8f1478df2ab7800139312467267cca1a3aac437cd9c5a31a32cc",
+          "server.py": "b2f420b5c395b0831f2a6152a8042075cdedbe42333947ce9e95384452d10125"
+        }
+      },
+      "inferred-counter-producer": {
+        "acceptance_sha256": "31a3c62f6d40eca2ea65ba80966108774e65c78dd28ec5f4da5ebb2f88238c98",
+        "runtime": {
+          "all_operations_exercised": true,
+          "database_verified": true,
+          "http_cases": 3,
+          "restart_verified": true
+        },
+        "source_sha256": {
+          "client.mts": "ad62a31d8f6dce67140462fcccad2bd8a4e01999340be9213438c512ef999551",
+          "component_0.py": "111149a459361ba980d6ed6ac20ce3ef2bded1e48c3c17a1347cbb2f89d3738b",
+          "component_1.py": "4e9ebaa246405119c714b0a3f147d468bf5d95ff7cd79a00eeca99c07213d7ac",
+          "openapi.json": "21271147c8b397cf30678a489643c7346a34aa92b0c1731f1eb599e41b76823b",
+          "schema.json": "75a1e5d45f5bd955ce901450cf8349bde25c336f4db08d8a1e75092a1dd63fbe",
+          "schema.sql": "b42afd36129b8f1478df2ab7800139312467267cca1a3aac437cd9c5a31a32cc",
+          "server.py": "f5cba5c74c0aea95d5ba4fceb9c7a069011ca1c6c956735729bc2dd4487bd792"
+        }
+      }
+    },
+    "verified_state_handoffs": []
+  },
+  "scope": "bounded application construction; native architecture plan remains advisory",
+  "unverified_architecture_decisions": [
+    "product-contract-boundary",
+    "product-contract-contract",
+    "product-contract-state",
+    "product-contract-failure",
+    "product-contract-security",
+    "product-contract-observability",
+    "product-contract-performance",
+    "product-contract-acceptance",
+    "architecture-boundaries-boundary",
+    "architecture-boundaries-contract",
+    "architecture-boundaries-state",
+    "architecture-boundaries-failure",
+    "architecture-boundaries-security",
+    "architecture-boundaries-observability",
+    "architecture-boundaries-performance",
+    "architecture-boundaries-acceptance",
+    "configuration-boundary",
+    "configuration-contract",
+    "configuration-state",
+    "configuration-failure",
+    "configuration-security",
+    "configuration-observability",
+    "configuration-performance",
+    "configuration-acceptance",
+    "data-model-boundary",
+    "data-model-contract",
+    "data-model-state",
+    "data-model-failure",
+    "data-model-security",
+    "data-model-observability",
+    "data-model-performance",
+    "data-model-acceptance",
+    "api-boundary-boundary",
+    "api-boundary-contract",
+    "api-boundary-state",
+    "api-boundary-failure",
+    "api-boundary-security",
+    "api-boundary-observability",
+    "api-boundary-performance",
+    "api-boundary-acceptance",
+    "state-management-boundary",
+    "state-management-contract",
+    "state-management-state",
+    "state-management-failure",
+    "state-management-security",
+    "state-management-observability",
+    "state-management-performance",
+    "state-management-acceptance",
+    "error-handling-boundary",
+    "error-handling-contract",
+    "error-handling-state",
+    "error-handling-failure",
+    "error-handling-security",
+    "error-handling-observability",
+    "error-handling-performance",
+    "error-handling-acceptance",
+    "security-boundary",
+    "security-contract",
+    "security-state",
+    "security-failure",
+    "security-security",
+    "security-observability",
+    "security-performance",
+    "security-acceptance",
+    "observability-boundary",
+    "observability-contract",
+    "observability-state",
+    "observability-failure",
+    "observability-security",
+    "observability-observability",
+    "observability-performance",
+    "observability-acceptance",
+    "performance-boundary",
+    "performance-contract",
+    "performance-state",
+    "performance-failure",
+    "performance-security",
+    "performance-observability",
+    "performance-performance",
+    "performance-acceptance",
+    "testing-boundary",
+    "testing-contract",
+    "testing-state",
+    "testing-failure",
+    "testing-security",
+    "testing-observability",
+    "testing-performance",
+    "testing-acceptance",
+    "build-system-boundary",
+    "build-system-contract",
+    "build-system-state",
+    "build-system-failure",
+    "build-system-security",
+    "build-system-observability",
+    "build-system-performance",
+    "build-system-acceptance",
+    "release-boundary",
+    "release-contract",
+    "release-state",
+    "release-failure",
+    "release-security",
+    "release-observability",
+    "release-performance",
+    "release-acceptance",
+    "operations-boundary",
+    "operations-contract",
+    "operations-state",
+    "operations-failure",
+    "operations-security",
+    "operations-observability",
+    "operations-performance",
+    "operations-acceptance",
+    "documentation-boundary",
+    "documentation-contract",
+    "documentation-state",
+    "documentation-failure",
+    "documentation-security",
+    "documentation-observability",
+    "documentation-performance",
+    "documentation-acceptance",
+    "inferred-counter-producer-boundary",
+    "inferred-counter-producer-contract",
+    "inferred-counter-producer-state",
+    "inferred-counter-producer-failure",
+    "inferred-counter-producer-security",
+    "inferred-counter-producer-observability",
+    "inferred-counter-producer-performance",
+    "inferred-counter-producer-acceptance",
+    "inferred-counter-consumer-boundary",
+    "inferred-counter-consumer-contract",
+    "inferred-counter-consumer-state",
+    "inferred-counter-consumer-failure",
+    "inferred-counter-consumer-security",
+    "inferred-counter-consumer-observability",
+    "inferred-counter-consumer-performance",
+    "inferred-counter-consumer-acceptance"
+  ],
+  "whole_architecture_verified": false
+}

@@ -1,0 +1,165 @@
+diff --git a/crates/integration/src/verified.rs b/crates/integration/src/verified.rs
+index feb99b5..334c45e 100644
+--- a/crates/integration/src/verified.rs
++++ b/crates/integration/src/verified.rs
+@@ -1342,6 +1342,19 @@ fn resolved_lock_inventory_counts_transitive_packages_and_rejects_empty() {
+     assert!(count_lock_packages(&[255]).is_err());
+ }
+ 
++// Compare filesystem identities rather than mixing canonical and lexical paths.
++// The caller supplies an already canonicalized cache path; the existing
++// regular-directory and read-only mount checks remain separate and mandatory.
++fn cargo_cache_location_allowed(path: &Path, kind: &str, cargo_home: Option<&Path>) -> bool {
++    path.file_name().is_some_and(|name| name == kind)
++        && path.parent().is_some_and(|parent| {
++            parent.file_name().is_some_and(|name| name == ".cargo")
++                || cargo_home
++                    .and_then(|home| home.canonicalize().ok())
++                    .is_some_and(|home| parent == home.as_path())
++        })
++}
++
+ fn mount_arg(path: &Path, target: &str, readonly: bool) -> Result<String, VerifiedRustError> {
+     let source = path.canonicalize()?.to_string_lossy().into_owned();
+     #[cfg(windows)]
+@@ -2001,11 +2014,9 @@ fn docker_build_internal(
+     }
+     if let Some(registry) = registry {
+         let path = registry.canonicalize()?;
+-        let valid_cargo_registry = path.file_name().is_some_and(|name| name == "registry")
+-            && path.parent().is_some_and(|parent| {
+-                parent.file_name().is_some_and(|name| name == ".cargo")
+-                    || std::env::var_os("CARGO_HOME").is_some_and(|home| parent == Path::new(&home))
+-            });
++        let cargo_home = std::env::var_os("CARGO_HOME");
++        let valid_cargo_registry =
++            cargo_cache_location_allowed(&path, "registry", cargo_home.as_deref().map(Path::new));
+         if !valid_cargo_registry {
+             return Err(VerifiedRustError::Unsafe(
+                 "cache mount must be a Cargo registry directory under .cargo or CARGO_HOME".into(),
+@@ -2017,15 +2028,13 @@ fn docker_build_internal(
+             ));
+         }
+         cmd.arg("--mount")
+-            .arg(mount_arg(&path, "/tmp/cargo/registry", true)?);
++            .arg(mount_arg(&path, "/registry-input", true)?);
+     }
+     if let Some(git_cache) = git_cache {
+         let path = git_cache.canonicalize()?;
+-        let valid_cargo_git = path.file_name().is_some_and(|name| name == "git")
+-            && path.parent().is_some_and(|parent| {
+-                parent.file_name().is_some_and(|name| name == ".cargo")
+-                    || std::env::var_os("CARGO_HOME").is_some_and(|home| parent == Path::new(&home))
+-            });
++        let cargo_home = std::env::var_os("CARGO_HOME");
++        let valid_cargo_git =
++            cargo_cache_location_allowed(&path, "git", cargo_home.as_deref().map(Path::new));
+         if !valid_cargo_git
+             || !path.is_dir()
+             || fs::symlink_metadata(&path)?.file_type().is_symlink()
+@@ -2039,6 +2048,19 @@ fn docker_build_internal(
+         cmd.arg("--mount")
+             .arg(mount_arg(&path, "/tmp/cargo/git", true)?);
+     }
++    // Cargo may have the reviewed archive but no extracted source directory.
++    // Keep the host registry immutable; unpack only into the existing bounded
++    // private tmpfs. Never copy pre-extracted host sources into the verifier.
++    // The strict archive/source provenance checks remain unchanged.
++    let staged_script;
++    let script = if registry.is_some() {
++        staged_script = format!(
++            "set -eu; mkdir -p /tmp/cargo/registry; for d in cache index; do if [ -d /registry-input/$d ]; then cp -R /registry-input/$d /tmp/cargo/registry/; fi; done; {script}"
++        );
++        staged_script.as_str()
++    } else {
++        script
++    };
+     cmd.args(["--entrypoint", "sh", image_id, "-c", script]);
+     let launched = cmd
+         .output()
+@@ -2117,6 +2139,85 @@ fn docker_build_internal(
+ mod tests {
+     use super::*;
+ 
++    // Explicit opt-in, owned fixture only; the preparation script supplies
++    // a synthetic registry containing an archive/index and no extracted source.
++    #[test]
++    #[ignore = "requires the pinned Docker image and owned cold-registry fixture"]
++    fn live_owned_cold_registry_archive_is_extracted_privately() {
++        let root = PathBuf::from(std::env::var_os("COMPOSER_OWNED_COLD_REGISTRY_ROOT").unwrap());
++        let home = root.join("cargo-home");
++        assert_eq!(PathBuf::from(std::env::var_os("CARGO_HOME").unwrap()), home);
++        let registry = home.join("registry");
++        assert!(!registry.join("src").exists());
++        let image = inspect_local_image_id().unwrap();
++        assert_eq!(
++            image,
++            "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7"
++        );
++        let logs = docker_build_strict(
++            &root.join("staged"),
++            &root.join("results"),
++            &registry,
++            None,
++            &image,
++            &nonroot_container_user().unwrap(),
++            false,
++        )
++        .unwrap();
++        println!("{logs}");
++        assert!(logs.contains("owned_archive_contract ... ok"), "{logs}");
++        assert!(!registry.join("src").exists());
++        assert!(!registry.join("host-write-probe").exists());
++        assert_eq!(
++            fs::read(root.join("staged/Cargo.lock")).unwrap(),
++            fs::read(root.join("results/Cargo.lock")).unwrap()
++        );
++    }
++
++    #[test]
++    fn canonical_cargo_cache_parent_accepts_only_existing_configured_home() {
++        let root = std::env::temp_dir().join(format!(
++            "composer-cache-path-{}-{}",
++            std::process::id(),
++            std::time::SystemTime::now()
++                .duration_since(std::time::UNIX_EPOCH)
++                .unwrap()
++                .as_nanos()
++        ));
++        let home = root.join("custom-home");
++        let sibling = root.join("unrelated-home");
++        let conventional = root.join(".cargo");
++        for kind in ["registry", "git"] {
++            for parent in [&home, &sibling, &conventional] {
++                fs::create_dir_all(parent.join(kind)).unwrap();
++            }
++            let cache = home.join(kind).canonicalize().unwrap();
++            let other = sibling.join(kind).canonicalize().unwrap();
++            let normal = conventional.join(kind).canonicalize().unwrap();
++            assert!(cargo_cache_location_allowed(&cache, kind, Some(&home)));
++            assert!(cargo_cache_location_allowed(
++                &cache,
++                kind,
++                Some(&home.join("."))
++            ));
++            assert!(!cargo_cache_location_allowed(&other, kind, Some(&home)));
++            assert!(!cargo_cache_location_allowed(&cache, kind, None));
++            assert!(!cargo_cache_location_allowed(
++                &cache,
++                kind,
++                Some(&root.join("missing"))
++            ));
++            assert!(!cargo_cache_location_allowed(&cache, "wrong", Some(&home)));
++            assert!(cargo_cache_location_allowed(&normal, kind, None));
++            #[cfg(windows)]
++            {
++                assert_ne!(cache.parent().unwrap(), home.as_path());
++                assert_eq!(cache.parent().unwrap(), home.canonicalize().unwrap());
++            }
++        }
++        fs::remove_dir_all(root).unwrap();
++    }
++
+     #[test]
+     fn bounded_verifier_memory_cannot_disable_resource_limits() {
+         assert_eq!(validated_verifier_memory_mb(None).unwrap(), 1024);

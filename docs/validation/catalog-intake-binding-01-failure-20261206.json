@@ -1,0 +1,34 @@
+{
+  "scope": "Real native graph-binding acceptance test on frozen four-capability catalog intake fixture, no upstream execution",
+  "source_commit": "55b66ba8ec1b8be90179efd6955b25fe9ce5ce6e",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "source_sha256": "d947ab44020abccb57d96db062617a9e486172ceb0abdc37612f9269d02a6035",
+  "test_binary_sha256": "f23b3203d8ce6fa0eb2427a1b77564b49a1263c9901762ce2df647706c062e01",
+  "model": "qwen2.5:3b-instruct",
+  "build_exit": 0,
+  "live_binding_exit": 101,
+  "live_binding_seconds": 11.58,
+  "failure": "model declined semantic mapping",
+  "log_sha256": "4b8ef29071a9a7d0099af9d9985ba40146f10d6f9dd1fba2d16c72cc4a41e767",
+  "default_orchestration_suite": {
+    "passed": 213,
+    "failed": 0,
+    "ignored": 63,
+    "exit": 0
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "expected_graph_edges": 3,
+  "verified_graph_edges": 0,
+  "negative_oracle_check_reached": false,
+  "execution_authorized": false,
+  "published": false,
+  "new_live_applications_verified": 0,
+  "limitations": [
+    "The live test is ignored by default and failed explicitly when invoked; no success credit for that test.",
+    "No production code modified; this is a reproducible opt-in failure test.",
+    "Concurrent read-only source discovery used the same local model; timings are not an isolated performance benchmark.",
+    "The failing exact semantic mapping stage has not been further isolated to a specific edge.",
+    "No full workspace rerun or independent review certification. Manual test diff review."
+  ]
+}

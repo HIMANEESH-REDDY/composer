@@ -1,0 +1,376 @@
+{
+  "stderr_sha256": "83793d157580ffc48bd06c16f6c6568452321426304a9a95636cbf1df2ab497b",
+  "failure": "reviewed JavaScript identity absent from bounded candidate pool",
+  "discovery": {
+    "approved_candidates": 0,
+    "attempted_queries": [
+      {
+        "description_search": false,
+        "query": "html escaping"
+      },
+      {
+        "description_search": false,
+        "query": "decode and escape HTML entities"
+      },
+      {
+        "description_search": false,
+        "query": "escape ampersands"
+      },
+      {
+        "description_search": false,
+        "query": "text content"
+      },
+      {
+        "description_search": false,
+        "query": "escape text"
+      },
+      {
+        "description_search": false,
+        "query": "content"
+      },
+      {
+        "description_search": false,
+        "query": "text"
+      },
+      {
+        "description_search": false,
+        "query": "html"
+      }
+    ],
+    "capability_gap": {
+      "bounded_search_complete": false,
+      "component_preflight_verified": false,
+      "decision": "resolve_discovery_uncertainty",
+      "dependency_blocked": false,
+      "eligible_remaining": 0,
+      "execution_uncertain": false,
+      "generation_authorized": false,
+      "global_absence_proven": false,
+      "search_uncertain": true,
+      "source_review_blocked": true
+    },
+    "contract_search_context": "Consumes decoded HTML character references and escapes them for HTML text content.",
+    "distinct_repositories": 21,
+    "eligible_candidates": 25,
+    "github_rejections": {
+      "js_probe_budget": 33,
+      "license_file_missing": 2,
+      "license_not_allowed_or_missing": 19,
+      "no_candidate_path": 10,
+      "no_repository_results": 1,
+      "protocol_not_eligible_or_unavailable": 1,
+      "repository_policy": 1,
+      "tree_entry_limit": 1
+    },
+    "graph_protocol_rejections": 0,
+    "inferred_purpose": "Consumes decoded HTML character references and escapes them for HTML text content.",
+    "npm_rejections": {},
+    "npm_release_tag_review_hints": [],
+    "protocol_inspection_cache_hits": 101,
+    "pypi_rejections": {},
+    "queries_attempted": 8,
+    "ranking_evidence": [
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "b42947eefa79efff01b3fe988c4c7e7b051ec8d8",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/component/escape-html.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "72ef66d4ccc47c9607140a9f3c33c2bbe695c0ca",
+        "declared_type_shortlist": false,
+        "entrypoint": "lib/index.js",
+        "metadata_match_score": 150,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/agnoster/ansi2html.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "c6e2b50d7b6f486afb3ddc92bfcfec89857b75d7",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 76,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/WebReflection/html-escaper.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "15a3b3ffb0c0ead9e999e215780f70c37a2d502f",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 153,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/wooorm/decode-named-character-reference.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7ac2ea3977fcac3d4c5be8d2a037812820c65f28",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/component/escape-html.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "ba9a4473850cb367936417e97f1f2191b7cc67dd",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/sindresorhus/escape-string-regexp.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "38ff9f2282540422031ed523f0060c7bb575e20f",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/chalk/strip-ansi.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "ac06283ba35bb8b6a0065343a4038e5fe91e3c87",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 150,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/syntax-tree/mdast-util-to-string.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "3d562a4c5d893f1dfd8fbc8b6629301052bf38e6",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/index.js",
+        "metadata_match_score": 153,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/claus/storyblok-rich-text-react-renderer.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "b7262718e48d5da88ad25c427702b3c754e2a404",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 153,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/abhinaba-ghosh/any-text.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "b94fe40ee6f0f39f5ef5f528089e6a47d965d351",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 150,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/martinandert/react-translate-component.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "df15375a9dd936c66307d7be3d30d586c8a2b918",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/escape.js",
+        "metadata_match_score": 150,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/wentongCloud/prompt-formatting-tool.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "df15375a9dd936c66307d7be3d30d586c8a2b918",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/html.js",
+        "metadata_match_score": 226,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/wentongCloud/prompt-formatting-tool.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "14b0a7b88e7e7bb1cae38681195951bff29ca2fd",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 75,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/jshttp/negotiator.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "b3a1af449be1144dd69a613a20ce3f792d7c40d4",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 75,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/jshttp/accepts.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "8ecfb7be98d6ec9278bea176098f0a768064db5d",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/fastify/fast-content-type-parse.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "6c3b6eb11f143600aeec2de6c2b484e9898ede43",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/michalsnik/vue-content-placeholders.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "11953fc5e393ea6e444fd7e92e191249ef49da57",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/sindresorhus/text-extensions.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7d61ece8d9f89788b7a209125ada4b0209038a9f",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/holepunchto/text-decoder.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "d0aca501906bb22067f759b394c7cf7f0f2904bf",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/typpo/textbelt.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "fb6a7256553d25b9daa7db4e4adcbaa819720fee",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/sindresorhus/html-tags.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "b5781f3cfbea9942deb6edca24b54ad6cf2ab4fd",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 78,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/wooorm/html-void-elements.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7cbd55348296c972d721a8717f367cca40874c0f",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/client/hls/adts.js",
+        "metadata_match_score": 0,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/Streamedian/html5_rtsp_player.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7cbd55348296c972d721a8717f367cca40874c0f",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/client/hls/id3.js",
+        "metadata_match_score": 0,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/Streamedian/html5_rtsp_player.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7cbd55348296c972d721a8717f367cca40874c0f",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/client/hls/pes_aac.js",
+        "metadata_match_score": 0,
+        "multi_argument_observations": null,
+        "repository": "https://github.com/Streamedian/html5_rtsp_player.git"
+      }
+    ],
+    "ranking_method": "bounded_metadata_term_overlap",
+    "registry_recovered_candidates": 0,
+    "registry_recovery_attempts": 2,
+    "reviewed_description": "Escape ampersands and angle brackets for HTML text content",
+    "search_failures": 0,
+    "semantic_rejections": 0,
+    "slot": 1
+  },
+  "recovery": [
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/html_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 0,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/html_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 1,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 5,
+      "outcome": "passed",
+      "slot": 0,
+      "stage": "independent_component_preflight"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "steps": [
+    {
+      "adapter": null,
+      "bundle": "scalar-application",
+      "dependencies": [],
+      "mapping": [],
+      "origins": {},
+      "route": {
+        "operation": "add_producer",
+        "path": "/api/add_producer",
+        "request": [
+          {
+            "description": "amount in add producer",
+            "kind": "integer",
+            "name": "amount"
+          }
+        ],
+        "response": [
+          {
+            "description": "result in add producer",
+            "kind": "integer",
+            "name": "result"
+          },
+          {
+            "description": "units in add producer",
+            "kind": "integer",
+            "name": "units"
+          }
+        ]
+      },
+      "service": "inferred-counter-producer",
+      "wave": 0
+    },
+    {
+      "adapter": "http-adapter-1.py",
+      "bundle": "scalar-application",
+      "dependencies": [
+        "inferred-counter-producer"
+      ],
+      "mapping": [
+        {
+          "kind": "integer",
+          "source": "units",
+          "target": "amount"
+        }
+      ],
+      "origins": {
+        "result": [
+          "inferred-counter-producer",
+          "result"
+        ],
+        "units": [
+          "inferred-counter-producer",
+          "units"
+        ]
+      },
+      "route": {
+        "operation": "add_consumer",
+        "path": "/api/add_consumer",
+        "request": [
+          {
+            "description": "amount in add consumer",
+            "kind": "integer",
+            "name": "amount"
+          }
+        ],
+        "response": [
+          {
+            "description": "result in add consumer",
+            "kind": "integer",
+            "name": "result"
+          },
+          {
+            "description": "units in add consumer",
+            "kind": "integer",
+            "name": "units"
+          }
+        ]
+      },
+      "service": "inferred-counter-consumer",
+      "wave": 1
+    }
+  ],
+  "version": 2
+}

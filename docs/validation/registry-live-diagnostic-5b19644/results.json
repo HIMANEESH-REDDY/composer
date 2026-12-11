@@ -1,0 +1,160 @@
+{
+  "base_commit": "5b19644fcb6b4955e1ff76487c36a55d02a637ea",
+  "model": "qwen2.5:3b-instruct",
+  "model_digest_prefix": "357c53fb659c",
+  "metadata_query": {
+    "query": "levenshtein",
+    "http_status": 200,
+    "names": [
+      "levenshtein",
+      "fuzzt",
+      "liblevenshtein",
+      "levenshtein-diff",
+      "fuzzy-score",
+      "levenshtein_lite",
+      "levenshtein_automata",
+      "strsim"
+    ],
+    "response_sha256": "a480ec66ec73226ef2770c38320d70d959bf71a1c5f03824c4a889fb415e2092"
+  },
+  "seeded_discovery": {
+    "passed": true,
+    "duration_seconds": 13.29,
+    "trace": [
+      "LIVE_RETRIEVAL [\"levenshtein\", \"edit\", \"distance\", \"fuzzt\", \"liblevenshtein\", \"levenshtein-diff\", \"fuzzy-score\", \"strsim\"]",
+      "LIVE_INITIAL_RANKING [\"levenshtein\", \"fuzzy-score\", \"fuzzt\"]",
+      "LIVE_RETAINED_BATCH [\"levenshtein-diff\", \"strsim\"]"
+    ],
+    "log_sha256": "f735f2431226a786116756046b843b962c6ef8154ff0e81d2c1ddfaedbd25585"
+  },
+  "unseeded_discovery": {
+    "passed": 1,
+    "total": 2,
+    "duration_seconds": 38.23,
+    "test_exit": "failure",
+    "events": [
+      {
+        "event": "CI_STAGE_SEARCH",
+        "language": "rust",
+        "terms": [
+          "uuid",
+          "levenshtein-distance",
+          "upstream-crate"
+        ]
+      },
+      {
+        "event": "CI_STAGE_POOL",
+        "language": "rust",
+        "names": [
+          "uuid",
+          "levenshtein",
+          "distance",
+          "upstream",
+          "stage",
+          "authentik-client",
+          "levenshtein-distance",
+          "nulid",
+          "levenshtein-rs",
+          "short-uuid",
+          "oxideav-cli-convert",
+          "mti",
+          "celers-cli",
+          "newtype-uuid",
+          "gts-macros"
+        ]
+      },
+      {
+        "event": "CI_STAGE_BATCH",
+        "language": "rust",
+        "names": [
+          "uuid",
+          "levenshtein",
+          "levenshtein-distance"
+        ]
+      },
+      {
+        "event": "CI_STAGE_BATCH",
+        "language": "rust",
+        "names": [
+          "levenshtein-rs",
+          "distance",
+          "mti"
+        ]
+      },
+      {
+        "event": "CI_STAGE_BATCH",
+        "language": "rust",
+        "names": [
+          "upstream",
+          "stage",
+          "short-uuid"
+        ]
+      },
+      {
+        "event": "CI_STAGE_RESULT",
+        "error": null,
+        "expected": "strsim",
+        "language": "rust",
+        "passed": false
+      },
+      {
+        "event": "CI_STAGE_SEARCH",
+        "language": "javascript",
+        "terms": [
+          "is-length-odd",
+          "reusable-lib-length-check",
+          "odd-length-check"
+        ]
+      },
+      {
+        "event": "CI_STAGE_POOL",
+        "language": "javascript",
+        "names": [
+          "length",
+          "is-length",
+          "odd",
+          "is-odd",
+          "reusable",
+          "lib",
+          "is-lib",
+          "check",
+          "typed-array-length",
+          "array-buffer-byte-length",
+          "wide-align",
+          "set-function-length",
+          "utf8-byte-length",
+          "data-view-byte-length",
+          "string-length",
+          "events-to-array"
+        ]
+      },
+      {
+        "event": "CI_STAGE_BATCH",
+        "language": "javascript",
+        "names": [
+          "is-odd",
+          "string-length",
+          "array-buffer-byte-length"
+        ]
+      },
+      {
+        "event": "CI_STAGE_RESULT",
+        "error": null,
+        "expected": "is-odd",
+        "language": "javascript",
+        "passed": true
+      }
+    ],
+    "log_sha256": "02db515efb2750d70e7857216ec5072769ec717124bb5bac3220b512005111e1"
+  },
+  "upstream_execution_attempted": false,
+  "production_code_changed": false,
+  "main_ci": {
+    "run_id": 48069793592,
+    "conclusion": "success"
+  },
+  "polyglot_ci": {
+    "run_id": 48069792422,
+    "status": "in_progress_at_check"
+  }
+}

@@ -1,0 +1,759 @@
+{
+    "model":  "Shuu12121/NightJar-CodeSearch-Embedding",
+    "revision":  "d53613dac376a7177fd7089664124200f1dfd5a3",
+    "export_source":  "b9522c84bad8b17d61373e2ebd7cf53d80c406d4",
+    "quantization":  "dynamic_int8",
+    "sha256":  "4232e176e2ebc27e80e340e83c806420df3d2f5b72bf4db2f005f23ce37f7e65",
+    "corpus_sha256":  "6541d61dd44070620782cb586775783174a9c79b6eacf05e49786d36d6a62b82",
+    "seconds":  4.275353200006066,
+    "strategies":  {
+                       "nightjar_int8_docs":  {
+                                                  "earlier":  {
+                                                                  "count":  11,
+                                                                  "top1":  6,
+                                                                  "top3":  10,
+                                                                  "mrr":  0.7196969696969697
+                                                              },
+                                                  "new":  {
+                                                              "count":  8,
+                                                              "top1":  5,
+                                                              "top3":  8,
+                                                              "mrr":  0.8125
+                                                          },
+                                                  "rows":  [
+                                                               {
+                                                                   "query":  "Measure the shared character-pair coefficient rather than edit operations",
+                                                                   "rank":  1,
+                                                                   "expected":  "strsim::sorensen_dice",
+                                                                   "selected":  "strsim::sorensen_dice",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.739372968673706,
+                                                                   "expected_score":  0.739372968673706
+                                                               },
+                                                               {
+                                                                   "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                                                                   "rank":  1,
+                                                                   "expected":  "crc32fast::hash",
+                                                                   "selected":  "crc32fast::hash",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.6891797184944153,
+                                                                   "expected_score":  0.6891797184944153
+                                                               },
+                                                               {
+                                                                   "query":  "Decide whether a code point may begin a Unicode programming-language identifier",
+                                                                   "rank":  1,
+                                                                   "expected":  "unicode-ident::is_xid_start",
+                                                                   "selected":  "unicode-ident::is_xid_start",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.7203115224838257,
+                                                                   "expected_score":  0.7203115224838257
+                                                               },
+                                                               {
+                                                                   "query":  "Score two texts by the proportion of neighboring letter pairs they have in common",
+                                                                   "rank":  2,
+                                                                   "expected":  "strsim::sorensen_dice",
+                                                                   "selected":  "strsim::jaro",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.7640732526779175,
+                                                                   "expected_score":  0.7345831394195557
+                                                               },
+                                                               {
+                                                                   "query":  "Return a similarity in the unit interval based on the fewest insertions, deletions and substitutions",
+                                                                   "rank":  3,
+                                                                   "expected":  "strsim::normalized_levenshtein",
+                                                                   "selected":  "strsim::jaro",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.7768469452857971,
+                                                                   "expected_score":  0.742591142654419
+                                                               },
+                                                               {
+                                                                   "query":  "Match nearby characters while accounting for transpositions without a prefix bonus",
+                                                                   "rank":  3,
+                                                                   "expected":  "strsim::jaro",
+                                                                   "selected":  "strsim::jaro_winkler",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.7295684218406677,
+                                                                   "expected_score":  0.656234860420227
+                                                               },
+                                                               {
+                                                                   "query":  "Increase a transposition-aware similarity score when the beginning of both words matches",
+                                                                   "rank":  4,
+                                                                   "expected":  "strsim::jaro_winkler",
+                                                                   "selected":  "strsim::normalized_levenshtein",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.7471733689308167,
+                                                                   "expected_score":  0.7001316547393799
+                                                               },
+                                                               {
+                                                                   "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                   "rank":  1,
+                                                                   "expected":  "crc32fast::hash",
+                                                                   "selected":  "crc32fast::hash",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.7340343594551086,
+                                                                   "expected_score":  0.7340343594551086
+                                                               },
+                                                               {
+                                                                   "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                   "rank":  1,
+                                                                   "expected":  "adler2::adler32_slice",
+                                                                   "selected":  "adler2::adler32_slice",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.6887431740760803,
+                                                                   "expected_score":  0.6887431740760803
+                                                               },
+                                                               {
+                                                                   "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                   "rank":  1,
+                                                                   "expected":  "unicode-ident::is_xid_start",
+                                                                   "selected":  "unicode-ident::is_xid_start",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.7682110667228699,
+                                                                   "expected_score":  0.7682110667228699
+                                                               },
+                                                               {
+                                                                   "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                   "rank":  2,
+                                                                   "expected":  "unicode-ident::is_xid_continue",
+                                                                   "selected":  "unicode-ident::is_xid_start",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.771090030670166,
+                                                                   "expected_score":  0.7583554983139038
+                                                               },
+                                                               {
+                                                                   "query":  "Compare transposed letters using matching windows and divide the transposition count by two",
+                                                                   "rank":  2,
+                                                                   "expected":  "strsim::jaro",
+                                                                   "selected":  "strsim::sorensen_dice",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.7117493152618408,
+                                                                   "expected_score":  0.6797723770141602
+                                                               },
+                                                               {
+                                                                   "query":  "Prefer the same leading letters, but only boost an already high base matching score",
+                                                                   "rank":  1,
+                                                                   "expected":  "strsim::jaro_winkler",
+                                                                   "selected":  "strsim::jaro_winkler",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.7460910677909851,
+                                                                   "expected_score":  0.7460910677909851
+                                                               },
+                                                               {
+                                                                   "query":  "Ignore isolated matching letters unless the neighboring two-letter fragments overlap",
+                                                                   "rank":  2,
+                                                                   "expected":  "strsim::sorensen_dice",
+                                                                   "selected":  "strsim::jaro",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.6592251658439636,
+                                                                   "expected_score":  0.6450758576393127
+                                                               },
+                                                               {
+                                                                   "query":  "Convert the minimum single-character edit count to similarity relative to the longer string",
+                                                                   "rank":  1,
+                                                                   "expected":  "strsim::normalized_levenshtein",
+                                                                   "selected":  "strsim::normalized_levenshtein",
+                                                                   "eligible_count":  4,
+                                                                   "top_score":  0.7530126571655273,
+                                                                   "expected_score":  0.7530126571655273
+                                                               },
+                                                               {
+                                                                   "query":  "Compute the reflected IEEE 32-bit polynomial checksum rather than an additive checksum",
+                                                                   "rank":  1,
+                                                                   "expected":  "crc32fast::hash",
+                                                                   "selected":  "crc32fast::hash",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.7262606024742126,
+                                                                   "expected_score":  0.7262606024742126
+                                                               },
+                                                               {
+                                                                   "query":  "Compute a two-accumulator modular checksum whose empty-buffer value is one",
+                                                                   "rank":  2,
+                                                                   "expected":  "adler2::adler32_slice",
+                                                                   "selected":  "crc32fast::hash",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.71428382396698,
+                                                                   "expected_score":  0.6835147142410278
+                                                               },
+                                                               {
+                                                                   "query":  "Check the Unicode property for starting a programming identifier, not its continuation",
+                                                                   "rank":  1,
+                                                                   "expected":  "unicode-ident::is_xid_start",
+                                                                   "selected":  "unicode-ident::is_xid_start",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.8000546097755432,
+                                                                   "expected_score":  0.8000546097755432
+                                                               },
+                                                               {
+                                                                   "query":  "Check the Unicode continuation property that permits combining marks and decimal digits",
+                                                                   "rank":  1,
+                                                                   "expected":  "unicode-ident::is_xid_continue",
+                                                                   "selected":  "unicode-ident::is_xid_continue",
+                                                                   "eligible_count":  2,
+                                                                   "top_score":  0.7874915599822998,
+                                                                   "expected_score":  0.7874915599822998
+                                                               }
+                                                           ]
+                                              },
+                       "nightjar_int8_source":  {
+                                                    "earlier":  {
+                                                                    "count":  11,
+                                                                    "top1":  5,
+                                                                    "top3":  11,
+                                                                    "mrr":  0.6969696969696969
+                                                                },
+                                                    "new":  {
+                                                                "count":  8,
+                                                                "top1":  6,
+                                                                "top3":  8,
+                                                                "mrr":  0.8541666666666666
+                                                            },
+                                                    "rows":  [
+                                                                 {
+                                                                     "query":  "Measure the shared character-pair coefficient rather than edit operations",
+                                                                     "rank":  1,
+                                                                     "expected":  "strsim::sorensen_dice",
+                                                                     "selected":  "strsim::sorensen_dice",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.7238644361495972,
+                                                                     "expected_score":  0.7238644361495972
+                                                                 },
+                                                                 {
+                                                                     "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                                                                     "rank":  1,
+                                                                     "expected":  "crc32fast::hash",
+                                                                     "selected":  "crc32fast::hash",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.6773515939712524,
+                                                                     "expected_score":  0.6773515939712524
+                                                                 },
+                                                                 {
+                                                                     "query":  "Decide whether a code point may begin a Unicode programming-language identifier",
+                                                                     "rank":  2,
+                                                                     "expected":  "unicode-ident::is_xid_start",
+                                                                     "selected":  "unicode-ident::is_xid_continue",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.7196632623672485,
+                                                                     "expected_score":  0.7188767194747925
+                                                                 },
+                                                                 {
+                                                                     "query":  "Score two texts by the proportion of neighboring letter pairs they have in common",
+                                                                     "rank":  1,
+                                                                     "expected":  "strsim::sorensen_dice",
+                                                                     "selected":  "strsim::sorensen_dice",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.7196683287620544,
+                                                                     "expected_score":  0.7196683287620544
+                                                                 },
+                                                                 {
+                                                                     "query":  "Return a similarity in the unit interval based on the fewest insertions, deletions and substitutions",
+                                                                     "rank":  2,
+                                                                     "expected":  "strsim::normalized_levenshtein",
+                                                                     "selected":  "strsim::jaro",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.7372399568557739,
+                                                                     "expected_score":  0.7322666645050049
+                                                                 },
+                                                                 {
+                                                                     "query":  "Match nearby characters while accounting for transpositions without a prefix bonus",
+                                                                     "rank":  3,
+                                                                     "expected":  "strsim::jaro",
+                                                                     "selected":  "strsim::jaro_winkler",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.7088146209716797,
+                                                                     "expected_score":  0.6231206655502319
+                                                                 },
+                                                                 {
+                                                                     "query":  "Increase a transposition-aware similarity score when the beginning of both words matches",
+                                                                     "rank":  3,
+                                                                     "expected":  "strsim::jaro_winkler",
+                                                                     "selected":  "strsim::sorensen_dice",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.7039421200752258,
+                                                                     "expected_score":  0.6782737970352173
+                                                                 },
+                                                                 {
+                                                                     "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                     "rank":  1,
+                                                                     "expected":  "crc32fast::hash",
+                                                                     "selected":  "crc32fast::hash",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.7078274488449097,
+                                                                     "expected_score":  0.7078274488449097
+                                                                 },
+                                                                 {
+                                                                     "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                     "rank":  2,
+                                                                     "expected":  "adler2::adler32_slice",
+                                                                     "selected":  "crc32fast::hash",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.682265043258667,
+                                                                     "expected_score":  0.668636679649353
+                                                                 },
+                                                                 {
+                                                                     "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                     "rank":  1,
+                                                                     "expected":  "unicode-ident::is_xid_start",
+                                                                     "selected":  "unicode-ident::is_xid_start",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.7509074807167053,
+                                                                     "expected_score":  0.7509074807167053
+                                                                 },
+                                                                 {
+                                                                     "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                     "rank":  2,
+                                                                     "expected":  "unicode-ident::is_xid_continue",
+                                                                     "selected":  "unicode-ident::is_xid_start",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.75173020362854,
+                                                                     "expected_score":  0.7483162879943848
+                                                                 },
+                                                                 {
+                                                                     "query":  "Compare transposed letters using matching windows and divide the transposition count by two",
+                                                                     "rank":  3,
+                                                                     "expected":  "strsim::jaro",
+                                                                     "selected":  "strsim::sorensen_dice",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.6984649896621704,
+                                                                     "expected_score":  0.6496126651763916
+                                                                 },
+                                                                 {
+                                                                     "query":  "Prefer the same leading letters, but only boost an already high base matching score",
+                                                                     "rank":  1,
+                                                                     "expected":  "strsim::jaro_winkler",
+                                                                     "selected":  "strsim::jaro_winkler",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.7124221324920654,
+                                                                     "expected_score":  0.7124221324920654
+                                                                 },
+                                                                 {
+                                                                     "query":  "Ignore isolated matching letters unless the neighboring two-letter fragments overlap",
+                                                                     "rank":  1,
+                                                                     "expected":  "strsim::sorensen_dice",
+                                                                     "selected":  "strsim::sorensen_dice",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.6264013648033142,
+                                                                     "expected_score":  0.6264013648033142
+                                                                 },
+                                                                 {
+                                                                     "query":  "Convert the minimum single-character edit count to similarity relative to the longer string",
+                                                                     "rank":  1,
+                                                                     "expected":  "strsim::normalized_levenshtein",
+                                                                     "selected":  "strsim::normalized_levenshtein",
+                                                                     "eligible_count":  4,
+                                                                     "top_score":  0.7407347559928894,
+                                                                     "expected_score":  0.7407347559928894
+                                                                 },
+                                                                 {
+                                                                     "query":  "Compute the reflected IEEE 32-bit polynomial checksum rather than an additive checksum",
+                                                                     "rank":  1,
+                                                                     "expected":  "crc32fast::hash",
+                                                                     "selected":  "crc32fast::hash",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.7011740207672119,
+                                                                     "expected_score":  0.7011740207672119
+                                                                 },
+                                                                 {
+                                                                     "query":  "Compute a two-accumulator modular checksum whose empty-buffer value is one",
+                                                                     "rank":  2,
+                                                                     "expected":  "adler2::adler32_slice",
+                                                                     "selected":  "crc32fast::hash",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.7232640981674194,
+                                                                     "expected_score":  0.6723294854164124
+                                                                 },
+                                                                 {
+                                                                     "query":  "Check the Unicode property for starting a programming identifier, not its continuation",
+                                                                     "rank":  1,
+                                                                     "expected":  "unicode-ident::is_xid_start",
+                                                                     "selected":  "unicode-ident::is_xid_start",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.7732415199279785,
+                                                                     "expected_score":  0.7732415199279785
+                                                                 },
+                                                                 {
+                                                                     "query":  "Check the Unicode continuation property that permits combining marks and decimal digits",
+                                                                     "rank":  1,
+                                                                     "expected":  "unicode-ident::is_xid_continue",
+                                                                     "selected":  "unicode-ident::is_xid_continue",
+                                                                     "eligible_count":  2,
+                                                                     "top_score":  0.7527567148208618,
+                                                                     "expected_score":  0.7527567148208618
+                                                                 }
+                                                             ]
+                                                },
+                       "nightjar_int8_enriched":  {
+                                                      "earlier":  {
+                                                                      "count":  11,
+                                                                      "top1":  5,
+                                                                      "top3":  11,
+                                                                      "mrr":  0.6818181818181818
+                                                                  },
+                                                      "new":  {
+                                                                  "count":  8,
+                                                                  "top1":  6,
+                                                                  "top3":  8,
+                                                                  "mrr":  0.8541666666666666
+                                                              },
+                                                      "rows":  [
+                                                                   {
+                                                                       "query":  "Measure the shared character-pair coefficient rather than edit operations",
+                                                                       "rank":  1,
+                                                                       "expected":  "strsim::sorensen_dice",
+                                                                       "selected":  "strsim::sorensen_dice",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.7303468585014343,
+                                                                       "expected_score":  0.7303468585014343
+                                                                   },
+                                                                   {
+                                                                       "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                                                                       "rank":  1,
+                                                                       "expected":  "crc32fast::hash",
+                                                                       "selected":  "crc32fast::hash",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7011387348175049,
+                                                                       "expected_score":  0.7011387348175049
+                                                                   },
+                                                                   {
+                                                                       "query":  "Decide whether a code point may begin a Unicode programming-language identifier",
+                                                                       "rank":  2,
+                                                                       "expected":  "unicode-ident::is_xid_start",
+                                                                       "selected":  "unicode-ident::is_xid_continue",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7352586984634399,
+                                                                       "expected_score":  0.733343243598938
+                                                                   },
+                                                                   {
+                                                                       "query":  "Score two texts by the proportion of neighboring letter pairs they have in common",
+                                                                       "rank":  3,
+                                                                       "expected":  "strsim::sorensen_dice",
+                                                                       "selected":  "strsim::jaro_winkler",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.7371953725814819,
+                                                                       "expected_score":  0.7291110754013062
+                                                                   },
+                                                                   {
+                                                                       "query":  "Return a similarity in the unit interval based on the fewest insertions, deletions and substitutions",
+                                                                       "rank":  2,
+                                                                       "expected":  "strsim::normalized_levenshtein",
+                                                                       "selected":  "strsim::jaro",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.7631950378417969,
+                                                                       "expected_score":  0.757921040058136
+                                                                   },
+                                                                   {
+                                                                       "query":  "Match nearby characters while accounting for transpositions without a prefix bonus",
+                                                                       "rank":  3,
+                                                                       "expected":  "strsim::jaro",
+                                                                       "selected":  "strsim::jaro_winkler",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.7107571363449097,
+                                                                       "expected_score":  0.6616889238357544
+                                                                   },
+                                                                   {
+                                                                       "query":  "Increase a transposition-aware similarity score when the beginning of both words matches",
+                                                                       "rank":  3,
+                                                                       "expected":  "strsim::jaro_winkler",
+                                                                       "selected":  "strsim::sorensen_dice",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.7333735227584839,
+                                                                       "expected_score":  0.7306819558143616
+                                                                   },
+                                                                   {
+                                                                       "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                       "rank":  2,
+                                                                       "expected":  "crc32fast::hash",
+                                                                       "selected":  "adler2::adler32_slice",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.719247579574585,
+                                                                       "expected_score":  0.7100401520729065
+                                                                   },
+                                                                   {
+                                                                       "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                       "rank":  1,
+                                                                       "expected":  "adler2::adler32_slice",
+                                                                       "selected":  "adler2::adler32_slice",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.6850707530975342,
+                                                                       "expected_score":  0.6850707530975342
+                                                                   },
+                                                                   {
+                                                                       "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                       "rank":  1,
+                                                                       "expected":  "unicode-ident::is_xid_start",
+                                                                       "selected":  "unicode-ident::is_xid_start",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7637151479721069,
+                                                                       "expected_score":  0.7637151479721069
+                                                                   },
+                                                                   {
+                                                                       "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                       "rank":  1,
+                                                                       "expected":  "unicode-ident::is_xid_continue",
+                                                                       "selected":  "unicode-ident::is_xid_continue",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7535285949707031,
+                                                                       "expected_score":  0.7535285949707031
+                                                                   },
+                                                                   {
+                                                                       "query":  "Compare transposed letters using matching windows and divide the transposition count by two",
+                                                                       "rank":  3,
+                                                                       "expected":  "strsim::jaro",
+                                                                       "selected":  "strsim::sorensen_dice",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.698375403881073,
+                                                                       "expected_score":  0.6645455360412598
+                                                                   },
+                                                                   {
+                                                                       "query":  "Prefer the same leading letters, but only boost an already high base matching score",
+                                                                       "rank":  1,
+                                                                       "expected":  "strsim::jaro_winkler",
+                                                                       "selected":  "strsim::jaro_winkler",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.6934021711349487,
+                                                                       "expected_score":  0.6934021711349487
+                                                                   },
+                                                                   {
+                                                                       "query":  "Ignore isolated matching letters unless the neighboring two-letter fragments overlap",
+                                                                       "rank":  1,
+                                                                       "expected":  "strsim::sorensen_dice",
+                                                                       "selected":  "strsim::sorensen_dice",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.6474405527114868,
+                                                                       "expected_score":  0.6474405527114868
+                                                                   },
+                                                                   {
+                                                                       "query":  "Convert the minimum single-character edit count to similarity relative to the longer string",
+                                                                       "rank":  1,
+                                                                       "expected":  "strsim::normalized_levenshtein",
+                                                                       "selected":  "strsim::normalized_levenshtein",
+                                                                       "eligible_count":  4,
+                                                                       "top_score":  0.7704731822013855,
+                                                                       "expected_score":  0.7704731822013855
+                                                                   },
+                                                                   {
+                                                                       "query":  "Compute the reflected IEEE 32-bit polynomial checksum rather than an additive checksum",
+                                                                       "rank":  1,
+                                                                       "expected":  "crc32fast::hash",
+                                                                       "selected":  "crc32fast::hash",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7320399284362793,
+                                                                       "expected_score":  0.7320399284362793
+                                                                   },
+                                                                   {
+                                                                       "query":  "Compute a two-accumulator modular checksum whose empty-buffer value is one",
+                                                                       "rank":  2,
+                                                                       "expected":  "adler2::adler32_slice",
+                                                                       "selected":  "crc32fast::hash",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7230955362319946,
+                                                                       "expected_score":  0.6923983693122864
+                                                                   },
+                                                                   {
+                                                                       "query":  "Check the Unicode property for starting a programming identifier, not its continuation",
+                                                                       "rank":  1,
+                                                                       "expected":  "unicode-ident::is_xid_start",
+                                                                       "selected":  "unicode-ident::is_xid_start",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7787714004516602,
+                                                                       "expected_score":  0.7787714004516602
+                                                                   },
+                                                                   {
+                                                                       "query":  "Check the Unicode continuation property that permits combining marks and decimal digits",
+                                                                       "rank":  1,
+                                                                       "expected":  "unicode-ident::is_xid_continue",
+                                                                       "selected":  "unicode-ident::is_xid_continue",
+                                                                       "eligible_count":  2,
+                                                                       "top_score":  0.7420725226402283,
+                                                                       "expected_score":  0.7420725226402283
+                                                                   }
+                                                               ]
+                                                  },
+                       "nightjar_int8_package_context":  {
+                                                             "earlier":  {
+                                                                             "count":  11,
+                                                                             "top1":  6,
+                                                                             "top3":  10,
+                                                                             "mrr":  0.7348484848484849
+                                                                         },
+                                                             "new":  {
+                                                                         "count":  8,
+                                                                         "top1":  5,
+                                                                         "top3":  7,
+                                                                         "mrr":  0.78125
+                                                                     },
+                                                             "rows":  [
+                                                                          {
+                                                                              "query":  "Measure the shared character-pair coefficient rather than edit operations",
+                                                                              "rank":  1,
+                                                                              "expected":  "strsim::sorensen_dice",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.7116028666496277,
+                                                                              "expected_score":  0.7116028666496277
+                                                                          },
+                                                                          {
+                                                                              "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                                                                              "rank":  2,
+                                                                              "expected":  "crc32fast::hash",
+                                                                              "selected":  "adler2::adler32_slice",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.6922847032546997,
+                                                                              "expected_score":  0.6722825169563293
+                                                                          },
+                                                                          {
+                                                                              "query":  "Decide whether a code point may begin a Unicode programming-language identifier",
+                                                                              "rank":  1,
+                                                                              "expected":  "unicode-ident::is_xid_start",
+                                                                              "selected":  "unicode-ident::is_xid_start",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7483668327331543,
+                                                                              "expected_score":  0.7483668327331543
+                                                                          },
+                                                                          {
+                                                                              "query":  "Score two texts by the proportion of neighboring letter pairs they have in common",
+                                                                              "rank":  1,
+                                                                              "expected":  "strsim::sorensen_dice",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.734039843082428,
+                                                                              "expected_score":  0.734039843082428
+                                                                          },
+                                                                          {
+                                                                              "query":  "Return a similarity in the unit interval based on the fewest insertions, deletions and substitutions",
+                                                                              "rank":  3,
+                                                                              "expected":  "strsim::normalized_levenshtein",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.7490573525428772,
+                                                                              "expected_score":  0.7327725887298584
+                                                                          },
+                                                                          {
+                                                                              "query":  "Match nearby characters while accounting for transpositions without a prefix bonus",
+                                                                              "rank":  4,
+                                                                              "expected":  "strsim::jaro",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.6747986078262329,
+                                                                              "expected_score":  0.6381516456604004
+                                                                          },
+                                                                          {
+                                                                              "query":  "Increase a transposition-aware similarity score when the beginning of both words matches",
+                                                                              "rank":  2,
+                                                                              "expected":  "strsim::jaro_winkler",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.7206898331642151,
+                                                                              "expected_score":  0.7134193181991577
+                                                                          },
+                                                                          {
+                                                                              "query":  "Calculate a 32-bit integrity check with the polynomial used in gzip",
+                                                                              "rank":  1,
+                                                                              "expected":  "crc32fast::hash",
+                                                                              "selected":  "crc32fast::hash",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7491847276687622,
+                                                                              "expected_score":  0.7491847276687622
+                                                                          },
+                                                                          {
+                                                                              "query":  "Compute the checksum formed from two running sums modulo 65521",
+                                                                              "rank":  1,
+                                                                              "expected":  "adler2::adler32_slice",
+                                                                              "selected":  "adler2::adler32_slice",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.6912145614624023,
+                                                                              "expected_score":  0.6912145614624023
+                                                                          },
+                                                                          {
+                                                                              "query":  "Can this character occupy the first position of a Unicode identifier?",
+                                                                              "rank":  1,
+                                                                              "expected":  "unicode-ident::is_xid_start",
+                                                                              "selected":  "unicode-ident::is_xid_start",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7389864325523376,
+                                                                              "expected_score":  0.7389864325523376
+                                                                          },
+                                                                          {
+                                                                              "query":  "Can this character occur after the first character in a Unicode identifier, including digits?",
+                                                                              "rank":  2,
+                                                                              "expected":  "unicode-ident::is_xid_continue",
+                                                                              "selected":  "unicode-ident::is_xid_start",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7459450960159302,
+                                                                              "expected_score":  0.7333134412765503
+                                                                          },
+                                                                          {
+                                                                              "query":  "Compare transposed letters using matching windows and divide the transposition count by two",
+                                                                              "rank":  4,
+                                                                              "expected":  "strsim::jaro",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.6326324939727783,
+                                                                              "expected_score":  0.5884172916412354
+                                                                          },
+                                                                          {
+                                                                              "query":  "Prefer the same leading letters, but only boost an already high base matching score",
+                                                                              "rank":  2,
+                                                                              "expected":  "strsim::jaro_winkler",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.6894057393074036,
+                                                                              "expected_score":  0.6495652198791504
+                                                                          },
+                                                                          {
+                                                                              "query":  "Ignore isolated matching letters unless the neighboring two-letter fragments overlap",
+                                                                              "rank":  1,
+                                                                              "expected":  "strsim::sorensen_dice",
+                                                                              "selected":  "strsim::sorensen_dice",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.6561909317970276,
+                                                                              "expected_score":  0.6561909317970276
+                                                                          },
+                                                                          {
+                                                                              "query":  "Convert the minimum single-character edit count to similarity relative to the longer string",
+                                                                              "rank":  1,
+                                                                              "expected":  "strsim::normalized_levenshtein",
+                                                                              "selected":  "strsim::normalized_levenshtein",
+                                                                              "eligible_count":  4,
+                                                                              "top_score":  0.7268747091293335,
+                                                                              "expected_score":  0.7268747091293335
+                                                                          },
+                                                                          {
+                                                                              "query":  "Compute the reflected IEEE 32-bit polynomial checksum rather than an additive checksum",
+                                                                              "rank":  1,
+                                                                              "expected":  "crc32fast::hash",
+                                                                              "selected":  "crc32fast::hash",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7585389614105225,
+                                                                              "expected_score":  0.7585389614105225
+                                                                          },
+                                                                          {
+                                                                              "query":  "Compute a two-accumulator modular checksum whose empty-buffer value is one",
+                                                                              "rank":  1,
+                                                                              "expected":  "adler2::adler32_slice",
+                                                                              "selected":  "adler2::adler32_slice",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7118189334869385,
+                                                                              "expected_score":  0.7118189334869385
+                                                                          },
+                                                                          {
+                                                                              "query":  "Check the Unicode property for starting a programming identifier, not its continuation",
+                                                                              "rank":  1,
+                                                                              "expected":  "unicode-ident::is_xid_start",
+                                                                              "selected":  "unicode-ident::is_xid_start",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7798196077346802,
+                                                                              "expected_score":  0.7798196077346802
+                                                                          },
+                                                                          {
+                                                                              "query":  "Check the Unicode continuation property that permits combining marks and decimal digits",
+                                                                              "rank":  2,
+                                                                              "expected":  "unicode-ident::is_xid_continue",
+                                                                              "selected":  "unicode-ident::is_xid_start",
+                                                                              "eligible_count":  2,
+                                                                              "top_score":  0.7320570945739746,
+                                                                              "expected_score":  0.7227851748466492
+                                                                          }
+                                                                      ]
+                                                         }
+                   }
+}

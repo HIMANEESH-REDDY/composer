@@ -1,0 +1,30 @@
+{
+  "scope": "metadata-only replay of current first-mismatch unique-reviewed-replacement ordering and four-retry budget, using hypothetical candidate inventory; not actual production verifier execution",
+  "attempts": [
+    {
+      "original": "memchr@2.8.4",
+      "candidate": "memchr@2.8.3",
+      "exit": 0,
+      "stderr": "    Updating crates.io index\n Downgrading memchr v2.8.4 -> v2.8.3\n"
+    },
+    {
+      "original": "serde_json@1.0.157",
+      "candidate": "serde_json@1.0.154",
+      "exit": 0,
+      "stderr": "    Updating crates.io index\n Downgrading serde_json v1.0.157 -> v1.0.154\nnote: pass `--verbose` to see 1 unchanged dependencies behind latest\n"
+    },
+    {
+      "original": "trybuild@1.0.126",
+      "candidate": "trybuild@1.0.125",
+      "exit": 0,
+      "stderr": "    Updating crates.io index\n Downgrading trybuild v1.0.126 -> v1.0.125\nnote: pass `--verbose` to see 2 unchanged dependencies behind latest\n"
+    }
+  ],
+  "exact_candidate_match": true,
+  "missing": [],
+  "extra": [],
+  "changed_hashes": [],
+  "source_executed": false,
+  "inventory_changed": false,
+  "authorization_received": false
+}

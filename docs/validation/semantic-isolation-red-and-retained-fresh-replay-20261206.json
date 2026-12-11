@@ -1,0 +1,302 @@
+{
+  "scope": "Fresh static exact-Git-blob comparison, negative boundary regression, and behavioral replay of three retained applications. No constructor invocation or new source execution approval.",
+  "local_repository_commit": "50c330eaaf9bad6129785ef14dfe155f08d1ebed",
+  "static": {
+    "upstream_revision": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+    "method": "git cat-file blob <pinned revision>:<source_path> compared byte-for-byte to each manifest-listed capsule file, and SHA-256 independently recomputed",
+    "files": [
+      {
+        "path": "requirements.txt",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "setup.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "LICENSE",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/__init__.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/banners.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/main.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/modules/__init__.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/modules/base64_module.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/modules/binary_module.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/modules/hex_module.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/modules/html_module.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/modules/rot_module.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      },
+      {
+        "path": "codecrafter/modules/url_module.py",
+        "matches_git_blob": true,
+        "manifest_matches": true
+      }
+    ],
+    "exact_byte_matches": 13,
+    "source_files": 10,
+    "excluded_cli_absent": false,
+    "unresolved_imports": 8,
+    "unfollowed_references": 122,
+    "regression_exit": 1,
+    "raw_report_sha256": "ca4f1c94c726804f75ab792829eda0b4dfa2162067eb66f56f70f110e0b15b95",
+    "finding": "Package initializer imports .main; whole-file closure consequently includes CLI and unrelated modules. Removing the initializer without proving behavioral equivalence is unsafe."
+  },
+  "replay": {
+    "runner": "tests/run_retained_publication_live_replay.py",
+    "method": "Import the existing runner, replace CASES with the inputs and expected intermediate and final values below, invoke main with retained artifact root and fresh report path. Runner verifies retained publication and image identity, copies manifest-verified bytes, runs offline read-only Docker components and compares independently supplied outputs.",
+    "docker_server": "29.10.1",
+    "elapsed_combined_process_seconds": 19.52,
+    "exit": 0,
+    "raw_report_sha256": "10b0cf6c32435800500649653bab9134f7a3c6a333f4612b9d8b120e266fce5f",
+    "observations": [
+      {
+        "application": "number-to-words",
+        "trial": "nw3",
+        "input": "7",
+        "expected": [
+          7,
+          "seven"
+        ],
+        "observed": [
+          7,
+          "seven"
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          0.903,
+          1.4762
+        ],
+        "passed": true
+      },
+      {
+        "application": "number-to-words",
+        "trial": "nw3",
+        "input": "42",
+        "expected": [
+          42,
+          "forty-two"
+        ],
+        "observed": [
+          42,
+          "forty-two"
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          0.6426,
+          1.1669
+        ],
+        "passed": true
+      },
+      {
+        "application": "number-to-words",
+        "trial": "nw3",
+        "input": "99",
+        "expected": [
+          99,
+          "ninety-nine"
+        ],
+        "observed": [
+          99,
+          "ninety-nine"
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          0.6887,
+          1.3418
+        ],
+        "passed": true
+      },
+      {
+        "application": "roman-parity",
+        "trial": "rp2",
+        "input": "XVI",
+        "expected": [
+          16,
+          true
+        ],
+        "observed": [
+          16,
+          true
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          0.8317,
+          0.7221
+        ],
+        "passed": true
+      },
+      {
+        "application": "roman-parity",
+        "trial": "rp2",
+        "input": "XXI",
+        "expected": [
+          21,
+          false
+        ],
+        "observed": [
+          21,
+          false
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          0.7667,
+          0.6393
+        ],
+        "passed": true
+      },
+      {
+        "application": "roman-parity",
+        "trial": "rp2",
+        "input": "CD",
+        "expected": [
+          400,
+          true
+        ],
+        "observed": [
+          400,
+          true
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          0.8295,
+          0.7102
+        ],
+        "passed": true
+      },
+      {
+        "application": "entity-escape",
+        "trial": "hc-e05cb3",
+        "input": "A &amp; B &#60;C&#62;",
+        "expected": [
+          "A & B <C>",
+          "A &amp; B &lt;C&gt;"
+        ],
+        "observed": [
+          "A & B <C>",
+          "A &amp; B &lt;C&gt;"
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          1.3159,
+          0.7178
+        ],
+        "passed": true
+      },
+      {
+        "application": "entity-escape",
+        "trial": "hc-e05cb3",
+        "input": "&#65;&#x42;",
+        "expected": [
+          "AB",
+          "AB"
+        ],
+        "observed": [
+          "AB",
+          "AB"
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          1.1852,
+          0.682
+        ],
+        "passed": true
+      },
+      {
+        "application": "entity-escape",
+        "trial": "hc-e05cb3",
+        "input": "",
+        "expected": [
+          "",
+          ""
+        ],
+        "observed": [
+          "",
+          ""
+        ],
+        "node_exit_codes": [
+          0,
+          0
+        ],
+        "node_seconds": [
+          1.1421,
+          0.7039
+        ],
+        "passed": true
+      }
+    ],
+    "graph_cases_passed": 9,
+    "graph_cases_total": 9,
+    "node_outputs_passed": 18,
+    "node_executions": 18
+  },
+  "limitations": [
+    "Replays exercise previously published bundles, not a newly extracted CodeCrafter capsule or new construction.",
+    "Static comparison proves exact file bytes for this capsule but does not establish universal source attestation.",
+    "No production code changes, workspace suite or catalog trial 4 in this run.",
+    "No minimum semantic boundary established, standard library classification remains unresolved, and no independent release certification."
+  ],
+  "next": "Use the existing authorized construction gate before widening architecture. Preserve initializer semantics; verify any isolation fix using a fail-closed, independently checked runtime contract and exact source identity."
+}

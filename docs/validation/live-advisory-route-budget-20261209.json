@@ -1,0 +1,249 @@
+﻿{
+    "run":  {
+                "source_revision":  "2c97e3957170f70ac3a9b7c0238bbabc57044459",
+                "executable_sha256":  "5d5cfee743fa7dc53e3d5337826a09ef8f844bb58254869931526583b814b45b",
+                "model":  "qwen2.5:3b-instruct",
+                "model_digest":  "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+                "request_sha256":  "e78123ac2bcd915ab732d1c3f877d8a60268bb93107a15a804653a26842bb5b4",
+                "baseline_request_sha256":  "476837d1348d43c95e9ed9bf21e1b9154ec799be0dcb3e0238b68ccc997bd226",
+                "elapsed_seconds":  62.23400000000038,
+                "exit_code":  0,
+                "metadata_budget_ms":  20000,
+                "deadline_seconds":  120,
+                "target_unchanged":  true,
+                "publication_absent":  true,
+                "execution_authorized":  false,
+                "behavior_verified":  false,
+                "report_sha256":  "1ab314e3442c8b72fe2ba9fa183e97d9ab2d3b0e4265482b895b848a38c54b6f",
+                "trace_sha256":  "ba50ad5798422136fb53f90d9f6917dd4e8e893e1da3bb84af561def5d824379"
+            },
+    "cli_build_seconds":  79.6232024,
+    "new_graph_regressions_passed":  20,
+    "combined_distinct_regressions_passed":  39,
+    "graph_log_sha256":  "20d9dbc376c6bc22363063cfbb9019305a65f9ee1c20c9dc5bfd568e0df02c35",
+    "previous_seconds":  60.828,
+    "current_seconds":  62.23400000000038,
+    "previous_initial_npm_ms":  15505,
+    "current_initial_npm_ms":  10034,
+    "previous_query_counts":  [
+                                  2,
+                                  1
+                              ],
+    "current_query_counts":  [
+                                 2,
+                                 3
+                             ],
+    "previous_candidate_entries":  8,
+    "current_candidate_entries":  7,
+    "previous_relevant_slot_coverage":  2,
+    "retained_previously_statically_reviewed_slots":  2,
+    "total_slots":  2,
+    "metadata_cache":  {
+                           "bytes":  107748,
+                           "hits":  14,
+                           "misses":  67,
+                           "not_found_hits":  0,
+                           "stored":  44
+                       },
+    "diagnostics":  [
+                        {
+                            "metadata_budget_exhausted":  true,
+                            "metadata_elapsed_ms":  20085,
+                            "registry_route_budget_exhaustions":  1,
+                            "search_failures":  0,
+                            "eligible_candidates":  4,
+                            "distinct_repositories":  3,
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "convert camelcase"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "snake case"
+                                                      }
+                                                  ],
+                            "search_incomplete":  true,
+                            "slot":  0
+                        },
+                        {
+                            "metadata_budget_exhausted":  true,
+                            "metadata_elapsed_ms":  20035,
+                            "registry_route_budget_exhaustions":  3,
+                            "search_failures":  2,
+                            "eligible_candidates":  3,
+                            "distinct_repositories":  3,
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count utf 8 bytes"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count utf8 bytes string"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count utf"
+                                                      }
+                                                  ],
+                            "search_incomplete":  true,
+                            "slot":  1
+                        }
+                    ],
+    "slots":  [
+                  {
+                      "candidates":  [
+                                         {
+                                             "entrypoint":  "casefy/casefy.py",
+                                             "commit":  "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+                                             "repository":  "https://github.com/dmlls/python-casefy.git"
+                                         },
+                                         {
+                                             "entrypoint":  "src/caseutil/cases.py",
+                                             "commit":  "79b91361862dc1af6a9bb6643dcb4b07fce9684f",
+                                             "repository":  "https://github.com/makukha/caseutil.git"
+                                         },
+                                         {
+                                             "entrypoint":  "camel_and_snake/converter.py",
+                                             "commit":  "d688bf280f9c4b206d6036ba9b1174462167fba8",
+                                             "repository":  "https://github.com/Cphayim/camel-and-snake.git"
+                                         },
+                                         {
+                                             "entrypoint":  "docsubfile.py",
+                                             "commit":  "79b91361862dc1af6a9bb6643dcb4b07fce9684f",
+                                             "repository":  "https://github.com/makukha/caseutil.git"
+                                         }
+                                     ],
+                      "description":  "Convert camelCase identifier to snake_case"
+                  },
+                  {
+                      "candidates":  [
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "caa6c6253d48d593e46347ca68e3530f87173670",
+                                             "repository":  "https://github.com/RReverser/buffer-utf8-length.git"
+                                         },
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "1467cee87fbd4a3c9491434629678ca4089d3c03",
+                                             "repository":  "https://github.com/kuaai/amazon-search-terms-bytes-counter.git"
+                                         },
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "eea97ce853db3820e55eb219d41510698b72fca3",
+                                             "repository":  "https://github.com/miktam/sizeof.git"
+                                         }
+                                     ],
+                      "description":  "Count UTF-8 bytes in a string"
+                  }
+              ],
+    "stage_timings":  [
+                          {
+                              "elapsed_ms":  7050,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  0,
+                              "slot":  0,
+                              "stage":  "infer_slot_queries"
+                          },
+                          {
+                              "elapsed_ms":  976,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  1,
+                              "slot":  0,
+                              "stage":  "pypi_search"
+                          },
+                          {
+                              "elapsed_ms":  13810,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  1,
+                              "slot":  0,
+                              "stage":  "github_python_search"
+                          },
+                          {
+                              "elapsed_ms":  2619,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  2,
+                              "slot":  0,
+                              "stage":  "pypi_search"
+                          },
+                          {
+                              "elapsed_ms":  2612,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  2,
+                              "slot":  0,
+                              "stage":  "github_python_search"
+                          },
+                          {
+                              "elapsed_ms":  6800,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  0,
+                              "slot":  1,
+                              "stage":  "infer_slot_queries"
+                          },
+                          {
+                              "elapsed_ms":  10034,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  1,
+                              "slot":  1,
+                              "stage":  "npm_search"
+                          },
+                          {
+                              "elapsed_ms":  4090,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  1,
+                              "slot":  1,
+                              "stage":  "github_javascript_search"
+                          },
+                          {
+                              "elapsed_ms":  1834,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  2,
+                              "slot":  1,
+                              "stage":  "npm_search"
+                          },
+                          {
+                              "elapsed_ms":  725,
+                              "ok":  true,
+                              "phase":  "finish",
+                              "query_index":  2,
+                              "slot":  1,
+                              "stage":  "github_javascript_search"
+                          },
+                          {
+                              "elapsed_ms":  575,
+                              "ok":  false,
+                              "phase":  "finish",
+                              "query_index":  3,
+                              "slot":  1,
+                              "stage":  "npm_search"
+                          },
+                          {
+                              "elapsed_ms":  530,
+                              "ok":  false,
+                              "phase":  "finish",
+                              "query_index":  3,
+                              "slot":  1,
+                              "stage":  "github_javascript_search"
+                          }
+                      ],
+    "limitations":  [
+                        "Single matched replay; total duration increased",
+                        "Both slot budgets exhausted",
+                        "New candidate not independently adjudicated; no candidate precision claim",
+                        "Retained relevant source identities are static evidence only",
+                        "Full suite and unfamiliar construction not verified"
+                    ],
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

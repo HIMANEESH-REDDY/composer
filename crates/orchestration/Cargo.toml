@@ -1,0 +1,20 @@
+[package]
+name = "composer-orchestration"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+composer-core.workspace = true
+composer-repository.workspace = true
+composer-intelligence.workspace = true
+composer-integration.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"

@@ -1,0 +1,1381 @@
+{
+  "fixture_sha256": "942d3c804ea39a3704917a134fcc55e8f30fb3a7173a68a9a417c3758eec7c24",
+  "executable_sha256": "0e26181bcecb78dea0e9092a81cfaa83a8ca9be3c71b69fec5220d60960d84a8",
+  "model": "gemma3:4b",
+  "round": 1,
+  "total": 20,
+  "case_timeout_seconds": 40,
+  "budget_seconds": 240,
+  "cases": [
+    {
+      "id": "py-yaml",
+      "language": "python",
+      "expected": "pyyaml",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 18.34,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "py-yaml",
+          "operation": "Load",
+          "terms": [
+            "load"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "py-yaml",
+          "names": [
+            "load",
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-yaml",
+          "names": [
+            "load"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-yaml",
+          "names": [
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-yaml",
+          "names": [
+            "loader",
+            "config"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "pyyaml",
+          "id": "py-yaml",
+          "language": "python",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "0858453c0237221c1cdb25d3b5fd9115da8cbf1c5dce8d4204d32ec8a6c1624a"
+    },
+    {
+      "id": "js-csv",
+      "language": "javascript",
+      "expected": "csv-parse",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 8.97,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "js-csv",
+          "operation": "Parse",
+          "terms": [
+            "parse"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "js-csv",
+          "names": [
+            "parse",
+            "parse-entities",
+            "parse-json",
+            "parse-ms",
+            "parse-png",
+            "spdx-expression-parse",
+            "secure-json-parse",
+            "recma-parse"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-csv",
+          "names": [
+            "parse",
+            "parse-png",
+            "parse-json"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-csv",
+          "names": [
+            "recma-parse",
+            "parse-entities"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-csv",
+          "names": [
+            "parse-ms",
+            "spdx-expression-parse"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "csv-parse",
+          "id": "js-csv",
+          "language": "javascript",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "1d9e88624573cc834dca8ac1a5d4b88088e210c4c80a55764f9f16a86abf68ab"
+    },
+    {
+      "id": "rust-sha",
+      "language": "rust",
+      "expected": "sha2",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 20.17,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "rust-sha",
+          "operation": "SHA-256",
+          "terms": [
+            "sha-256",
+            "sha",
+            "256"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "rust-sha",
+          "names": [
+            "sha",
+            "stage",
+            "bitcoin-sha256",
+            "ic-hash",
+            "bunsen",
+            "ic-core",
+            "ic-cipher",
+            "spectrograms",
+            "ic-mac",
+            "ic-ec",
+            "ruvector-sona",
+            "ic-rsa",
+            "ic-kdf",
+            "chksum-hash-sha2-256",
+            "chksum-sha2-256",
+            "rustfs-erasure-codec"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-sha",
+          "names": [
+            "bitcoin-sha256",
+            "chksum-sha2-256",
+            "sha"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-sha",
+          "names": [
+            "chksum-hash-sha2-256",
+            "ic-hash",
+            "ic-mac"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-sha",
+          "names": [
+            "ic-kdf",
+            "ic-ec",
+            "ic-core"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "sha2",
+          "id": "rust-sha",
+          "language": "rust",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "05ab5f1959630bf69dc1604d9b368882a6a79bb07b82c7c18113125603c4137d"
+    },
+    {
+      "id": "go-slug",
+      "language": "go",
+      "expected": "github.com/gosimple/slug",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 11.86,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "go-slug",
+          "operation": "Convert",
+          "terms": [
+            "convert"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "go-slug",
+          "names": [
+            "github.com/mzky/m4s-converter",
+            "github.com/icedream/go-stagelinq",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-slug",
+          "names": [
+            "github.com/mzky/m4s-converter",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-slug",
+          "names": [
+            "github.com/icedream/go-stagelinq"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-slug",
+          "names": [
+            "github.com/machiel/slugify",
+            "github.com/mozillazg/go-slugify",
+            "github.com/extemporalgenome/slug"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "github.com/gosimple/slug",
+          "id": "go-slug",
+          "language": "go",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "150ef87b1622bf1a404fcdb699407d86e8a5da6fba21ec96951f99f32902bb1a"
+    },
+    {
+      "id": "c-png",
+      "language": "c",
+      "expected": "libpng",
+      "status": "native_advisory",
+      "exit_code": 101,
+      "elapsed_seconds": 4.47,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "c-png",
+          "operation": "Decode",
+          "terms": [
+            "decode"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "c-png",
+          "names": [
+            "decode"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-png",
+          "names": [
+            "decode"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-png",
+          "names": [
+            "pixel-buffer"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-png",
+          "names": [
+            "image-to-buffer"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "libpng",
+          "id": "c-png",
+          "language": "c",
+          "metadata_confirmed": false,
+          "native_advisory_only": true,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "0ebb6280dc9524a743fc541673998fcdc54cce1cadecc8a6c5d5d53fe11353ab"
+    },
+    {
+      "id": "py-markdown",
+      "language": "python",
+      "expected": "markdown",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 7.27,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "py-markdown",
+          "operation": "Render",
+          "terms": [
+            "render"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "py-markdown",
+          "names": [
+            "render",
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-markdown",
+          "names": [
+            "render"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-markdown",
+          "names": [
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-markdown",
+          "names": [
+            "markdown",
+            "html"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "markdown",
+          "id": "py-markdown",
+          "language": "python",
+          "metadata_confirmed": true,
+          "native_advisory_only": false,
+          "passed": true,
+          "selected": true
+        }
+      ],
+      "log_sha256": "25a181e083bd149ed557482960f2f3d49ae99b09df5eaeecc458a4ca4b895e70"
+    },
+    {
+      "id": "js-html",
+      "language": "javascript",
+      "expected": "escape-html",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 12.05,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "js-html",
+          "operation": "Escape HTML",
+          "terms": [
+            "escape-html",
+            "escape",
+            "html"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "js-html",
+          "names": [
+            "escape-html",
+            "escape",
+            "html",
+            "is-html",
+            "es-escape-html",
+            "html-entity-codec",
+            "html-es6cape",
+            "unescape-html",
+            "escape-html-in-json",
+            "escape-string-regexp",
+            "xml-escape",
+            "markdown-escape",
+            "escape-latex",
+            "escape-carriage",
+            "escape-goat",
+            "html-entities"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-html",
+          "names": [
+            "escape-html",
+            "escape",
+            "es-escape-html"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "escape-html",
+          "id": "js-html",
+          "language": "javascript",
+          "metadata_confirmed": true,
+          "native_advisory_only": false,
+          "passed": true,
+          "selected": true
+        }
+      ],
+      "log_sha256": "d0824d280f02a7063c233c55e552dc40bc956d2ffb45c91419664097fed13ac3"
+    },
+    {
+      "id": "rust-gzip",
+      "language": "rust",
+      "expected": "flate2",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 9.62,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "rust-gzip",
+          "operation": "GZIP",
+          "terms": [
+            "gzip"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "rust-gzip",
+          "names": [
+            "gzip",
+            "stage",
+            "compcol",
+            "znippy-zoomies",
+            "minizlib",
+            "fbz",
+            "oxiarc-deflate",
+            "rapidgzip-core",
+            "zenflate"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-gzip",
+          "names": [
+            "zenflate",
+            "minizlib",
+            "oxiarc-deflate"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-gzip",
+          "names": [
+            "rapidgzip-core",
+            "gzip",
+            "compcol"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-gzip",
+          "names": [
+            "stage",
+            "znippy-zoomies"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "flate2",
+          "id": "rust-gzip",
+          "language": "rust",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "8707fc9b36ab144cd6c7b808ddd86e2ce69a4329e1a61dd696b9544db705fb87"
+    },
+    {
+      "id": "go-markdown",
+      "language": "go",
+      "expected": "github.com/yuin/goldmark",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 7.47,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "go-markdown",
+          "operation": "Render",
+          "terms": [
+            "render"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "go-markdown",
+          "names": [
+            "github.com/unrolled/render",
+            "github.com/grafana/grafana-image-renderer",
+            "github.com/go-chi/render",
+            "github.com/thedevsaddam/renderer",
+            "github.com/icedream/go-stagelinq",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-markdown",
+          "names": [
+            "github.com/grafana/grafana-image-renderer",
+            "github.com/go-chi/render",
+            "github.com/thedevsaddam/renderer"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-markdown",
+          "names": [
+            "github.com/unrolled/render",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-markdown",
+          "names": [
+            "github.com/icedream/go-stagelinq"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "github.com/yuin/goldmark",
+          "id": "go-markdown",
+          "language": "go",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "79a5097668a63ef04bc986157d1740df49a69c941203bc69847ec58e4553d850"
+    },
+    {
+      "id": "c-jpeg",
+      "language": "c",
+      "expected": "libjpeg",
+      "status": "native_advisory",
+      "exit_code": 101,
+      "elapsed_seconds": 3.5,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "c-jpeg",
+          "operation": "Decode",
+          "terms": [
+            "decode"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "c-jpeg",
+          "names": [
+            "decode"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-jpeg",
+          "names": [
+            "decode"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-jpeg",
+          "names": [
+            "image-decode"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-jpeg",
+          "names": [
+            "pixel-buffer"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "libjpeg",
+          "id": "c-jpeg",
+          "language": "c",
+          "metadata_confirmed": false,
+          "native_advisory_only": true,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "968530b894844fece52834b2302ca71553b11caccd6395b9a9f02a4dea95e1e5"
+    },
+    {
+      "id": "py-toml",
+      "language": "python",
+      "expected": "toml",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 5.78,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "py-toml",
+          "operation": "write",
+          "terms": [
+            "write"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "py-toml",
+          "names": [
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-toml",
+          "names": [
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-toml",
+          "names": [
+            "toml"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "toml",
+          "id": "py-toml",
+          "language": "python",
+          "metadata_confirmed": true,
+          "native_advisory_only": false,
+          "passed": true,
+          "selected": true
+        }
+      ],
+      "log_sha256": "8d9d9e0fe86376a3d226558d6de1fe8f29c82ad893bdf798b9a61a1a8b58fd3d"
+    },
+    {
+      "id": "js-semver",
+      "language": "javascript",
+      "expected": "semver",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 8.45,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "js-semver",
+          "operation": "Compare",
+          "terms": [
+            "compare"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "js-semver",
+          "names": [
+            "compare",
+            "dir-compare",
+            "compare-version",
+            "compare-versions",
+            "compare-func",
+            "json-schema-compare",
+            "secure-compare",
+            "semver-compare"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-semver",
+          "names": [
+            "semver-compare",
+            "compare-versions"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-semver",
+          "names": [
+            "compare-version",
+            "secure-compare"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-semver",
+          "names": [
+            "compare",
+            "compare-func"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "semver",
+          "id": "js-semver",
+          "language": "javascript",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "ca57c9f64f38c5b2ed21cd794cc8509bac3fd3a6911e64c535837cce2afa86a6"
+    },
+    {
+      "id": "rust-regex",
+      "language": "rust",
+      "expected": "regex",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 20.02,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "rust-regex",
+          "operation": "regular expressions",
+          "terms": [
+            "regular-expressions",
+            "regular",
+            "expressions"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "rust-regex",
+          "names": [
+            "regular",
+            "expressions",
+            "stage",
+            "regular-expression",
+            "minikalman",
+            "sgp4",
+            "oxixml-regex",
+            "grex",
+            "evalexpr",
+            "trilean-regex",
+            "static-regular-grammar",
+            "ic-http-certification",
+            "regular-expression-bootstrap",
+            "regex-cache",
+            "cucumber-expressions",
+            "quickjs-oxide-core"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-regex",
+          "names": [
+            "oxixml-regex",
+            "trilean-regex",
+            "regular-expression-bootstrap"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-regex",
+          "names": [
+            "regular",
+            "regular-expression",
+            "grex"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-regex",
+          "names": [
+            "regex-cache",
+            "quickjs-oxide-core",
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "regex",
+          "id": "rust-regex",
+          "language": "rust",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "93cc0861c61d60d94ae8a14ba6d703ea9d8be0fe0092729ab3014a1a0723a53d"
+    },
+    {
+      "id": "go-cli",
+      "language": "go",
+      "expected": "github.com/spf13/cobra",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 8.09,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "go-cli",
+          "operation": "parser",
+          "terms": [
+            "parser"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "go-cli",
+          "names": [
+            "github.com/pingcap/parser",
+            "github.com/z7zmey/php-parser",
+            "github.com/ua-parser/uap-go",
+            "github.com/0xjeffro/tx-parser",
+            "github.com/icedream/go-stagelinq",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-cli",
+          "names": [
+            "github.com/pingcap/parser",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/0xjeffro/tx-parser"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-cli",
+          "names": [
+            "github.com/icedream/go-stagelinq",
+            "github.com/ua-parser/uap-go",
+            "github.com/z7zmey/php-parser"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-cli",
+          "names": [
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "github.com/spf13/cobra",
+          "id": "go-cli",
+          "language": "go",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "61353173208ff9b25348b970df40fce8d82e80abad61aec2bedea49f2a228bd1"
+    },
+    {
+      "id": "c-sql",
+      "language": "c",
+      "expected": "sqlite3",
+      "status": "native_advisory",
+      "exit_code": 101,
+      "elapsed_seconds": 3.62,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "c-sql",
+          "operation": "query",
+          "terms": [
+            "query"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "c-sql",
+          "names": [
+            "query"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-sql",
+          "names": [
+            "query"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-sql",
+          "names": [
+            "sqlite3-c",
+            "sqlite-c",
+            "c-sqlite"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-sql",
+          "names": [
+            "c-sqlite3"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "sqlite3",
+          "id": "c-sql",
+          "language": "c",
+          "metadata_confirmed": false,
+          "native_advisory_only": true,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "32fe7fc13aeb9c7e4f53a5f2ccf786bdede0aab547e626d1b84dd1e4555f1acd"
+    },
+    {
+      "id": "py-schema",
+      "language": "python",
+      "expected": "jsonschema",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 6.2,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "py-schema",
+          "operation": "Validate",
+          "terms": [
+            "validate"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "py-schema",
+          "names": [
+            "validate",
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-schema",
+          "names": [
+            "validate"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-schema",
+          "names": [
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "py-schema",
+          "names": [
+            "json-schema-validator"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "jsonschema",
+          "id": "py-schema",
+          "language": "python",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "1e424721a3de0ad05b6e1b4e3f9577f5e44214670319ab61db9f57b35e1e2d89"
+    },
+    {
+      "id": "js-camel",
+      "language": "javascript",
+      "expected": "camelcase",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 21.5,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "js-camel",
+          "operation": "camel case",
+          "terms": [
+            "camel-case",
+            "camel",
+            "case"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "js-camel",
+          "names": [
+            "camel-case",
+            "camel",
+            "case",
+            "to-camel-case",
+            "just-camel-case",
+            "camelcase-keys",
+            "decamelize-keys",
+            "camelize",
+            "snakeize",
+            "camelo",
+            "jss-plugin-camel-case",
+            "jss-camel-case",
+            "change-case",
+            "swap-case",
+            "text-case",
+            "title-case"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-camel",
+          "names": [
+            "to-camel-case",
+            "camel-case",
+            "just-camel-case"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-camel",
+          "names": [
+            "camelcase-keys",
+            "camelize",
+            "snakeize"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "js-camel",
+          "names": [
+            "text-case",
+            "decamelize-keys",
+            "jss-plugin-camel-case"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "camelcase",
+          "id": "js-camel",
+          "language": "javascript",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "330bca89f6ad265351db272b1e7f62bb46ad904fe1f1965640e6b8bbf4e6ccf3"
+    },
+    {
+      "id": "rust-time",
+      "language": "rust",
+      "expected": "chrono",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 8.64,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "rust-time",
+          "operation": "Parse",
+          "terms": [
+            "parse"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "rust-time",
+          "names": [
+            "parse",
+            "stage",
+            "lexical-parse-float",
+            "lexical-parse-integer",
+            "lexical-core",
+            "lexical",
+            "lexical-util"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-time",
+          "names": [
+            "lexical-parse-float",
+            "lexical-core",
+            "lexical-parse-integer"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-time",
+          "names": [
+            "lexical",
+            "parse"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "rust-time",
+          "names": [
+            "stage"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "chrono",
+          "id": "rust-time",
+          "language": "rust",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "76c4814badc111c9b46255991a91da3711474e02910dbe1ac714ee1c22752e0e"
+    },
+    {
+      "id": "go-validate",
+      "language": "go",
+      "expected": "github.com/asaskevich/govalidator",
+      "status": "failed",
+      "exit_code": 101,
+      "elapsed_seconds": 7.75,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "go-validate",
+          "operation": "Validate",
+          "terms": [
+            "validate"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "go-validate",
+          "names": [
+            "github.com/gookit/validate",
+            "github.com/kubernetes-sigs/kubectl-validate",
+            "github.com/go-openapi/validate",
+            "github.com/connectrpc/validate-go",
+            "github.com/icedream/go-stagelinq",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-validate",
+          "names": [
+            "github.com/go-openapi/validate",
+            "github.com/gookit/validate",
+            "github.com/connectrpc/validate-go"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-validate",
+          "names": [
+            "github.com/kubernetes-sigs/kubectl-validate",
+            "github.com/zackproser/bubbletea-stages",
+            "github.com/icedream/go-stagelinq"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "go-validate",
+          "names": [
+            "github.com/joelschutz/stagehand"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "github.com/asaskevich/govalidator",
+          "id": "go-validate",
+          "language": "go",
+          "metadata_confirmed": false,
+          "native_advisory_only": false,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "6feb193f98ffae79471a493b47f5dd40a9551c935ccf5d6b1f52f12fd3e0be74"
+    },
+    {
+      "id": "c-xz",
+      "language": "c",
+      "expected": "liblzma",
+      "status": "native_advisory",
+      "exit_code": 101,
+      "elapsed_seconds": 3.77,
+      "events": [
+        {
+          "event": "BENCH_TRACE",
+          "id": "c-xz",
+          "operation": "XZ",
+          "terms": [
+            "xz"
+          ]
+        },
+        {
+          "event": "BENCH_POOL",
+          "id": "c-xz",
+          "names": [
+            "xz"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-xz",
+          "names": [
+            "xz"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-xz",
+          "names": [
+            "xz-decompress",
+            "libxz"
+          ]
+        },
+        {
+          "event": "BENCH_BATCH",
+          "id": "c-xz",
+          "names": [
+            "libz",
+            "zlib"
+          ]
+        },
+        {
+          "event": "BENCH_RESULT",
+          "error": null,
+          "expected": "liblzma",
+          "id": "c-xz",
+          "language": "c",
+          "metadata_confirmed": false,
+          "native_advisory_only": true,
+          "passed": false,
+          "selected": false
+        }
+      ],
+      "log_sha256": "b20cf554b8291bd0474090ded2a3372bc04af9aad7dd7ac350cf8155ff058390"
+    }
+  ],
+  "upstream_execution_attempted": false,
+  "elapsed_seconds": 197.64,
+  "completed": 20,
+  "verified": 3,
+  "base_commit": "cb9b5c6e3b7a68733cd7bc036aac552bd557c467",
+  "fixture_provenance": "20 assistant-authored capability descriptions, fixed before inference; new to this diagnostic, not an independent external dataset",
+  "model_digest_prefix": "68ceab7e468a",
+  "production_routing_changed": false,
+  "native_pkg_config_probe": {
+    "libpng": false,
+    "libjpeg": false,
+    "sqlite3": false,
+    "liblzma": false
+  },
+  "regression_tests": {
+    "passed": 33,
+    "failed": 0,
+    "ignored": 11
+  },
+  "per_language": {
+    "python": {
+      "verified": 2,
+      "attempted": 4
+    },
+    "javascript": {
+      "verified": 1,
+      "attempted": 4
+    },
+    "rust": {
+      "verified": 0,
+      "attempted": 4
+    },
+    "go": {
+      "verified": 0,
+      "attempted": 4
+    },
+    "c": {
+      "verified": 0,
+      "attempted": 4
+    }
+  },
+  "failure_diagnosis": {
+    "non_native_misses": 13,
+    "initial_pool_absent_target_in_all_non_native_misses": true,
+    "native_advisory_only": 4,
+    "native_target_selected": 0
+  },
+  "repeat_rounds_not_executed": 2,
+  "reason_for_stopping": "first-round gate failed; repeating failed method without change does not qualify it",
+  "orchestration_clippy": "passed",
+  "fmt": "passed",
+  "diff_check": "passed",
+  "test_binary_retained_locally": true,
+  "clippy_log_sha256": "b01d2e5b3ddaa6a7b866f3f9b4898ff30b0c8f77899a50c8897bd59d3fa31a92"
+}

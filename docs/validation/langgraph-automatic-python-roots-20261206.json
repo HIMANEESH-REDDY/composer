@@ -1,0 +1,169 @@
+{
+  "scope": "authorized extracted LangGraph application replay with manifest-derived conventional Python import roots",
+  "status": "passed",
+  "runtime_checks_passed": 6,
+  "runtime_checks_failed": 0,
+  "runner_exit": 0,
+  "elapsed_seconds": 63.7325142,
+  "detected_roots": [
+    "libs/checkpoint",
+    "libs/checkpoint-sqlite",
+    "libs/langgraph",
+    "libs/sdk-py"
+  ],
+  "runtime_image": "sha256:dfa6ed15511f2d5b947748175f981cc9d05542d17be0069d5e38d4799178ee6c",
+  "snapshot_sha256": "723575659107b07d7f54aa54e1cb2196ad1ef3d0917edb021865c15cd6c58a2e",
+  "original_workload_sha256": "967d12678b8d5e44c082767c5df11f182ebe1ada09785ecd01837f41eb17526d",
+  "derived_workload_sha256": "2fac231a196b828d31112ad1c3257a1eb537b9b12d62a157d4035235953c18f3",
+  "result_sha256": "210e8d897772b506b1e2f706beb20a0eca9ea88a3afa85728b5753bde712f342",
+  "observations": {
+    "normal": {
+      "exit": 0,
+      "output": {
+        "interrupts": [],
+        "next": [],
+        "state": {
+          "amount": 75,
+          "approved": true,
+          "net": 75,
+          "path": "standard",
+          "shipping": 7,
+          "tax": 15,
+          "total": 97
+        }
+      }
+    },
+    "boundary": {
+      "exit": 0,
+      "output": {
+        "interrupts": [],
+        "next": [],
+        "state": {
+          "amount": 100,
+          "approved": true,
+          "net": 90,
+          "path": "discount",
+          "shipping": 7,
+          "tax": 18,
+          "total": 115
+        }
+      }
+    },
+    "pause": {
+      "exit": 73,
+      "output": {
+        "interrupts": [
+          "approve checkout"
+        ],
+        "next": [
+          "approve"
+        ],
+        "state": {
+          "amount": 120,
+          "net": 108,
+          "path": "discount",
+          "shipping": 7,
+          "tax": 21,
+          "total": 136
+        }
+      }
+    },
+    "resume": {
+      "exit": 0,
+      "output": {
+        "interrupts": [],
+        "next": [],
+        "state": {
+          "amount": 120,
+          "approved": true,
+          "net": 108,
+          "path": "discount",
+          "shipping": 7,
+          "tax": 21,
+          "total": 136
+        }
+      }
+    },
+    "crash": {
+      "exit": 74
+    },
+    "recover": {
+      "exit": 0,
+      "output": {
+        "interrupts": [],
+        "next": [],
+        "state": {
+          "amount": 99,
+          "approved": true,
+          "net": 99,
+          "path": "standard",
+          "shipping": 7,
+          "tax": 19,
+          "total": 125
+        }
+      }
+    }
+  },
+  "database_checks": {
+    "integrity": "ok",
+    "tables": {
+      "checkpoints": 24,
+      "writes": 55
+    },
+    "bytes": 77824,
+    "sha256": "4b4a9f716c443418de2b18c4adcfd072feb604b0cdd84b55b272f4398bbab5ef"
+  },
+  "node_execution_counts": {
+    "approval": {
+      "discount": 1,
+      "shipping": 1,
+      "tax": 1,
+      "join": 1,
+      "approve": 2
+    },
+    "boundary": {
+      "discount": 1,
+      "shipping": 1,
+      "tax": 1,
+      "join": 1,
+      "approve": 1
+    },
+    "crash": {
+      "standard": 1,
+      "shipping": 1,
+      "tax": 1,
+      "join": 2,
+      "approve": 1
+    },
+    "normal": {
+      "standard": 1,
+      "shipping": 1,
+      "tax": 1,
+      "join": 1,
+      "approve": 1
+    }
+  },
+  "root_tests": {
+    "passed": 5,
+    "failed": 0,
+    "initial_red_exit": 1,
+    "red_reason": "missing detector module"
+  },
+  "earlier_memory_block": {
+    "available_kib": 783448,
+    "minimum_kib": 1048576,
+    "upstream_execution_started": false
+  },
+  "number_to_words_inventory_roots": [
+    ".",
+    "src"
+  ],
+  "independent_release_certified": false,
+  "unfamiliar_source_acceptance_credit": 0,
+  "limitations": [
+    "Conventional flat/src layouts inferred from verified manifest paths, not arbitrary build backend configuration.",
+    "The live test is a benchmark adapter using an already authorized extracted source and derived runtime; no fresh upstream execution or repository discovery.",
+    "The published number-to-words inventory was inspected, not rerun through this detector.",
+    "Native orchestration bridges have not yet adopted the detector; full workspace regression and independent security review not performed."
+  ]
+}

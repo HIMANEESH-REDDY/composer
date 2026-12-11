@@ -1,0 +1,190 @@
+{
+    "scope":  "real upstream repository capability selection; no upstream execution",
+    "repository":  "https://github.com/langchain-ai/langgraph.git",
+    "revision":  "1947e3b58703d9a1f62db6a29af3376c44ad0c25",
+    "executor_image":  "sha256:437a49ce4beb5d6dcffe6a1da25b087d1ef6168cef75feeccdc262f82a1e8762",
+    "executor_source_revision":  "not established",
+    "requirement":  "Extract the actual graph execution runtime: compile directed state graphs, schedule independent tasks, propagate state, route conditional edges, checkpoint progress and resume after interruption. Exclude UI, CLI, cloud hosting and examples.",
+    "files_analyzed":  494,
+    "symbols_found":  11983,
+    "imports_found":  4121,
+    "unresolved_imports":  4066,
+    "syntax_files_with_errors":  0,
+    "recommend_exit":  0,
+    "selection_status":  "failed",
+    "returned_candidates":  12,
+    "excluded_candidates":  12,
+    "expected_runtime_paths":  [
+                                   "libs/langgraph/langgraph/graph/state.py",
+                                   "libs/langgraph/langgraph/pregel/_loop.py",
+                                   "libs/langgraph/langgraph/pregel/_runner.py",
+                                   "libs/checkpoint/langgraph/checkpoint/base/__init__.py"
+                               ],
+    "candidates":  {
+                       "value":  [
+                                     {
+                                         "symbol_id":  "sym-c715bc4338492f6bac36e363",
+                                         "name":  "AgentState",
+                                         "kind":  "class",
+                                         "file_path":  "libs/cli/examples/graph_prerelease_reqs/agent.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graph",
+                                                               "state"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-440498279910a2a2bd0a9d6d",
+                                         "name":  "workflow",
+                                         "kind":  "variable",
+                                         "file_path":  "libs/cli/examples/graph_prerelease_reqs/agent.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graph",
+                                                               "workflow"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-00758b58b6dd34e5b77064f8",
+                                         "name":  "AgentState",
+                                         "kind":  "class",
+                                         "file_path":  "libs/cli/examples/graph_prerelease_reqs_fail/agent.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graph",
+                                                               "state"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-bbbdee0886c83898455a66f0",
+                                         "name":  "workflow",
+                                         "kind":  "variable",
+                                         "file_path":  "libs/cli/examples/graph_prerelease_reqs_fail/agent.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graph",
+                                                               "workflow"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-0be33106581eeea8eb05da3e",
+                                         "name":  "AgentState",
+                                         "kind":  "class",
+                                         "file_path":  "libs/cli/examples/graphs/agent.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graphs",
+                                                               "state"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-5fcd385c82fc4bd1586e8760",
+                                         "name":  "graph",
+                                         "kind":  "variable",
+                                         "file_path":  "libs/cli/examples/graphs/agent.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graph",
+                                                               "graphs"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-c6c8df2ba6995dbf249f874d",
+                                         "name":  "workflow",
+                                         "kind":  "variable",
+                                         "file_path":  "libs/cli/examples/graphs/agent.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graphs",
+                                                               "workflow"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-a2e7af448764447f13c9248e",
+                                         "name":  "InterviewState",
+                                         "kind":  "class",
+                                         "file_path":  "libs/cli/examples/graphs/storm.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graphs",
+                                                               "state"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-337a9c8d3ce6e1b084bb12c1",
+                                         "name":  "ResearchState",
+                                         "kind":  "class",
+                                         "file_path":  "libs/cli/examples/graphs/storm.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graphs",
+                                                               "state"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-5a88df9393438f501e783ff2",
+                                         "name":  "graph",
+                                         "kind":  "variable",
+                                         "file_path":  "libs/cli/examples/graphs/storm.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graph",
+                                                               "graphs"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-f00229f8ddac18767ff224f0",
+                                         "name":  "interview_graph",
+                                         "kind":  "variable",
+                                         "file_path":  "libs/cli/examples/graphs/storm.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graph",
+                                                               "graphs"
+                                                           ]
+                                     },
+                                     {
+                                         "symbol_id":  "sym-9f5753e0e640f8f191f53c27",
+                                         "name":  "route_messages",
+                                         "kind":  "function",
+                                         "file_path":  "libs/cli/examples/graphs/storm.py",
+                                         "score":  14,
+                                         "matched_terms":  [
+                                                               "cli",
+                                                               "examples",
+                                                               "graphs",
+                                                               "route"
+                                                           ]
+                                     }
+                                 ],
+                       "Count":  12
+                   },
+    "analysis_sha256":  "69e0bd7440976cffe7aab3fb8d3b46542fbb9e6385eec1538dbe63f23465cecc",
+    "recommendation_sha256":  "8d63e2d7ee5bee1809f9c2ea222415d351d5c707246ab9ded58b9a62adc32fd8",
+    "capsule_created":  false,
+    "behavioral_execution":  false,
+    "unfamiliar_source_acceptance_credit":  0,
+    "independent_release_certified":  false
+}

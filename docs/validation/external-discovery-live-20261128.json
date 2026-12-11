@@ -1,0 +1,15 @@
+{
+  "discovered_alternate_repo": "https://github.com/life4/textdistance.rs",
+  "discovered_alternate_symbol": "str::jaro",
+  "discovered_primary_repo": "https://github.com/rapidfuzz/strsim-rs",
+  "discovered_primary_version": "0.11.1",
+  "independent_target_contract": "passed inside offline Docker",
+  "limits": "Registry search only; license review is still external; GitHub HEAD does not cryptographically attest to published crate; one public-target integration is not evidence of general source selection.",
+  "origin_sha_is_release_proof": false,
+  "owner_exclusion": "passed",
+  "source_execution_on_host": false,
+  "regression_tests_passed": 7,
+  "container_memory_sample_mib": 381.5,
+  "container_memory_limit_mib": 1024,
+  "memory_sample_limit": "Single point, not peak or process tree."
+}

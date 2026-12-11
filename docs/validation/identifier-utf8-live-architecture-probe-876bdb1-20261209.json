@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "constructor_source_revision": "876bdb1d2d5cdfa40580af5fe7c3887372b409da",
+  "scope": "Local live architecture-only probe of the unchanged identifier UTF-8 requirement; no source discovery or upstream execution",
+  "build": {
+    "command": "cargo build -p composer-cli --bin composer-infer-architecture --bin composer-discovered-graph --locked --offline -j 1",
+    "exit_code": 0,
+    "elapsed_seconds": 53.5188879,
+    "constructor_sha256": "3e70c0658281c1a728c9ee174d1ce91eddd4b2d36023cc2525801c7c41c0aeb1",
+    "architecture_cli_sha256": "038938c0f1597d52bed220bcbd9105b02849b490890157deda48571ce817cc1f",
+    "frozen_copies_match": true
+  },
+  "live_probe": {
+    "requirement_sha256": "942567d2fbcdfb95406f5a973f83e56fdd612891f30d94996bbd00107d639843",
+    "model": "qwen2.5:3b-instruct",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "model_identity_verified": true,
+    "exit_code": 1,
+    "elapsed_seconds": 69.531,
+    "model_api_calls_completed": 4,
+    "model_api_elapsed_ms": [
+      19749,
+      18672,
+      19152,
+      7189
+    ],
+    "error": "explicit dependency has an unmatched endpoint: the consumer; use capability IDs that preserve the stated names",
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "2c028eba2f514773ceea8e3731f02b16842d1ea68286f529112f2c9336595ba1",
+    "receipt_sha256": "5ac7e9959bd1f5f1d7b42988b46eebc1b765e8f53fa3f23e7c37542042093679",
+    "architecture_verified": false
+  },
+  "construction_attempts": 0,
+  "component_contracts_verified": 0,
+  "graph_cases_verified": 0,
+  "upstream_execution": false,
+  "application_published": false,
+  "trial_2_packet_qualified": false,
+  "prior_authorization_consumed_marker_preserved": true,
+  "production_code_changed": false,
+  "dependency_pins_changed": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "A successful model HTTP request is not valid architecture inference. The corrected guard now rejects an unmatched explicit endpoint, but live recovery still fails.",
+    "No valid plan was emitted, and the raw rejected proposals were not retained by the CLI. Exact alternate capability IDs are unknown.",
+    "Observed free physical memory fell to 583 MiB during inference; memory pressure was not established as the cause of the semantic failure.",
+    "Next: preserve explicitly declared responsibility identities in the inventory/recovery route, verify independent topology without acceptance-value leakage, then qualify a fresh packet. No retry of consumed authorization."
+  ]
+}

@@ -1,0 +1,78 @@
+﻿{
+    "schema_version":  1,
+    "capability":  "dependency_aware_architecture_execution_scheduler",
+    "requirement":  "build a browser with an autonomous agent",
+    "architecture":  {
+                         "subsystems":  53,
+                         "decisions":  424,
+                         "execution_waves":  19
+                     },
+    "routing":  {
+                    "source_decisions":  106,
+                    "integration_decisions":  53,
+                    "verifier_decisions":  265,
+                    "no_admissible_verifier":  {
+                                                   "security":  53,
+                                                   "observability":  53,
+                                                   "performance":  53
+                                               }
+                },
+    "real_execution_chain":  {
+                                 "executed_decisions":  3,
+                                 "independently_verified_decisions":  1,
+                                 "failures":  0,
+                                 "engine_executions":  3,
+                                 "cached_evidence_reuses":  1,
+                                 "engines":  [
+                                                 "analyze_repository",
+                                                 "plan_compatibility",
+                                                 "verify_rust"
+                                             ],
+                                 "verified_artifact_published":  true
+                             },
+    "real_failure_repair":  {
+                                "failed_decision":  "product-contract-failure",
+                                "failure_class":  "test",
+                                "reason":  "verified output path already exists",
+                                "existing_verified_artifact_overwritten":  false,
+                                "repair_generated":  true,
+                                "repair_strategy":  "strengthen_verification",
+                                "impacted_downstream_decisions":  55,
+                                "repair_verification_node":  "repair-r2-01-verify"
+                            },
+    "feedback_loop":  {
+                          "prior_execution_ledger_accepted_as_scheduler_input":  true,
+                          "repair_binding_requests_exposed":  3
+                      },
+    "claim_boundary":  "Scheduler dispatch and automatic failure repair are verified. Full arbitrary-application verification remains blocked by application-specific typed bindings and missing security, observability, and performance verifier engines.",
+    "regression":  {
+                       "composer_core":  {
+                                             "passed":  12,
+                                             "failed":  0
+                                         },
+                       "composer_integration":  {
+                                                    "passed":  98,
+                                                    "failed":  0,
+                                                    "ignored_environment_gated":  6
+                                                },
+                       "composer_orchestration":  {
+                                                      "passed":  6,
+                                                      "failed":  0
+                                                  },
+                       "composer_cli":  {
+                                            "passed":  10,
+                                            "failed":  0
+                                        },
+                       "workspace_check":  "passed",
+                       "orchestration_clippy_warnings_denied":  "passed",
+                       "full_dependency_clippy":  "blocked_by_pre_existing_integration_warnings"
+                   },
+    "scheduler_guardrails":  {
+                                 "arbitrary_shell_bindings":  false,
+                                 "verifier_binding_requires_exact_decision_id":  true,
+                                 "verifier_evidence_cache_is_decision_specific":  true,
+                                 "unsupported_security_observability_performance_claims_fail_closed":  true,
+                                 "binding_rules_max":  512,
+                                 "engine_executions_max":  512
+                             }
+}

@@ -1,0 +1,597 @@
+{
+  "scope": "One owner-authorized isolated requirements-driven construction trial 02; failed, no additional attempts authorized",
+  "verified_base_commit": "cd697b256cb48000e2ef48ec836c663159c134f3",
+  "authorization_packet_sha256": "376fca937d085600ea454aaf6d8eba1f8401f7fdc48b50765e441df950b6fa71",
+  "authorization_receipt_sha256": "74e66b7e496d5cab3d6f953c4788b607cacfa144b073b3fc990c8cc91bad3c88",
+  "consumed_marker_sha256": "5f46fc86f1837616daaae200e6d086b33501965d78113f2f9fcf39b456f4fd5b",
+  "raw_report_sha256": "f9deb90957fcc3548cc89a59476e7b210834f8358e963abfe445ac7ea7026940",
+  "raw_stderr_sha256": "efcfbe199cd213ef7459d82ccbefa6b139eb1b03f3805dde01540db445710499",
+  "raw_report": {
+    "status": "failed",
+    "authorization_scope": "owner-authorized-development",
+    "packet_sha256": "376fca937d085600ea454aaf6d8eba1f8401f7fdc48b50765e441df950b6fa71",
+    "owner_authorization_sha256": "74e66b7e496d5cab3d6f953c4788b607cacfa144b073b3fc990c8cc91bad3c88",
+    "construction_attempts": 1,
+    "independent_release_certified": false,
+    "exit": 1,
+    "stage_timing": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 10027,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 10040,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4656,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4631,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4410,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 13702,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4501,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2173,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 581,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6059,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2311,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 640,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 577,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 636,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 582,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 642,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 627,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 601,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 618,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 645,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 680,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 641,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 651,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 644,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 619,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 641,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 595,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 629,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 599,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 642,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 652,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 599,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 623,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 182985,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 2785,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 36,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 9118,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 7694,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 14658,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 34698,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 14720,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 5062,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 3386,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 413,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6895,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 1155,
+        "ok": false
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 17518,
+        "ok": false
+      }
+    ],
+    "reason": "native construction failed",
+    "native_publication_exists": false,
+    "elapsed_seconds": 274.594
+  },
+  "discovery_diagnostic": {
+    "approved_candidates": 1,
+    "attempted_queries": [
+      {
+        "description_search": false,
+        "query": "is power of two"
+      },
+      {
+        "description_search": false,
+        "query": "gcd"
+      },
+      {
+        "description_search": false,
+        "query": "binary clock"
+      },
+      {
+        "description_search": false,
+        "query": "power of two"
+      },
+      {
+        "description_search": false,
+        "query": "check whether"
+      },
+      {
+        "description_search": false,
+        "query": "including one"
+      },
+      {
+        "description_search": false,
+        "query": "check including"
+      },
+      {
+        "description_search": false,
+        "query": "is power of two",
+        "source_readme_search": true
+      }
+    ],
+    "capability_gap": {
+      "bounded_search_complete": false,
+      "component_preflight_verified": false,
+      "decision": "evaluate_reviewed_candidate",
+      "dependency_blocked": false,
+      "eligible_remaining": 1,
+      "execution_uncertain": false,
+      "generation_authorized": false,
+      "global_absence_proven": false,
+      "search_uncertain": true,
+      "source_review_blocked": true
+    },
+    "distinct_repositories": 17,
+    "eligible_candidates": 18,
+    "github_rejections": {
+      "license_not_allowed_or_missing": 35,
+      "no_candidate_path": 9,
+      "repository_policy": 5,
+      "tree_entry_limit": 1
+    },
+    "graph_protocol_rejections": 4,
+    "inferred_purpose": "Checks if the GCD result is an exact power of two, including 1, for binary-clock compatibility.",
+    "npm_rejections": {},
+    "npm_release_tag_review_hints": [],
+    "protocol_inspection_cache_hits": 65,
+    "pypi_rejections": {},
+    "queries_attempted": 8,
+    "ranking_evidence": [
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "6ee700c337bf8a1769a41e7b38b9fdea21f272d2",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 172,
+        "repository": "https://github.com/mattdesl/is-power-of-two.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "1e8ea8ee15645fd6d943dce0f1331c1c3abeb797",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 172,
+        "repository": "https://github.com/mattdesl/next-power-of-two.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "0230ea9c3c7119be28b9bdab64afd82e47cb139f",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 86,
+        "repository": "https://github.com/power-assert-js/power-assert-formatter.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "08e46955bf10934655b4d59157b134ef134d2535",
+        "declared_type_shortlist": false,
+        "entrypoint": "lib/index.js",
+        "metadata_match_score": 168,
+        "repository": "https://github.com/uckkk/dsh-is-power-of-two.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7ad1b4a02e0c3a0c84ebe7db97ee2380e7de830d",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/lantia-iot/loopback-connector-gcdatastore.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "adb55ed5b0d46c890d372078b7bedd06f3b346b2",
+        "declared_type_shortlist": false,
+        "entrypoint": "lib/index.js",
+        "metadata_match_score": 86,
+        "repository": "https://github.com/compute-io/gcd.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "4211809e84ebdabf467bbf7886d646189afec57e",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 167,
+        "repository": "https://github.com/knutkirkhorn/gcd.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "d20482833e861b9a0c5bb3712dfe232efa75c87c",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/segmentio/is-url.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "6f5ef8c4b28d9d333f9a796d31ec68377a0c826e",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/is-retry-allowed.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7aef4a6120c1d45b80414e50742fa22a769aa91d",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 86,
+        "repository": "https://github.com/sindresorhus/binary-version-check.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "ab22a8954764da71b32a46ffabbb7666ed6c38ee",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/ianstormtaylor/is-hotkey.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "3fe87563e92cdbaaaa05185a9d9bcfd6caa1634e",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 83,
+        "repository": "https://github.com/sindresorhus/all-keys.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "db7b5d078becac3326eb2b230b91c01c89ddf421",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/index.js",
+        "metadata_match_score": 83,
+        "repository": "https://github.com/oprogramador/deep-equal-in-any-order.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "76c6aff8bd56c55977f37ec71a5d9562bd55ea64",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/is-absolute-url.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "e772400aa20cc9371fd70943e731a36b30cf8950",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/path-type.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "102e1c7e34f9d77791d323bed8c5ff79c71b1348",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/environment.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/algorithms/math/bits/isPowerOfTwo.js",
+        "metadata_match_score": 168,
+        "repository": "https://github.com/trekhleb/javascript-algorithms.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+        "metadata_match_score": 168,
+        "repository": "https://github.com/trekhleb/javascript-algorithms.git"
+      }
+    ],
+    "ranking_method": "bounded_metadata_term_overlap",
+    "registry_recovered_candidates": 0,
+    "registry_recovery_attempts": 2,
+    "reviewed_description": "Check whether a positive integer is an exact power of two including one",
+    "search_failures": 0,
+    "semantic_rejections": 0,
+    "slot": 1
+  },
+  "recovery_evidence": [
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "declared_license": "MIT",
+        "entrypoint": "src/gcd_calculator/gcd.py",
+        "language": "Python",
+        "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 0,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "declared_license": "MIT",
+        "entrypoint": "src/gcd_calculator/gcd.py",
+        "language": "Python",
+        "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 1,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 15,
+      "outcome": "passed",
+      "slot": 0,
+      "stage": "independent_component_preflight"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+        "declared_license": "MIT",
+        "entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/trekhleb/javascript-algorithms.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 1,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+        "declared_license": "MIT",
+        "entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/trekhleb/javascript-algorithms.git"
+      },
+      "failure_kind": "unresolved_materialization",
+      "outcome": "rejected",
+      "reason": "library callable execution failed at independent case 1",
+      "slot": 1,
+      "stage": "materialization"
+    }
+  ],
+  "observed": {
+    "architecture_inference_passed": true,
+    "discovery_passed": true,
+    "exact_source_acquisitions_passed": 2,
+    "source_analyses_passed": 2,
+    "dependency_provisioning_passed": 2,
+    "python_independent_component_contracts_passed": 15,
+    "javascript_callable_preflight_passed": false,
+    "javascript_failed_case": 1,
+    "graph_cases_executed": 0,
+    "published": false,
+    "retained_application": false
+  },
+  "diagnosis": {
+    "windows_acquisition_blocker_resolved_in_native_trial": true,
+    "javascript_failure": "library callable execution failed at independent case 1",
+    "root_cause_established": false,
+    "limitation": "Native error does not include the underlying runtime stderr or generated adapter. Need first-party reproduction of the nested ESM callable with production capsule staging and runtime environment; no further upstream execution under this receipt."
+  },
+  "remaining_authorized_trials": 0,
+  "independent_release_certified": false,
+  "next_gate": "Reproduce nested JavaScript callable execution failure through the real materialization seam using a first-party fixture, retain sanitized bounded diagnostics, verify correction with independent reference inputs, and prepare new authorization."
+}

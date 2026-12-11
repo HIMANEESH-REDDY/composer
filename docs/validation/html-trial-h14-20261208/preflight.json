@@ -1,0 +1,17 @@
+{
+  "base_commit": "becb09be0951f07b4aa5a5da85c0dd6d9c389eb2",
+  "packet_sha256": "af569317892420ef7e83ae5e7688eecc11641316d0656a82fcf44ef31d9fc776",
+  "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "reviews_sha256": "beda135ef705665523224ac8e70a0d45255ba2d70c446811517be9a63a5ed7c1",
+  "previous_packet_sha256": "ec2abb806880020c7b5f1618abf8022cc97b50026d93babf9fdc8619025b1161",
+  "all_bound_repository_files_unchanged": true,
+  "build_exit": 0,
+  "check_only_exit": 0,
+  "check_only_verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+  "output_exists": false,
+  "construction_attempts": 0,
+  "authorization_received": false,
+  "component_contracts": 6,
+  "graph_cases": 5,
+  "independent_release_certified": false
+}

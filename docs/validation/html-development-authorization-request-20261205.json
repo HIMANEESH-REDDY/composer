@@ -1,0 +1,103 @@
+{
+  "execution_authorized": false,
+  "independent_release_certified": false,
+  "decoder_pin": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+  "decoder_files": [
+    "LICENSE",
+    "codecrafter/__init__.py",
+    "codecrafter/__main__.py",
+    "codecrafter/banners.py",
+    "codecrafter/main.py",
+    "codecrafter/modules/__init__.py",
+    "codecrafter/modules/base64_module.py",
+    "codecrafter/modules/binary_module.py",
+    "codecrafter/modules/hex_module.py",
+    "codecrafter/modules/html_module.py",
+    "codecrafter/modules/rot_module.py",
+    "codecrafter/modules/url_module.py",
+    "requirements.txt",
+    "setup.py"
+  ],
+  "npm_exact_files": 9,
+  "static_manifests": {
+    "decoder": {
+      "requirements": {},
+      "evidence": {
+        "path": "requirements.txt",
+        "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a"
+      }
+    },
+    "jstransformer-escape-html": {
+      "requirements": {
+        "escape-html": "^1.0.3"
+      },
+      "evidence": {
+        "path": "package.json",
+        "sha256": "8035a04db88ceec35a37fb2e7e0b3a85294cb1e1c55f16054227a98a2f373245"
+      }
+    },
+    "escape-html": {
+      "requirements": {},
+      "evidence": {
+        "path": "package.json",
+        "sha256": "bd320a3e9d23249f5f7d3ce72f2fa426e28a6b2704bd2b281d0c92806a1f5223"
+      }
+    }
+  },
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "1bd4d6c7b34f8d8de649c34c498e007e66f8a3e6fddf2dd2878aa7184ad04fef"
+  },
+  "python_cache": "<USERPROFILE>\\AppData\\Local\\Temp\\composer-html-owner-review-yvkc818y\\empty-python-cache",
+  "npm_cache": "<USERPROFILE>\\AppData\\Local\\Temp\\composer-html-owner-review-yvkc818y\\candidate-npm-cache",
+  "osv": {
+    "jstransformer-escape-html": [],
+    "escape-html": []
+  },
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "candidate_revisions": {
+    "PtechAmanja/codecrafter": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+    "jstransformers/jstransformer-escape-html": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+    "component/escape-html": "7ac2ea3977fcac3d4c5be8d2a037812820c65f28"
+  },
+  "advisory_llm_review_reliable": false,
+  "scope": "isolated HTML text transformation only; no browser injection, CLI or setup.py execution",
+  "findings": [
+    "decoder uses standard-library html.unescape; initializer imports CLI with subprocess/file IO inside functions",
+    "setup.py reads requirements dynamically; exact requirements comment-only; setup.py not executed",
+    "wrapper exports render which invokes escape-html; runtime dependency pinned to 1.0.3; escaping not general HTML sanitization",
+    "no verified decoder registry release; exact Git identity only",
+    "model returned incorrect wrapper call names and incomplete schema"
+  ],
+  "owner_decision": "pending",
+  "local_evidence_directory": "<USERPROFILE>\\AppData\\Local\\Temp\\composer-html-owner-review-yvkc818y",
+  "review_sha256": "d702c0b60fee931c559d9eac0bde9a769d2dff72a0a1e9d79ad3bf6ad748c4ec",
+  "llm_review": {
+    "model": "qwen2.5:3b-instruct",
+    "elapsed_seconds": 7.047,
+    "findings": {
+      "decoder_calls": [
+        "html_module.encode",
+        "html_module.decode",
+        "html_module.encode_minimal",
+        "html_module.encode_extended"
+      ],
+      "wrapper_calls": [
+        "clear_screen",
+        "cli_mode"
+      ],
+      "import_side_effects": [
+        "html.escape"
+      ]
+    },
+    "execution_authorized": false,
+    "independent_release_certified": false,
+    "input_sha256": "156464e5fb6bf4ef1654a3550639b6bcccb00194d5d28af329fe6c286ef4c0dc"
+  },
+  "status": "pending explicit owner decision; NOT authorization",
+  "original_local_packet_sha256": "27d18de2295c4252882e50da1bdee31c3454db8b3df6e94429260cca353af0f4",
+  "publication_note": "Public evidence copy: machine-specific paths redacted; original exact bytes retained in local review-packet.json. This copy is not the hash-bound authorization packet and does not confer authorization."
+}

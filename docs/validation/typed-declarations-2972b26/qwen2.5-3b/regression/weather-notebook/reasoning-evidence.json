@@ -1,0 +1,64 @@
+{
+  "source_sha256": "86636f24714e42ac7a528c6adc58697f604e5dfc60f6b0dbe5d23d8db7f40391",
+  "fields": [
+    {
+      "table": "stations",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 76,
+      "end_byte": 78,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "stations",
+      "column": "name",
+      "kind": "text",
+      "start_byte": 88,
+      "end_byte": 92,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "observations",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 124,
+      "end_byte": 126,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "observations",
+      "column": "temperature",
+      "kind": "integer",
+      "start_byte": 136,
+      "end_byte": 147,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "observations",
+      "column": "note",
+      "kind": "text",
+      "start_byte": 157,
+      "end_byte": 161,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "audit": {
+    "r0_25": "supported",
+    "r163_238": "supported",
+    "r239_292": "supported",
+    "r26_162": "supported",
+    "r293_334": "supported",
+    "r335_380": "supported",
+    "r381_428": "supported"
+  }
+}

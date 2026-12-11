@@ -1,0 +1,118 @@
+{
+  "scope": "Request explicit owner authorization for one isolated direct behavioral qualification run only, not autonomous construction, installation, publication or release",
+  "execution_authorized": false,
+  "source_reviews": [
+    {
+      "name": "gcd",
+      "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+      "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+      "files": [
+        {
+          "path": "src/gcd_calculator/gcd.py",
+          "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+          "bytes": 81
+        },
+        {
+          "path": "setup.py",
+          "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+          "bytes": 672
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a3cec166a8ba31e5cbb5f34fa5e5563c5af7f1a48f0be6a1376034d57f8c1a87",
+          "bytes": 1072
+        }
+      ],
+      "proof": {
+        "behavior_verified": false,
+        "dependency_requirements_inferred_from_static_manifest": true,
+        "ecosystem": "python",
+        "installation_exit_code": 0,
+        "manifest": {
+          "path": "setup.py",
+          "python_requires": ">=3.6",
+          "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+          "verified_python_runtime": "3.13.18"
+        },
+        "manifest_requirements": {},
+        "no_runtime_dependencies_declared": true,
+        "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+      },
+      "source_executed": false,
+      "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+    },
+    {
+      "name": "predicate",
+      "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+      "tree": "3e70a82e1655c0c2ef1659bde094f94cc55eaf4f",
+      "files": [
+        {
+          "path": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+          "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+          "bytes": 573
+        },
+        {
+          "path": "package.json",
+          "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308",
+          "bytes": 1408
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "fa87ec64a7ecbf02d8c195e8fef346c09d234857abdf5b084955a1fb7f8c15ad",
+          "bytes": 1083
+        }
+      ],
+      "proof": {
+        "behavior_verified": false,
+        "dependency_requirements_inferred_from_static_manifest": true,
+        "ecosystem": "npm",
+        "installation_exit_code": 0,
+        "manifest": {
+          "path": "package.json",
+          "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308"
+        },
+        "manifest_requirements": {},
+        "no_runtime_dependencies_declared": true,
+        "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+      },
+      "source_executed": false,
+      "repository": "https://github.com/trekhleb/javascript-algorithms.git"
+    }
+  ],
+  "runtime_images": {
+    "gcd": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "predicate": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "dependency_cache_policy": "No third-party runtime dependencies; empty caches only. No build scripts, installs, or host execution.",
+  "original_fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+  "additional_boundary_fixture_sha256": "372b198bd02ad1a55a1a1b56adad58c580ad8d80395dd05d91e05b0b22ec0cb9",
+  "additional_boundary_fixture_path": "tests/sampling_sync_numeric_boundary_cases.json",
+  "case_count": 15,
+  "qualification_wrappers": [
+    {
+      "entrypoint": "composer_library_process.py",
+      "staged_source": "gcd.py",
+      "content": "import json,sys\nfrom gcd import gcd\nx=json.load(sys.stdin)\nassert type(x[\"a\"]) is int and type(x[\"b\"]) is int and 0<x[\"a\"]<=2**53-1 and 0<x[\"b\"]<=2**53-1\ny=gcd(x[\"a\"],x[\"b\"])\nassert type(y) is int\nprint(json.dumps({\"tick\":y}))\n",
+      "sha256": "5b4110a3fcf333334ace4e58eb3bda7677e296b59fb872d79091d37a8d5608c8"
+    },
+    {
+      "entrypoint": "composer_library_process.cjs",
+      "staged_source": "isPowerOfTwo.js",
+      "content": "const fs=require(\"node:fs\");\n(async()=>{const x=JSON.parse(fs.readFileSync(0,\"utf8\"));if(!Number.isSafeInteger(x.tick)||x.tick<1)throw Error(\"invalid integer\");const f=(await import(\"./isPowerOfTwo.js\")).default;const y=f(x.tick);if(typeof y!==\"boolean\")throw Error(\"invalid result\");console.log(JSON.stringify({binary:y}));})().catch(e=>{console.error(String(e));process.exitCode=1;});\n",
+      "sha256": "a0c835b04ac9efab4ca480b6bb73b118a735a6509d2f31905874502a1f04123e"
+    }
+  ],
+  "restricted_replay_helper_sha256": "4c311dde47bea03cdce93a2ca94f64fb8c4485eb11c0b4441b312dd7854bcfba",
+  "audit_helper_sha256": "e31403f56523432685ec54d21cd60428abc5a0038cf345f85a4497f0bedf9dc3",
+  "execution_rules": [
+    "Verify packet digest and explicit owner receipt before any source execution.",
+    "Stage only the exact reviewed callable bytes and bound first-party wrapper; no setup.py or build scripts executed.",
+    "Use existing run_component restricted offline Docker helper with pinned image IDs.",
+    "For every case run Python GCD then JavaScript predicate with the actual GCD output; compare both against frozen oracle.",
+    "One qualification run, no automatic retries. Preserve raw exit codes, output hashes, exact observed values and mismatch evidence.",
+    "No autonomous-discovery acceptance or publication credit; a separate exact constructor authorization is required after native discovery."
+  ],
+  "requested_qualification_runs": 1,
+  "additional_construction_attempts_requested": 0,
+  "independent_release_certified": false
+}

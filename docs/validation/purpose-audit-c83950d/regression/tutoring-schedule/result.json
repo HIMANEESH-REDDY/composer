@@ -1,0 +1,17 @@
+{
+  "app": "tutoring-schedule",
+  "cohort": "regression",
+  "model": "gemma3:4b",
+  "requirement_sha256": "085cbf2977f79dc6fcfddf732eee6b26d3986ca6e950e2a06fbec1c151321322",
+  "oracle_sha256": "e09289be375a4cca38dad4c229a14c160e22b2acd1db5bfc83af0f54156329e2",
+  "oracle_cases": 17,
+  "published": true,
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 17,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 10.36
+}

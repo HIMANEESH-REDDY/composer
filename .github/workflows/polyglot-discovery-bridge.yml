@@ -1,0 +1,46 @@
+name: Registry discovery to polyglot assembly bridge
+on:
+  push:
+    branches: [main, p0-polyglot-discovery]
+    paths:
+      - 'crates/**'
+      - 'apps/cli/**'
+      - 'Cargo.lock'
+      - 'Cargo.toml'
+      - 'packaging/Dockerfile.engine'
+      - 'scripts/resolve-native-dependencies.py'
+      - 'scripts/accept-five-family.sh'
+      - 'scripts/accept-polyglot-domain-parity.sh'
+      - 'scripts/accept-real-model-polyglot.sh'
+      - '.github/workflows/polyglot-discovery-bridge.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+      - name: Compile bridge and CLI
+        run: cargo check --locked -j 2 -p composer-cli --bin composer-construct-polyglot
+      - name: Exercise reviewed matching and failure controls
+        run: |
+          cargo test --locked -j 2 -p composer-orchestration --lib registry_polyglot::
+      - name: Check actual pinned registry metadata
+        run: cargo test --locked -j 2 -p composer-orchestration --lib live_registry_identity_lookup -- --ignored --nocapture
+      - name: Build reviewed runtime image
+        run: bash scripts/smoke-composer-engine.sh composer-engine:acceptance
+      - name: Verify Cargo closure tamper controls
+        run: cargo test --locked -j 2 -p composer-integration --lib cargo_closure::tests
+      - name: Independent Go Cargo execution
+        run: bash scripts/accept-polyglot-domain-parity.sh direct-go-cargo
+      - name: Real model registry selection and independent pipeline execution (three trials)
+        if: ${{ !cancelled() }}
+        run: bash scripts/accept-real-model-polyglot.sh
+      - name: Five-language requirements-driven application
+        if: ${{ !cancelled() }}
+        run: bash scripts/accept-real-model-polyglot.sh five-family

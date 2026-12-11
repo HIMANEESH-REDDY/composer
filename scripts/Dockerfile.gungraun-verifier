@@ -1,0 +1,5 @@
+# Upstream toolchain digest is immutable. This image is built only in CI
+# prefetch (network allowed there), never inside the offline verifier itself.
+FROM docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab
+RUN cargo install --locked --version 0.20.1 gungraun-runner \
+    && gungraun-runner --version | grep -F '0.20.1'

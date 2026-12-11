@@ -1,0 +1,20 @@
+﻿{
+    "base_revision":  "21218dec0ca45ddc4bc4dc8d255c397136a4cf26",
+    "scope":  "Validate explicit dependency endpoints and named subsystem coverage inside bounded fallback inventory retries",
+    "source_sha256":  "d0bc667eef0dcdc2c5036cd4aa67a4f410985974f7bd49fed8602a7894db2bda",
+    "test_log_sha256":  "7df2e3167d7422d60d7aa5baf37ae03d8b8fae672b8102223e9a10a82a00290b",
+    "tests_passed":  42,
+    "failed":  0,
+    "ignored":  1,
+    "elapsed_seconds":  285.3329311,
+    "positive_recovery_attempts":  2,
+    "invalid_inventory_attempt_limit":  3,
+    "invalid_inventory_details_started":  0,
+    "model":  "Deterministic first-party fixture",
+    "live_architecture_verified":  false,
+    "full_workspace_verified":  false,
+    "additional_upstream_execution":  false,
+    "authorization_consumed":  false,
+    "dependency_changes":  false,
+    "deployment":  false
+}

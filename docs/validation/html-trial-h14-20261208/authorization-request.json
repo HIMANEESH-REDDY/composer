@@ -1,0 +1,219 @@
+{
+  "scope": "Request one isolated HTML entity-processing construction trial H14 with the corrected context-retrieval constructor from becb09b, exact reviewed H13 sources, caches, fixtures, and packet-bound runner; no further attempts or deployment.",
+  "case": "entity-escape",
+  "execution_authorized": false,
+  "independent_release_certified": false,
+  "requested_construction_attempts": 1,
+  "report_directory": "he14",
+  "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "constructor_source_commit": "becb09be0951f07b4aa5a5da85c0dd6d9c389eb2",
+  "repository_files_sha256": {
+    "tests/run_exact_cross_registry_trial.py": "471561a10c2f9d1ca140b9cf4a98104f7a4d621e0158af33f3b836d9e168a0d7",
+    "tests/run_cross_registry_remaining.py": "b3d5c5d4a5f81bc5878093afac9ad36628f2d38e6610b2856f3b3a8f1f757fb5",
+    "tests/run_retained_publication_audit.py": "e31403f56523432685ec54d21cd60428abc5a0038cf345f85a4497f0bedf9dc3",
+    "tests/test_live_discovered_dependency_graph.py": "7a58371edcdec78158835eb77305a1b4186e0c33ac722f8f697f89adffd29af7",
+    "tests/cross_registry_remaining_cases.json": "5e984fe4b54c247f9653dc238a4b4884c9b109e827855ecaa2c28fd77b251558",
+    "tests/cross_registry_remaining_component_edges.json": "70f5e05c46a76fb1b25a22004de7fbe39da966947a88bf4c4bc9fcfe96bdc405",
+    "docs/validation/html-development-authorization-request-20261205.json": "27762846333c985ca761fbb8ffe5846a727df938f1a3d8fab74ab76f2c7567ac",
+    "docs/validation/html-h12-application-acceptance-20261205.json": "4546d30befabc3175abbebd173710b4c664ed2696fe1cd8d63f44e6f474b1982"
+  },
+  "reviews_sha256": "beda135ef705665523224ac8e70a0d45255ba2d70c446811517be9a63a5ed7c1",
+  "sources": [
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "entrypoint": "codecrafter/modules/html_module.py"
+    },
+    {
+      "repository": "https://github.com/jstransformers/jstransformer-escape-html.git",
+      "commit": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+      "entrypoint": "index.js"
+    }
+  ],
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "1bd4d6c7b34f8d8de649c34c498e007e66f8a3e6fddf2dd2878aa7184ad04fef"
+  },
+  "fixture_sha256": "16246dde4223b4bb5999a4616cdb6d1942426c43f6ac4fcf6195245602d322f5",
+  "component_contract_sha256": "bc06dd21f5edfbe60344069eba1756199fc7409290857cf7468c6ea41a83d346",
+  "component_contracts": 6,
+  "graph_cases": 5,
+  "review_root_temp_relative": "composer-html-owner-review-yvkc818y",
+  "reviewed_local_files": [
+    {
+      "path": "decoder/LICENSE",
+      "sha256": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435"
+    },
+    {
+      "path": "decoder/codecrafter/__init__.py",
+      "sha256": "d4b5cd45ce2dcbecd3f1d73b484c7a5444a186fd4aa3b9c0a05bc1f6da98d746"
+    },
+    {
+      "path": "decoder/codecrafter/__main__.py",
+      "sha256": "2de2aae5dc5cb54266ff10bc7b7cbef33371c2c3d512864bc44f81b950912f71"
+    },
+    {
+      "path": "decoder/codecrafter/banners.py",
+      "sha256": "9d10499f2d2b2aa2c6d5da261449c0ed1cac2946c232d5fc5c9c2171933a0597"
+    },
+    {
+      "path": "decoder/codecrafter/main.py",
+      "sha256": "b68ecf124dfd3e077b5deae81cbdd1f664d52c226541b70c41a0f33abe8a69ed"
+    },
+    {
+      "path": "decoder/codecrafter/modules/__init__.py",
+      "sha256": "db181c529620b6514c7942cf3cd8435e34fbf2d1b36ba0170a6338ef225def66"
+    },
+    {
+      "path": "decoder/codecrafter/modules/base64_module.py",
+      "sha256": "d368d12605194d4cd46ba11d78914183230889b3e8ab237c2faad2e70a249aaa"
+    },
+    {
+      "path": "decoder/codecrafter/modules/binary_module.py",
+      "sha256": "f2fe155e4ce8f2f2fa80afae4a74e9edc95efe0c111e3d2da1697327206db22c"
+    },
+    {
+      "path": "decoder/codecrafter/modules/hex_module.py",
+      "sha256": "93c79ae0bba273a9a91305bfc37f63f55fa4a1f0ca47343176131e7f21857abe"
+    },
+    {
+      "path": "decoder/codecrafter/modules/html_module.py",
+      "sha256": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502"
+    },
+    {
+      "path": "decoder/codecrafter/modules/rot_module.py",
+      "sha256": "026ab768a9bda2c7e3c93c2b88c6abfad67bb2c66406ebb59b7c8aa9a6048594"
+    },
+    {
+      "path": "decoder/codecrafter/modules/url_module.py",
+      "sha256": "8c4477ec30ded3686c5484ad5a6df12c386b37868b44feb94b234a24d6c9ca2a"
+    },
+    {
+      "path": "decoder/requirements.txt",
+      "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a"
+    },
+    {
+      "path": "decoder/setup.py",
+      "sha256": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8"
+    },
+    {
+      "path": "jstransformer-escape-html.tgz",
+      "sha256": "dbd2816520bd27ab2d3c04b9a8bc37beeb4a197cb72c93a43cb5c3335b195e2d"
+    },
+    {
+      "path": "jstransformer-escape-html/package.json",
+      "sha256": "8035a04db88ceec35a37fb2e7e0b3a85294cb1e1c55f16054227a98a2f373245"
+    },
+    {
+      "path": "jstransformer-escape-html/README.md",
+      "sha256": "9c0adf79fe05e19907fd7546532853db0690241e23e4d1744ab6b064a02ff2d0"
+    },
+    {
+      "path": "jstransformer-escape-html/index.js",
+      "sha256": "e899dd68836f9eee8429dcbd218adfb6220d7e2ce9ac19a283a1cc53d9110439"
+    },
+    {
+      "path": "jstransformer-escape-html/LICENSE.md",
+      "sha256": "af2942630bc20dbe03701fcfe0186a88977ef1b4e7d7f02f5e1fd2c654d96b7b"
+    },
+    {
+      "path": "jstransformer-escape-html/HISTORY.md",
+      "sha256": "19a4ba1426a0569b392242b9e06a759a74c56b9301f31d09d101e12854cb461a"
+    },
+    {
+      "path": "escape-html.tgz",
+      "sha256": "a101155c3cbdfb1e4f98f2f83c8b5e392db6accfa606df0eba8b87a5762b0366"
+    },
+    {
+      "path": "escape-html/package.json",
+      "sha256": "bd320a3e9d23249f5f7d3ce72f2fa426e28a6b2704bd2b281d0c92806a1f5223"
+    },
+    {
+      "path": "escape-html/LICENSE",
+      "sha256": "255aa557a1f55224ce522f311629c0bf20854740a67955cefd798fbd1d3d1ded"
+    },
+    {
+      "path": "escape-html/index.js",
+      "sha256": "42a7f91883d0c5ce9292dda4e017e1f8664d34b09276d89fb6f3859c29d1ca9b"
+    },
+    {
+      "path": "escape-html/Readme.md",
+      "sha256": "86530565532ede3efb547e89694bd94cd384c6a4a6ce071afecb3381dfb2ef22"
+    },
+    {
+      "path": "deterministic-review.json",
+      "sha256": "d702c0b60fee931c559d9eac0bde9a769d2dff72a0a1e9d79ad3bf6ad748c4ec"
+    }
+  ],
+  "capsule_source_inventory": [
+    {
+      "context/manifests/requirements.txt": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a",
+      "context/manifests/setup.py": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8",
+      "licenses/LICENSE": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435",
+      "source/codecrafter/__init__.py": "d4b5cd45ce2dcbecd3f1d73b484c7a5444a186fd4aa3b9c0a05bc1f6da98d746",
+      "source/codecrafter/banners.py": "9d10499f2d2b2aa2c6d5da261449c0ed1cac2946c232d5fc5c9c2171933a0597",
+      "source/codecrafter/main.py": "b68ecf124dfd3e077b5deae81cbdd1f664d52c226541b70c41a0f33abe8a69ed",
+      "source/codecrafter/modules/__init__.py": "db181c529620b6514c7942cf3cd8435e34fbf2d1b36ba0170a6338ef225def66",
+      "source/codecrafter/modules/base64_module.py": "d368d12605194d4cd46ba11d78914183230889b3e8ab237c2faad2e70a249aaa",
+      "source/codecrafter/modules/binary_module.py": "f2fe155e4ce8f2f2fa80afae4a74e9edc95efe0c111e3d2da1697327206db22c",
+      "source/codecrafter/modules/hex_module.py": "93c79ae0bba273a9a91305bfc37f63f55fa4a1f0ca47343176131e7f21857abe",
+      "source/codecrafter/modules/html_module.py": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502",
+      "source/codecrafter/modules/rot_module.py": "026ab768a9bda2c7e3c93c2b88c6abfad67bb2c66406ebb59b7c8aa9a6048594",
+      "source/codecrafter/modules/url_module.py": "8c4477ec30ded3686c5484ad5a6df12c386b37868b44feb94b234a24d6c9ca2a"
+    },
+    {
+      "context/manifests/package.json": "8035a04db88ceec35a37fb2e7e0b3a85294cb1e1c55f16054227a98a2f373245",
+      "licenses/LICENSE.md": "af2942630bc20dbe03701fcfe0186a88977ef1b4e7d7f02f5e1fd2c654d96b7b",
+      "source/index.js": "e899dd68836f9eee8429dcbd218adfb6220d7e2ce9ac19a283a1cc53d9110439"
+    }
+  ],
+  "provisioning_inventory": [
+    {
+      "ecosystem": "python",
+      "manifest_sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a",
+      "manifest_requirements": {}
+    },
+    {
+      "ecosystem": "npm",
+      "manifest_sha256": "8035a04db88ceec35a37fb2e7e0b3a85294cb1e1c55f16054227a98a2f373245",
+      "manifest_requirements": {
+        "escape-html": "^1.0.3"
+      },
+      "packages": [
+        {
+          "archive_sha512": "3624aea59e0e7ae1b0afaf251887b29bf92c219309a1d506392099fc54a74f172b7a46efaab81d53194938ca628da299563009ad6ac6b3fe89cbc38cbb28fda3",
+          "integrity": "sha512-NiSupZ4OeuGwr68lGIeym/ksIZMJodUGOSCZ/FSnTxcrekbvqrgdUxlJOMpijaKZVjAJrWrGs/6Jy8OMuyj9ow==",
+          "optional": false,
+          "path": "node_modules/escape-html",
+          "requires": {},
+          "version": "1.0.3"
+        }
+      ],
+      "lock_sha256": "6cd39f993bb58e7c86bbf6733c3491b41b156f1a1a8773a877f529dd28d3963c"
+    }
+  ],
+  "prior_review_report": "docs/validation/html-development-authorization-request-20261205.json",
+  "prior_success_report": "docs/validation/html-h12-application-acceptance-20261205.json",
+  "prior_successful_trials": 3,
+  "historical_review_sha256": "d20a0faf2aea4255cc839abf3b57e9695182e8086ff77dc5540028fdb73d0933",
+  "source_evidence_sha256": "99d776ce3c7afefc61022738b5ee45d33c73074ec96d95ac2e9a4c45cf816426",
+  "historical_raw_report_sha256": "c926990342151e6736bcc2e64802009df19d79eecd66e4886596b5b3f8321f61",
+  "roman_trial_04_evidence_sha256": "3417f795a5c6e27c55c485b5a4e4480df81c5f87913863d56a1971bc7cb573fb",
+  "number_to_words_trial_05_evidence_sha256": "23abaf52f570a705da5a51c7f67be3691acc209485b1ae33524ac2efdbc34982",
+  "same_constructor_verified_on_roman_parity": false,
+  "same_constructor_verified_on_number_to_words": false,
+  "same_constructor_verified_on_entity_escape": false,
+  "limitations": [
+    "New executable hash; no behavioral acceptance on this executable yet.",
+    "Prior source review and fixture bytes unchanged; no new consent.",
+    "Previous H13 authorization consumed; fresh exact authorization required.",
+    "Isolated HTML text transformation only, not general-purpose HTML sanitization."
+  ],
+  "prior_h13_packet_sha256": "ec2abb806880020c7b5f1618abf8022cc97b50026d93babf9fdc8619025b1161",
+  "prior_h13_failure_evidence_sha256": "d393b2f466ad52a4568af4485701bdc390c25703afadbeec9a0cf3679644f5c4",
+  "context_retrieval_evidence_sha256": "74324e9c56efc16aa338ad72968e180bbfa0f3c928e4bc4b52d57348b988e8ff"
+}

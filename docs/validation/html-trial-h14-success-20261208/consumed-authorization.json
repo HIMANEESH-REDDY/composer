@@ -1,0 +1,14 @@
+{
+  "scope": "owner-authorized-development",
+  "decision": "authorize-isolated-development",
+  "owner": "Repository owner (current chat user)",
+  "date": "2026-12-08",
+  "reviews_sha256": "beda135ef705665523224ac8e70a0d45255ba2d70c446811517be9a63a5ed7c1",
+  "evidence": "I authorize one isolated HTML entity-processing construction trial H14 using the exact reviewed sources, dependency caches, fixtures, corrected context-retrieval constructor and packet-bound runner specified in Composer commit d850b7c1732c5a029f9289c4a52d231661725b79 and authorization packet SHA256 af569317892420ef7e83ae5e7688eecc11641316d0656a82fcf44ef31d9fc776. No additional construction attempts or production deployment authorized.",
+  "cache_sha256": {
+    "entity-escape": {
+      "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "npm_cache": "1bd4d6c7b34f8d8de649c34c498e007e66f8a3e6fddf2dd2878aa7184ad04fef"
+    }
+  }
+}

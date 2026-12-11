@@ -1,0 +1,17 @@
+{
+  "link-candidates": {
+    "recorded": 5,
+    "published": 2,
+    "verified_http_cases": 22
+  },
+  "grouped-choices": {
+    "recorded": 9,
+    "published": 4,
+    "verified_http_cases": 44
+  },
+  "data-roles": {
+    "recorded": 6,
+    "published": 0,
+    "verified_http_cases": 0
+  }
+}

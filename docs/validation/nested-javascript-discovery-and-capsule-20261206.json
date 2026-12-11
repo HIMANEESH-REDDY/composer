@@ -1,0 +1,137 @@
+{
+  "scope": "Native nested JS discovery and first-party Docker scalar fixture; no upstream execution or new application acceptance",
+  "base_commit": "e2d0334f80eb76b5bf1a70cc62190992712d2622",
+  "source_hashes": {
+    "crates/integration/src/git_discovery.rs": "58ac2b10b8ede22709c6dafc5bb876d9156fa0bb279218c751bd6b52db490e02",
+    "crates/integration/src/lib.rs": "bbc502b978dc4c6f90958a5c179cb24f93cd97f8be528e5fdd729c26f7fc904e",
+    "crates/intelligence/src/parser.rs": "9d6a2438ec0760824501999d4d1efd27da69066a8b5259d3215e9f8b9c5cd371",
+    "crates/orchestration/src/discovered_polyglot_graph.rs": "92362044dee572ffe97b058db18d6db8d4941dce90175ea86bc3172758497f05",
+    "crates/orchestration/src/library_process.rs": "2cc367f799717b66945882bb62406bacbd6e07bf17828d709d1cfffb0f60e419"
+  },
+  "live_discovery": {
+    "exit": 0,
+    "seconds": 13.6,
+    "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+    "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+    "entrypoint": "src/wordcount.js",
+    "github_candidates": 1,
+    "npm_candidates": 0,
+    "npm_rejections": {
+      "pinned_manifest_identity_mismatch": 1,
+      "release_tag_missing_or_ambiguous": 1
+    }
+  },
+  "path_tests": {
+    "passed": 2,
+    "failed": 0
+  },
+  "docker_fixture": {
+    "exit": 0,
+    "seconds": 12.81,
+    "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+    "manifest_sha256": "e20a5264163bad9c057436ce46a7c6cec0bd4f51f2539382b4205a0a3864a3db",
+    "source_files": [
+      "src/count.js",
+      "src/tokens.js"
+    ],
+    "unresolved_imports": 0,
+    "observations": [
+      {
+        "input": {
+          "text": "Tea & Coffee"
+        },
+        "expected": {
+          "count": 3
+        },
+        "actual": {
+          "count": 3
+        }
+      },
+      {
+        "input": {
+          "text": "A-B Box"
+        },
+        "expected": {
+          "count": 2
+        },
+        "actual": {
+          "count": 2
+        }
+      },
+      {
+        "input": {
+          "text": ""
+        },
+        "expected": {
+          "count": 0
+        },
+        "actual": {
+          "count": 0
+        }
+      },
+      {
+        "input": {
+          "text": "  a\t b\n c  "
+        },
+        "expected": {
+          "count": 3
+        },
+        "actual": {
+          "count": 3
+        }
+      },
+      {
+        "input": {
+          "text": "\u00e9  beans"
+        },
+        "expected": {
+          "count": 2
+        },
+        "actual": {
+          "count": 2
+        }
+      },
+      {
+        "input": {
+          "text": "&"
+        },
+        "expected": {
+          "count": 1
+        },
+        "actual": {
+          "count": 1
+        }
+      }
+    ],
+    "negative_expected": {
+      "count": 2
+    },
+    "negative_actual": {
+      "count": 3
+    },
+    "negative_test_refused": true
+  },
+  "targeted_run_exit": 0,
+  "targeted_run_seconds": 118.26,
+  "test_executables": {
+    "integration": "4ee6f544c8f711240f78a72adfaee4945e2d9c2f82cbec5dc9abad7c16fc1ba6",
+    "orchestration": "d78403def530fc48ee6ae2a070b1d975a0a466d954097046f35aa4a9c02c4ceb"
+  },
+  "workspace_regression": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 471,
+    "failed": 0,
+    "ignored": 98,
+    "groups": 50,
+    "seconds": 218.37,
+    "log_sha256": "7235d55287e692cf851144d3c0eed0263357c9c2c7dc5056505e1943732debe0"
+  },
+  "limitations": [
+    "Nested fallback only when conventional root entrypoints are absent.",
+    "Generated dist files remain excluded; npm discovery is not repaired.",
+    "Literal CommonJS dependency recognition is conservative static evidence, not dynamic dependency completeness.",
+    "Authored Docker fixture uses deterministic callable selection, not an unfamiliar upstream application or live model.",
+    "Independent certification pending; no upstream execution authorization or full catalog acceptance."
+  ]
+}

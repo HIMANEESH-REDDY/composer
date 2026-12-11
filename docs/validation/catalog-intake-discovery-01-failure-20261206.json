@@ -1,0 +1,373 @@
+{
+  "scope": "Advisory discovery only for frozen four-capability catalog intake",
+  "status": "failed",
+  "model": "qwen3.5:0.8b",
+  "source_commit": "a29d52290b6a6b1cbc0bf10f8fabbfad789b07fc",
+  "executor_sha256": "f586643f0cd9ac89c9c0a5175faedfb47ae0c5cc634eb12cee8910b78f7686f6",
+  "request_sha256": "cb491825d320f63370cf344a8879870133aa8cfdccebc4d465a5c1dce22ab995",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "stderr_sha256": "2d064233ddd7bf7930aeb44ec799b1e6cdd5417555fbe42ea3ef3f3759598a57",
+  "discovery_seconds": 378.622,
+  "failure": "model proposal rejected after three attempts: invalid exact registry package suggestions",
+  "stage_events": [
+    {
+      "stage": "model_api",
+      "elapsed_ms": 1662,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 642,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 843,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 662,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 579,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 599,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 698,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 587,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 599,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 606,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 618,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 592,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 772,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 618,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 586,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 573,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 776,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 708,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 579,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 633,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 9759,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 19681,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 597,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 576,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 620,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 788,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 2646,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 663,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 607,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 596,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 554,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 619,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 661,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 712,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 638,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 599,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 574,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 721,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 742,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 620,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 599,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 638,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 595,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 598,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 644,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 8988,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 1919,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 596,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 787,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 586,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 701,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 583,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 625,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 639,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 651,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 7740,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 312,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 221,
+      "ok": true
+    },
+    {
+      "stage": "discovery",
+      "elapsed_ms": 378622,
+      "ok": false
+    }
+  ],
+  "final_candidate_inventory_present": false,
+  "execution_authorized": false,
+  "application_published": false,
+  "new_live_applications_verified": 0,
+  "limitations": [
+    "Failure occurred before complete candidate inventory was returned; no slot success or source review claimed.",
+    "Native discover path propagates exact-name inference failure before descriptive fallback.",
+    "Retry uses established 3B model with unchanged fixture and binary; no change to package admission or oracle."
+  ]
+}

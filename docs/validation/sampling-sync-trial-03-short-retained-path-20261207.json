@@ -1,0 +1,17 @@
+{
+  "scope": "Read-only retained publication validation and byte-exact short-path copy; no upstream code execution",
+  "original_bundle": "bundles/sampling-sync-kdn145ut/published",
+  "short_copy_root_relative_to_user_home": "ss03-verified",
+  "original_longest_path_characters": 263,
+  "copy_longest_path_characters": 158,
+  "files_verified": 264,
+  "bytes_verified": 208088,
+  "inventory_sha256": "a28b34272bfce16790cea96cdda92fbda1b7390009855e516055a752f363a1ad",
+  "original_preserved": true,
+  "ordinary_windows_paths_verified": true,
+  "contract_outputs_rechecked": 30,
+  "graph_node_outputs_rechecked": 30,
+  "capsules_verified": 2,
+  "new_construction_attempts": 0,
+  "fresh_runtime_replay": false
+}

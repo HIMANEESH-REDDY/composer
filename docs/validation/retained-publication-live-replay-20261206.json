@@ -1,0 +1,380 @@
+{
+  "scope": "fresh live replay of three already-published applications, not new construction",
+  "observations": [
+    {
+      "case": "number-to-words",
+      "trial": "nw3",
+      "input": {
+        "text": "0"
+      },
+      "expected": [
+        {
+          "number": 0
+        },
+        {
+          "words": "zero"
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 7.3854,
+          "stdout_sha256": "37e0043fa06b9c3790cd32d713dfda30e7ce8217f30ef142d2732c18ea0024d2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "number": 0
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 1.6286,
+          "stdout_sha256": "21705540101b1ed1dba847295a1600d9c13577a4534bc8925491fce582a40404",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "words": "zero"
+          },
+          "input": {
+            "number": 0
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "number-to-words",
+      "trial": "nw3",
+      "input": {
+        "text": "23"
+      },
+      "expected": [
+        {
+          "number": 23
+        },
+        {
+          "words": "twenty-three"
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.6705,
+          "stdout_sha256": "2b9dd054768ad4c85b3a0f23b23e2a0286add7a9951ff45de52f491bfd14d89f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "number": 23
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 1.4389,
+          "stdout_sha256": "0e652eb57ebecc21f10934da915173cb9376dbe524866ae8aa7c8bc74931a846",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "words": "twenty-three"
+          },
+          "input": {
+            "number": 23
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "number-to-words",
+      "trial": "nw3",
+      "input": {
+        "text": "90"
+      },
+      "expected": [
+        {
+          "number": 90
+        },
+        {
+          "words": "ninety"
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.686,
+          "stdout_sha256": "347ca4ae9899209731e70749ddf962d7d2c47f745de4e73e3849b1ad402d9a6d",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "number": 90
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 1.2619,
+          "stdout_sha256": "169de1190fda20f4c83503d477c7db8e987dcb5e19fde9070fa6f35f60c92cb0",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "words": "ninety"
+          },
+          "input": {
+            "number": 90
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "roman-parity",
+      "trial": "rp2",
+      "input": {
+        "roman": "XL"
+      },
+      "expected": [
+        {
+          "number": 40
+        },
+        {
+          "even": true
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7705,
+          "stdout_sha256": "65ce153c2900ae7d60783a0986f31949dced97c4a5fcc6abfb2c482373083799",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "number": 40
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7324,
+          "stdout_sha256": "fd873f8c13a7650a11d05377a7fd24a2620baf60864e8b7b69534b9c42dde028",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "even": true
+          },
+          "input": {
+            "number": 40
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "roman-parity",
+      "trial": "rp2",
+      "input": {
+        "roman": "XLIX"
+      },
+      "expected": [
+        {
+          "number": 49
+        },
+        {
+          "even": false
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.8821,
+          "stdout_sha256": "ad68480d24f0ebf933ea85fd0eabd879cf8ce805f85fdecdacc2cdf714276469",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "number": 49
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7202,
+          "stdout_sha256": "7f3a6b2176fcbaedc382d41f90a6ae57b4b2ea9920a6e110cf466a1babd43395",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "even": false
+          },
+          "input": {
+            "number": 49
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "roman-parity",
+      "trial": "rp2",
+      "input": {
+        "roman": "MCMXCIV"
+      },
+      "expected": [
+        {
+          "number": 1994
+        },
+        {
+          "even": true
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.8145,
+          "stdout_sha256": "688cd0fe92bbdb3f5ac8f19263f95e01e7695f34f7df8fff4ea40dd7f59665d6",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "number": 1994
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7156,
+          "stdout_sha256": "fd873f8c13a7650a11d05377a7fd24a2620baf60864e8b7b69534b9c42dde028",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "even": true
+          },
+          "input": {
+            "number": 1994
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "entity-escape",
+      "trial": "hc-e05cb3",
+      "input": {
+        "text": "X &#x3c;span&#x3e; &amp; Y"
+      },
+      "expected": [
+        {
+          "decoded": "X <span> & Y"
+        },
+        {
+          "escaped": "X &lt;span&gt; &amp; Y"
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.1598,
+          "stdout_sha256": "23b3b9e216be24471fa68d698698276ef5e4fec423f1041e4aa538965782db49",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": "X <span> & Y"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7667,
+          "stdout_sha256": "cf5562d18ec9a782b25babcac984733ca71e8c59d3c8595cff9c8adbc2d6f9e8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "escaped": "X &lt;span&gt; &amp; Y"
+          },
+          "input": {
+            "text": "X <span> & Y"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "entity-escape",
+      "trial": "hc-e05cb3",
+      "input": {
+        "text": "&#x41;&#66; &lt;&gt;"
+      },
+      "expected": [
+        {
+          "decoded": "AB <>"
+        },
+        {
+          "escaped": "AB &lt;&gt;"
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.1154,
+          "stdout_sha256": "be10d9cdfdf654452008dc6bee4b5197a3481bd568930603002237e5a4244b69",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": "AB <>"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6531,
+          "stdout_sha256": "913371f8044912dda19a7db421e621e0442962d2be502b3082b16e19f68527c0",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "escaped": "AB &lt;&gt;"
+          },
+          "input": {
+            "text": "AB <>"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "entity-escape",
+      "trial": "hc-e05cb3",
+      "input": {
+        "text": "plain text"
+      },
+      "expected": [
+        {
+          "decoded": "plain text"
+        },
+        {
+          "escaped": "plain text"
+        }
+      ],
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.0311,
+          "stdout_sha256": "422cfa52c8711f90da88e5409cbb47b311174842761063912450583685a04d22",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": "plain text"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7451,
+          "stdout_sha256": "fa60c58f45e36300a0256b0570b46d9dcbee2d3fea348412b73beb55a2f8d00b",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "escaped": "plain text"
+          },
+          "input": {
+            "text": "plain text"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "summary": {
+    "graph_cases": 9,
+    "graph_cases_passed": 9,
+    "node_executions": 18,
+    "node_outputs_passed": 18
+  }
+}

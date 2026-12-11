@@ -1,0 +1,65 @@
+{
+  "case": "number-to-words",
+  "status": "preliminary_review_not_ready_for_authorization",
+  "execution_authorized": false,
+  "independent_release_certified": false,
+  "parser_repository": "bendrucker/parse-int",
+  "parser_revision": "65aa75418551570a249817ab1b6fe103441ad6da",
+  "npm_archives_rehashed": [
+    {
+      "name": "parse-int",
+      "version": "1.0.3",
+      "integrity": "sha512-TfDLnW/E7Hu53nxclRtgCvvjCyA+iRqlzEbpDDRpTFSc1ovRSL/EDpgpRaEhxrGOx2w1k9bkE189FXt6PnOUUQ==",
+      "registry_git_head": "65aa75418551570a249817ab1b6fe103441ad6da",
+      "license": "MIT",
+      "dependencies": {
+        "is-integer": "^1.0.4"
+      },
+      "file_hashes_verified": 4
+    },
+    {
+      "name": "is-integer",
+      "version": "1.0.7",
+      "integrity": "sha512-RPQc/s9yBHSvpi+hs9dYiJ2cuFeU6x3TyyIp8O2H6SKEltIvJOzRj9ToyvcStDvPR/pS4rxgr1oBFajQjZ2Szg==",
+      "registry_git_head": "e9ace1119557f8d942448cd0251b77bb508c6edb",
+      "license": "WTFPL OR ISC",
+      "dependencies": {
+        "is-finite": "^1.0.0"
+      },
+      "file_hashes_verified": 8
+    },
+    {
+      "name": "is-finite",
+      "version": "1.1.0",
+      "integrity": "sha512-cdyMtqX/BOqqNBBiKlIVkytNHm49MtMlYyn1zxzvJKWmFMlGzm+ry5BBfYyeY9YmNKbRSo/o7OX9w9ale0wg3w==",
+      "registry_git_head": "1001187ed027a76051c066408358e769fb61786e",
+      "license": "MIT",
+      "dependencies": {},
+      "file_hashes_verified": 4
+    }
+  ],
+  "python_candidate": {
+    "repository": "RealAoss/spelledout",
+    "revision": "f3353e0eb89c4ff48dca89fda8641050c93ce88c",
+    "version": "0.2.3",
+    "entrypoint": "src/spelledout/api.py",
+    "callable": "words",
+    "prior_wheel_sha256": "deb11f676274c165805e56a41df94f21755d22fa7036dba6914a7ebd06eedfbb",
+    "prior_source_inventory_files": 15,
+    "fresh_source_bytes_verified": false
+  },
+  "fixture_sha256": "305885f81b9e012bbc5196a1d34b7407f976861cd9a7939083f557b32063a33d",
+  "component_contract_sha256": "06c28740422ff6e4da66c80160c4b0721f1ba87f419fd4b4f93d1cc59a2d96cb",
+  "graph_cases": 5,
+  "component_cases": [
+    3,
+    3
+  ],
+  "remaining": [
+    "Reacquire and verify complete exact Python package and wheel, including initializer and import closure; inspect runtime and license notices.",
+    "Verify dependency source correspondence, current advisories and notices, and parser input bounds (safe integers).",
+    "Prepare exact offline cache and lock digests; confirm pinned runtime images.",
+    "Obtain explicit owner authorization of exact revisions, reviewed cache digests and images.",
+    "Run unchanged live autonomous construction; do not execute unapproved package code."
+  ]
+}

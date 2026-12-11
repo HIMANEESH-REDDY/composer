@@ -1,0 +1,1 @@
+Build a persistent boolean preference register. The state field enabled starts false. Operation set_enabled accepts boolean value, sets enabled to value and returns the new enabled value. Operation read_enabled accepts no arguments, changes no state and returns enabled. This is a local preference only, with no external actions.

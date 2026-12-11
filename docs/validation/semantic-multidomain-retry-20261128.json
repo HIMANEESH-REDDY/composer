@@ -1,0 +1,336 @@
+﻿{
+    "cases":  [
+                  {
+                      "target":  "scopeguard",
+                      "target_sha":  "bb988222848d39b0b9037b29da3a3a1eb05ebf4b",
+                      "domain":  "approximate matching",
+                      "query":  "Measure the shared character-pair coefficient rather than edit operations",
+                      "expected_package":  "strsim",
+                      "expected_symbol":  "sorensen_dice",
+                      "ranking_pass":  false,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "normalized_levenshtein",
+                                          "score":  0.3067933917045593,
+                                          "embedding_score":  0.3067933917045593,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro_winkler",
+                                          "score":  0.3039206862449646,
+                                          "embedding_score":  0.3039206862449646,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro",
+                                          "score":  0.2959062457084656,
+                                          "embedding_score":  0.2959062457084656,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "sorensen_dice",
+                                          "score":  0.2571510970592499,
+                                          "embedding_score":  0.2571510970592499,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "normalized_levenshtein",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "jaro_winkler",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "jaro",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "sorensen_dice",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "sorensen_dice"
+                  },
+                  {
+                      "target":  "scopeguard",
+                      "target_sha":  "bb988222848d39b0b9037b29da3a3a1eb05ebf4b",
+                      "domain":  "data integrity",
+                      "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                      "expected_package":  "crc32fast",
+                      "expected_symbol":  "hash",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "crc32fast",
+                                          "symbol":  "hash",
+                                          "score":  0.39737337827682495,
+                                          "embedding_score":  0.39737337827682495,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "adler2",
+                                          "symbol":  "adler32_slice",
+                                          "score":  0.32191362977027893,
+                                          "embedding_score":  0.32191362977027893,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "crc32fast",
+                                           "version":  "1.5.5",
+                                           "public_symbol":  "hash",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "hash"
+                  },
+                  {
+                      "target":  "scopeguard",
+                      "target_sha":  "bb988222848d39b0b9037b29da3a3a1eb05ebf4b",
+                      "domain":  "language tooling",
+                      "query":  "Decide whether a code point may begin a Unicode programming-language identifier",
+                      "expected_package":  "unicode-ident",
+                      "expected_symbol":  "is_xid_start",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "unicode-ident",
+                                          "symbol":  "is_xid_start",
+                                          "score":  0.4819905161857605,
+                                          "embedding_score":  0.4819905161857605,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "unicode-ident",
+                                          "symbol":  "is_xid_continue",
+                                          "score":  0.4023823142051697,
+                                          "embedding_score":  0.4023823142051697,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "unicode-ident",
+                                           "version":  "1.0.27",
+                                           "public_symbol":  "is_xid_start",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "is_xid_start"
+                  },
+                  {
+                      "target":  "slab",
+                      "target_sha":  "a1e4346070a48c936d808de75191dee5d01e433c",
+                      "domain":  "approximate matching",
+                      "query":  "Measure the shared character-pair coefficient rather than edit operations",
+                      "expected_package":  "strsim",
+                      "expected_symbol":  "sorensen_dice",
+                      "ranking_pass":  false,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "normalized_levenshtein",
+                                          "score":  0.3067933917045593,
+                                          "embedding_score":  0.3067933917045593,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro_winkler",
+                                          "score":  0.3039206862449646,
+                                          "embedding_score":  0.3039206862449646,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro",
+                                          "score":  0.2959062457084656,
+                                          "embedding_score":  0.2959062457084656,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "sorensen_dice",
+                                          "score":  0.2571510970592499,
+                                          "embedding_score":  0.2571510970592499,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "normalized_levenshtein",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "jaro_winkler",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "jaro",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "sorensen_dice",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "sorensen_dice"
+                  },
+                  {
+                      "target":  "slab",
+                      "target_sha":  "a1e4346070a48c936d808de75191dee5d01e433c",
+                      "domain":  "data integrity",
+                      "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                      "expected_package":  "crc32fast",
+                      "expected_symbol":  "hash",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "crc32fast",
+                                          "symbol":  "hash",
+                                          "score":  0.39737337827682495,
+                                          "embedding_score":  0.39737337827682495,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "adler2",
+                                          "symbol":  "adler32_slice",
+                                          "score":  0.32191362977027893,
+                                          "embedding_score":  0.32191362977027893,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "crc32fast",
+                                           "version":  "1.5.5",
+                                           "public_symbol":  "hash",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "hash"
+                  },
+                  {
+                      "target":  "slab",
+                      "target_sha":  "a1e4346070a48c936d808de75191dee5d01e433c",
+                      "domain":  "language tooling",
+                      "query":  "Decide whether a code point may begin a Unicode programming-language identifier",
+                      "expected_package":  "unicode-ident",
+                      "expected_symbol":  "is_xid_start",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "ranking":  [
+                                      {
+                                          "package":  "unicode-ident",
+                                          "symbol":  "is_xid_start",
+                                          "score":  0.4819905161857605,
+                                          "embedding_score":  0.4819905161857605,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      },
+                                      {
+                                          "package":  "unicode-ident",
+                                          "symbol":  "is_xid_continue",
+                                          "score":  0.4023823142051697,
+                                          "embedding_score":  0.4023823142051697,
+                                          "reranker_logit":  null,
+                                          "source_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "unicode-ident",
+                                           "version":  "1.0.27",
+                                           "public_symbol":  "is_xid_start",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "is_xid_start"
+                  }
+              ],
+    "ranking_top1":  4,
+    "verified_integrations":  6,
+    "total":  6,
+    "model":  "Matthieufromparis/bge-small-code-search-v1@e1a4d1213decff82b028833a677aa2410a5c67ed",
+    "reranker":  null,
+    "source_context":  true
+}

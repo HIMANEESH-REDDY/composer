@@ -1,0 +1,582 @@
+{
+  "scope": "Actual final owner-authorized catalog trial; failed closed without publication",
+  "status": "failed",
+  "trial": 3,
+  "runner_exit": 1,
+  "executor_sha256": "dd99a6d59f375df71cfa8f5808475c24d5bb9c753ad68ce25b0cb990d83d05c7",
+  "executor_source_commit": "0cbc4b54ab8c338461c81d3bce32aec8f8da2de7",
+  "review_packet_sha256": "534691eb452fb481ed299ab59ce56b939fec6b64a5a685c36a351bef7787fc9f",
+  "authorization_record_sha256": "1e517da3d64fe297840abcbb25f984bf3d71a4c0df0b32dd52ad30dfdcc8e5ca",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "elapsed_seconds": 501.375,
+  "runner_report_sha256": "1d1ea9df8911e353614396c8e12dfe338e07fb539319179e45d0d7fbb3b6fbb1",
+  "stderr_sha256": "e0cb7182188683af05d1688d98eba51703a8c6a2e0b6e53323b91246cf475a3a",
+  "recovery_evidence": [
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/base64_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "failure_kind": "unresolved_materialization",
+      "outcome": "rejected",
+      "reason": "library callable output mismatch at independent case 1",
+      "slot": 0,
+      "stage": "materialization"
+    },
+    {
+      "attempt": 2,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/html_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 3,
+        "execution_uncertain": true,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 0,
+      "stage": "independent_component_preflight"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "declared_license": "MIT",
+        "description": "Trims leading and trailing whitespace",
+        "entrypoint": "index.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/jridgewell/trimmest.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 1,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "declared_license": "MIT",
+        "description": "Trims leading and trailing whitespace",
+        "entrypoint": "index.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/jridgewell/trimmest.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 1,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 1,
+      "stage": "independent_component_preflight"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+        "declared_license": "MIT",
+        "description": "Turn text into a clean URL slug: accented Latin transliterated to ASCII, lowercased, separators collapsed, with unique-slug generation. Pure Python, zero dependencies.",
+        "entrypoint": "larzslugify/core.py",
+        "language": "Python",
+        "repository": "https://github.com/larz-scripter/larzslugify.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 2,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+        "declared_license": "MIT",
+        "description": "Turn text into a clean URL slug: accented Latin transliterated to ASCII, lowercased, separators collapsed, with unique-slug generation. Pure Python, zero dependencies.",
+        "entrypoint": "larzslugify/core.py",
+        "language": "Python",
+        "repository": "https://github.com/larz-scripter/larzslugify.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 1,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 2,
+      "stage": "independent_component_preflight"
+    }
+  ],
+  "failed_slot_diagnostics": {
+    "approved_candidates": 0,
+    "attempted_queries": [
+      {
+        "description_search": false,
+        "query": "rust word count"
+      },
+      {
+        "description_search": false,
+        "query": "count whitespace"
+      },
+      {
+        "description_search": false,
+        "query": "words text"
+      },
+      {
+        "description_search": false,
+        "query": "count words"
+      },
+      {
+        "description_search": false,
+        "query": "text"
+      },
+      {
+        "description_search": false,
+        "query": "words"
+      },
+      {
+        "description_search": false,
+        "query": "separated"
+      },
+      {
+        "description_search": false,
+        "query": "whitespace"
+      }
+    ],
+    "capability_gap": {
+      "bounded_search_complete": false,
+      "component_preflight_verified": false,
+      "decision": "resolve_discovery_uncertainty",
+      "dependency_blocked": false,
+      "eligible_remaining": 0,
+      "execution_uncertain": false,
+      "generation_authorized": false,
+      "global_absence_proven": false,
+      "search_uncertain": true,
+      "source_review_blocked": true
+    },
+    "distinct_repositories": 23,
+    "eligible_candidates": 27,
+    "github_rejections": {
+      "license_not_allowed_or_missing": 27,
+      "no_candidate_path": 6,
+      "protocol_not_eligible_or_unavailable": 4,
+      "repository_policy": 4
+    },
+    "graph_protocol_rejections": 1,
+    "inferred_purpose": "Counts the number of whitespace-separated words in the trimmed title.",
+    "npm_rejections": {
+      "pinned_manifest_identity_mismatch": 2,
+      "release_tag_requires_independent_review": 2
+    },
+    "npm_release_tag_review_hints": [
+      {
+        "declared_license": "MIT",
+        "entrypoint": "index.js",
+        "execution_authorized": false,
+        "package": "@aashutoshrathi/word-wrap",
+        "registry_commit": "87a3667df0dda1ebf5f6175a040286f1e1d14ea3",
+        "repository": "https://github.com/aashutoshrathi/word-wrap.git",
+        "tag_commit": "21e29030157537f94a93415e7120f3721617c04b",
+        "version": "1.2.6"
+      },
+      {
+        "declared_license": "MIT",
+        "entrypoint": "index.js",
+        "execution_authorized": false,
+        "package": "dashify",
+        "registry_commit": "50c07a30e4fe8a9e61554b4a38366c8627a9df2d",
+        "repository": "https://github.com/jonschlinkert/dashify.git",
+        "tag_commit": "fa443fb71e6be2f1f030514d8a52d318bd7c46fa",
+        "version": "2.0.0"
+      }
+    ],
+    "protocol_inspection_cache_hits": 120,
+    "pypi_rejections": {},
+    "queries_attempted": 8,
+    "ranking_evidence": [
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "5b27951f577af81bf857aa72134a116216f96c89",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/plur.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "207044ebda1dd3809d15b6000a48409266536771",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/jonschlinkert/word-wrap.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "22b88c3f4d51f3777929758e980c257a2838a4b2",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 62,
+        "repository": "https://github.com/syntax-tree/hast-util-whitespace.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "102b553f9efaec1c2451cd9ac2385269768f1fed",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/sindresorhus/strip-indent.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "4d37be9198352c1ff458e377d60a88797f0cd666",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/indent-string.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "6de945d4aac2cebb230738596913d69d33e403fb",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/App.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/JeremiahPetersen/Textizer.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "6de945d4aac2cebb230738596913d69d33e403fb",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/reportWebVitals.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/JeremiahPetersen/Textizer.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "4e44ec236852ac3ca28a554dbc3b5fc396346f1d",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/chalk/wrap-ansi.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "1b928a5042cf650a6ceea7d5a7a4faa6d84e2d19",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/words/afinn-165.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "b814bb1d7555a1e5a8146a763c7013fb8eb12202",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/ngryman/reading-time.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "fc92a667e74c3f34efc5d776e047eb9809985454",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 62,
+        "repository": "https://github.com/clauderic/react-native-highlight-words.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "5a48956bb7dc767fa1b1fcabd60654d1005833b5",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 62,
+        "repository": "https://github.com/finnfiddle/words-to-numbers.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "10d40a727abf802a2c9b549412f72d7015344843",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/jonschlinkert/wordcount.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "11953fc5e393ea6e444fd7e92e191249ef49da57",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/text-extensions.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "7d61ece8d9f89788b7a209125ada4b0209038a9f",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/holepunchto/text-decoder.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "d0aca501906bb22067f759b394c7cf7f0f2904bf",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/typpo/textbelt.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "0ae3460863120bc671361b9403cc65d5f2075b89",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 62,
+        "repository": "https://github.com/coffee-and-fun/google-profanity-words.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "02b3cc45829fbe21d8166fcf1df0d5b33e616b7e",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/index.js",
+        "metadata_match_score": 124,
+        "repository": "https://github.com/marlun78/number-to-words.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "02b3cc45829fbe21d8166fcf1df0d5b33e616b7e",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/isFinite.js",
+        "metadata_match_score": 124,
+        "repository": "https://github.com/marlun78/number-to-words.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "faaabb2a4d24bf5c61cc7125484ca805ad0aae67",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 62,
+        "repository": "https://github.com/wooorm/space-separated-tokens.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "1c089f821008a95b4c001b5c288fa705506ea784",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 62,
+        "repository": "https://github.com/wooorm/comma-separated-tokens.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "328428291b2f5c0e41dd4a2d0e5a942eb9de3b70",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/sindresorhus/camelcase.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "485751b00344f95f0fd9aee75e262ee09eef7f88",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/autoType.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/d3/d3-dsv.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "485751b00344f95f0fd9aee75e262ee09eef7f88",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/csv.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/d3/d3-dsv.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "1a9246b814fbc5ff090d57bdffcceba42212ef10",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 62,
+        "repository": "https://github.com/wooorm/is-whitespace-character.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "a554228432c72f531fc93041d711399001ffffa9",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/sindresorhus/strip-indent.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "d89fdb64f9f441802cd827926170053694cc831c",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/File.js",
+        "metadata_match_score": 59,
+        "repository": "https://github.com/ukupat/tabs-or-spaces.git"
+      }
+    ],
+    "ranking_method": "bounded_metadata_term_overlap",
+    "registry_recovered_candidates": 0,
+    "registry_recovery_attempts": 2,
+    "reviewed_description": "Count whitespace separated words in text",
+    "search_failures": 0,
+    "semantic_rejections": 0,
+    "slot": 3
+  },
+  "gap_diagnostic": {
+    "bounded_search_complete": false,
+    "component_preflight_verified": false,
+    "decision": "resolve_discovery_uncertainty",
+    "dependency_blocked": false,
+    "eligible_remaining": 0,
+    "execution_uncertain": false,
+    "generation_authorized": false,
+    "global_absence_proven": false,
+    "search_uncertain": true,
+    "source_review_blocked": true
+  },
+  "stage_timing_summary": {
+    "model_api": {
+      "count": 25,
+      "inclusive_ms": 109193,
+      "failed_spans": 0
+    },
+    "architecture_inference": {
+      "count": 1,
+      "inclusive_ms": 10368,
+      "failed_spans": 0
+    },
+    "graph_binding": {
+      "count": 1,
+      "inclusive_ms": 32185,
+      "failed_spans": 0
+    },
+    "pinned_source_inspection": {
+      "count": 43,
+      "inclusive_ms": 31410,
+      "failed_spans": 0
+    },
+    "discovery": {
+      "count": 1,
+      "inclusive_ms": 345306,
+      "failed_spans": 0
+    },
+    "candidate_selection": {
+      "count": 4,
+      "inclusive_ms": 8250,
+      "failed_spans": 0
+    },
+    "source_acquisition": {
+      "count": 4,
+      "inclusive_ms": 11585,
+      "failed_spans": 0
+    },
+    "source_analysis": {
+      "count": 4,
+      "inclusive_ms": 434,
+      "failed_spans": 0
+    },
+    "dependency_provisioning": {
+      "count": 4,
+      "inclusive_ms": 14730,
+      "failed_spans": 0
+    },
+    "callable_preflight": {
+      "count": 8,
+      "inclusive_ms": 25394,
+      "failed_spans": 5
+    },
+    "materialization": {
+      "count": 4,
+      "inclusive_ms": 86229,
+      "failed_spans": 1
+    },
+    "component_preflight": {
+      "count": 3,
+      "inclusive_ms": 17982,
+      "failed_spans": 0
+    }
+  },
+  "timing_note": "Inclusive spans overlap and are not additive.",
+  "native_component_preflight_slots": [
+    0,
+    1,
+    2
+  ],
+  "native_reported_component_contracts": 18,
+  "required_component_contracts": 24,
+  "independently_rechecked_unique_decoder_outputs": 6,
+  "decoder_matching_output_files": 12,
+  "decoder_mismatching_output_files": 3,
+  "interim_snapshot_sha256": "da2ec488cda6ab85994bb49275e883368703d04ca1520a46e2af120a6cac9dac",
+  "graph_cases_verified": 0,
+  "required_graph_cases": 6,
+  "published": false,
+  "successful_trials": 0,
+  "consumed_trials": 3,
+  "remaining_authorized_trials": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Native preflights report all six contracts passed for each of slots 0, 1 and 2. Only decoder files were retained and independently rechecked during execution; temporary outputs for slots 1 and 2 were removed by the unchanged runner.",
+    "Approved word-count source was absent from the ranked candidate list; no approved candidate reached materialization in slot 3. This does not prove global absence or source incompatibility.",
+    "No graph execution, publication or runnable application was established. No fourth trial authorized.",
+    "Concurrent unrelated Composer work was observed; causality for failure or timing is not established."
+  ]
+}

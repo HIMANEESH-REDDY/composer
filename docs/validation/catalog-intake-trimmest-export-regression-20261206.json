@@ -1,0 +1,264 @@
+{
+  "scope": "Actual upstream trimmest isolated diagnostic and native bridge regression; not a full construction trial",
+  "status": "targeted_native_regression_passed",
+  "base_commit": "ca7f0bbadac146ed396735700f3fd706f7c7e856",
+  "review_packet_sha256": "0b98618c2504d406e3118cb6c162be11653951e059ae99f916bc003322d32899",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "repository": "https://github.com/jridgewell/trimmest.git",
+  "source_revision": "a35935307cfda710d1350cef6e4e48be87d4224d",
+  "source_files": [
+    {
+      "path": "index.js",
+      "sha256": "6c35b5a0a6d982864362d98732478128be6e5f898407e523de2670ff49f26897",
+      "blob": "2049dcb70efedda44cbc3ba83524a0e47268bc74",
+      "git_mode": "100755"
+    },
+    {
+      "path": "package.json",
+      "sha256": "1988f35df03834361ef9f3c5efb4803b7535b95098b426e1c1206f4578aa96d5",
+      "blob": "5103d19f0ccbbf6c6a8ceb839bba5e2edb41f2f1",
+      "git_mode": "100755"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "92e9a9fbb8f898bb6683b77bd63c6e5c84763ae497b77f79ac848e7410fc0e45",
+      "blob": "8675e794e151109b23fb3f4fa6f1172d1b049503",
+      "git_mode": "100755"
+    }
+  ],
+  "reviewed_dependency": {
+    "is-whitespace-code-point": "1.0.1"
+  },
+  "root_cause": "Static function declaration name selected instead of actual CommonJS default export",
+  "initial_docker_unavailable": {
+    "exit": 101,
+    "log_sha256": "8844faf82f904c15c1e56b094b14e6bf5fe6dd93aec7e3be9bc262b768571c3c",
+    "note": "Infrastructure error before callable execution; not root cause."
+  },
+  "red": {
+    "exit": 101,
+    "seconds": 14.53,
+    "log_sha256": "27cdc2efc1abb6272578af40352e33e755882e90c3cfca73be853baa4a9b4c5b",
+    "namespace_probe": {
+      "exit": 1,
+      "namespace": {
+        "keys": [
+          "default"
+        ],
+        "named": "undefined",
+        "default": "function",
+        "dependency": "function",
+        "actual": "Tea & Coffee"
+      },
+      "exception": "unsupported export",
+      "runtime_image_id": "sha256:95ffb34687a5a7924e2e4e02e8749d70ccb230415070d97616af14e9874277eb"
+    }
+  },
+  "single_variable_export_probe": {
+    "exit": 0,
+    "seconds": 9.047,
+    "observations": [
+      {
+        "case": 1,
+        "input": {
+          "decoded": "  Tea & Coffee  "
+        },
+        "expected": {
+          "trimmed": "Tea & Coffee"
+        },
+        "actual": {
+          "trimmed": "Tea & Coffee"
+        },
+        "exit": 0,
+        "match": true
+      },
+      {
+        "case": 2,
+        "input": {
+          "decoded": "Caf\u00e9  Beans "
+        },
+        "expected": {
+          "trimmed": "Caf\u00e9  Beans"
+        },
+        "actual": {
+          "trimmed": "Caf\u00e9  Beans"
+        },
+        "exit": 0,
+        "match": true
+      },
+      {
+        "case": 3,
+        "input": {
+          "decoded": "  Red Blue "
+        },
+        "expected": {
+          "trimmed": "Red Blue"
+        },
+        "actual": {
+          "trimmed": "Red Blue"
+        },
+        "exit": 0,
+        "match": true
+      },
+      {
+        "case": 4,
+        "input": {
+          "decoded": " One "
+        },
+        "expected": {
+          "trimmed": "One"
+        },
+        "actual": {
+          "trimmed": "One"
+        },
+        "exit": 0,
+        "match": true
+      },
+      {
+        "case": 5,
+        "input": {
+          "decoded": "    "
+        },
+        "expected": {
+          "trimmed": ""
+        },
+        "actual": {
+          "trimmed": ""
+        },
+        "exit": 0,
+        "match": true
+      },
+      {
+        "case": 6,
+        "input": {
+          "decoded": "  A-B  Box  "
+        },
+        "expected": {
+          "trimmed": "A-B  Box"
+        },
+        "actual": {
+          "trimmed": "A-B  Box"
+        },
+        "exit": 0,
+        "match": true
+      }
+    ],
+    "report_sha256": "ed6415c63ad6ff16387229c234badf139278a2066efff869cd843729dd177150",
+    "note": "Diagnostic copy only, not native repair."
+  },
+  "green": {
+    "exit": 0,
+    "seconds": 18.8,
+    "log_sha256": "5b5623ac0bab33507b05739f4c6d8f68636cec9d582e33a0f52d79dd42985e2a",
+    "runtime_image_id": "sha256:439d3009774d9f5f914d781bd774e02dcd74fb6250cf69d5735f05bcc4aaedc8",
+    "observations": [
+      {
+        "case": 1,
+        "input": {
+          "decoded": "  Tea & Coffee  "
+        },
+        "expected": {
+          "trimmed": "Tea & Coffee"
+        },
+        "actual": {
+          "trimmed": "Tea & Coffee"
+        }
+      },
+      {
+        "case": 2,
+        "input": {
+          "decoded": "Caf\u00e9  Beans "
+        },
+        "expected": {
+          "trimmed": "Caf\u00e9  Beans"
+        },
+        "actual": {
+          "trimmed": "Caf\u00e9  Beans"
+        }
+      },
+      {
+        "case": 3,
+        "input": {
+          "decoded": "  Red Blue "
+        },
+        "expected": {
+          "trimmed": "Red Blue"
+        },
+        "actual": {
+          "trimmed": "Red Blue"
+        }
+      },
+      {
+        "case": 4,
+        "input": {
+          "decoded": " One "
+        },
+        "expected": {
+          "trimmed": "One"
+        },
+        "actual": {
+          "trimmed": "One"
+        }
+      },
+      {
+        "case": 5,
+        "input": {
+          "decoded": "    "
+        },
+        "expected": {
+          "trimmed": ""
+        },
+        "actual": {
+          "trimmed": ""
+        }
+      },
+      {
+        "case": 6,
+        "input": {
+          "decoded": "  A-B  Box  "
+        },
+        "expected": {
+          "trimmed": "A-B  Box"
+        },
+        "actual": {
+          "trimmed": "A-B  Box"
+        }
+      }
+    ],
+    "wrong_oracle_rejected": true,
+    "static_binding_test_passed": true
+  },
+  "regressions": {
+    "intelligence": {
+      "passed": 26,
+      "failed": 0,
+      "ignored": 0,
+      "exit": 0,
+      "log_sha256": "d31540055497b6946091ab5942c7790f4b4002de2cf3cccb51661756793ebc46"
+    },
+    "orchestration": {
+      "passed": 216,
+      "failed": 0,
+      "ignored": 65,
+      "exit": 0,
+      "log_sha256": "b663ce3725b386bde728b9bfa896c9dae5ea707c114cdb2e93ce53a554548804"
+    }
+  },
+  "source_hashes": {
+    "crates/intelligence/src/callable_evidence.rs": "41a697f6d32bf2900aa4a9ef77f3c31849df2c015d64dc17df95b328918bef31",
+    "crates/intelligence/src/lib.rs": "ff268fb4e24b844e6811b383b7908fadd24a1255d94c6517fe2bd40711cfb9e8",
+    "crates/orchestration/src/library_process.rs": "9515166f6b9d5144e2488f8b510cd2db5304fcd97271198cb10f4e428863eef8"
+  },
+  "format_exit": 0,
+  "scoped_diff_check_exit": 0,
+  "full_workspace_regression": "blocked before compilation: 1952856 KiB available, guard 2097152 KiB",
+  "limitations": [
+    "Diagnostic uses deterministic test-only selector, not live model or autonomous discovery. Static binding covers simple direct top-level assignment, not arbitrary dynamic exports. Other internal functions may remain candidate options.",
+    "The rebuilt test binaries include the concurrent committed capability-decomposition change; subsequent unrelated working-tree changes were left untouched. Review of this patch was manual, not independent certification.",
+    "Full workspace suite not rerun; no updated CLI built or authorized. The original review packet pins an exact executor digest; new construction requires updated reviewed executor authorization rather than bypassing the pin.",
+    "No extra full construction trial consumed; catalog application remains unpublished."
+  ],
+  "remaining_authorized_construction_trials": 2,
+  "successful_full_constructions": 0,
+  "independent_release_certified": false
+}

@@ -1,0 +1,233 @@
+{
+  "case": "roman-parity",
+  "scope": "owner-authorized-development, original unchanged construction acceptance",
+  "status": "failed",
+  "elapsed_seconds": 231.156,
+  "output_exists": false,
+  "live_applications_verified": 0,
+  "failure": "slot 0: approved candidate recovery exhausted",
+  "discovery_diagnostics": {},
+  "stage_timing": {
+    "scope": "completed native spans; inclusive, nested durations are not additive",
+    "events": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 8576,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 8585,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2928,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 431,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 396,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 3760,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 272,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 1981,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 728,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 1053,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 626,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 623,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 626,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 667,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 2137,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 555,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 596,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 1112,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 597,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 578,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 659,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 642,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4024,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5819,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 719,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 577,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 577,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 710,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 676,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 733,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 578,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 637,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 600,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 641,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 639,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 702,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 1009,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 669,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 624,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 686,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 215663,
+        "ok": true
+      }
+    ]
+  },
+  "raw_report_sha256": "308cb696156181ee1b4d304964ed093a5a8a803f870b2977630965fafe849ffb",
+  "stderr_sha256": "053362578e18ab3d25bcf6cc53f5bfccb9b826f150cfa914970ca8de8c6a935e",
+  "owner_authorization_sha256": "1c0572b28b709fb0a05096fbfb9940807ba98369860b9f9c736c879c6ebec47f",
+  "fixture_sha256": "1a7dbec8f699e5b1fcedb9550b834e6dbaa6d83006ac9fbfb2fc8b65eb8973f2",
+  "component_contract_sha256": "8be5ba862ceb4f1b27c14205723f234cdab1f9ec46e45f1285172d6515530b7e",
+  "diagnostic_findings": [
+    "Live PyPI project metadata reports release 2.0 and legacy http://github.com/jcarbaugh/python-serpente/ repository link.",
+    "Existing PyPI route uses npm_version (strict semver) and registry_repo (HTTPS or git protocol metadata); these exclude this metadata shape.",
+    "Read-only public GitHub query roman numeral encoder decoder in:description language:Python returned jcarbaugh/python-serpente. GitHub tag 2.0 resolves to the exact authorized commit; v2.0 does not.",
+    "These are observed discovery obstacles, not verified root-cause closure or proof of a successful native retry."
+  ],
+  "independent_release_certified": false,
+  "successful_trials": 0
+}

@@ -1,0 +1,262 @@
+{
+  "scope": "Read-only snapshot of real trial 3 intermediate output files; not publication acceptance",
+  "captured_at": "2026-12-07T02:19:33.782443+00:00",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "observations": [
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-0/library-0.preflight-1/contract-1/output.json",
+      "slot": 0,
+      "attempt": 0,
+      "case": 1,
+      "input": {
+        "encoded": "  Tea &amp; Coffee  "
+      },
+      "expected": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "actual": {
+        "decoded": "ICBUZWEgJmFtcDsgQ29mZmVlICA="
+      },
+      "match": false,
+      "output_sha256": "724045fe353eb1ec3032fb8b35a107a99b13ce579692ca9c61256d0bf223d93a"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-0/contract-1/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 1,
+      "input": {
+        "encoded": "  Tea &amp; Coffee  "
+      },
+      "expected": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "actual": {
+        "decoded": "  Tea &amp;amp; Coffee  "
+      },
+      "match": false,
+      "output_sha256": "e892b987d491edea51f14475fc93a5bae51bf39c3a00d6b1f9dd34f0179c2b6c"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-1/contract-1/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 1,
+      "input": {
+        "encoded": "  Tea &amp; Coffee  "
+      },
+      "expected": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "actual": {
+        "decoded": "  Tea &amp;amp; Coffee  "
+      },
+      "match": false,
+      "output_sha256": "e892b987d491edea51f14475fc93a5bae51bf39c3a00d6b1f9dd34f0179c2b6c"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-2/contract-1/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 1,
+      "input": {
+        "encoded": "  Tea &amp; Coffee  "
+      },
+      "expected": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "actual": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "match": true,
+      "output_sha256": "fdf343e0219b9cf175048016152a5116aa6b0601e7ca71c7b79bf00e8fa9b214"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-2/contract-2/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 2,
+      "input": {
+        "encoded": "&#67;af&#233;  Beans "
+      },
+      "expected": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "actual": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "match": true,
+      "output_sha256": "94e22debcadf6fb9921d5dbceef4f04b33317f256b9f61b736fa1a54e5b1738e"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-2/contract-3/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 3,
+      "input": {
+        "encoded": "  Red&#32;Blue "
+      },
+      "expected": {
+        "decoded": "  Red Blue "
+      },
+      "actual": {
+        "decoded": "  Red Blue "
+      },
+      "match": true,
+      "output_sha256": "a8fc812118c6a364898e4992c82dd0cdc483e295a5c39d07dfe3b30b20899fa5"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-2/contract-4/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 4,
+      "input": {
+        "encoded": " One "
+      },
+      "expected": {
+        "decoded": " One "
+      },
+      "actual": {
+        "decoded": " One "
+      },
+      "match": true,
+      "output_sha256": "33066b748c36ec1c19fa313b8d7cee38728452d496df98df76d29cccee6acbe4"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-2/contract-5/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 5,
+      "input": {
+        "encoded": "  &#32; "
+      },
+      "expected": {
+        "decoded": "    "
+      },
+      "actual": {
+        "decoded": "    "
+      },
+      "match": true,
+      "output_sha256": "7e5d7388a3ca5e82a3bd3d61b9535ef3d429adf58594d2bad7d6e57e90111ca8"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/library-0.preflight-2/contract-6/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 6,
+      "input": {
+        "encoded": "  A&#45;B  Box  "
+      },
+      "expected": {
+        "decoded": "  A-B  Box  "
+      },
+      "actual": {
+        "decoded": "  A-B  Box  "
+      },
+      "match": true,
+      "output_sha256": "93f4c632b051a195307e95754e3d4cee4e1d2450ff704ade72394b9e795f2cc4"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/preflight/contract-1/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 1,
+      "input": {
+        "encoded": "  Tea &amp; Coffee  "
+      },
+      "expected": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "actual": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "match": true,
+      "output_sha256": "fdf343e0219b9cf175048016152a5116aa6b0601e7ca71c7b79bf00e8fa9b214"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/preflight/contract-2/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 2,
+      "input": {
+        "encoded": "&#67;af&#233;  Beans "
+      },
+      "expected": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "actual": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "match": true,
+      "output_sha256": "94e22debcadf6fb9921d5dbceef4f04b33317f256b9f61b736fa1a54e5b1738e"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/preflight/contract-3/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 3,
+      "input": {
+        "encoded": "  Red&#32;Blue "
+      },
+      "expected": {
+        "decoded": "  Red Blue "
+      },
+      "actual": {
+        "decoded": "  Red Blue "
+      },
+      "match": true,
+      "output_sha256": "a8fc812118c6a364898e4992c82dd0cdc483e295a5c39d07dfe3b30b20899fa5"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/preflight/contract-4/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 4,
+      "input": {
+        "encoded": " One "
+      },
+      "expected": {
+        "decoded": " One "
+      },
+      "actual": {
+        "decoded": " One "
+      },
+      "match": true,
+      "output_sha256": "33066b748c36ec1c19fa313b8d7cee38728452d496df98df76d29cccee6acbe4"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/preflight/contract-5/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 5,
+      "input": {
+        "encoded": "  &#32; "
+      },
+      "expected": {
+        "decoded": "    "
+      },
+      "actual": {
+        "decoded": "    "
+      },
+      "match": true,
+      "output_sha256": "7e5d7388a3ca5e82a3bd3d61b9535ef3d429adf58594d2bad7d6e57e90111ca8"
+    },
+    {
+      "path": "ct-ucsbtbwh/.composer-construction-10208-1796609526958423500/discovery-work/slot-0-attempt-1/preflight/contract-6/output.json",
+      "slot": 0,
+      "attempt": 1,
+      "case": 6,
+      "input": {
+        "encoded": "  A&#45;B  Box  "
+      },
+      "expected": {
+        "decoded": "  A-B  Box  "
+      },
+      "actual": {
+        "decoded": "  A-B  Box  "
+      },
+      "match": true,
+      "output_sha256": "93f4c632b051a195307e95754e3d4cee4e1d2450ff704ade72394b9e795f2cc4"
+    }
+  ]
+}

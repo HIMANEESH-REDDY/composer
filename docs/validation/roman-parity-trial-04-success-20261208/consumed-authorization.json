@@ -1,0 +1,14 @@
+{
+  "scope": "owner-authorized-development",
+  "decision": "authorize-isolated-development",
+  "owner": "Repository owner (current chat user)",
+  "date": "2026-12-08",
+  "reviews_sha256": "16c4d1c055f0cb32f71c28391b3634161d272127e5b5800bba7f763c7c8eebba",
+  "evidence": "I authorize one isolated Roman parity construction trial 04 using the exact reviewed sources, dependency caches, fixtures, corrected native constructor and packet-bound runner specified in Composer commit 42188dd698825d39f97ea5bcd68e0a6678283c48 and authorization packet SHA256 ab38ca62a1948fae5b3ca39c14ed1dda18b6a4d7ae7672fd199b98e25343835f. No additional construction attempts or production deployment authorized.",
+  "cache_sha256": {
+    "roman-parity": {
+      "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "npm_cache": "cb72e2d1f742c9650a4c802dadccc4a411beaa1477d587456c27cfee930cfde8"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+﻿{
+    "base_revision":  "cbe264c5030de09dbcb1b0cbacb11681e4e346bc",
+    "prior_candidate_checkpoint":  "f444073b85c60a98279ec3c9f2eac045f8b3639e",
+    "scope":  "Explicit annotated plain synchronous unary Python text-to-list callable inventory, count/existence contracts, deterministic bridge with package origin and resource validation, independently checked preflight",
+    "operations":  [
+                       "list_length",
+                       "list_nonempty"
+                   ],
+    "source_sha256":  {
+                          "crates/integration/src/git_discovery.rs":  "c3b6303e4a2ae7dd5b988e505b7f00cd4260ff56ffd2fc119e4954ca8a6c568e",
+                          "crates/integration/src/lib.rs":  "848393b3cac54d5a33ead2ecdaf05aac3c1d76f1c893bbc40aa919f68c153506",
+                          "crates/orchestration/src/library_process.rs":  "528d1ee09fb23b0029e3bd28e13ab90d174dc475c24d8ab2c718bbcb9bb5efc1",
+                          "crates/orchestration/src/discovered_polyglot_graph.rs":  "cf7fd0c4da519007136d810f6a3fc5ac5df08110fc3eff4f33053c4c21808877"
+                      },
+    "test_evidence":  {
+                          "python-list-inventory":  {
+                                                        "sha256":  "2454ac9ec62683c6bb30182b8c4a4e34be1e5121f8bbbb5c2c7d23983aa6367b",
+                                                        "passed":  1
+                                                    },
+                          "python-projection-unit":  {
+                                                         "sha256":  "49ee804969ac98cd17a7654a3a722c4763c85f31e4002a362e5112b1e41e66bf",
+                                                         "passed":  2
+                                                     },
+                          "python-projection-live":  {
+                                                         "sha256":  "db5aac88b39b99f082efc5c7f3260a69d1077c2c78892207d99f186a4680a055",
+                                                         "passed":  2
+                                                     },
+                          "python-broader-inventory":  {
+                                                           "sha256":  "00978c92e6b3412deff32e93b2053a456c997447f9fdb8cc5ddc442e91508d1f",
+                                                           "passed":  32
+                                                       },
+                          "python-broader-graph":  {
+                                                       "sha256":  "f52b78497f740223ed6a18fbfb41df813c16cb5b26d4acc9c7c57c3ab6f91673",
+                                                       "passed":  20
+                                                   },
+                          "python-js-compatibility":  {
+                                                          "sha256":  "5064b58c71e019efa077b0dbee8801ad463eb3a91901c8b84d82a1a651953a1e",
+                                                          "passed":  3
+                                                      }
+                      },
+    "distinct_rust_tests_passed":  59,
+    "failed":  0,
+    "local_python_positive_cases":  8,
+    "local_python_negative_cases":  14,
+    "docker_positive_cases":  6,
+    "docker_wrong_oracles_rejected":  2,
+    "parent_capsules_unchanged":  true,
+    "docker_image_id":  "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "selector":  "Deterministic first-party test selector",
+    "prior_extracted_template_cases":  48,
+    "prior_extracted_template_log_sha256":  "ee3db3afd1ba61d553cedfb199782b2ac510ab28e2c0406296996bb46028717e",
+    "max_items":  4096,
+    "max_total_utf8_item_bytes":  1048560,
+    "limitations":  [
+                        "Annotated plain functions only; collection annotations are advisory",
+                        "Graph seed path compiled and existing regressions passed, but no new end-to-end unfamiliar graph acceptance",
+                        "Record-field bridge and live model selection not qualified",
+                        "Four JavaScript opt-in runtime tests not rerun",
+                        "Full workspace and release gates unqualified"
+                    ],
+    "upstream_execution_count":  0,
+    "dependency_changes":  false,
+    "deployment":  false
+}

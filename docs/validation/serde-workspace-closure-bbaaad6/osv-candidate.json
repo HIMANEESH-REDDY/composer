@@ -1,0 +1,33 @@
+{
+  "scope": "exact package/version advisory lookup only; not comprehensive security review",
+  "queries": [
+    {
+      "package": {
+        "name": "serde",
+        "ecosystem": "crates.io"
+      },
+      "version": "1.0.230"
+    },
+    {
+      "package": {
+        "name": "serde_core",
+        "ecosystem": "crates.io"
+      },
+      "version": "1.0.230"
+    },
+    {
+      "package": {
+        "name": "serde_derive",
+        "ecosystem": "crates.io"
+      },
+      "version": "1.0.230"
+    }
+  ],
+  "curl_exit": 0,
+  "results": [
+    {},
+    {},
+    {}
+  ],
+  "response_sha256": "f92d31fff5868cbfbca45e418de325ce33d18753d1abbe65c26b0dbcafd2206a"
+}

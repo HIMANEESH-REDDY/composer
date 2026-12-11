@@ -1,0 +1,171 @@
+name: Standard code retriever replacement acceptance
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/semantic-replacement.yml
+      - tests/test_semantic_replacement_public.py
+      - tests/test_semantic_head_to_head_public.py
+      - crates/integration/src/semantic_retrieval.rs
+      - crates/integration/src/semantic_encoder.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  semantic-replacement:
+    if: github.repository == 'KUNDURUHIMANEESHREDDY/composer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Check out Composer
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+
+      - name: Install pinned Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+
+      - name: Prepare exact semantic runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/semantic-venv"
+          py="$RUNNER_TEMP/semantic-venv/bin/python"
+          "$py" -m pip install --disable-pip-version-check --no-input --only-binary=:all:             --extra-index-url https://download.pytorch.org/whl/cpu             torch==2.15.0+cpu
+          "$py" -m pip install --disable-pip-version-check --no-input --only-binary=:all:             numpy==1.26.4 transformers==5.21.0 safetensors==0.8.0 tokenizers==0.23.3
+          "$py" - <<'PY'
+          import importlib.metadata as m
+          assert m.version("torch") == "2.15.0+cpu"
+          assert m.version("numpy") == "1.26.4"
+          assert m.version("transformers") == "5.21.0"
+          assert m.version("safetensors") == "0.8.0"
+          assert m.version("tokenizers") == "0.23.3"
+          print("PASS exact semantic Python runtime")
+          PY
+          echo "$RUNNER_TEMP/semantic-venv/bin" >> "$GITHUB_PATH"
+
+      - name: Download and verify all pinned semantic models
+        shell: bash
+        run: |
+          set -euo pipefail
+          replacement="$RUNNER_TEMP/denserepr"
+          nightjar="$RUNNER_TEMP/nightjar"
+          baseline="$RUNNER_TEMP/bge"
+          mkdir -p "$replacement/1_Pooling" "$nightjar/1_Pooling" "$baseline/1_Pooling"
+
+          replacement_base='https://huggingface.co/f4roukb/denserepr-code-48M-EN-v1/resolve/8cbfa686b7b4079eb577ff24c75a4cfa019adb02'
+          for rel in config.json model.safetensors tokenizer.json tokenizer_config.json 1_Pooling/config.json; do
+            curl --fail --location --silent --show-error "$replacement_base/$rel?download=true" -o "$replacement/$rel"
+          done
+
+          nightjar_base='https://huggingface.co/Shuu12121/NightJar-CodeSearch-Embedding/resolve/d53613dac376a7177fd7089664124200f1dfd5a3'
+          for rel in config.json model.safetensors tokenizer.json tokenizer_config.json 1_Pooling/config.json; do
+            curl --fail --location --silent --show-error "$nightjar_base/$rel?download=true" -o "$nightjar/$rel"
+          done
+
+          baseline_base='https://huggingface.co/Matthieufromparis/bge-small-code-search-v1/resolve/e1a4d1213decff82b028833a677aa2410a5c67ed'
+          for rel in config.json model.safetensors tokenizer.json tokenizer_config.json special_tokens_map.json vocab.txt 1_Pooling/config.json; do
+            curl --fail --location --silent --show-error "$baseline_base/$rel?download=true" -o "$baseline/$rel"
+          done
+
+          cat > "$RUNNER_TEMP/semantic-models.sha256" <<'EOF'
+          c84c44aaf691ec2f5619bd76671f931ce4f0d3f4cec3230329b64a95aaabbc08  REPLACEMENT/config.json
+          9562861bd00320640170ae8a36332a75e6efb58a11005f75fc9ca0a408727a75  REPLACEMENT/model.safetensors
+          bb637767e8dfb8044597df6c58243bff2e592ae9e3b310c0bbdb8591f6ac543d  REPLACEMENT/tokenizer.json
+          caff64b2da992d417c01adca8b54370b575f7b78fe25857ba178f0708b2da41f  REPLACEMENT/tokenizer_config.json
+          99e02f7c295cb13c39e2ee2c4d10be7f8c0881568bbd6c24751a0151653b71cb  REPLACEMENT/1_Pooling/config.json
+          f2815aa1ac622fbe67fb7958ce5d7b3e05d0265ef30fe1e7c840fe116cc38974  NIGHTJAR/config.json
+          9e4b5d2ce23636ca8ab75c1f4c66da70609a7238f291bf12314708526f61232c  NIGHTJAR/model.safetensors
+          3c580a23b9549a9da1c5f2b6d9f5d923215cc5d6b6f93b46ffa149a3c39c0f6b  NIGHTJAR/tokenizer.json
+          7b122e7cfbb9cacb94f6cef07809bf88e2cd3d188db684650cc963ac255a8f7c  NIGHTJAR/tokenizer_config.json
+          2b1d283d4e7e9a64eef827933051d26478d271766eb234c76012f9012cd97907  NIGHTJAR/1_Pooling/config.json
+          98fad585a266cd31954a97923401d745e971044cceb8edafde041057526980a4  BASELINE/config.json
+          a6433c64333cad0085948208146464ce1377fc863affc4f4b86824b9e7d9dd64  BASELINE/model.safetensors
+          91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854  BASELINE/tokenizer.json
+          7b082b48a08a0b5c5939d99472e33addce3d96202155e33f7928cecd171186a0  BASELINE/tokenizer_config.json
+          5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a  BASELINE/special_tokens_map.json
+          07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3  BASELINE/vocab.txt
+          99e02f7c295cb13c39e2ee2c4d10be7f8c0881568bbd6c24751a0151653b71cb  BASELINE/1_Pooling/config.json
+          EOF
+          sed -i "s|REPLACEMENT|$replacement|g; s|NIGHTJAR|$nightjar|g; s|BASELINE|$baseline|g" "$RUNNER_TEMP/semantic-models.sha256"
+          sha256sum -c "$RUNNER_TEMP/semantic-models.sha256"
+
+          python - "$replacement" "$nightjar" "$baseline" <<'PY'
+          import json, sys
+          from pathlib import Path
+          replacement, nightjar, baseline = map(Path, sys.argv[1:])
+          rcfg=json.loads((replacement/"config.json").read_text())
+          rpool=json.loads((replacement/"1_Pooling/config.json").read_text())
+          ncfg=json.loads((nightjar/"config.json").read_text())
+          npool=json.loads((nightjar/"1_Pooling/config.json").read_text())
+          bcfg=json.loads((baseline/"config.json").read_text())
+          bpool=json.loads((baseline/"1_Pooling/config.json").read_text())
+          assert rcfg.get("model_type") == "modernbert"
+          assert rpool.get("pooling_mode_cls_token") is True
+          assert not rpool.get("pooling_mode_mean_tokens")
+          assert ncfg.get("model_type") == "modernbert"
+          assert npool.get("pooling_mode_cls_token") is True
+          assert not npool.get("pooling_mode_mean_tokens")
+          assert bcfg.get("model_type") == "bert"
+          assert bpool.get("pooling_mode_cls_token") is True
+          assert not bpool.get("pooling_mode_mean_tokens")
+          print("PASS pinned model identities and CLS pooling")
+          PY
+
+          echo "COMPOSER_REPLACEMENT_MODEL=$replacement" >> "$GITHUB_ENV"
+          echo "COMPOSER_NIGHTJAR_MODEL=$nightjar" >> "$GITHUB_ENV"
+          echo "COMPOSER_BASELINE_MODEL=$baseline" >> "$GITHUB_ENV"
+
+      - name: Prefetch Composer workspace and reviewed candidate archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          cargo fetch --locked
+          prep="$RUNNER_TEMP/semantic-cargo-prep"
+          mkdir -p "$prep/src"
+          cat > "$prep/Cargo.toml" <<'EOF'
+          [package]
+          name = "semantic-cache-prep"
+          version = "0.0.0"
+          edition = "2021"
+
+          [dependencies]
+          strsim = "=0.11.1"
+          adler2 = "=2.0.1"
+          crc32fast = "=1.5.5"
+          unicode-ident = "=1.0.27"
+          EOF
+          printf 'fn main() {}\n' > "$prep/src/main.rs"
+          cargo fetch --manifest-path "$prep/Cargo.toml" --target x86_64-unknown-linux-gnu
+          echo "PASS Composer and reviewed candidate caches prepared without executing third-party code"
+
+      - name: Require safe semantic benchmark memory headroom
+        shell: bash
+        run: |
+          set -euo pipefail
+          available_kib="$(awk '/MemAvailable:/ {print $2}' /proc/meminfo)"
+          echo "MemAvailable=${available_kib} KiB"
+          if [[ -z "$available_kib" || "$available_kib" -lt 4194304 ]]; then
+            echo "ERROR require at least 4 GiB MemAvailable before semantic replacement benchmark" >&2
+            exit 1
+          fi
+
+      - name: Evaluate replacement against NightJar and BGE on frozen 19-query gate
+        shell: bash
+        run: |
+          set -o pipefail
+          python -u tests/test_semantic_replacement_public.py 2>&1 | tee semantic-replacement-evidence.log
+
+      - name: Retain replacement evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: semantic-replacement-evidence
+          path: semantic-replacement-evidence.log
+          if-no-files-found: warn

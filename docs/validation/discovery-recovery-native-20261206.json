@@ -1,0 +1,122 @@
+{
+  "scope": "Requirement-grounded JavaScript description discovery recovery and exact source admission; live metadata only, no source execution, no construction trial",
+  "base_commit": "32e0f5679f34f3dd4c980acaec951ff709d0b15f",
+  "implementation_worktree_base": "e12aa8324dce42e58bbd7259a34e6200739ec8fd",
+  "changes": {
+    "integration": "Add one bounded compact JavaScript description search: language:JavaScript is:public size:<=256 in:description license:mit, limited to 8 candidates with the existing pinned-source and protocol inspection.",
+    "recovery": "For scalar requirements ending in in/from/of text or string, derive an operation-subject-string query (for example count words string) from the reviewed capability description.",
+    "orchestration": "Use the recovered description query for JavaScript slots, reserve one of the existing eight discovery attempts for it, and skip npm/generic searches for that attempt. Python behavior is unchanged.",
+    "files_sha256": {
+      "crates/integration/src/git_discovery.rs": "ad009f3c8b872cb1b5bc7cd12ad74a84ce36451e25cec9d988b7448075b1809a",
+      "crates/integration/src/lib.rs": "9ee91dc7cfb0b1358c5fe4aad2e3d1688c01aca36caccf00be6eddff569a4117",
+      "crates/orchestration/src/discovered_polyglot_graph.rs": "6c807a4539710377b0dceaf434220be5d1e243983062b2aa3ddebf454eedfb39",
+      "crates/orchestration/src/discovery_query_recovery.rs": "a85c90166c7df02ae180167c09204cb905038903d630c797892fe271f9257393"
+    }
+  },
+  "verification": {
+    "format": {
+      "command": "cargo fmt --all -- --check",
+      "exit": 0
+    },
+    "unit": {
+      "command": "cargo test -p composer-orchestration --lib discovery_query_recovery --locked --offline",
+      "passed": 7,
+      "failed": 0,
+      "ignored": 2,
+      "exit": 0
+    },
+    "live_compact_retrieval": {
+      "command": "cargo test -p composer-orchestration --lib --locked --offline -- --ignored live_compact --nocapture",
+      "passed": 1,
+      "failed": 0,
+      "seconds": 28.13,
+      "queries_and_targets": [
+        {
+          "query": "count words string",
+          "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+          "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+          "entrypoint": "src/wordcount.js"
+        },
+        {
+          "query": "count lines string",
+          "repository": "https://github.com/jamestalmage/num-lines.git",
+          "commit": "e2b3b955da702f5d871a9ccd05d9e0f399aa130a",
+          "entrypoint": "index.js"
+        },
+        {
+          "query": "remove accents string",
+          "repository": "https://github.com/tyxla/remove-accents.git",
+          "commit": "3a72e357300e5d192b86ad661dca9e7de7db67f8",
+          "entrypoint": "index.js"
+        }
+      ],
+      "note": "The approved word-count source was previously missed by the ranked Trial 3 candidate list. The search returned it directly for the derived query."
+    },
+    "native_discovery_benchmark": {
+      "command": "cargo test -p composer-orchestration --lib --locked --offline -- --ignored live_native_discovery --nocapture",
+      "passed": 1,
+      "failed": 0,
+      "seconds": 511.86,
+      "model_hints": "none; the test provider rejects every hint so retrieval must come from the reviewed requirement",
+      "slots": [
+        {
+          "description": "Count whitespace separated words in text",
+          "description_query": "count words string",
+          "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+          "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+          "entrypoint": "src/wordcount.js"
+        },
+        {
+          "description": "Count newline separated lines in text",
+          "description_query": "count lines string",
+          "repository": "https://github.com/jamestalmage/num-lines.git",
+          "commit": "e2b3b955da702f5d871a9ccd05d9e0f399aa130a",
+          "entrypoint": "index.js"
+        },
+        {
+          "description": "Remove accents in text",
+          "description_query": "remove accents string",
+          "repository": "https://github.com/tyxla/remove-accents.git",
+          "commit": "181808eb89732155a3a3352b3643e523ab565594",
+          "entrypoint": "index.js",
+          "note": "The combined native pool also contained the GitHub HEAD variant 3a72e357300e5d192b86ad661dca9e7de7db67f8 from the compact search. The retained npm candidate pin is shown here; both are live discovered identities."
+        }
+      ],
+      "exact_source_admission": {
+        "exact_repository_and_commit_with_license_review": "accepted",
+        "same_repository_wrong_commit": "rejected",
+        "same_commit_different_repository": "rejected",
+        "exact_identity_without_license_review": "rejected"
+      },
+      "note": "Executed in the isolated recovery worktree based on e12aa83. The four changed files were copied byte-for-byte to base 32e0f56 and SHA256-verified before the main regression."
+    },
+    "clippy": {
+      "command": "cargo clippy -p composer-integration -p composer-orchestration --all-targets --locked --offline -- -D warnings",
+      "exit": 0,
+      "warnings": 0
+    },
+    "workspace": {
+      "command": "cargo test --workspace --locked --offline -j 1",
+      "exit": 0,
+      "passed": 490,
+      "failed": 0,
+      "ignored": 103,
+      "groups": 51,
+      "log_sha256": "956fa141f1acac9b6d32553209fa1e650745347c54a1f4050ac58072fc265c0a"
+    }
+  },
+  "verdict": {
+    "native_discovery_recovery_verified": true,
+    "exact_source_admission_verified": true,
+    "source_executed": false,
+    "new_application_constructed": false,
+    "application_acceptance": "0/3"
+  },
+  "limitations": [
+    "Live GitHub search rankings are mutable; the tests require the named sources to appear, not fixed ranks or commits.",
+    "Recovered identities and protocol hints are advisory; no source was acquired, installed or executed in this run.",
+    "Exact admission assertions exercise the existing approval predicate and do not constitute owner authorization or independent license/security review.",
+    "Trial 3 remains a failed construction trial and no fourth trial was started."
+  ],
+  "next": "Request explicit owner authorization for a fresh construction trial that uses the verified recovery path, then independently check actual application outputs and atomic publication."
+}

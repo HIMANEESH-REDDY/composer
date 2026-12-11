@@ -1,0 +1,17 @@
+{
+  "app": "pantry-distribution",
+  "cohort": "regression",
+  "model": "gemma3:4b",
+  "requirement_sha256": "80cc7a4bf99a7494ac18eee3128de1051f4d3571e5b8354e27b1531968e8cc79",
+  "oracle_sha256": "ec90de11475a59dce3eb9cb997b0164ff1e17378e85138685136c1e3c398ae97",
+  "oracle_cases": 25,
+  "published": true,
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 25,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 16.28
+}

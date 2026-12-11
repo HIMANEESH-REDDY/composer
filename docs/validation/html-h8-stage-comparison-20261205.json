@@ -1,0 +1,130 @@
+{
+  "scope": "observational comparison; different model calls and reached stages; not a controlled speedup measurement",
+  "baseline": "H7",
+  "optimized": "H8",
+  "status": "failed",
+  "fixture_sha256": "16246dde4223b4bb5999a4616cdb6d1942426c43f6ac4fcf6195245602d322f5",
+  "component_contract_sha256": "bc06dd21f5edfbe60344069eba1756199fc7409290857cf7468c6ea41a83d346",
+  "same_acceptance_contracts": true,
+  "H7_wall_seconds": 330.453,
+  "H8_wall_seconds": 337.125,
+  "H7_stages": {
+    "model_api": {
+      "calls": 10,
+      "elapsed_ms": 30759,
+      "failed": 0
+    },
+    "architecture_inference": {
+      "calls": 1,
+      "elapsed_ms": 5738,
+      "failed": 0
+    },
+    "graph_binding": {
+      "calls": 1,
+      "elapsed_ms": 6153,
+      "failed": 0
+    },
+    "pinned_source_inspection": {
+      "calls": 139,
+      "elapsed_ms": 89103,
+      "failed": 0
+    },
+    "discovery": {
+      "calls": 1,
+      "elapsed_ms": 290794,
+      "failed": 0
+    },
+    "candidate_selection": {
+      "calls": 3,
+      "elapsed_ms": 9499,
+      "failed": 0
+    },
+    "source_acquisition": {
+      "calls": 3,
+      "elapsed_ms": 8199,
+      "failed": 0
+    },
+    "source_analysis": {
+      "calls": 3,
+      "elapsed_ms": 531,
+      "failed": 0
+    },
+    "dependency_provisioning": {
+      "calls": 3,
+      "elapsed_ms": 1275,
+      "failed": 3
+    },
+    "materialization": {
+      "calls": 3,
+      "elapsed_ms": 11037,
+      "failed": 3
+    }
+  },
+  "H8_stages": {
+    "model_api": {
+      "calls": 15,
+      "elapsed_ms": 75536,
+      "failed": 0
+    },
+    "architecture_inference": {
+      "calls": 1,
+      "elapsed_ms": 11324,
+      "failed": 0
+    },
+    "graph_binding": {
+      "calls": 1,
+      "elapsed_ms": 16548,
+      "failed": 0
+    },
+    "pinned_source_inspection": {
+      "calls": 30,
+      "elapsed_ms": 19242,
+      "failed": 0
+    },
+    "discovery": {
+      "calls": 1,
+      "elapsed_ms": 232606,
+      "failed": 0
+    },
+    "candidate_selection": {
+      "calls": 4,
+      "elapsed_ms": 10264,
+      "failed": 0
+    },
+    "source_acquisition": {
+      "calls": 4,
+      "elapsed_ms": 10121,
+      "failed": 1
+    },
+    "source_analysis": {
+      "calls": 3,
+      "elapsed_ms": 397,
+      "failed": 0
+    },
+    "dependency_provisioning": {
+      "calls": 3,
+      "elapsed_ms": 1538,
+      "failed": 0
+    },
+    "callable_preflight": {
+      "calls": 5,
+      "elapsed_ms": 20687,
+      "failed": 4
+    },
+    "materialization": {
+      "calls": 4,
+      "elapsed_ms": 55627,
+      "failed": 3
+    },
+    "component_preflight": {
+      "calls": 1,
+      "elapsed_ms": 6631,
+      "failed": 0
+    }
+  },
+  "H8_slot1_cache_hits": 100,
+  "H8_slot0_component_preflight_passed": true,
+  "H8_slot1_failure": "Git clone could not write pack keep file; root cause not yet isolated",
+  "published": false,
+  "independent_release_certified": false
+}

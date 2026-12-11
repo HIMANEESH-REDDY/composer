@@ -1,0 +1,90 @@
+{
+  "scope": "Trial 03 read-only preparation; no new owner authorization or upstream execution",
+  "verified_base_commit": "bf4654f5f87f11c6c8f79f03452b3fe415c5a9c4",
+  "packet_sha256": "73ab20d209609f5f9e1a1d6a184b3adeef9637bdab8d29e4b3b93c55b73d4446",
+  "executor_sha256": "dd15a26966d837c8fb43eef1939717172edf9fe4721ef189255eb2068550d7ac",
+  "native_discovery_report_sha256": "1cac3521a8c624dd7adb3c51dd7c25f07c3d3e53cd455ab312a333583bbb1d61",
+  "exact_input_audit": {
+    "prior_packet_sha256": "376fca937d085600ea454aaf6d8eba1f8401f7fdc48b50765e441df950b6fa71",
+    "prior_receipt_sha256": "74e66b7e496d5cab3d6f953c4788b607cacfa144b073b3fc990c8cc91bad3c88",
+    "prior_consumed_marker_sha256": "5f46fc86f1837616daaae200e6d086b33501965d78113f2f9fcf39b456f4fd5b",
+    "verified_sources": 2,
+    "verified_source_files": 7,
+    "verified_caches": 2,
+    "runtime_versions": {
+      "python_image_id": "Python 3.13.18",
+      "node_image_id": "v22.23.5"
+    },
+    "graph_cases": 15,
+    "component_contracts": 30,
+    "constructor_correction_report_sha256": "d7ce9e991705a9717469a128a6c3345f14c9e422f7ec0cc5b63b810bc2d6bd59",
+    "new_upstream_execution": false
+  },
+  "exact_input_audit_sha256": "d38edf7589d5fc636d6a533a8fba477ccd1c37ceb92839c19778cd2fb1270c22",
+  "controls": {
+    "exact_packet": {
+      "exit": 0,
+      "observed_reason": null,
+      "stdout_sha256": "3720d57157c847af2c138a4da551b8ca9c22606a6e3e087024cb43ccde381566",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "missing_authorization": {
+      "exit": 1,
+      "observed_reason": "explicit construction authorization required",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "8a371cd501f9dc06c2828a1b98840548efee3db1cc5f39512991901d3ab85976"
+    },
+    "consumed_trial01_receipt": {
+      "exit": 1,
+      "observed_reason": "owner receipt must identify the exact construction packet",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3064be037ae1bf1f83c157d8ce6f919b55e7de5949553e36ddff6d3b44ae1553"
+    },
+    "consumed_trial02_receipt": {
+      "exit": 1,
+      "observed_reason": "owner receipt must identify the exact construction packet",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3064be037ae1bf1f83c157d8ce6f919b55e7de5949553e36ddff6d3b44ae1553"
+    },
+    "qualification_only_receipt": {
+      "exit": 1,
+      "observed_reason": "invalid owner authorization fields",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "0528adcfc49b596138875491b8a45e12c546424f18322482da3988684024df72"
+    },
+    "old_constructor": {
+      "exit": 1,
+      "observed_reason": "executor mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5a3e75954e6c35b02078737ef81d35fdf1683a0e8938bd1a8af2d351455d91ad"
+    },
+    "tampered_entrypoint": {
+      "exit": 1,
+      "observed_reason": "review bytes mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "84d7a87f02e01048357a1badaecd74319b6ac161c4b047051cabbf3a3ef401c8"
+    },
+    "tampered_fixture": {
+      "exit": 1,
+      "observed_reason": "original fixture mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e7652448379e69fadf1d3a43c43b50f010c29097080f5506b1322845bdf522ec"
+    },
+    "tampered_cache": {
+      "exit": 1,
+      "observed_reason": "reviewed cache mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "806a73a77ff9d4a265514ae9f924c0b08288051c38a1fc0e195d6c8c68b90670"
+    }
+  },
+  "negative_controls_passed": 8,
+  "prior_receipts_consumed": true,
+  "output_directory_created": false,
+  "execution_authorized": false,
+  "limitations": [
+    "No additional upstream callable execution or application construction.",
+    "No additional production code change; unsupported export forms are deliberately deferred because neither reviewed source requires them.",
+    "Original trial 02 exception remains unavailable; new runtime phases are advisory.",
+    "No independent production certification."
+  ]
+}

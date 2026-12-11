@@ -1,0 +1,64 @@
+﻿{
+    "requirement":  "Normalize a text string in Python by trimming leading and trailing Unicode whitespace and replacing every internal whitespace run with one ASCII space, preserving all other characters. Then count Unicode extended grapheme clusters (user-perceived characters, not code points or bytes) of the normalized string in JavaScript.",
+    "slots":  [
+                  {
+                      "required_language":  "Python",
+                      "interface":  {
+                                        "description":  "Normalize Unicode whitespace by collapsing whitespace runs and trimming ends without changing other characters",
+                                        "input":  [
+                                                      {
+                                                          "name":  "text",
+                                                          "kind":  "text",
+                                                          "description":  "Original string"
+                                                      }
+                                                  ],
+                                        "output":  [
+                                                       {
+                                                           "name":  "normalized",
+                                                           "kind":  "text",
+                                                           "description":  "Whitespace-normalized string"
+                                                       }
+                                                   ]
+                                    },
+                      "contract_cases":  [
+
+                                         ]
+                  },
+                  {
+                      "required_language":  "JavaScript",
+                      "interface":  {
+                                        "description":  "Count Unicode extended grapheme clusters in a string",
+                                        "input":  [
+                                                      {
+                                                          "name":  "normalized",
+                                                          "kind":  "text",
+                                                          "description":  "Normalized input string"
+                                                      }
+                                                  ],
+                                        "output":  [
+                                                       {
+                                                           "name":  "clusters",
+                                                           "kind":  "integer",
+                                                           "description":  "Number of extended grapheme clusters"
+                                                       }
+                                                   ]
+                                    },
+                      "contract_cases":  [
+
+                                         ]
+                  }
+              ],
+    "graph_cases":  [
+
+                    ],
+    "target_root":  "TARGET_ROOT",
+    "output_root":  "OUTPUT_ROOT",
+    "approved_sources":  [
+
+                         ],
+    "excluded_owners":  [
+                            "KUNDURUHIMANEESHREDDY"
+                        ],
+    "python_image_id":  "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id":  "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+}

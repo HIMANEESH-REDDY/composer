@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 6,
+  "constructor_revision": "25f011002c099c671df98d7d8324d9344dc1ace9",
+  "executor_sha256": "3f92bea2239a4625ae15c5bab36ca66eed22fa2ab75aa8b158db157ad6ab8734",
+  "packet_sha256": "54ab3b7f24eb1586098412a03100d0d74505445acdf3a5225de8cf15d31f24c4",
+  "authorization_sha256": "d00be2b28b50566f9a5b54aef5bb182113cb1dc56175f75f08254dcbec281d52",
+  "authorization_consumed": true,
+  "exit_code": 0,
+  "elapsed_seconds": 236.359,
+  "raw_report_sha256": "3e93e8f5ff8935b6e8daf0ffede554e970406edb771e2aaaf314047bb6fcd4b6",
+  "receipt_sha256": "a20ecb1a47bde4bf5f239f0f0218624a41d1ec10fb55f97f2bcb5a73d4744811",
+  "published_evidence_sha256": "e8841bc3775f95144a079dda2a61b67e90c24feefb25926afaaf386e05ce4938",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "retained_bundle": "id7/bundles/identifier-utf8-19nk5hhe/published",
+  "retained_audit": "idq7/three-trial-retained-audit.json",
+  "retained_audit_sha256": "15dc8fffd3e68c7bf1e1d3033a1598bfdbe1444d46fd1e2fbcae319cf422d3d9",
+  "acceptance": {
+    "python": 3,
+    "javascript": 7,
+    "graph": 5,
+    "total": 15,
+    "required": 15
+  },
+  "stage_timing_ms": {
+    "architecture_inference": 22828,
+    "graph_binding": 18868,
+    "discovery": 114105,
+    "source_acquisition": [
+      1050,
+      1042
+    ],
+    "materialization": [
+      30474,
+      15911
+    ],
+    "component_preflight": [
+      5149,
+      7666
+    ],
+    "graph_verification": 18093,
+    "atomic_publication": 1
+  },
+  "recovered_failure": {
+    "stage": "Python callable preflight",
+    "elapsed_ms": 9684,
+    "subsequent_preflight_passed": true
+  },
+  "three_trial_reaudit": {
+    "passed": true,
+    "baseline_evidence": [
+      "7cff53f78911e9a41ac72080a2c3de61cd8431ef",
+      "7948af5f2bf2d92410fdf1623b227776708b34db"
+    ],
+    "trials": [
+      4,
+      5,
+      6
+    ],
+    "elapsed_seconds": [
+      245.109,
+      227.187,
+      236.359
+    ],
+    "successful_constructions": 3,
+    "required_constructions": 3,
+    "component_contracts": 30,
+    "graph_cases": 15,
+    "graph_node_outputs": 30,
+    "all_retained_inputs_and_outputs_identical": true,
+    "manifest_files_verified": 27,
+    "distinct_file_inventory_size": 9,
+    "all_file_inventories_and_hashes_identical": true,
+    "runtime_images_present": 2,
+    "manifest_byte_identical": false,
+    "changed_fields": [
+      "boundary_warnings",
+      "capsule_id",
+      "created_at_unix"
+    ],
+    "warning_difference": "Only the generated scalar bridge parent manifest hash differs in boundary_warnings for each component."
+  },
+  "capsules": [
+    {
+      "component": "Python",
+      "manifest_sha256": "ab9c2c8a212465dc335eebcdd1b4b2286201f441566a22112de088432a952fc2",
+      "parent_manifest_sha256": "4d55af45e17e7a90f72153f91da8c789a4605fa89b0b1aefd1cae474c5d92b04",
+      "files_verified": 5
+    },
+    {
+      "component": "JavaScript",
+      "manifest_sha256": "230535125a43a04ce6f4e16fd1e0505b2a29ecfa759981f655d3bda79eb794ee",
+      "parent_manifest_sha256": "a642d374e7c639f158269b15897e8b891fe563d153e2f484ed8fece11ed52b2e",
+      "files_verified": 4
+    }
+  ],
+  "whole_architecture_verified": false,
+  "architecture_decisions": 136,
+  "architecture_decisions_verified": 0,
+  "independent_release_certified": false,
+  "additional_upstream_execution": false,
+  "additional_attempts": 0,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Three successful constructions on one frozen workload, not unrestricted generalization or qualification of newer main revisions.",
+    "Read-only comparison is not a new behavioral execution.",
+    "Full manifest byte reproducibility, broader architecture acceptance and production release remain open."
+  ]
+}

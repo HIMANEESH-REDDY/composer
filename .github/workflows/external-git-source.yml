@@ -1,0 +1,33 @@
+name: Verified external Git capability adoption
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/external-git-source.yml
+      - tests/test_external_git_source_public.py
+      - crates/integration/**
+      - apps/cli/**
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/external-git-source.yml
+      - tests/test_external_git_source_public.py
+      - crates/integration/**
+      - apps/cli/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verified-git:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned upstream
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # pinned upstream
+      - name: Pre-provision pinned offline Docker Rust image
+        run: bash scripts/prefetch-pinned-rust-verifier.sh
+      - name: Verify pinned Git source reuse with independent target tests
+        run: python3 -u tests/test_external_git_source_public.py

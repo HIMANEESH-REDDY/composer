@@ -1,0 +1,89 @@
+{
+  "scope": "Repeatability trial 04 preparation and path usability verification; no upstream execution or new construction",
+  "verified_base_commit": "c2c5d8995d4e4b0053d7443950697fc88786e002",
+  "packet_sha256": "4a5362bc714db940ab8f0982298558f258c87f8e8e99a700338b802504e06318",
+  "constructor_sha256": "dd15a26966d837c8fb43eef1939717172edf9fe4721ef189255eb2068550d7ac",
+  "prior_success_report_sha256": "c800bc4af89a391141466ba4bbb72334f7d8a1d25da32098b45fa3515818a276",
+  "short_copy_report_sha256": "f0c7bb79c1a31e8d1fc917bc4da8eb1f8be3a88af5908d6037569faa53e3ba21",
+  "same_native_discovery_evidence_reused": true,
+  "source_files_verified": 7,
+  "source_revisions_verified": 2,
+  "graph_cases": 15,
+  "component_contracts": 30,
+  "verified_prior_successes": 1,
+  "remaining_successes_required": 2,
+  "projected_retained_path_max_utf16_units": 190,
+  "actual_first_party_projected_path_read_write_passed": true,
+  "controls": {
+    "exact_packet": {
+      "exit": 0,
+      "observed_reason": null,
+      "stdout_sha256": "3720d57157c847af2c138a4da551b8ca9c22606a6e3e087024cb43ccde381566",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "missing_authorization": {
+      "exit": 1,
+      "observed_reason": "explicit construction authorization required",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "8a371cd501f9dc06c2828a1b98840548efee3db1cc5f39512991901d3ab85976"
+    },
+    "consumed_trial01_receipt": {
+      "exit": 1,
+      "observed_reason": "owner receipt must identify the exact construction packet",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3064be037ae1bf1f83c157d8ce6f919b55e7de5949553e36ddff6d3b44ae1553"
+    },
+    "consumed_trial02_receipt": {
+      "exit": 1,
+      "observed_reason": "owner receipt must identify the exact construction packet",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3064be037ae1bf1f83c157d8ce6f919b55e7de5949553e36ddff6d3b44ae1553"
+    },
+    "consumed_trial03_receipt": {
+      "exit": 1,
+      "observed_reason": "owner receipt must identify the exact construction packet",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3064be037ae1bf1f83c157d8ce6f919b55e7de5949553e36ddff6d3b44ae1553"
+    },
+    "wrong_output_directory": {
+      "exit": 1,
+      "observed_reason": "exact fresh report directory required",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "fa177c2e6be6d3a97ffc4bff86df170fca0eaeab62ca9e405f0559d823287763"
+    },
+    "previous_constructor": {
+      "exit": 1,
+      "observed_reason": "executor mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5a3e75954e6c35b02078737ef81d35fdf1683a0e8938bd1a8af2d351455d91ad"
+    },
+    "tampered_review": {
+      "exit": 1,
+      "observed_reason": "review bytes mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "84d7a87f02e01048357a1badaecd74319b6ac161c4b047051cabbf3a3ef401c8"
+    },
+    "tampered_fixture": {
+      "exit": 1,
+      "observed_reason": "original fixture mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e7652448379e69fadf1d3a43c43b50f010c29097080f5506b1322845bdf522ec"
+    },
+    "tampered_cache": {
+      "exit": 1,
+      "observed_reason": "reviewed cache mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "806a73a77ff9d4a265514ae9f924c0b08288051c38a1fc0e195d6c8c68b90670"
+    }
+  },
+  "negative_controls_passed": 9,
+  "output_created": false,
+  "execution_authorized": false,
+  "limitations": [
+    "Projected path length assumes same relative inventory as trial 03; future publication must be measured and verified.",
+    "Unchanged runner and constructor; reuses verified discovery evidence for exact binary, not a new discovery run.",
+    "Short copy is read-only evidence and not a second construction success or fresh runtime replay.",
+    "Absolute output root is recorded relative to the user home; unchanged runner checks basename, so the operator must use the specified home-relative root.",
+    "Whole architecture and independent production certification remain unverified."
+  ]
+}

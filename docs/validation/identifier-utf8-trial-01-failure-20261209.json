@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "constructor_source_revision": "e811bed2092621299789eb0756c20109c2c80761",
+  "executor_sha256": "57ce1c927c273758e53881092f500b5d1842cb503127eb17db336024cc8aacc0",
+  "packet_sha256": "4e312405340553265c7b2ca589cc875755195d65d71ce619a2b40f22dfd23633",
+  "authorization_sha256": "2b993db66b0e6dcb552a26f305fd30133605b5db49310f73e0690e39fb9d10be",
+  "authorization_consumed": true,
+  "authorization_scope": "owner-authorized-development",
+  "construction_attempts": 1,
+  "exit_code": 1,
+  "elapsed_seconds": 22.875,
+  "stage_timing": [
+    {
+      "stage": "model_api",
+      "elapsed_ms": 21305,
+      "ok": true
+    },
+    {
+      "stage": "architecture_inference",
+      "elapsed_ms": 21330,
+      "ok": true
+    },
+    {
+      "stage": "graph_binding",
+      "elapsed_ms": 7,
+      "ok": false
+    }
+  ],
+  "error": "architecture root count conflicts with reviewed external inputs",
+  "report_sha256": "8e1ece69cd3a732df9f0f21c508810c27d02e98cf946e513c364f5dcc5fa4da6",
+  "stderr_sha256": "9bb2ac9dea561002ae8bb17aa20dc26c2cde337384641a55dd19d73edf96112d",
+  "trial_receipt_sha256": "dc69d2ef92ae3842af874def5ee51069b00583ecaa7627f2e12c0ae909ee16c6",
+  "component_contracts_verified": 0,
+  "graph_cases_verified": 0,
+  "upstream_execution": false,
+  "application_published": false,
+  "additional_attempts_authorized": false,
+  "independent_release_certified": false,
+  "production_code_changed": false,
+  "dependency_pins_changed": false,
+  "deployment": false,
+  "ci": "skipped",
+  "next": "Reproduce and diagnose the architecture root-count mismatch using first-party graph-binding tests. Preserve independent input schemas and rejection gates. The exact inferred graph was not retained, so the specific missing or incorrect edge is unconfirmed. Any further upstream construction requires fresh authorization."
+}

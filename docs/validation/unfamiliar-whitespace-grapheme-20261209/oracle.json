@@ -1,0 +1,139 @@
+{
+  "oracle_method": "Python standard whitespace split/join; hand-enumerated Unicode extended grapheme clusters",
+  "component_cases": [
+    [
+      {
+        "input": {
+          "text": "  A\tB  "
+        },
+        "expected_output": {
+          "normalized": "A B"
+        }
+      },
+      {
+        "input": {
+          "text": "e\u0301\t x"
+        },
+        "expected_output": {
+          "normalized": "e\u0301 x"
+        }
+      },
+      {
+        "input": {
+          "text": "\ud83d\udc69\u200d\ud83d\udcbb\u00a0\ud83c\uddee\ud83c\uddf3"
+        },
+        "expected_output": {
+          "normalized": "\ud83d\udc69\u200d\ud83d\udcbb \ud83c\uddee\ud83c\uddf3"
+        }
+      },
+      {
+        "input": {
+          "text": " \r\n\t "
+        },
+        "expected_output": {
+          "normalized": ""
+        }
+      },
+      {
+        "input": {
+          "text": "hello\nworld"
+        },
+        "expected_output": {
+          "normalized": "hello world"
+        }
+      }
+    ],
+    [
+      {
+        "input": {
+          "normalized": ""
+        },
+        "expected_output": {
+          "clusters": 0
+        }
+      },
+      {
+        "input": {
+          "normalized": "abc"
+        },
+        "expected_output": {
+          "clusters": 3
+        }
+      },
+      {
+        "input": {
+          "normalized": "e\u0301"
+        },
+        "expected_output": {
+          "clusters": 1
+        }
+      },
+      {
+        "input": {
+          "normalized": "\ud83d\udc69\u200d\ud83d\udcbb"
+        },
+        "expected_output": {
+          "clusters": 1
+        }
+      },
+      {
+        "input": {
+          "normalized": "\ud83c\uddee\ud83c\uddf3"
+        },
+        "expected_output": {
+          "clusters": 1
+        }
+      },
+      {
+        "input": {
+          "normalized": "\r\n"
+        },
+        "expected_output": {
+          "clusters": 1
+        }
+      }
+    ]
+  ],
+  "graph_cases": [
+    {
+      "input": {
+        "text": "  A\tB  "
+      },
+      "expected_output": {
+        "clusters": 3
+      }
+    },
+    {
+      "input": {
+        "text": "e\u0301\t x"
+      },
+      "expected_output": {
+        "clusters": 3
+      }
+    },
+    {
+      "input": {
+        "text": "\ud83d\udc69\u200d\ud83d\udcbb\u00a0\ud83c\uddee\ud83c\uddf3"
+      },
+      "expected_output": {
+        "clusters": 3
+      }
+    },
+    {
+      "input": {
+        "text": " \r\n\t "
+      },
+      "expected_output": {
+        "clusters": 0
+      }
+    },
+    {
+      "input": {
+        "text": "hello\nworld"
+      },
+      "expected_output": {
+        "clusters": 11
+      }
+    }
+  ]
+}

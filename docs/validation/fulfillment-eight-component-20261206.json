@@ -1,0 +1,266 @@
+{
+  "scope": "New authored fulfillment graph; explicit components and graph, no autonomous discovery",
+  "components": 8,
+  "graph_cases": 6,
+  "component_contracts": 16,
+  "node_outputs_verified": 48,
+  "observed": [
+    {
+      "0": {
+        "demand": 5,
+        "local_stock": 8,
+        "remote_stock": 10,
+        "price": 1000,
+        "priority": false
+      },
+      "1": {
+        "local": 5,
+        "remaining": 0
+      },
+      "2": {
+        "remote": 0,
+        "backorder": 0
+      },
+      "3": {
+        "fulfilled": 5,
+        "parcels": 2
+      },
+      "4": {
+        "shipping": 900
+      },
+      "5": {
+        "net": 5000,
+        "discount": 0
+      },
+      "6": {
+        "tax": 900
+      },
+      "7": {
+        "total": 6800,
+        "status": "complete",
+        "parcels": 2,
+        "backorder": 0
+      }
+    },
+    {
+      "0": {
+        "demand": 9,
+        "local_stock": 2,
+        "remote_stock": 4,
+        "price": 250,
+        "priority": true
+      },
+      "1": {
+        "local": 2,
+        "remaining": 7
+      },
+      "2": {
+        "remote": 4,
+        "backorder": 3
+      },
+      "3": {
+        "fulfilled": 6,
+        "parcels": 3
+      },
+      "4": {
+        "shipping": 2200
+      },
+      "5": {
+        "net": 1500,
+        "discount": 0
+      },
+      "6": {
+        "tax": 270
+      },
+      "7": {
+        "total": 3970,
+        "status": "partial",
+        "parcels": 3,
+        "backorder": 3
+      }
+    },
+    {
+      "0": {
+        "demand": 10,
+        "local_stock": 0,
+        "remote_stock": 20,
+        "price": 999,
+        "priority": false
+      },
+      "1": {
+        "local": 0,
+        "remaining": 10
+      },
+      "2": {
+        "remote": 10,
+        "backorder": 0
+      },
+      "3": {
+        "fulfilled": 10,
+        "parcels": 4
+      },
+      "4": {
+        "shipping": 2200
+      },
+      "5": {
+        "net": 9491,
+        "discount": 499
+      },
+      "6": {
+        "tax": 1708
+      },
+      "7": {
+        "total": 13399,
+        "status": "complete",
+        "parcels": 4,
+        "backorder": 0
+      }
+    },
+    {
+      "0": {
+        "demand": 4,
+        "local_stock": 0,
+        "remote_stock": 0,
+        "price": 500,
+        "priority": true
+      },
+      "1": {
+        "local": 0,
+        "remaining": 4
+      },
+      "2": {
+        "remote": 0,
+        "backorder": 4
+      },
+      "3": {
+        "fulfilled": 0,
+        "parcels": 0
+      },
+      "4": {
+        "shipping": 0
+      },
+      "5": {
+        "net": 0,
+        "discount": 0
+      },
+      "6": {
+        "tax": 0
+      },
+      "7": {
+        "total": 0,
+        "status": "backorder",
+        "parcels": 0,
+        "backorder": 4
+      }
+    },
+    {
+      "0": {
+        "demand": 11,
+        "local_stock": 6,
+        "remote_stock": 5,
+        "price": 200,
+        "priority": true
+      },
+      "1": {
+        "local": 6,
+        "remaining": 5
+      },
+      "2": {
+        "remote": 5,
+        "backorder": 0
+      },
+      "3": {
+        "fulfilled": 11,
+        "parcels": 4
+      },
+      "4": {
+        "shipping": 2750
+      },
+      "5": {
+        "net": 2090,
+        "discount": 110
+      },
+      "6": {
+        "tax": 376
+      },
+      "7": {
+        "total": 5216,
+        "status": "complete",
+        "parcels": 4,
+        "backorder": 0
+      }
+    },
+    {
+      "0": {
+        "demand": 1,
+        "local_stock": 0,
+        "remote_stock": 1,
+        "price": 101,
+        "priority": false
+      },
+      "1": {
+        "local": 0,
+        "remaining": 1
+      },
+      "2": {
+        "remote": 1,
+        "backorder": 0
+      },
+      "3": {
+        "fulfilled": 1,
+        "parcels": 1
+      },
+      "4": {
+        "shipping": 850
+      },
+      "5": {
+        "net": 101,
+        "discount": 0
+      },
+      "6": {
+        "tax": 18
+      },
+      "7": {
+        "total": 969,
+        "status": "complete",
+        "parcels": 1,
+        "backorder": 0
+      }
+    }
+  ],
+  "positive_exit": 0,
+  "positive_seconds": 56.85899999999856,
+  "negative_exit": 1,
+  "negative_seconds": 22.17199999999866,
+  "negative_publication_refused": true,
+  "published": true,
+  "executor_sha256": "393f66009edb429ea4e03257b3377de4c375b28d8b40892de97a9df322c2ce39",
+  "evidence_sha256": "bc1abcb1e829e0173b214591a89c8e300994dd187ac758a638b0d6e95a9c4ff8",
+  "spec_sha256": "9852ade4030e3b6ad8fe1816832bcee9cacecdd16baa30e16f513d952c88f251",
+  "graph_sha256": "198d71a02bb98da621f38cf364beea4ae5336dad97fb38a02ee5e106943bb689",
+  "source_sha256": {
+    "validate": "c955c405c0c73fa6fb8d8aafca0a1a3ac6cb864d81f3110e051a5e023fe40305",
+    "local": "34e37cd8be338121c3422f57522774ca6b644dad43d767b639d4bb3f26dbff28",
+    "remote": "048bc566c050be094e7aef34f5b6a1233da0412236f21d8f58fc054c34fd72b0",
+    "packing": "2eea863222399a19b55fee80041e30705776830bc4635c44a470014fe7046c38",
+    "shipping": "639d101d389b426ce4a3fcb34356ea65cff7f59777a4eb2c272f0fd37191a3b5",
+    "billing": "8927e7e6b660f177a4d6c3c5a0a345120988217a287fb936a00491d5c544553c",
+    "tax": "3ef2d22156b3f42a31ddd182be78a8a97fffed2cc0cf731d16bdadd5607694bf",
+    "finalize": "3560cd2ced13cb212e341a39e33871c6de8c5865f5f548e801657212d86e1f52"
+  },
+  "unfamiliar_upstream_credit": 0,
+  "independent_release_certified": false,
+  "independent_component_outputs_verified": 16,
+  "negative_failure": "independent node 7 output mismatch",
+  "runtime_images": [
+    "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  ],
+  "runner_sha256": "25b2e3ae48aa768ff1d2de7f11a405c10e78c1ce878b75b231ec8c216ca8e384",
+  "limitations": [
+    "First-party authored components, explicit graph and independent literal contracts; no upstream discovery or unfamiliar-repository credit.",
+    "Existing native composer-polyglot binary used, not freshly rebuilt.",
+    "Single positive execution and negative refusal; no production deployment, persistent inventory database or independent release certification.",
+    "Measured duration excludes dependency/model discovery. No production code changes."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "app": "tool-stock",
+  "cohort": "regression-1",
+  "model": "gemma3:4b",
+  "requirement_sha256": "62d4514f76549b489aee3115db52b5cfa387e0f8e40a4c25c9fe895e73175b61",
+  "oracle_sha256": "f8dc815a5c3fd0642538c95b74c271559a693b3d836cdc5166aba626951e6a79",
+  "oracle_cases": 11,
+  "published": true,
+  "infer_sha256": "4b47371a298523eba84c1afaabc68b9f1c632af4a42078ad19b86b2788176bdf",
+  "compiler_sha256": "a9d0f7f1c32bed963500340803b7e80aef73daf3a0191adcc47c0725a33daa4d",
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 11,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 10.28
+}

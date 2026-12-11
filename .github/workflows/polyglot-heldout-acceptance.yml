@@ -1,0 +1,23 @@
+name: Held-out Python JavaScript package pipeline
+on:
+  push:
+    branches: [p0-engine-acceptance]
+    paths:
+      - 'crates/integration/src/polyglot_dependency_live_tests.rs'
+      - 'scripts/accept-polyglot-domain-parity.sh'
+      - '.github/workflows/polyglot-heldout-acceptance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Build pinned engine runtime
+        run: bash scripts/smoke-composer-engine.sh composer-engine:acceptance
+      - name: Verify real Python and npm dependencies and pipeline contracts
+        run: bash scripts/accept-polyglot-domain-parity.sh

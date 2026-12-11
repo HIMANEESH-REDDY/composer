@@ -1,0 +1,19 @@
+{
+  "app": "panel-measurements",
+  "cohort": "computed-2",
+  "model": "gemma3:4b",
+  "requirement_sha256": "7c4eb82bed2a2fcd094d38355602a67dc6da59780c23ed6303bcc1add9331f7b",
+  "oracle_sha256": "cae60af29ba58e9db66509c97341d2b045fce0bdf0e605559d785dc0b117e635",
+  "oracle_cases": 20,
+  "published": true,
+  "infer_sha256": "2fc6654e9bdc9731e861c6d94a3790752e35b2c365a9892c2c36edddd3c81729",
+  "compiler_sha256": "65178ea99bed12bab34c10aa274844175551fb25a432ad842eadedebb915d1d3",
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 20,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 9.84
+}

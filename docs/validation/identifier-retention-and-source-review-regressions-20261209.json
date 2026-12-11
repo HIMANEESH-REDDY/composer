@@ -1,0 +1,36 @@
+﻿{
+    "base_revision":  "bc6278b0a18a081fdeee89fb36dbdf1a8b319720",
+    "scope":  "Read-only retained application artifact audit and synthetic first-party identifier runner regression tests",
+    "retained_artifact_audit":  {
+                                    "trials":  6,
+                                    "verified_trials":  6,
+                                    "graph_cases":  30,
+                                    "graph_node_outputs":  60,
+                                    "component_contracts":  39,
+                                    "manifest_files":  102,
+                                    "tamper_controls_rejected":  4,
+                                    "tamper_controls_total":  4
+                                },
+    "runtime_images_present":  7,
+    "retained_audit_sha256":  "12e6ec3bcfbe3caea4d179a595af5d675b41e7b13278bb804dcd809b40f9cfac",
+    "audit_log_sha256":  "251923fc04fafb0e649a9e584c51a537dda6833b428fe9f0733fbf1f484d65dc",
+    "regression_tests_passed":  25,
+    "new_tests":  2,
+    "source_manifest_mutations_rejected":  8,
+    "mocked_failed_constructor_retains_failure_only":  true,
+    "regression_log_sha256":  "6ed83ee34faf602089702ade09990e9bfa383b10334fea6bb24919ec1705ab59",
+    "test_source_sha256":  "de5d7d4c318d5bcb1ee8b31a496e4130f994ea8e880cd309372d86bce2256349",
+    "packet_bound_files_unchanged":  true,
+    "prepared_packet_sha256":  "4e312405340553265c7b2ca589cc875755195d65d71ce619a2b40f22dfd23633",
+    "actual_new_construction_attempts":  0,
+    "new_behavioral_acceptance":  false,
+    "limitations":  [
+                        "Existing application outputs and capsule bytes audited, not rerun",
+                        "New identifier checks use synthetic manifests and mocked failure only",
+                        "No owner authorization consumed",
+                        "Full workspace and release qualification outstanding"
+                    ],
+    "production_code_changed":  false,
+    "dependency_changes":  false,
+    "deployment":  false
+}

@@ -1,0 +1,78 @@
+{
+  "scope": "one natural-language capability description against an operator-supplied pinned repository; not requirements-only autonomous construction",
+  "source_revision": "1947e3b58703d9a1f62db6a29af3376c44ad0c25",
+  "selection_limit": 12,
+  "diagnostic_cases": [
+    {
+      "requirement": "Build a durable workflow engine that compiles directed state graphs, executes parallel branches, joins results, routes conditionally, persists state and pending writes in SQLite, and resumes after interruption or a crash. Exclude UI, CLI, cloud hosting and examples.",
+      "manifest_sha256": "2f9abab6b08a21d8856053f443f7f0a6d763d1e1f1816a5ecf09032d146bb839",
+      "source_files": 136,
+      "required_implementation_paths_present": 5,
+      "required_implementation_paths_expected": 5,
+      "additional_unapproved_source_paths": [
+        "libs/checkpoint-postgres/langgraph/checkpoint/postgres/__init__.py",
+        "libs/checkpoint-postgres/langgraph/checkpoint/postgres/_ainternal.py",
+        "libs/checkpoint-postgres/langgraph/checkpoint/postgres/_internal.py",
+        "libs/checkpoint-postgres/langgraph/checkpoint/postgres/base.py",
+        "libs/checkpoint-postgres/langgraph/checkpoint/postgres/shallow.py"
+      ],
+      "missing_previously_approved_source_paths": [
+        "libs/checkpoint/langgraph/store/memory/__init__.py"
+      ],
+      "changed_shared_source_paths": [],
+      "unresolved_import_references": 682,
+      "unfollowed_symbol_references": 5836,
+      "manifest_integrity_verified": true,
+      "test_seconds": 14.81,
+      "test_exit": 0,
+      "runtime_executed": false
+    },
+    {
+      "requirement": "Build a durable workflow engine that compiles directed state graphs, executes parallel branches, joins results, routes conditionally, persists state and pending writes in SQLite, and resumes after interruption or a crash. Exclude UI, CLI, cloud hosting, examples and Postgres.",
+      "manifest_sha256": "d7923d1a4f395e3b0cdb82ec3f60f969ca440e69fc78567609b46a6bb2237a0a",
+      "source_files": 131,
+      "required_implementation_paths_present": 5,
+      "required_implementation_paths_expected": 5,
+      "additional_unapproved_source_paths": [],
+      "missing_previously_approved_source_paths": [
+        "libs/checkpoint/langgraph/store/memory/__init__.py"
+      ],
+      "changed_shared_source_paths": [],
+      "unresolved_import_references": 642,
+      "unfollowed_symbol_references": 5526,
+      "manifest_integrity_verified": true,
+      "test_seconds": 12.52,
+      "test_exit": 0,
+      "runtime_executed": false
+    }
+  ],
+  "assembly": {
+    "scope": "reassembly of exact previously authorized capsule inputs, not a new source selection",
+    "source_files": 132,
+    "output_digest": "723575659107b07d7f54aa54e1cb2196ad1ef3d0917edb021865c15cd6c58a2e",
+    "all_three_snapshot_digests_match": true,
+    "tdd_red_exit": 1,
+    "tdd_red_failed": 2,
+    "tdd_green_exit": 0,
+    "tdd_green_passed": 2,
+    "preflight_rejects_changed_authorization": true,
+    "preflight_rejects_overwriting_existing_output": true
+  },
+  "intelligence_suite": {
+    "passed": 34,
+    "failed": 0,
+    "ignored": 6,
+    "exit": 0
+  },
+  "python_syntax_exit": 0,
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "unfamiliar_source_acceptance_credit": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Single-requirement ranking does not yet discover its repository autonomously.",
+    "The first extraction selected Postgres despite SQLite requirement. Explicit exclusion removed the extra backend but selected a different exact source boundary; new approval/runtime test required.",
+    "The reassembly utility is benchmark-only, Windows-only atomic staging, and uses pre-reviewed inventory, capsules and wheelhouse; the runtime workload still supplies explicit Python package roots.",
+    "Full workspace suite not rerun."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Actual authorization gate refusal checks; no upstream execution",
+  "review_packet_sha256": "0b98618c2504d406e3118cb6c162be11653951e059ae99f916bc003322d32899",
+  "runner_sha256": "f92a6992d69abacb3eca209cb656dd3af039d343ccba323481a0789392c58cf2",
+  "executor_sha256": "08fc34a345d247ed6893ad2167ad9ab17b8c3ebf9474f4a598bc328ef58cb5c0",
+  "runner_missing_authorization": {
+    "exit": 1,
+    "report_sha256": "1342908c12581a41b1c1580f5ad8a80ae7672014562d9d1c3ba1c944d611893d",
+    "published": false
+  },
+  "native_empty_approval": {
+    "exit": 1,
+    "stderr": "Error: Custom { kind: Other, error: \"exact approved sources, pinned runtimes and independent component/graph contracts required\" }",
+    "published": false
+  },
+  "independent_oracle_crosscheck_cases": 6,
+  "upstream_component_contracts_executed": 0,
+  "upstream_graph_cases_executed": 0,
+  "positive_runner_path_verified": false
+}

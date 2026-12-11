@@ -1,0 +1,310 @@
+{
+  "cases": [
+    {
+      "path": "/api/repairs/create",
+      "request": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "received"
+      },
+      "response": {
+        "error": "constraint rejected"
+      },
+      "status": 409
+    },
+    {
+      "path": "/api/customers/create",
+      "request": {
+        "id": 11,
+        "name": "Kiran"
+      },
+      "response": {
+        "id": 11,
+        "name": "Kiran"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/customers/read",
+      "request": {
+        "id": 11
+      },
+      "response": {
+        "id": 11,
+        "name": "Kiran"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/customers/update",
+      "request": {
+        "id": 11,
+        "name": "Kiran R"
+      },
+      "response": {
+        "id": 11,
+        "name": "Kiran R"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/devices/create",
+      "request": {
+        "id": 22,
+        "label": "Desk lamp"
+      },
+      "response": {
+        "id": 22,
+        "label": "Desk lamp"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/devices/read",
+      "request": {
+        "id": 22
+      },
+      "response": {
+        "id": 22,
+        "label": "Desk lamp"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/devices/update",
+      "request": {
+        "id": 22,
+        "label": "LED lamp"
+      },
+      "response": {
+        "id": 22,
+        "label": "LED lamp"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/create",
+      "request": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "received"
+      },
+      "response": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "received"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/read",
+      "request": {
+        "id": 33
+      },
+      "response": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "received"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/update",
+      "request": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "completed"
+      },
+      "response": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "completed"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/by_status",
+      "request": {
+        "limit": 10,
+        "offset": 0,
+        "match_value": "completed"
+      },
+      "response": [
+        {
+          "id": 33,
+          "customer_id": 11,
+          "device_id": 22,
+          "status": "completed"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/by_status",
+      "request": {
+        "limit": 10,
+        "offset": 0,
+        "match_value": "received"
+      },
+      "response": [],
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/join_customer_id",
+      "request": {
+        "limit": 10,
+        "offset": 0
+      },
+      "response": [
+        {
+          "id": 33,
+          "customer_id": 11,
+          "device_id": 22,
+          "status": "completed",
+          "parent_id": 11,
+          "parent_name": "Kiran R"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/join_device_id",
+      "request": {
+        "limit": 10,
+        "offset": 0
+      },
+      "response": [
+        {
+          "id": 33,
+          "customer_id": 11,
+          "device_id": 22,
+          "status": "completed",
+          "parent_id": 22,
+          "parent_label": "LED lamp"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "path": "/api/customers/remove",
+      "request": {
+        "id": 11
+      },
+      "response": {
+        "error": "constraint rejected"
+      },
+      "status": 409
+    },
+    {
+      "path": "/api/devices/remove",
+      "request": {
+        "id": 22
+      },
+      "response": {
+        "error": "constraint rejected"
+      },
+      "status": 409
+    },
+    {
+      "path": "/api/repairs/remove",
+      "request": {
+        "id": 33
+      },
+      "response": {
+        "id": 33,
+        "deleted": true
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/customers/remove",
+      "request": {
+        "id": 11
+      },
+      "response": {
+        "id": 11,
+        "deleted": true
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/devices/remove",
+      "request": {
+        "id": 22
+      },
+      "response": {
+        "id": 22,
+        "deleted": true
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/customers/create",
+      "request": {
+        "id": 11,
+        "name": "Kiran"
+      },
+      "response": {
+        "id": 11,
+        "name": "Kiran"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/devices/create",
+      "request": {
+        "id": 22,
+        "label": "Desk lamp"
+      },
+      "response": {
+        "id": 22,
+        "label": "Desk lamp"
+      },
+      "status": 200
+    },
+    {
+      "path": "/api/repairs/create",
+      "request": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "received"
+      },
+      "response": {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "received"
+      },
+      "status": 200
+    }
+  ],
+  "expected_rows": {
+    "customers": [
+      {
+        "id": 11,
+        "name": "Kiran"
+      }
+    ],
+    "devices": [
+      {
+        "id": 22,
+        "label": "Desk lamp"
+      }
+    ],
+    "repairs": [
+      {
+        "id": 33,
+        "customer_id": 11,
+        "device_id": 22,
+        "status": "received"
+      }
+    ]
+  }
+}

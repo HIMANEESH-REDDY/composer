@@ -1,0 +1,33 @@
+{
+  "base_commit": "e764c92f640a673f7c432a766a42a40e8813d6bc",
+  "packet_sha256": "3102f3b63216be3d9ceb2e8dc05b0f986bb990e545c7a0b51a2f2e05b2d60b8f",
+  "executor_sha256": "2d799e83d7d103490313452077a430bdf1769ea38d69a932b6245e83a2945633",
+  "reviews_sha256": "e390a97d4328b9df8e62ca5a044b31346313f6c82f9f6b6eda1b22ef9c41c2af",
+  "previous_packet_sha256": "b7a5cd6228e9e66bbd2239469affb6183b4e455d443ec17fe68a6649646d1c54",
+  "bound_repository_file_changes": [
+    {
+      "path": "tests/run_cross_registry_remaining.py",
+      "old": "71ab54556e72f0ba1645b669d519a06fbe0c44a9ff0ea5509068cbdc2ce4c10f",
+      "new": "b3d5c5d4a5f81bc5878093afac9ad36628f2d38e6610b2856f3b3a8f1f757fb5"
+    },
+    {
+      "path": "tests/cross_registry_remaining_component_edges.json",
+      "old": "394ce29226a4c6aa0f545958d36f401466471913efd779ba3793cc6164fe42e2",
+      "new": "70f5e05c46a76fb1b25a22004de7fbe39da966947a88bf4c4bc9fcfe96bdc405"
+    }
+  ],
+  "canonical_runner_matches_successful_roman_checkout": true,
+  "check_only_exit": 0,
+  "check_only_verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+  "incorrect_packet_hash_control": {
+    "exit": 1,
+    "passed": true
+  },
+  "output_exists": false,
+  "construction_attempts": 0,
+  "authorization_received": false,
+  "reviewed_files": 23,
+  "component_contracts": 6,
+  "graph_cases": 5,
+  "independent_release_certified": false
+}

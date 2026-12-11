@@ -1,0 +1,476 @@
+{
+  "scope": "fresh authored coordination specifications, advisory CLI only",
+  "model": "qwen3.5:0.8b",
+  "binary_sha256": "3422eb3af55093e98719e61472c15f1979dae113ffdd8c9959e98a7b07a293c9",
+  "passed": 1,
+  "total": 3,
+  "correct_atoms": 21,
+  "expected_atoms": 24,
+  "observations": [
+    {
+      "id": "tool-library",
+      "expected": [
+        [
+          "functional",
+          "browse tools"
+        ],
+        [
+          "functional",
+          "request reservations"
+        ],
+        [
+          "functional",
+          "inspect drills and saws"
+        ],
+        [
+          "functional",
+          "When an item is overdue, staff send a notice"
+        ],
+        [
+          "dependency",
+          "depends on the catalog"
+        ],
+        [
+          "constraint",
+          "90 days"
+        ],
+        [
+          "unresolved",
+          "Never disclose borrower addresses unless permission is granted"
+        ],
+        [
+          "optional",
+          "A printed summary is optional"
+        ]
+      ],
+      "source": "Borrowers browse tools and request reservations. Librarians inspect drills and saws. When an item is overdue, staff send a notice. The reservation planner depends on the catalog. Keep loan records for 90 days. Never disclose borrower addresses unless permission is granted. A printed summary is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Borrowers browse tools and request reservations. Librarians inspect drills and saws. When an item is overdue, staff send a notice. The reservation planner depends on the catalog. Keep loan records for 90 days. Never disclose borrower addresses unless permission is granted. A printed summary is optional.",
+        "source_sha256": "df38c19d080eba81da6858e49f0ce9a281391d2c7e4d08ee8bdadb807e0d4004",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 22,
+            "text": "Borrowers browse tools"
+          },
+          {
+            "kind": "functional",
+            "start_byte": 23,
+            "end_byte": 48,
+            "text": "and request reservations."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 49,
+            "end_byte": 84,
+            "text": "Librarians inspect drills and saws."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 85,
+            "end_byte": 130,
+            "text": "When an item is overdue, staff send a notice."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 131,
+            "end_byte": 178,
+            "text": "The reservation planner depends on the catalog."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 179,
+            "end_byte": 209,
+            "text": "Keep loan records for 90 days."
+          },
+          {
+            "kind": "unresolved",
+            "start_byte": 210,
+            "end_byte": 273,
+            "text": "Never disclose borrower addresses unless permission is granted."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 274,
+            "end_byte": 304,
+            "text": "A printed summary is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "browse tools",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "request reservations",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "inspect drills and saws",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "When an item is overdue, staff send a notice",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the catalog",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "90 days",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "unresolved",
+          "anchor": "Never disclose borrower addresses unless permission is granted",
+          "indices": [
+            6
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A printed summary is optional",
+          "indices": [
+            7
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 8,
+      "passed": true,
+      "elapsed_seconds": 52.203
+    },
+    {
+      "id": "garden-cooperative",
+      "expected": [
+        [
+          "functional",
+          "log harvests"
+        ],
+        [
+          "functional",
+          "request supplies"
+        ],
+        [
+          "functional",
+          "distribute seeds and compost"
+        ],
+        [
+          "functional",
+          "If stock is depleted, staff record a shortage"
+        ],
+        [
+          "dependency",
+          "depends on the inventory register"
+        ],
+        [
+          "constraint",
+          "180 days"
+        ],
+        [
+          "exclusion",
+          "Do not export private contact records"
+        ],
+        [
+          "optional",
+          "A weather summary is optional"
+        ]
+      ],
+      "source": "Members log harvests and request supplies. Coordinators distribute seeds and compost. If stock is depleted, staff record a shortage. The supply planner depends on the inventory register. Retain records for 180 days. Do not export private contact records. A weather summary is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Members log harvests and request supplies. Coordinators distribute seeds and compost. If stock is depleted, staff record a shortage. The supply planner depends on the inventory register. Retain records for 180 days. Do not export private contact records. A weather summary is optional.",
+        "source_sha256": "b76e375079410b392294765742d03cf1722f5e4783ace195228d9c9da0ab9467",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 20,
+            "text": "Members log harvests"
+          },
+          {
+            "kind": "functional",
+            "start_byte": 21,
+            "end_byte": 42,
+            "text": "and request supplies."
+          },
+          {
+            "kind": "context",
+            "start_byte": 43,
+            "end_byte": 85,
+            "text": "Coordinators distribute seeds and compost."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 86,
+            "end_byte": 132,
+            "text": "If stock is depleted, staff record a shortage."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 133,
+            "end_byte": 186,
+            "text": "The supply planner depends on the inventory register."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 187,
+            "end_byte": 215,
+            "text": "Retain records for 180 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 216,
+            "end_byte": 254,
+            "text": "Do not export private contact records."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 255,
+            "end_byte": 285,
+            "text": "A weather summary is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "log harvests",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "request supplies",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "distribute seeds and compost",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "If stock is depleted, staff record a shortage",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the inventory register",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "180 days",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Do not export private contact records",
+          "indices": [
+            6
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A weather summary is optional",
+          "indices": [
+            7
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 7,
+      "passed": false,
+      "elapsed_seconds": 50.391
+    },
+    {
+      "id": "music-archive",
+      "expected": [
+        [
+          "functional",
+          "digitize recordings"
+        ],
+        [
+          "functional",
+          "describe collections"
+        ],
+        [
+          "functional",
+          "browse albums and tracks"
+        ],
+        [
+          "functional",
+          "When an import fails, editors log an error"
+        ],
+        [
+          "dependency",
+          "depends on the metadata index"
+        ],
+        [
+          "constraint",
+          "50 MB"
+        ],
+        [
+          "exclusion",
+          "Never publish private recordings"
+        ],
+        [
+          "optional",
+          "A waveform preview is optional"
+        ]
+      ],
+      "source": "Editors digitize recordings and describe collections. Visitors browse albums and tracks. When an import fails, editors log an error. The search module depends on the metadata index. Files must be smaller than 50 MB. Never publish private recordings. A waveform preview is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Editors digitize recordings and describe collections. Visitors browse albums and tracks. When an import fails, editors log an error. The search module depends on the metadata index. Files must be smaller than 50 MB. Never publish private recordings. A waveform preview is optional.",
+        "source_sha256": "ebd944d00bf063e9c1b1db62cec7d30982061501d09c4aba5d362d817e41c411",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 27,
+            "text": "Editors digitize recordings"
+          },
+          {
+            "kind": "functional",
+            "start_byte": 28,
+            "end_byte": 53,
+            "text": "and describe collections."
+          },
+          {
+            "kind": "context",
+            "start_byte": 54,
+            "end_byte": 88,
+            "text": "Visitors browse albums and tracks."
+          },
+          {
+            "kind": "context",
+            "start_byte": 89,
+            "end_byte": 132,
+            "text": "When an import fails, editors log an error."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 133,
+            "end_byte": 181,
+            "text": "The search module depends on the metadata index."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 182,
+            "end_byte": 215,
+            "text": "Files must be smaller than 50 MB."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 216,
+            "end_byte": 249,
+            "text": "Never publish private recordings."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 250,
+            "end_byte": 281,
+            "text": "A waveform preview is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "digitize recordings",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "describe collections",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "browse albums and tracks",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "When an import fails, editors log an error",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the metadata index",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "50 MB",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never publish private recordings",
+          "indices": [
+            6
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A waveform preview is optional",
+          "indices": [
+            7
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 6,
+      "passed": false,
+      "elapsed_seconds": 48.0
+    }
+  ]
+}

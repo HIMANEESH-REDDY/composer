@@ -1,0 +1,9 @@
+{
+  "baseline_requests": 6,
+  "baseline_ms": 4069,
+  "cached_requests": 2,
+  "cached_ms": 1174,
+  "cache_hits": 4,
+  "byte_matches": 6,
+  "scope": "live pinned source fetch memoization using production cache helper; not full protocol analysis or H8; sequential network variation"
+}

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 3,
+  "constructor_revision": "c165ca90de65021ca2b5b1e1ad39ebb6bba772e9",
+  "executor_sha256": "5f3fba5669f66460637ae53529f618b21ec5d5b3df5f1d66c2e965d0709e9629",
+  "packet_sha256": "8a681f58ee0b5d62472cdb1685ccbbe8d319818496b8bbbcf9b116921efccdbb",
+  "owner_authorization_sha256": "5babbf8fb78c88c114266249980c9c85ea6bc5165c478c2bfec475b8a8d6ec87",
+  "authorization_consumed": true,
+  "construction_attempts": 1,
+  "exit_code": 1,
+  "elapsed_seconds": 185.266,
+  "stage_timing": [
+    {
+      "stage": "architecture_inference",
+      "elapsed_ms": 22067,
+      "ok": true
+    },
+    {
+      "stage": "graph_binding",
+      "elapsed_ms": 18537,
+      "ok": true
+    },
+    {
+      "stage": "discovery",
+      "elapsed_ms": 111893,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "slot": 0,
+      "elapsed_ms": 815,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "slot": 0,
+      "elapsed_ms": 82,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "slot": 0,
+      "elapsed_ms": 508,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "slot": 0,
+      "elapsed_ms": 1213,
+      "ok": false
+    },
+    {
+      "stage": "callable_preflight",
+      "slot": 0,
+      "elapsed_ms": 5152,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "slot": 0,
+      "elapsed_ms": 21731,
+      "ok": true
+    },
+    {
+      "stage": "component_preflight",
+      "slot": 0,
+      "elapsed_ms": 5037,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "slot": 1,
+      "elapsed_ms": 950,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "slot": 1,
+      "elapsed_ms": 220,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "slot": 1,
+      "elapsed_ms": 1181,
+      "ok": false
+    }
+  ],
+  "offline_acquisitions_passed": 2,
+  "reviewed_bundle_digests": [
+    "c62d9fb7f8e0482ffbac2ac394ad0ffa675506d356a697ee3364aeedc4baf6e3",
+    "23552aa771ca0f0b09fa4336a4c55ff713c0dd35d204e610878c8619c8c2d77d"
+  ],
+  "python_preflight": {
+    "repository": "https://github.com/dmlls/python-casefy.git",
+    "commit": "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+    "entrypoint": "casefy/casefy.py",
+    "independent_required_cases": 5,
+    "outcome": "passed",
+    "scope": "component preflight, not independently audited retained publication"
+  },
+  "failed_candidate": {
+    "slot": 1,
+    "repository": "https://github.com/miktam/sizeof.git",
+    "commit": "eea97ce853db3820e55eb219d41510698b72fca3",
+    "entrypoint": "index.js",
+    "selection": "deterministic_singleton",
+    "failure_kind": "unresolved_materialization",
+    "error": "entrypoint must expose 1-8 top-level function/class symbols"
+  },
+  "report_sha256": "4c5f4828186bc36bb1d5b4aa995a388f0a08c1f1641c3995bd3e2f01f8ab5426",
+  "stderr_sha256": "a97d46f9d76a1aa231b6855e73124dc9ce9f47d38027c0757fc7a4529b146bc3",
+  "receipt_sha256": "d3d7426fdd71ca644907ab636c0507e3206c0f14556245db685611f8093f797f",
+  "final_acceptance_component_contracts_verified": 0,
+  "final_acceptance_graph_cases_verified": 0,
+  "upstream_execution": true,
+  "application_published": false,
+  "additional_attempts_authorized": false,
+  "dependency_pins_changed": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Offline acquisition succeeded for both exact approved sources. Network discovery remained necessary; no controlled network outage test.",
+    "Python component execution passed its internal independent preflight after one failed callable preflight, but no retained publication or final audit exists. Do not credit five preflight cases as final 15-case acceptance.",
+    "JavaScript failed before its callable preflight. The precise AST/export enumeration cause needs investigation.",
+    "Observed free RAM of about 1013 MiB during inference; not established as causal."
+  ],
+  "next": "Reproduce JavaScript export/symbol enumeration on a first-party static fixture, diagnose the pinned entrypoint without executing it, and correct the generic callable selection/materialization path. Preserve exact source approvals and require a fresh packet for further construction."
+}

@@ -1,0 +1,279 @@
+name: Independent target and real Windows NSIS install/uninstall
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/second-target-installer.yml
+      - packaging/**
+      - scripts/measure-windows-release.ps1
+      - tests/test_windows_performance_timeout.ps1
+      - tests/check_packaged_graph_cli.py
+      - tests/test_second_target_git_reuse.py
+      - crates/integration/**
+      - apps/cli/**
+      - Cargo.lock
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  independent-target-integration:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned upstream
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # pinned upstream
+      - name: Provision existing restricted Docker verifier
+        run: bash scripts/prefetch-pinned-rust-verifier.sh
+      - name: Verify original upstream in second public target and wrong-behavior rejection
+        run: python3 -u tests/test_second_target_git_reuse.py
+
+  windows-nsis-build:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: windows-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+      artifact-metadata: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned upstream
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # pinned upstream
+      - name: Verify pinned lockfile and native Windows Rust tests
+        shell: pwsh
+        run: |
+          cargo metadata --locked --no-deps --format-version 1 | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw "Original Cargo.lock was not valid" }
+          cargo fmt --all -- --check
+          if ($LASTEXITCODE -ne 0) { throw "Rust format failed" }
+          cargo test --workspace --all-targets --locked
+          if ($LASTEXITCODE -ne 0) { throw "Native Windows Rust tests failed" }
+      - name: Verify bounded Windows performance probes
+        shell: pwsh
+        run: ./tests/test_windows_performance_timeout.ps1
+      - name: Compile existing Composer release executable
+        run: cargo build --release -p composer-cli --bin composer --bin composer-discovered-graph --locked
+      - name: Measure the exact Windows release binary before packaging
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          ./scripts/measure-windows-release.ps1 `
+            -ExePath target/release/composer.exe `
+            -Iterations 25 `
+            -Warmup 3 `
+            -MaxMedianMs 250 `
+            -MaxP95Ms 750 `
+            -MaxPeakWorkingSetMiB 256 `
+            -MaxExeMiB 32 `
+            -ProbeArguments '--version' `
+            -OutputPath dist/composer-windows-performance.json
+          ./scripts/measure-windows-release.ps1 `
+            -ExePath target/release/composer.exe `
+            -Iterations 5 `
+            -Warmup 1 `
+            -MaxMedianMs 3000 `
+            -MaxP95Ms 6000 `
+            -MaxPeakWorkingSetMiB 512 `
+            -MaxExeMiB 32 `
+            -ProbeArguments 'analyze crates/core' `
+            -OutputPath dist/composer-windows-analysis-performance.json
+      - name: Install official upstream NSIS tool (exact Chocolatey version)
+        shell: pwsh
+        run: |
+          # The package feed can return transient HTTP 504 errors. Retry the
+          # same exact package, never an unpinned substitute.
+          $installed = $false
+          for ($attempt = 1; $attempt -le 3; $attempt++) {
+            choco install nsis --version=3.13.0 -y --no-progress
+            if ($LASTEXITCODE -eq 0) { $installed = $true; break }
+            if ($attempt -lt 3) { Start-Sleep -Seconds (15 * $attempt) }
+          }
+          if (-not $installed) { throw "Pinned upstream NSIS installation failed after 3 attempts" }
+          $makensis = 'C:\Program Files (x86)\NSIS\makensis.exe'
+          if (-not (Test-Path $makensis)) {
+            $makensis = (Get-Command makensis -ErrorAction Stop).Source
+          }
+          $version = (& $makensis /VERSION | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or $version -notmatch '^v?3\.13(?:\.0)?$') {
+            throw "Unexpected NSIS compiler version: $version"
+          }
+      - name: Build actual current-user Windows setup EXE using NSIS
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          $makensis = 'C:\Program Files (x86)\NSIS\makensis.exe'
+          if (-not (Test-Path $makensis)) {
+            $makensis = (Get-Command makensis -ErrorAction Stop).Source
+          }
+          $source = Join-Path $PWD "target\release\composer.exe"
+          $graph = Join-Path $PWD "target\release\composer-discovered-graph.exe"
+          if (-not (Test-Path $graph -PathType Leaf)) { throw "Graph constructor missing" }
+          $graphHash = (Get-FileHash $graph -Algorithm SHA256).Hash.ToLowerInvariant()
+          python tests/check_packaged_graph_cli.py $graph $graphHash
+          if ($LASTEXITCODE -ne 0) { throw "Graph constructor smoke failed before packaging" }
+          @{ commit = $env:GITHUB_SHA; sha256 = $graphHash; executable = "composer-discovered-graph.exe" } | ConvertTo-Json | Set-Content dist/composer-graph-build.json
+          $output = Join-Path $PWD "dist\composer-setup.exe"
+          if (-not (Test-Path $source)) { throw "Cargo release CLI missing" }
+          & $makensis "/V2" "/DCOMPOSER_SOURCE=$source" "/DCOMPOSER_GRAPH_SOURCE=$graph" "/DCOMPOSER_OUTPUT=$output" "packaging\composer-cli.nsi"
+          if ($LASTEXITCODE -ne 0) { throw "NSIS setup build failed" }
+          if (-not (Test-Path $output)) { throw "NSIS setup EXE missing" }
+          $hash = (Get-FileHash $output -Algorithm SHA256).Hash.ToLowerInvariant()
+          Set-Content -Path dist/composer-setup.exe.sha256 -Value $hash
+          Write-Output "PASS third-party NSIS compiled a per-user Composer installer"
+      - name: Attest installer build with existing GitHub Sigstore-backed action
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # pinned upstream
+        with:
+          subject-path: dist/composer-setup.exe
+      - name: Attest release startup performance evidence
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # pinned upstream
+        with:
+          subject-path: dist/composer-windows-performance.json
+      - name: Attest release analysis performance evidence
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # pinned upstream
+        with:
+          subject-path: dist/composer-windows-analysis-performance.json
+      - name: Attest exact graph constructor identity
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # pinned upstream
+        with:
+          subject-path: dist/composer-graph-build.json
+      - name: Upload signed provenance and installer to temporary workflow artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # pinned upstream
+        with:
+          name: composer-nsis-windows-x64-installer
+          path: |
+            dist/composer-setup.exe
+            dist/composer-setup.exe.sha256
+            dist/composer-windows-performance.json
+            dist/composer-windows-analysis-performance.json
+            dist/composer-graph-build.json
+          if-no-files-found: error
+          retention-days: 7
+
+  windows-clean-install-uninstall:
+    needs: windows-nsis-build
+    runs-on: windows-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      attestations: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned upstream
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - name: Reject invalid attestation identities before using release artifacts
+        shell: pwsh
+        run: ./tests/test_windows_artifact_attestation_policy.ps1
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # pinned upstream
+        with:
+          name: composer-nsis-windows-x64-installer
+          path: input
+      - name: Verify attestation; install and remove Composer on fresh Windows runner
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $setup = Join-Path $PWD "input\composer-setup.exe"
+          $shaFile = Join-Path $PWD "input\composer-setup.exe.sha256"
+          $performanceFile = Join-Path $PWD "input\composer-windows-performance.json"
+          $analysisPerformanceFile = Join-Path $PWD "input\composer-windows-analysis-performance.json"
+          if (-not (Test-Path $setup) -or -not (Test-Path $shaFile) -or -not (Test-Path $performanceFile) -or -not (Test-Path $analysisPerformanceFile)) {
+            throw "Expected installer, digest or performance evidence absent"
+          }
+          & ./scripts/verify-github-build-attestation.ps1 `
+            -ArtifactPath $setup `
+            -WorkflowFile 'second-target-installer.yml' `
+            -Repository $env:GITHUB_REPOSITORY `
+            -Commit $env:GITHUB_SHA `
+            -SourceRef $env:GITHUB_REF `
+            -RunId $env:GITHUB_RUN_ID `
+            -RunAttempt $env:GITHUB_RUN_ATTEMPT
+          & ./scripts/verify-github-build-attestation.ps1 `
+            -ArtifactPath $performanceFile `
+            -WorkflowFile 'second-target-installer.yml' `
+            -Repository $env:GITHUB_REPOSITORY `
+            -Commit $env:GITHUB_SHA `
+            -SourceRef $env:GITHUB_REF `
+            -RunId $env:GITHUB_RUN_ID `
+            -RunAttempt $env:GITHUB_RUN_ATTEMPT
+          & ./scripts/verify-github-build-attestation.ps1 `
+            -ArtifactPath $analysisPerformanceFile `
+            -WorkflowFile 'second-target-installer.yml' `
+            -Repository $env:GITHUB_REPOSITORY `
+            -Commit $env:GITHUB_SHA `
+            -SourceRef $env:GITHUB_REF `
+            -RunId $env:GITHUB_RUN_ID `
+            -RunAttempt $env:GITHUB_RUN_ATTEMPT
+          $graphManifest = Join-Path $PWD "input\composer-graph-build.json"
+          if (-not (Test-Path $graphManifest -PathType Leaf)) { throw "Missing graph constructor identity" }
+          & ./scripts/verify-github-build-attestation.ps1 -ArtifactPath $graphManifest -WorkflowFile 'second-target-installer.yml' -Repository $env:GITHUB_REPOSITORY -Commit $env:GITHUB_SHA -SourceRef $env:GITHUB_REF -RunId $env:GITHUB_RUN_ID -RunAttempt $env:GITHUB_RUN_ATTEMPT
+          $graphIdentity = Get-Content $graphManifest -Raw | ConvertFrom-Json
+          if ($graphIdentity.commit -ne $env:GITHUB_SHA -or $graphIdentity.executable -ne "composer-discovered-graph.exe" -or $graphIdentity.sha256 -cnotmatch '^[a-f0-9]{64}$') { throw "Invalid graph constructor identity" }
+          $performance = Get-Content $performanceFile -Raw | ConvertFrom-Json
+          $analysisPerformance = Get-Content $analysisPerformanceFile -Raw | ConvertFrom-Json
+          foreach ($evidence in @($performance, $analysisPerformance)) {
+            if (-not $evidence.passed) { throw "Release performance evidence did not pass" }
+            if ($evidence.commit_sha -ne $env:GITHUB_SHA) {
+              throw "Performance evidence commit does not match install candidate"
+            }
+          }
+          $expected = (Get-Content $shaFile -Raw).Trim().ToLowerInvariant()
+          $actual = (Get-FileHash $setup -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($expected -ne $actual) { throw "Downloaded NSIS setup SHA256 mismatch" }
+
+          $installed = Join-Path $env:LOCALAPPDATA "Programs\Composer"
+          $exe = Join-Path $installed "composer.exe"
+          $graphExe = Join-Path $installed "composer-discovered-graph.exe"
+          $uninstaller = Join-Path $installed "Uninstall.exe"
+          $registry = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\ComposerCLI"
+          $sentinel = Join-Path $env:LOCALAPPDATA "Programs\composer-do-not-touch.txt"
+          if ((Test-Path $installed) -or (Test-Path $registry)) {
+            throw "Fresh runner unexpectedly already has Composer installed"
+          }
+          New-Item -ItemType Directory -Force -Path (Split-Path $sentinel -Parent) | Out-Null
+          Set-Content $sentinel -Value "Unrelated user data must remain untouched"
+          $installProc = Start-Process -FilePath $setup -ArgumentList "/S" -Wait -PassThru
+          if ($installProc.ExitCode -ne 0) {
+            throw "Silent Composer install failed: $($installProc.ExitCode)"
+          }
+          if (-not (Test-Path $exe) -or -not (Test-Path $uninstaller)) {
+            throw "Installed Composer executable or uninstaller missing"
+          }
+          if (-not (Test-Path $registry)) { throw "Windows uninstall registration missing" }
+          $installedExeSha256 = (Get-FileHash $exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($installedExeSha256 -ne $performance.executable_sha256 -or $installedExeSha256 -ne $analysisPerformance.executable_sha256) {
+            throw "Installed Composer executable differs from the benchmarked release binary"
+          }
+          & $exe --version | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw "Installed Composer executable did not start" }
+          foreach ($command in @("discover-external-rust", "verify-external-git-rust", "recover-external-rust-crate")) {
+            & $exe $command --help | Out-Null
+            if ($LASTEXITCODE -ne 0) { throw "Installed CLI missing command $command" }
+          }
+          python tests/check_packaged_graph_cli.py $graphExe $graphIdentity.sha256
+          if ($LASTEXITCODE -ne 0) { throw "Installed graph constructor smoke failed" }
+          $insideSentinel = Join-Path $installed "unrelated-user-data.txt"
+          Set-Content $insideSentinel -Value "Preserve unrelated installation-directory data"
+          Write-Output "PASS freshly installed Composer CLI and graph entry point"
+
+          $uninstallProc = Start-Process -FilePath $uninstaller -ArgumentList "/S" -Wait -PassThru
+          if ($uninstallProc.ExitCode -ne 0) {
+            throw "Silent Composer uninstall failed: $($uninstallProc.ExitCode)"
+          }
+          for ($i = 0; $i -lt 40; $i++) {
+            if (-not (Test-Path $exe) -and -not (Test-Path $graphExe) -and -not (Test-Path $registry)) { break }
+            Start-Sleep -Milliseconds 500
+          }
+          if (Test-Path $exe) { throw "Composer executable remained after uninstall" }
+          if (Test-Path $graphExe) { throw "Graph constructor remained after uninstall" }
+          if (-not (Test-Path $insideSentinel)) { throw "Uninstaller removed unrelated install-directory data" }
+          Remove-Item -LiteralPath $insideSentinel
+          if (Test-Path $registry) { throw "Uninstall registry entry remained" }
+          if (-not (Test-Path $sentinel)) { throw "Uninstaller removed unrelated user data" }
+          Remove-Item $sentinel
+          Write-Output "PASS clean Windows install, run, uninstall and unrelated-file preservation"

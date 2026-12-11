@@ -1,0 +1,122 @@
+[
+  {
+    "id": "py-yaml",
+    "language": "python",
+    "purpose": "Load YAML configuration text into nested native data structures with a reusable library.",
+    "expected": "pyyaml"
+  },
+  {
+    "id": "py-markdown",
+    "language": "python",
+    "purpose": "Render Markdown documents as HTML fragments using a reusable parser.",
+    "expected": "markdown"
+  },
+  {
+    "id": "py-toml",
+    "language": "python",
+    "purpose": "Read and write TOML configuration documents using a reusable library.",
+    "expected": "toml"
+  },
+  {
+    "id": "py-schema",
+    "language": "python",
+    "purpose": "Validate JSON documents against a declared JSON Schema.",
+    "expected": "jsonschema"
+  },
+  {
+    "id": "js-csv",
+    "language": "javascript",
+    "purpose": "Parse comma-separated value records with quoted fields into arrays.",
+    "expected": "csv-parse"
+  },
+  {
+    "id": "js-html",
+    "language": "javascript",
+    "purpose": "Escape HTML special characters in plain text before rendering it.",
+    "expected": "escape-html"
+  },
+  {
+    "id": "js-semver",
+    "language": "javascript",
+    "purpose": "Compare two semantic version identifiers and report their ordering.",
+    "expected": "semver"
+  },
+  {
+    "id": "js-camel",
+    "language": "javascript",
+    "purpose": "Convert a phrase containing separators into camel case.",
+    "expected": "camelcase"
+  },
+  {
+    "id": "rust-sha",
+    "language": "rust",
+    "purpose": "Calculate the SHA-256 digest of a byte sequence.",
+    "expected": "sha2"
+  },
+  {
+    "id": "rust-gzip",
+    "language": "rust",
+    "purpose": "Decompress a GZIP byte stream into the original bytes.",
+    "expected": "flate2"
+  },
+  {
+    "id": "rust-regex",
+    "language": "rust",
+    "purpose": "Find matching substrings using regular expressions.",
+    "expected": "regex"
+  },
+  {
+    "id": "rust-time",
+    "language": "rust",
+    "purpose": "Parse date and time text with a time zone offset.",
+    "expected": "chrono"
+  },
+  {
+    "id": "go-slug",
+    "language": "go",
+    "purpose": "Convert a human-readable title into a URL slug.",
+    "expected": "github.com/gosimple/slug"
+  },
+  {
+    "id": "go-markdown",
+    "language": "go",
+    "purpose": "Render Markdown text into HTML with a reusable Go module.",
+    "expected": "github.com/yuin/goldmark"
+  },
+  {
+    "id": "go-cli",
+    "language": "go",
+    "purpose": "Build a command-line parser supporting nested subcommands and flags.",
+    "expected": "github.com/spf13/cobra"
+  },
+  {
+    "id": "go-validate",
+    "language": "go",
+    "purpose": "Validate email address syntax with a reusable Go module.",
+    "expected": "github.com/asaskevich/govalidator"
+  },
+  {
+    "id": "c-png",
+    "language": "c",
+    "purpose": "Decode PNG images into pixel buffers using a native C library.",
+    "expected": "libpng"
+  },
+  {
+    "id": "c-jpeg",
+    "language": "c",
+    "purpose": "Decode JPEG image data into pixel buffers using a native C library.",
+    "expected": "libjpeg"
+  },
+  {
+    "id": "c-sql",
+    "language": "c",
+    "purpose": "Read and query an embedded SQLite database using a C library.",
+    "expected": "sqlite3"
+  },
+  {
+    "id": "c-xz",
+    "language": "c",
+    "purpose": "Decompress an XZ compressed byte stream using a native C library.",
+    "expected": "liblzma"
+  }
+]

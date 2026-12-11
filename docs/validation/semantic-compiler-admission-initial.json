@@ -1,0 +1,160 @@
+{
+    "negative":  {
+                     "exit":  1,
+                     "report":  {
+                                    "discovery":  {
+                                                      "query":  "Check whether two iterators yield matching elements without requiring identical collection types",
+                                                      "function_name":  null,
+                                                      "api_kind":  "generic",
+                                                      "selection_mode":  "offline_embedding_reviewed_pool",
+                                                      "candidates":  [
+
+                                                                     ],
+                                                      "inspected_packages":  0,
+                                                      "rejected_packages":  0,
+                                                      "provenance_limit":  "Offline reviewed archive search; no live registry search"
+                                                  },
+                                    "reviewed_candidates":  [
+                                                                {
+                                                                    "package":  "itertools",
+                                                                    "version_requirement":  "0.15.0",
+                                                                    "public_symbol":  "equal",
+                                                                    "upstream_repository":  "https://github.com/rust-itertools/itertools",
+                                                                    "upstream_commit":  "37bd72aa6d58e594711d127b52418ca5e58b6091"
+                                                                }
+                                                            ],
+                                    "unreviewed_discovery_count":  0,
+                                    "cached_reviewed_candidates":  [
+
+                                                                   ],
+                                    "integration":  {
+                                                        "completed":  false,
+                                                        "output_root":  null,
+                                                        "selected_package":  null,
+                                                        "selected_version":  null,
+                                                        "selected_symbol":  null,
+                                                        "tests_passed":  false,
+                                                        "original_target_unchanged":  true,
+                                                        "attempts":  [
+                                                                         {
+                                                                             "package":  "itertools",
+                                                                             "version":  "0.15.0",
+                                                                             "public_symbol":  "equal",
+                                                                             "isolated_dependency":  false,
+                                                                             "status":  "rejected",
+                                                                             "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                                                         }
+                                                                     ],
+                                                        "evidence_path":  null,
+                                                        "limitation":  "No reviewed, cached alternative passed independent tests; original target untouched. Candidate discovery and provenance matching remain external."
+                                                    },
+                                    "completed":  false,
+                                    "semantic_ranking":  [
+                                                             {
+                                                                 "package":  "itertools",
+                                                                 "symbol":  "equal",
+                                                                 "score":  0.5152374505996704,
+                                                                 "embedding_score":  0.5152374505996704,
+                                                                 "reranker_logit":  null,
+                                                                 "source_context":  true
+                                                             }
+                                                         ],
+                                    "compiler_admission":  [
+                                                               {
+                                                                   "package":  "itertools",
+                                                                   "symbol":  "assert_equal",
+                                                                   "admitted":  false,
+                                                                   "explanation":  "docker_verification: compilation_failure_reported: error[E0308]: mismatched types"
+                                                               },
+                                                               {
+                                                                   "package":  "itertools",
+                                                                   "symbol":  "equal",
+                                                                   "admitted":  true,
+                                                                   "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                               }
+                                                           ],
+                                    "limitation":  "Bounded live registry discovery plus exact reviewed cached API search; compiler and target tests select compatible APIs. Registry-to-Git provenance is not authenticated, and tests do not establish universal semantic equivalence."
+                                },
+                     "output_absent":  true,
+                     "original_preserved":  true
+                 },
+    "positive":  {
+                     "exit":  0,
+                     "report":  {
+                                    "discovery":  {
+                                                      "query":  "Check whether two iterators yield matching elements without requiring identical collection types",
+                                                      "function_name":  null,
+                                                      "api_kind":  "generic",
+                                                      "selection_mode":  "offline_embedding_reviewed_pool",
+                                                      "candidates":  [
+
+                                                                     ],
+                                                      "inspected_packages":  0,
+                                                      "rejected_packages":  0,
+                                                      "provenance_limit":  "Offline reviewed archive search; no live registry search"
+                                                  },
+                                    "reviewed_candidates":  [
+                                                                {
+                                                                    "package":  "itertools",
+                                                                    "version_requirement":  "0.15.0",
+                                                                    "public_symbol":  "equal",
+                                                                    "upstream_repository":  "https://github.com/rust-itertools/itertools",
+                                                                    "upstream_commit":  "37bd72aa6d58e594711d127b52418ca5e58b6091"
+                                                                }
+                                                            ],
+                                    "unreviewed_discovery_count":  0,
+                                    "cached_reviewed_candidates":  [
+
+                                                                   ],
+                                    "integration":  {
+                                                        "completed":  true,
+                                                        "output_root":  "\\\\?\\C:\\Users\\himan\\AppData\\Local\\Temp\\composer-compiler-admission-_9nxx2dw\\out",
+                                                        "selected_package":  "itertools",
+                                                        "selected_version":  "0.15.0",
+                                                        "selected_symbol":  "equal",
+                                                        "tests_passed":  true,
+                                                        "original_target_unchanged":  true,
+                                                        "attempts":  [
+                                                                         {
+                                                                             "package":  "itertools",
+                                                                             "version":  "0.15.0",
+                                                                             "public_symbol":  "equal",
+                                                                             "isolated_dependency":  false,
+                                                                             "status":  "verified",
+                                                                             "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                                                         }
+                                                                     ],
+                                                        "evidence_path":  "\\\\?\\C:\\Users\\himan\\AppData\\Local\\Temp\\composer-compiler-admission-_9nxx2dw\\out\\composer-recovery-evidence.json",
+                                                        "limitation":  "Candidates require independent review; no online repository discovery or provenance matching. Docker is not VM isolation."
+                                                    },
+                                    "completed":  true,
+                                    "semantic_ranking":  [
+                                                             {
+                                                                 "package":  "itertools",
+                                                                 "symbol":  "equal",
+                                                                 "score":  0.5152374505996704,
+                                                                 "embedding_score":  0.5152374505996704,
+                                                                 "reranker_logit":  null,
+                                                                 "source_context":  true
+                                                             }
+                                                         ],
+                                    "compiler_admission":  [
+                                                               {
+                                                                   "package":  "itertools",
+                                                                   "symbol":  "assert_equal",
+                                                                   "admitted":  false,
+                                                                   "explanation":  "docker_verification: compilation_failure_reported: error[E0308]: mismatched types"
+                                                               },
+                                                               {
+                                                                   "package":  "itertools",
+                                                                   "symbol":  "equal",
+                                                                   "admitted":  true,
+                                                                   "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                               }
+                                                           ],
+                                    "limitation":  "Bounded live registry discovery plus exact reviewed cached API search; compiler and target tests select compatible APIs. Registry-to-Git provenance is not authenticated, and tests do not establish universal semantic equivalence."
+                                },
+                     "stderr":  "",
+                     "original_preserved":  true
+                 }
+}

@@ -1,0 +1,113 @@
+{
+  "case": "sampling-sync",
+  "scope": "Request one isolated owner-authorized requirements-driven construction trial 03 using exact reviewed entrypoints and ESM-normalized constructor; no further attempts or production deployment authorized",
+  "execution_authorized": false,
+  "requested_construction_attempts": 1,
+  "report_directory": "sampling-sync-construction-trial-03",
+  "executor_sha256": "dd15a26966d837c8fb43eef1939717172edf9fe4721ef189255eb2068550d7ac",
+  "runner_sha256": "41e44e38f3c0934eb5cd3e5f0628f1d720b28117d2cc5f343c3f3021cddf625e",
+  "helper_sha256": {
+    "tests/run_cross_registry_remaining.py": "71ab54556e72f0ba1645b669d519a06fbe0c44a9ff0ea5509068cbdc2ce4c10f",
+    "tests/run_retained_publication_audit.py": "e31403f56523432685ec54d21cd60428abc5a0038cf345f85a4497f0bedf9dc3",
+    "tests/test_live_discovered_dependency_graph.py": "7a58371edcdec78158835eb77305a1b4186e0c33ac722f8f697f89adffd29af7"
+  },
+  "reviews_sha256": "f696ee638b72825dc5f56f742628dfefa79d0d23180c78b3ed4f3d148c5b10e7",
+  "source_closure_sha256": "e26f5cca082110d33aef13a3caaaf62b07cba324f4a901102a8331a21322c855",
+  "sources": [
+    {
+      "repository": "https://github.com/NitroBrain/gcd-calculator.git",
+      "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+      "entrypoint": "src/gcd_calculator/gcd.py",
+      "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+      "files": [
+        {
+          "path": "src/gcd_calculator/gcd.py",
+          "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+          "bytes": 81
+        },
+        {
+          "path": "setup.py",
+          "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+          "bytes": 672
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a3cec166a8ba31e5cbb5f34fa5e5563c5af7f1a48f0be6a1376034d57f8c1a87",
+          "bytes": 1072
+        },
+        {
+          "path": "src/gcd_calculator/__init__.py",
+          "sha256": "1af7829ca8e4059a68566bcff311bc93c998f021f8ea0b7966007ac68827014f",
+          "bytes": 49
+        }
+      ],
+      "declared_license": "MIT",
+      "runtime_dependencies": {},
+      "tree_file_count": 18,
+      "max_file_parts": 4
+    },
+    {
+      "repository": "https://github.com/trekhleb/javascript-algorithms.git",
+      "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+      "entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+      "tree": "3e70a82e1655c0c2ef1659bde094f94cc55eaf4f",
+      "files": [
+        {
+          "path": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+          "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+          "bytes": 573
+        },
+        {
+          "path": "package.json",
+          "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308",
+          "bytes": 1408
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "fa87ec64a7ecbf02d8c195e8fef346c09d234857abdf5b084955a1fb7f8c15ad",
+          "bytes": 1083
+        }
+      ],
+      "declared_license": "MIT",
+      "runtime_dependencies": {},
+      "tree_file_count": 679,
+      "max_file_parts": 6
+    }
+  ],
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "original_fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+  "additional_boundary_fixture_sha256": "372b198bd02ad1a55a1a1b56adad58c580ad8d80395dd05d91e05b0b22ec0cb9",
+  "qualification_report": "docs/validation/sampling-sync-candidate-qualification-live-20261207.json",
+  "qualification_report_sha256": "5e0ab7faf314c0dcefd7f598c09eab652944ad1c2f096591de0d2ab0ce7c853c",
+  "native_discovery_report": "docs/validation/sampling-sync-trial-03-native-discovery-20261207.json",
+  "native_discovery_report_sha256": "1cac3521a8c624dd7adb3c51dd7c25f07c3d3e53cd455ab312a333583bbb1d61",
+  "graph_cases": 15,
+  "component_contracts": 30,
+  "graph_node_output_checks": 30,
+  "source_executed_in_this_review": false,
+  "rules": [
+    "Exact source revisions and entrypoints only, including reviewed Python package initializer. No bitwise sibling approval.",
+    "No injected component catalog. Native architecture binding, discovery and generated typed adapters.",
+    "Pinned immutable runtimes, exact empty reviewed cache snapshots, no upstream build scripts on host.",
+    "Preserve six original cases plus nine independently frozen numerical boundary cases.",
+    "All 30 component contracts and 30 graph node outputs must match independent references.",
+    "Reject publication on any native or independent audit mismatch; retain only a verified bundle.",
+    "One construction attempt; receipt must identify exact packet digest; no automatic additional trial.",
+    "No production release certification."
+  ],
+  "independent_release_certified": false,
+  "previous_packet_sha256": "376fca937d085600ea454aaf6d8eba1f8401f7fdc48b50765e441df950b6fa71",
+  "previous_receipt_consumed_marker_sha256": "5f46fc86f1837616daaae200e6d086b33501965d78113f2f9fcf39b456f4fd5b",
+  "previous_failed_trial_report_sha256": "686cc322c7a732a703aa2b12cc6d8df0fbfa93c3178de5d616b6a4976232ca13",
+  "bounded_acquisition_report_sha256": "f7c32f26b90e77f48a9514716821fb9ea23fbe550b2052882503d7cb0ded0e5a",
+  "workspace_cleanup_report_sha256": "19bb3b99501595a6f335acf633d4805c0286f49efe1c5e1777bfc68f508b3d5c",
+  "verified_base_commit": "bf4654f5f87f11c6c8f79f03452b3fe415c5a9c4",
+  "esm_normalization_report_sha256": "d7ce9e991705a9717469a128a6c3345f14c9e422f7ec0cc5b63b810bc2d6bd59"
+}

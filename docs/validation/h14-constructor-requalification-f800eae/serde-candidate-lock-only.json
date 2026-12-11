@@ -1,0 +1,178 @@
+{
+  "scope": "isolated first-party Serde family resolver-only probe, not full thiserror workspace acceptance",
+  "manifest": "[package]\nname=\"composer-serde-family-lock-probe\"\nversion=\"0.0.0\"\nedition=\"2021\"\n[dependencies]\nserde = { version = \"=1.0.230\", features = [\"derive\"] }\nserde_core = \"=1.0.230\"\nserde_derive = \"=1.0.230\"\nproc-macro2 = \"=1.0.107\"\nquote = \"=1.0.47\"\nsyn = \"=3.0.10\"\nunicode-ident = \"=1.0.27\"\n",
+  "candidate_releases": {
+    "serde": {
+      "version": "1.0.230",
+      "checksum": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9",
+      "rust_version": "1.71",
+      "dependencies": [
+        {
+          "name": "serde_core",
+          "req": "=1.0.230",
+          "features": [
+            "result"
+          ],
+          "optional": false,
+          "default_features": false,
+          "target": null,
+          "kind": "normal"
+        },
+        {
+          "name": "serde_derive",
+          "req": "^1",
+          "features": [],
+          "optional": true,
+          "default_features": true,
+          "target": null,
+          "kind": "normal"
+        }
+      ]
+    },
+    "serde_core": {
+      "version": "1.0.230",
+      "checksum": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28",
+      "rust_version": "1.71",
+      "dependencies": [
+        {
+          "name": "serde",
+          "req": "^1",
+          "features": [],
+          "optional": false,
+          "default_features": true,
+          "target": null,
+          "kind": "dev"
+        },
+        {
+          "name": "serde_derive",
+          "req": "=1.0.230",
+          "features": [],
+          "optional": false,
+          "default_features": true,
+          "target": "cfg(any())",
+          "kind": "normal"
+        },
+        {
+          "name": "serde_derive",
+          "req": "^1",
+          "features": [],
+          "optional": false,
+          "default_features": true,
+          "target": null,
+          "kind": "dev"
+        }
+      ]
+    },
+    "serde_derive": {
+      "version": "1.0.230",
+      "checksum": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e",
+      "rust_version": "1.71",
+      "dependencies": [
+        {
+          "name": "proc-macro2",
+          "req": "^1.0.74",
+          "features": [
+            "proc-macro"
+          ],
+          "optional": false,
+          "default_features": false,
+          "target": null,
+          "kind": "normal"
+        },
+        {
+          "name": "quote",
+          "req": "^1.0.35",
+          "features": [
+            "proc-macro"
+          ],
+          "optional": false,
+          "default_features": false,
+          "target": null,
+          "kind": "normal"
+        },
+        {
+          "name": "serde",
+          "req": "^1",
+          "features": [],
+          "optional": false,
+          "default_features": true,
+          "target": null,
+          "kind": "dev"
+        },
+        {
+          "name": "syn",
+          "req": "^3",
+          "features": [
+            "clone-impls",
+            "derive",
+            "parsing",
+            "printing",
+            "proc-macro"
+          ],
+          "optional": false,
+          "default_features": false,
+          "target": null,
+          "kind": "normal"
+        }
+      ]
+    }
+  },
+  "exit": 0,
+  "stderr": "    Updating crates.io index\n     Locking 7 packages to highest compatible versions\n",
+  "lock_created": true,
+  "resolved_registry_packages": [
+    {
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "checksum": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+      "matches_known_pin_or_candidate": true,
+      "requires_new_review": false
+    },
+    {
+      "name": "quote",
+      "version": "1.0.47",
+      "checksum": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+      "matches_known_pin_or_candidate": true,
+      "requires_new_review": false
+    },
+    {
+      "name": "serde",
+      "version": "1.0.230",
+      "checksum": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9",
+      "matches_known_pin_or_candidate": true,
+      "requires_new_review": true
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.230",
+      "checksum": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28",
+      "matches_known_pin_or_candidate": true,
+      "requires_new_review": true
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.230",
+      "checksum": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e",
+      "matches_known_pin_or_candidate": true,
+      "requires_new_review": true
+    },
+    {
+      "name": "syn",
+      "version": "3.0.10",
+      "checksum": "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79",
+      "matches_known_pin_or_candidate": true,
+      "requires_new_review": false
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "checksum": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+      "matches_known_pin_or_candidate": true,
+      "requires_new_review": false
+    }
+  ],
+  "all_resolved_checksums_match_candidate_or_pin": true,
+  "upstream_compiled_or_executed": false,
+  "reviewed_fixture_changed": false,
+  "replacement_approved": false
+}

@@ -1,0 +1,23 @@
+﻿{
+    "base_revision":  "2f1ff5d93c09046dacce14feaaca6e946d142609",
+    "benchmark_revision":  "ef4c4f63c6aa86d28f49228a021fd7c287e1cccb",
+    "benchmark_receipt":  "docs/validation/unfamiliar-whitespace-grapheme-20261209/result.json",
+    "change":  "Prioritize bounded literal operation and repeated subject from explicit reviewed by-clause before broad model hints",
+    "query_limit":  8,
+    "standalone_tests_passed":  17,
+    "integrated_tests_passed":  17,
+    "distinct_tests_passed":  17,
+    "failed":  0,
+    "live_tests_ignored":  2,
+    "integrated_elapsed_seconds":  116.3727367,
+    "source_sha256":  "b31027cc1617b021549be153ebbce78aa59605466f5436bf901fa831d5b22450",
+    "standalone_log_sha256":  "83e999e173e2af1da1e53eba7a788ba2a27e3d76b70275bc7689a9be3a734ba5",
+    "integrated_log_sha256":  "ccd3d67ad9c97b6a1e3de644a043ec2d2a0d1d39ce362faf9638cbb41b1e5031",
+    "scope":  "Narrow lexical query heuristic with a bounded verb vocabulary, not general semantic matching",
+    "live_retrieval_verified":  false,
+    "output_projection_verified":  false,
+    "full_suite_verified":  false,
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

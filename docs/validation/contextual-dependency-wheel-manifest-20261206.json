@@ -1,0 +1,508 @@
+[
+  {
+    "name": "annotated-doc",
+    "version": "0.0.7",
+    "filename": "annotated_doc-0.0.7-py3-none-any.whl",
+    "sha256": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6",
+    "bytes": 5286,
+    "origin": "https://pypi.org/pypi/annotated-doc/0.0.7/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "filename": "annotated_types-0.8.0-py3-none-any.whl",
+    "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+    "bytes": 13427,
+    "origin": "https://pypi.org/pypi/annotated-types/0.8.0/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "blis",
+    "version": "1.3.4",
+    "filename": "blis-1.3.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "3a5cfa3b5cbf79d7e48bb98701bae67e021aa5d84c73458b316fbc74e0545d1e",
+    "bytes": 14285638,
+    "origin": "https://pypi.org/pypi/blis/1.3.4/json",
+    "license": "BSD",
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "catalogue",
+    "version": "2.0.10",
+    "filename": "catalogue-2.0.10-py3-none-any.whl",
+    "sha256": "58c2de0020aa90f4a2da7dfad161bf7b3b054c86a5f09fcedc0b2b740c109a9f",
+    "bytes": 17325,
+    "origin": "https://pypi.org/pypi/catalogue/2.0.10/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "filename": "certifi-2026.11.20-py3-none-any.whl",
+    "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+    "bytes": 127913,
+    "origin": "https://pypi.org/pypi/certifi/2026.11.20/json",
+    "license": "MPL-2.0",
+    "license_classifiers": [
+      "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "filename": "charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "656b9744bac4493561d28b56d7d646afd7a8471254ef7004d849aa8368020037",
+    "bytes": 256179,
+    "origin": "https://pypi.org/pypi/charset-normalizer/3.5.3/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "cloudpathlib",
+    "version": "0.26.0",
+    "filename": "cloudpathlib-0.26.0-py3-none-any.whl",
+    "sha256": "abcd7f54bcbb2fbb79c0e96b79241f08866760aee6276586882b3558672d571b",
+    "bytes": 66408,
+    "origin": "https://pypi.org/pypi/cloudpathlib/0.26.0/json",
+    "license": "",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "confection",
+    "version": "0.1.5",
+    "filename": "confection-0.1.5-py3-none-any.whl",
+    "sha256": "e29d3c3f8eac06b3f77eb9dfb4bf2fc6bcc9622a98ca00a698e3d019c6430b14",
+    "bytes": 35451,
+    "origin": "https://pypi.org/pypi/confection/0.1.5/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "cymem",
+    "version": "2.0.16",
+    "filename": "cymem-2.0.16-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "284bf2083c9a91e5e59ac1502fff655079eb0bd8bf4155767ea913608723bc5e",
+    "bytes": 266811,
+    "origin": "https://pypi.org/pypi/cymem/2.0.16/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "en_core_web_sm",
+    "version": "3.8.0",
+    "filename": "en_core_web_sm-3.8.0-py3-none-any.whl",
+    "sha256": "1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85",
+    "bytes": 12806118,
+    "origin": "https://github.com/explosion/spacy-models/releases/tag/en_core_web_sm-3.8.0",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "idna",
+    "version": "3.21",
+    "filename": "idna-3.21-py3-none-any.whl",
+    "sha256": "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7",
+    "bytes": 69750,
+    "origin": "https://pypi.org/pypi/idna/3.21/json",
+    "license": "BSD-3-Clause",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "filename": "jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "bytes": 134899,
+    "origin": "https://pypi.org/pypi/Jinja2/3.1.6/json",
+    "license": "",
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.3.0",
+    "filename": "markdown_it_py-4.3.0-py3-none-any.whl",
+    "sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
+    "bytes": 96951,
+    "origin": "https://pypi.org/pypi/markdown-it-py/4.3.0/json",
+    "license": "",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.4",
+    "filename": "markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "434139499bb20b502ed3baa1f169e618f924a97e7a777fea1a49446d80106cf6",
+    "bytes": 23017,
+    "origin": "https://pypi.org/pypi/MarkupSafe/3.0.4/json",
+    "license": "BSD-3-Clause",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "filename": "mdurl-0.1.2-py3-none-any.whl",
+    "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "bytes": 9979,
+    "origin": "https://pypi.org/pypi/mdurl/0.1.2/json",
+    "license": "",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "murmurhash",
+    "version": "1.0.16",
+    "filename": "murmurhash-1.0.16-cp313-cp313-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "569f8ab7691e89301020ef9bc8399a7a61ef1005baf3b4d01fe935a92261f0ed",
+    "bytes": 131220,
+    "origin": "https://pypi.org/pypi/murmurhash/1.0.16/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.5",
+    "filename": "numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "824025655df929268bfe6b47ed91a00d14209a6f760847cf150be446829e1ce4",
+    "bytes": 15713899,
+    "origin": "https://pypi.org/pypi/numpy/2.5.5/json",
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "filename": "packaging-26.4-py3-none-any.whl",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "bytes": 140049,
+    "origin": "https://pypi.org/pypi/packaging/26.4/json",
+    "license": "Apache-2.0 OR BSD-2-Clause",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "preshed",
+    "version": "3.0.16",
+    "filename": "preshed-3.0.16-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "71a6755bf93ef08d57e641c2886c1e8d7f7c2ea59c1719a13552916cabe87a1b",
+    "bytes": 946151,
+    "origin": "https://pypi.org/pypi/preshed/3.0.16/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.4",
+    "filename": "pydantic-2.14.4-py3-none-any.whl",
+    "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+    "bytes": 494865,
+    "origin": "https://pypi.org/pypi/pydantic/2.14.4/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.5",
+    "filename": "pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "cbfde3ad127786f1dea1a6cd89a5eb824a16203f24743ad2b4e07506f43bc844",
+    "bytes": 2264332,
+    "origin": "https://pypi.org/pypi/pydantic_core/2.50.5/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "filename": "pygments-2.21.0-py3-none-any.whl",
+    "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "bytes": 1250147,
+    "origin": "https://pypi.org/pypi/Pygments/2.21.0/json",
+    "license": "BSD-2-Clause",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "filename": "requests-2.34.2-py3-none-any.whl",
+    "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "bytes": 73075,
+    "origin": "https://pypi.org/pypi/requests/2.34.2/json",
+    "license": "Apache-2.0",
+    "license_classifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "rich",
+    "version": "15.0.0",
+    "filename": "rich-15.0.0-py3-none-any.whl",
+    "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+    "bytes": 310654,
+    "origin": "https://pypi.org/pypi/rich/15.0.0/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "setuptools",
+    "version": "84.2.1",
+    "filename": "setuptools-84.2.1-py3-none-any.whl",
+    "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+    "bytes": 876263,
+    "origin": "https://pypi.org/pypi/setuptools/84.2.1/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": [
+      "distutils-precedence.pth"
+    ]
+  },
+  {
+    "name": "shellingham",
+    "version": "1.5.4",
+    "filename": "shellingham-1.5.4-py2.py3-none-any.whl",
+    "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+    "bytes": 9755,
+    "origin": "https://pypi.org/pypi/shellingham/1.5.4/json",
+    "license": "ISC License",
+    "license_classifiers": [
+      "License :: OSI Approved :: ISC License (ISCL)"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "smart_open",
+    "version": "7.7.1",
+    "filename": "smart_open-7.7.1-py3-none-any.whl",
+    "sha256": "cb62dc45f519bf39b612564d326d2a17556f3a6056e3c3a86a07215d670d45bc",
+    "bytes": 65061,
+    "origin": "https://pypi.org/pypi/smart_open/7.7.1/json",
+    "license": "",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "spacy",
+    "version": "3.8.11",
+    "filename": "spacy-3.8.11-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "a5a449ed3f2d03399481870b776f3ec61f2b831812d63dc1acedf6da70e5ab03",
+    "bytes": 32848355,
+    "origin": "https://pypi.org/pypi/spacy/3.8.11/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "spacy-legacy",
+    "version": "3.0.12",
+    "filename": "spacy_legacy-3.0.12-py2.py3-none-any.whl",
+    "sha256": "476e3bd0d05f8c339ed60f40986c07387c0a71479245d6d0f4298dbd52cda55f",
+    "bytes": 29971,
+    "origin": "https://pypi.org/pypi/spacy-legacy/3.0.12/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "spacy-loggers",
+    "version": "1.0.5",
+    "filename": "spacy_loggers-1.0.5-py3-none-any.whl",
+    "sha256": "196284c9c446cc0cdb944005384270d775fdeaf4f494d8e269466cfa497ef645",
+    "bytes": 22343,
+    "origin": "https://pypi.org/pypi/spacy-loggers/1.0.5/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "srsly",
+    "version": "2.5.6",
+    "filename": "srsly-2.5.6-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "60f47ca9b4b18d467ca029a8c42769fb17ef70562a24a617ae1cb4027e04eb71",
+    "bytes": 1233947,
+    "origin": "https://pypi.org/pypi/srsly/2.5.6/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "thinc",
+    "version": "8.3.11",
+    "filename": "thinc-8.3.11-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "348ff6c7b6a81f433f20cdaf513cb15c47e786b87a9f2b7e0e6b1194c5664de1",
+    "bytes": 3882963,
+    "origin": "https://pypi.org/pypi/thinc/8.3.11/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "tqdm",
+    "version": "4.70.1",
+    "filename": "tqdm-4.70.1-py3-none-any.whl",
+    "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+    "bytes": 80199,
+    "origin": "https://pypi.org/pypi/tqdm/4.70.1/json",
+    "license": "MPL-2.0 AND MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "typer",
+    "version": "0.29.3",
+    "filename": "typer-0.29.3-py3-none-any.whl",
+    "sha256": "1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c",
+    "bytes": 121082,
+    "origin": "https://pypi.org/pypi/typer/0.29.3/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "typer-slim",
+    "version": "0.24.0",
+    "filename": "typer_slim-0.24.0-py3-none-any.whl",
+    "sha256": "d5d7ee1ee2834d5020c7c616ed5e0d0f29b9a4b1dd283bdebae198ec09778d0e",
+    "bytes": 3394,
+    "origin": "https://pypi.org/pypi/typer-slim/0.24.0/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "bytes": 45571,
+    "origin": "https://pypi.org/pypi/typing_extensions/4.16.0/json",
+    "license": "PSF-2.0",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5",
+    "filename": "typing_inspection-0.4.5-py3-none-any.whl",
+    "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+    "bytes": 14874,
+    "origin": "https://pypi.org/pypi/typing-inspection/0.4.5/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "filename": "urllib3-2.8.0-py3-none-any.whl",
+    "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+    "bytes": 135717,
+    "origin": "https://pypi.org/pypi/urllib3/2.8.0/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "wasabi",
+    "version": "1.1.3",
+    "filename": "wasabi-1.1.3-py3-none-any.whl",
+    "sha256": "f76e16e8f7e79f8c4c8be49b4024ac725713ab10cd7f19350ad18a8e3f71728c",
+    "bytes": 27880,
+    "origin": "https://pypi.org/pypi/wasabi/1.1.3/json",
+    "license": "MIT",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "weasel",
+    "version": "0.4.3",
+    "filename": "weasel-0.4.3-py3-none-any.whl",
+    "sha256": "08f65b5d0dbded4879e08a64882de9b9514753d9eaa4c4e2a576e33666ac12cf",
+    "bytes": 50757,
+    "origin": "https://pypi.org/pypi/weasel/0.4.3/json",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "startup_hooks": []
+  },
+  {
+    "name": "wrapt",
+    "version": "2.5.2",
+    "filename": "wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "8b039b3a296762db1908d6108365225393c4fb33c1dbc5f00aa36f8302eaeaa0",
+    "bytes": 248696,
+    "origin": "https://pypi.org/pypi/wrapt/2.5.2/json",
+    "license": "BSD-2-Clause",
+    "license_classifiers": [],
+    "startup_hooks": []
+  },
+  {
+    "name": "click",
+    "version": "8.3.1",
+    "filename": "click-8.3.1-py3-none-any.whl",
+    "sha256": "981153a64e25f12d547d3426c367a4857371575ee7ad18df2a6183ab0545b2a6",
+    "bytes": 108274,
+    "origin": "https://pypi.org/pypi/click/8.3.1/json",
+    "license": "BSD-3-Clause",
+    "license_classifiers": [],
+    "startup_hooks": []
+  }
+]

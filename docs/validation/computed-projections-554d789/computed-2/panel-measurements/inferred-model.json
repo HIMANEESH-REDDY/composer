@@ -1,0 +1,35 @@
+{
+  "schema": {
+    "tables": {
+      "panels": {
+        "columns": {
+          "height": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "width": {
+            "kind": "integer",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": [],
+  "computed_fields": [
+    {
+      "table": "panels",
+      "name": "area",
+      "left": "width",
+      "operation": "multiply",
+      "right": "height"
+    }
+  ]
+}

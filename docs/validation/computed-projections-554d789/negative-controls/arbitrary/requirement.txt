@@ -1,0 +1,1 @@
+Manage panels (integer id, integer width, integer height). Calculate area from width and height. Call the resource panels.

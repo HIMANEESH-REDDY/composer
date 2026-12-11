@@ -1,0 +1,19 @@
+{
+  "app": "resource-balances",
+  "cohort": "computed-1",
+  "model": "gemma3:4b",
+  "requirement_sha256": "72c53151d64f7e05af6ad4b05a1715f61baf88e4c3ed554651db36951e249100",
+  "oracle_sha256": "576f0c852aacd6f7fd8a8b6fe06a6dbc07de7a8251b48cb52dc4bf12bedd0868",
+  "oracle_cases": 16,
+  "published": true,
+  "infer_sha256": "2fc6654e9bdc9731e861c6d94a3790752e35b2c365a9892c2c36edddd3c81729",
+  "compiler_sha256": "65178ea99bed12bab34c10aa274844175551fb25a432ad842eadedebb915d1d3",
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 16,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 9.34
+}

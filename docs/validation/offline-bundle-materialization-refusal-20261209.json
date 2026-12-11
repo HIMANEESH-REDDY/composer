@@ -1,0 +1,33 @@
+﻿{
+    "base_revision":  "f32781a8f0c3c3e4cfdccca02ac019a403e88b03",
+    "scope":  "First-party real Git bundle materialization refusal regression",
+    "source_sha256":  "0e6ce63db3278770c3629c2707f27073755779d37da85b759707edf253e50863",
+    "test_log_sha256":  "b9828a22f6d2f23596b5ce19fa8516df449f0342e36de8ff74a9edfbcd39f75e",
+    "elapsed_seconds":  136.7117891,
+    "tests_passed":  2,
+    "failed":  0,
+    "ignored":  0,
+    "materialization_refusal_checks":  5,
+    "checks":  [
+                   "Missing reviewed callable after verified acquisition",
+                   "Incorrect SHA-256",
+                   "Incorrect Git tree",
+                   "Substituted bundle bytes",
+                   "Restored original still refuses missing entrypoint"
+               ],
+    "model_calls":  0,
+    "publication_created":  false,
+    "production_code_changed":  false,
+    "prepared_packet_sha256":  "8a681f58ee0b5d62472cdb1685ccbbe8d319818496b8bbbcf9b116921efccdbb",
+    "construction_attempts":  0,
+    "upstream_execution":  false,
+    "authorization_consumed":  false,
+    "dependency_changes":  false,
+    "deployment":  false,
+    "limitations":  [
+                        "First-party synthetic review and genuine authored Git bundle, no external code execution",
+                        "Negative materialization route only; successful upstream behavior not established",
+                        "Full workspace not rerun on this revision",
+                        "Hard Git process and expanded-object limits remain open"
+                    ]
+}

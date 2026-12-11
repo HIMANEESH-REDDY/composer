@@ -1,0 +1,301 @@
+{
+  "benchmark": "url-asset-metadata-01",
+  "baseline_report_sha256": "40cc50e1cbacdbec997090549a51856c647b0e6f001b17c55698d26f584b8d8b",
+  "updated_report_sha256": "6494772d57747710b5fa8ceb14f28a8d2997eacfa6ea0a0ae0c82ac455887dba",
+  "patch_sha256": "b8a69988a994fa031ae45111032063f986b6be89e1d382b72e2a96eb3c70e83d",
+  "executor_sha256": "ef0d06bc911acc17d6dcfa73ff100f23821020f97219ec11f1104bff175e1dd5",
+  "request_sha256": "3a2f21c60901d3426fa4c960ca9cd119c9b881ca2b23b50d68caf3ca72cdf5c8",
+  "oracle_sha256": "7c425259ab854247d9f074afeeaaa29628550c26dc8b71ff8f022dbbb7d59fbf",
+  "prior_evidence_verified": true,
+  "test_results": {
+    "ranking_passed": 13,
+    "query_recovery_passed": 18,
+    "route_budget_passed": 4,
+    "ignored": 2,
+    "failed": 0,
+    "build_exit_code": 0
+  },
+  "baseline": {
+    "candidates": 13,
+    "rejected": 10,
+    "held": 3,
+    "covered_slots": 5,
+    "budget_exhaustions": 5,
+    "reserved_recovery_attempts": 0,
+    "elapsed_seconds": 158.922
+  },
+  "updated": {
+    "candidates": 13,
+    "rejected": 11,
+    "held": 2,
+    "covered_slots": 4,
+    "budget_exhaustions": 3,
+    "reserved_recovery_attempts": 5,
+    "elapsed_seconds": 152.406,
+    "initial_budget_exhaustions": 5,
+    "registry_recovered_candidates": 0,
+    "partial": true,
+    "qualified_components": 0,
+    "qualified_dependency_closures": 0
+  },
+  "candidate_review": [
+    {
+      "commit": "22951164e4b8499f673469f06ddc6222e5700c6a",
+      "declared_license": "MIT",
+      "description": "\u26a1 Automated recon framework using modern web reconnaissance techniques \ud83d\udd0d Subdomain enumeration, crawling, URL normalization & vulnerability template scanning \ud83d\udcf1 Built for Termux and Linux",
+      "entrypoint": "recon_wizard/classifier.py",
+      "language": "Python",
+      "repository": "https://github.com/escf1root/recon-wizard.git",
+      "slot": 0,
+      "verdict": "reject",
+      "reason": "Reconnaissance framework entrypoint; outside offline URL normalization capability and security scope. No admission or dependency installation.",
+      "entrypoint_sha256": "f0183f4d3df34c1ad79c4f04689302012255ef6edee8e7d24fa05f3329475c16",
+      "license_file_hashes": [
+        "3f8be2bff22413aeb4d8d27e39dc562031b1c95e1eeb92617f3e2a7814acbbab"
+      ],
+      "static_files": {
+        "recon_wizard/classifier.py": {
+          "sha256": "f0183f4d3df34c1ad79c4f04689302012255ef6edee8e7d24fa05f3329475c16",
+          "bytes": 6024
+        },
+        "LICENSE": {
+          "sha256": "3f8be2bff22413aeb4d8d27e39dc562031b1c95e1eeb92617f3e2a7814acbbab",
+          "bytes": 1064
+        },
+        "pyproject.toml": {
+          "unavailable": "HTTPError"
+        },
+        "requirements.txt": {
+          "sha256": "2f92d67fa79a846ec9caf7f3a37c2d99ad6e64c3602ef71080e47c55e03bea72",
+          "bytes": 16
+        }
+      },
+      "closure_verified": false
+    },
+    {
+      "commit": "46d13cbd20149a31ac71704e02bf4c9a23de3883",
+      "declared_license": "MIT",
+      "description": "URL normalization for Python",
+      "entrypoint": "url_normalize/normalize_fragment.py",
+      "language": "Python",
+      "repository": "https://github.com/niksite/url-normalize.git",
+      "slot": 0,
+      "verdict": "reject",
+      "reason": "fragment-only callable; not whole URL",
+      "entrypoint_sha256": "07829f77455b9d6c8705bb396fd042ec3bacbc03e9775ca48904ef634241f472",
+      "license_file_hashes": [
+        "c7cbebc0c12ff2344959f1f5e39b17becd155388cfada571dbb1d0cd29fbc23e"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "46d13cbd20149a31ac71704e02bf4c9a23de3883",
+      "declared_license": "MIT",
+      "description": "URL normalization for Python",
+      "entrypoint": "url_normalize/normalize_host.py",
+      "language": "Python",
+      "repository": "https://github.com/niksite/url-normalize.git",
+      "slot": 0,
+      "verdict": "reject",
+      "reason": "host-only callable; not whole URL; idna range",
+      "entrypoint_sha256": "738747a4b20bba8e082b291bc571dc365fe25801e5bb14bc95fbb01a86b20676",
+      "license_file_hashes": [
+        "c7cbebc0c12ff2344959f1f5e39b17becd155388cfada571dbb1d0cd29fbc23e"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "22951164e4b8499f673469f06ddc6222e5700c6a",
+      "declared_license": "MIT",
+      "description": "\u26a1 Automated recon framework using modern web reconnaissance techniques \ud83d\udd0d Subdomain enumeration, crawling, URL normalization & vulnerability template scanning \ud83d\udcf1 Built for Termux and Linux",
+      "entrypoint": "recon_wizard/js_analyzer.py",
+      "language": "Python",
+      "repository": "https://github.com/escf1root/recon-wizard.git",
+      "slot": 0,
+      "verdict": "reject",
+      "reason": "Reconnaissance framework entrypoint; outside offline URL normalization capability and security scope. No admission or dependency installation.",
+      "entrypoint_sha256": "4b065be23aac4bdeb1e8df21eb36d50d7f7576753eae8b4b91507e88341db38f",
+      "license_file_hashes": [
+        "3f8be2bff22413aeb4d8d27e39dc562031b1c95e1eeb92617f3e2a7814acbbab"
+      ],
+      "static_files": {
+        "recon_wizard/js_analyzer.py": {
+          "sha256": "4b065be23aac4bdeb1e8df21eb36d50d7f7576753eae8b4b91507e88341db38f",
+          "bytes": 11588
+        },
+        "LICENSE": {
+          "sha256": "3f8be2bff22413aeb4d8d27e39dc562031b1c95e1eeb92617f3e2a7814acbbab",
+          "bytes": 1064
+        },
+        "pyproject.toml": {
+          "unavailable": "HTTPError"
+        },
+        "requirements.txt": {
+          "sha256": "2f92d67fa79a846ec9caf7f3a37c2d99ad6e64c3602ef71080e47c55e03bea72",
+          "bytes": 16
+        }
+      },
+      "closure_verified": false
+    },
+    {
+      "commit": "b307cbcbcf4e2499dff8a8e7c46facae0ffa61e3",
+      "declared_license": "MIT",
+      "description": "Parse and normalize the Range and Content-Range header field syntax into absolute byte intervals.",
+      "entrypoint": "src/http_range_parser/core.py",
+      "language": "Python",
+      "repository": "https://github.com/Annal27382/http-range-parser.git",
+      "slot": 0,
+      "verdict": "reject",
+      "reason": "HTTP Range header parser, not URL normalization",
+      "entrypoint_sha256": "312e2645ab6bfd2a515c5c70d819aaddbefbe30f72891ee2c8a16217e9e2f687",
+      "license_file_hashes": [
+        "d961790572a7e0572c5144a973334f30dbf856c6ff00db04f1dc427254815f4f"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "46d13cbd20149a31ac71704e02bf4c9a23de3883",
+      "declared_license": "MIT",
+      "description": "URL normalization for Python",
+      "entrypoint": "url_normalize/normalize_path.py",
+      "language": "Python",
+      "repository": "https://github.com/niksite/url-normalize.git",
+      "slot": 0,
+      "verdict": "reject",
+      "reason": "path-only callable; not whole URL",
+      "entrypoint_sha256": "2d1a5f7a06e81979ea604fe5f952bcee0034f68327df82f4cf8cc8a927d722fd",
+      "license_file_hashes": [
+        "c7cbebc0c12ff2344959f1f5e39b17becd155388cfada571dbb1d0cd29fbc23e"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "76c6aff8bd56c55977f37ec71a5d9562bd55ea64",
+      "declared_license": "MIT",
+      "description": "npm is-absolute-url@5.0.0: Check if a URL is absolute",
+      "entrypoint": "index.js",
+      "language": "JavaScript",
+      "repository": "https://github.com/sindresorhus/is-absolute-url.git",
+      "slot": 1,
+      "verdict": "reject",
+      "reason": "boolean absolute-URL validator, not hostname extraction",
+      "entrypoint_sha256": "a156e085306458f654a495306a369a0eb493dce885c9a41b04f34a44a738a834",
+      "license_file_hashes": [],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "2a0c71685588e23f358d45e361d0719a0a7b70f1",
+      "declared_license": "Apache-2.0",
+      "description": "Url Parse Assist is a lightweight npm package designed to simplify URL parsing in JavaScript. It provides a set of utilities to effortlessly extract various components such as protocol, pathname, search query, subdomains, domain, and top-le",
+      "entrypoint": "index.js",
+      "language": "JavaScript",
+      "repository": "https://github.com/ahtishamansari44/url-parse-helper.git",
+      "slot": 2,
+      "verdict": "hold",
+      "reason": "useURL returns object; local tdl.json and JSON import attributes; adapter projection/runtime support unverified",
+      "entrypoint_sha256": "cee09a7dd5123886d6a8b0a537e7de0810e133c9758b62a818b94fd2f9824483",
+      "license_file_hashes": [
+        "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "31eacda9c78a1c217e96d4cd63772eebbc2e52e7",
+      "declared_license": "MIT",
+      "description": "npm resolve-pathname@3.0.0: Resolve URL pathnames using JavaScript",
+      "entrypoint": "index.js",
+      "language": "JavaScript",
+      "repository": "https://github.com/mjackson/resolve-pathname.git",
+      "slot": 2,
+      "verdict": "reject",
+      "reason": "relative pathname resolution, not URL pathname extraction; generated CJS module closure not reviewed",
+      "entrypoint_sha256": "5a693cf99fbd9d9938cc772ec5b961b8817a76ba7d44600ee15b00e89f7ea737",
+      "license_file_hashes": [
+        "e0dca6c79586466b5df4c3b31766391152dc4074978fd3c68fe10da744d0f114"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "beab4e150673b0020d817a67a09983863ed6e10c",
+      "declared_license": "MIT",
+      "description": "PyPI public-suffix-list@1.1.0 (release-tag hint): Split domain names into subdomain, registered, and public parts per the Public Suffix List",
+      "entrypoint": "public_suffix_list/psl.py",
+      "language": "Python",
+      "repository": "https://github.com/plinss/public_suffix_list.git",
+      "slot": 3,
+      "verdict": "hold",
+      "reason": "PSL class has network refresh and local cache writes; idna and typing_extensions required; offline snapshot and callable support unverified",
+      "entrypoint_sha256": "78aefc08e631ec68e8fcefae05622ed442b5e5146bd498c4af3ed9f87ad51f9e",
+      "license_file_hashes": [
+        "9d3c97efe95551ee3e05c14cf0b447acfa2128e16d0fc993b649b756f763e13d"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "bbf44323b7c7998f3dfbc7d6668da1987b068d57",
+      "declared_license": "MIT",
+      "description": "Query the Public Suffix List (PSL) via DNS and check the PSL status of a domain.",
+      "entrypoint": "psl_dns/base.py",
+      "language": "Python",
+      "repository": "https://github.com/desec-io/psl-dns.git",
+      "slot": 3,
+      "verdict": "reject",
+      "reason": "base logging class, DNS-oriented package",
+      "entrypoint_sha256": "8734b283ad62d9aca7efc7409e969e97e4a540269bc7eae2d23d0c5fd9a4a0b4",
+      "license_file_hashes": [
+        "8f250c28a18de527a5b0267c546daccb3bf1a37e76791be7a3d46d1ad5080561"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "bbf44323b7c7998f3dfbc7d6668da1987b068d57",
+      "declared_license": "MIT",
+      "description": "Query the Public Suffix List (PSL) via DNS and check the PSL status of a domain.",
+      "entrypoint": "psl_dns/checker.py",
+      "language": "Python",
+      "repository": "https://github.com/desec-io/psl-dns.git",
+      "slot": 3,
+      "verdict": "reject",
+      "reason": "DNS-oriented checker, not offline registrable domain extraction",
+      "entrypoint_sha256": "1b8ed78185ece2bed37d741db14467495e3b9d90ce438b4a22a6e073c136f2d9",
+      "license_file_hashes": [
+        "8f250c28a18de527a5b0267c546daccb3bf1a37e76791be7a3d46d1ad5080561"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    },
+    {
+      "commit": "0f6d62fc5f189d0a2afe9793993d3a5095c0481a",
+      "declared_license": "Apache-2.0",
+      "description": "Python interface to the Public Suffix List",
+      "entrypoint": "publicsuffix.py",
+      "language": "Python",
+      "repository": "https://github.com/jpwatts/publicsuffix.git",
+      "slot": 3,
+      "verdict": "reject",
+      "reason": "Python 2 unicode/cmp usage; pinned Python 3 runtime compatibility not established",
+      "entrypoint_sha256": "6ea0892dc85a3e8efd9f0213d4346c376f890e8fbe921cfba0a1ece83ad1f4f0",
+      "license_file_hashes": [
+        "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      ],
+      "review_scope": "reverified retained exact-pin static source evidence",
+      "closure_verified": false
+    }
+  ],
+  "limitations": [
+    "Static entrypoint evidence only; full trees, registry equivalence, exact transitive closures, security advisories and runtime compatibility unqualified.",
+    "Recovery attempts ran but no new suitable candidate established. MIME slot lost all candidates. Hostname validator remains.",
+    "No full-workspace or live behavioral acceptance; two opt-in regressions skipped."
+  ],
+  "authorization_ready": false,
+  "execution_authorized": false
+}

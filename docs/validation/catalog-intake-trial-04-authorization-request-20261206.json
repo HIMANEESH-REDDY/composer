@@ -1,0 +1,609 @@
+{
+  "case": "catalog-intake",
+  "sources": [
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "entrypoint": "codecrafter/modules/html_module.py",
+      "declared_license": "MIT",
+      "reviewed_files": [
+        {
+          "path": "codecrafter/modules/html_module.py",
+          "sha256": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502",
+          "blob": "c38130e27d10440df376f5c93fb80c25654c38fd",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/__init__.py",
+          "sha256": "d4b5cd45ce2dcbecd3f1d73b484c7a5444a186fd4aa3b9c0a05bc1f6da98d746",
+          "blob": "8c0a7b77fd2480eb9a9a7a109c67a2650c7b4c0d",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/modules/__init__.py",
+          "sha256": "db181c529620b6514c7942cf3cd8435e34fbf2d1b36ba0170a6338ef225def66",
+          "blob": "9b32436ef53b3547834afef81d416c92cb44c4c7",
+          "git_mode": "100644"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a",
+          "blob": "2f0934bc151cba950845d6ae6d0b650a1971d9f7",
+          "git_mode": "100644"
+        },
+        {
+          "path": "setup.py",
+          "sha256": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8",
+          "blob": "628dffaa5ae54b441b46716dfb73516fb2060e8b",
+          "git_mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435",
+          "blob": "06955dc40f3b178e670f96c327b4d888eab6bb9d",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/__main__.py",
+          "sha256": "2de2aae5dc5cb54266ff10bc7b7cbef33371c2c3d512864bc44f81b950912f71",
+          "blob": "b3c5ffb15128b27b94938bf530bb680995a8d782",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/banners.py",
+          "sha256": "9d10499f2d2b2aa2c6d5da261449c0ed1cac2946c232d5fc5c9c2171933a0597",
+          "blob": "197a9b0133c91b8bfb35cd8a9fe72984c4cb3d6a",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/main.py",
+          "sha256": "b68ecf124dfd3e077b5deae81cbdd1f664d52c226541b70c41a0f33abe8a69ed",
+          "blob": "eec9f4b0f3f633312164f4d56cd35019a2694c9c",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/modules/base64_module.py",
+          "sha256": "d368d12605194d4cd46ba11d78914183230889b3e8ab237c2faad2e70a249aaa",
+          "blob": "d66e4c75939961559672537a7e78b606b5627ef3",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/modules/binary_module.py",
+          "sha256": "f2fe155e4ce8f2f2fa80afae4a74e9edc95efe0c111e3d2da1697327206db22c",
+          "blob": "8e59084742b16b5fceff134220f3c6218f3807e5",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/modules/hex_module.py",
+          "sha256": "93c79ae0bba273a9a91305bfc37f63f55fa4a1f0ca47343176131e7f21857abe",
+          "blob": "04455afad5815cce11fd22c92fef0d8d628c1bc1",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/modules/rot_module.py",
+          "sha256": "026ab768a9bda2c7e3c93c2b88c6abfad67bb2c66406ebb59b7c8aa9a6048594",
+          "blob": "9c8b9d0e2066b14e21168a8da22f332c21ede03c",
+          "git_mode": "100644"
+        },
+        {
+          "path": "codecrafter/modules/url_module.py",
+          "sha256": "8c4477ec30ded3686c5484ad5a6df12c386b37868b44feb94b234a24d6c9ca2a",
+          "blob": "704c2a303854382251ff276ff9e2921556837e80",
+          "git_mode": "100644"
+        }
+      ],
+      "notices": [
+        "LICENSE"
+      ],
+      "static_requirements": {},
+      "registry_correspondence": {
+        "status": "exact_version_not_found_source_only_git_candidate"
+      },
+      "root_launcher": {
+        "path": "CodeCrafter.py",
+        "blob": "1f5c2623127af04009c42e2d9a1b83ecfb709819",
+        "sha256": "72d86c8e6ff361a32e91dc7600bbf13a08532f1799a73b96effdd665a2ab16a5",
+        "top_level_nodes": [
+          "Expr",
+          "Import",
+          "Import",
+          "Assign",
+          "Expr",
+          "Try"
+        ]
+      },
+      "tree_paths": [
+        ".gitignore",
+        "CodeCrafter.bat",
+        "CodeCrafter.py",
+        "INSTALL.md",
+        "LICENSE",
+        "README.md",
+        "USAGE_EXAMPLES.md",
+        "codecrafter/__init__.py",
+        "codecrafter/__main__.py",
+        "codecrafter/banners.py",
+        "codecrafter/main.py",
+        "codecrafter/modules/__init__.py",
+        "codecrafter/modules/base64_module.py",
+        "codecrafter/modules/binary_module.py",
+        "codecrafter/modules/hex_module.py",
+        "codecrafter/modules/html_module.py",
+        "codecrafter/modules/rot_module.py",
+        "codecrafter/modules/url_module.py",
+        "requirements.txt",
+        "setup.py",
+        "test_codecrafter.py"
+      ],
+      "static_import_review": [
+        {
+          "path": "codecrafter/__init__.py",
+          "imports": [
+            "from . import modules",
+            "from .main import main"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/__main__.py",
+          "imports": [
+            "from .main import main"
+          ],
+          "process_related_calls": [],
+          "top_level_control": [
+            "If:if __name__ == '__main__':\n    main()"
+          ]
+        },
+        {
+          "path": "codecrafter/banners.py",
+          "imports": [
+            "import random"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/main.py",
+          "imports": [
+            "import sys",
+            "import subprocess",
+            "import argparse",
+            "from pathlib import Path",
+            "from .banners import get_banner",
+            "from .modules import base64_module",
+            "from .modules import binary_module",
+            "from .modules import hex_module",
+            "from .modules import rot_module",
+            "from .modules import url_module",
+            "from .modules import html_module"
+          ],
+          "process_related_calls": [
+            "open",
+            "subprocess.run"
+          ],
+          "top_level_control": [
+            "If:if __name__ == '__main__':\n    sys.exit(main())"
+          ]
+        },
+        {
+          "path": "codecrafter/modules/__init__.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/base64_module.py",
+          "imports": [
+            "import base64"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/binary_module.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/hex_module.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/html_module.py",
+          "imports": [
+            "import html"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/rot_module.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/url_module.py",
+          "imports": [
+            "import urllib.parse"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "setup.py",
+          "imports": [
+            "from setuptools import setup, find_packages",
+            "import os"
+          ],
+          "process_related_calls": [
+            "open"
+          ],
+          "top_level_control": []
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/jridgewell/trimmest.git",
+      "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "entrypoint": "index.js",
+      "declared_license": "MIT",
+      "reviewed_files": [
+        {
+          "path": "index.js",
+          "sha256": "6c35b5a0a6d982864362d98732478128be6e5f898407e523de2670ff49f26897",
+          "blob": "2049dcb70efedda44cbc3ba83524a0e47268bc74",
+          "git_mode": "100755"
+        },
+        {
+          "path": "package.json",
+          "sha256": "1988f35df03834361ef9f3c5efb4803b7535b95098b426e1c1206f4578aa96d5",
+          "blob": "5103d19f0ccbbf6c6a8ceb839bba5e2edb41f2f1",
+          "git_mode": "100755"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "92e9a9fbb8f898bb6683b77bd63c6e5c84763ae497b77f79ac848e7410fc0e45",
+          "blob": "8675e794e151109b23fb3f4fa6f1172d1b049503",
+          "git_mode": "100755"
+        }
+      ],
+      "notices": [
+        "LICENSE"
+      ],
+      "static_requirements": {
+        "is-whitespace-code-point": "1.0.1"
+      },
+      "registry_correspondence": {
+        "status": "runtime_entry_manifest_license_comparison",
+        "matches": {
+          "index.js": true,
+          "package.json": true,
+          "LICENSE": true
+        },
+        "git_head": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "archive_sha512": "ee4a81fccb62e240a409f3db1e38b5f8c404d5dfb3c9b27f8e810ebc577b95d8768751ecfabf7f5c2b50dfdeef37116c088a057b5e081a286b6b4ff40732639d",
+        "integrity": "sha512-7kqB/Mti4kCkCfPbHji1+MQE1d+zybJ/joEOvFd7ldh2h1Hs+r9/XCtQ397vNxFsCIoFe14IGihra0/0BzJjnQ=="
+      },
+      "root_launcher": null,
+      "tree_paths": [
+        ".editorconfig",
+        ".gitignore",
+        ".travis.yml",
+        "LICENSE",
+        "index.js",
+        "package-lock.json",
+        "package.json",
+        "readme.md",
+        "test.js"
+      ],
+      "static_import_review": null
+    },
+    {
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "entrypoint": "larzslugify/core.py",
+      "declared_license": "MIT",
+      "reviewed_files": [
+        {
+          "path": "larzslugify/core.py",
+          "sha256": "a24b6cc8b13fd211a6fc82ccb05ad53028ece682b5020749645fd84fe38eda2d",
+          "blob": "728fdae0e0f6bbaf401a8c8acf920c4ca3005ead",
+          "git_mode": "100644"
+        },
+        {
+          "path": "larzslugify/__init__.py",
+          "sha256": "7d943b1b4e20f1f54dbfd0cc72ffc1cddc999ec7801d62741637ef417b59639d",
+          "blob": "e70649dd6ed228d8df8ee1efd1b1a9812047d69e",
+          "git_mode": "100644"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "e13757367059e1922171c8029b4e4b5c3c5bc2e19de49ae35e846fcdf8f0851c",
+          "blob": "a7fd736bed9636a80d785d22e57fd76d430f518b",
+          "git_mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c6cc299a1b6df64ff9ec7222d0299e914b002b5cfcf79cb977adb5a18e75a158",
+          "blob": "b419ceb2ee05ff11f465806f5e3615f3a7c56b17",
+          "git_mode": "100644"
+        }
+      ],
+      "notices": [
+        "LICENSE"
+      ],
+      "static_requirements": {},
+      "registry_correspondence": {
+        "status": "exact_version_not_found_source_only_git_candidate"
+      },
+      "root_launcher": null,
+      "tree_paths": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/publish.yml",
+        ".gitignore",
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.md",
+        "larzslugify/__init__.py",
+        "larzslugify/core.py",
+        "pyproject.toml",
+        "tests/test_larzslugify.py"
+      ],
+      "static_import_review": [
+        {
+          "path": "larzslugify/__init__.py",
+          "imports": [
+            "from .core import slug, unique_slug"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "larzslugify/core.py",
+          "imports": [
+            "import re"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "entrypoint": "src/wordcount.js",
+      "declared_license": "MIT",
+      "reviewed_files": [
+        {
+          "path": "src/wordcount.js",
+          "sha256": "c2e839bfe37a588df966406ff59c2e4bce11afec46a0dcccedf3135f908dac06",
+          "blob": "684a1234a17b60d9526b8404f5485b9c61628a37",
+          "git_mode": "100644"
+        },
+        {
+          "path": "package.json",
+          "sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f",
+          "blob": "39104d7134890e04dedd7386457c10aa165fbe1e",
+          "git_mode": "100644"
+        },
+        {
+          "path": ".eleventy.js",
+          "sha256": "987521324c855a81f492e9c9aa19a0e100066ab2addb93eaa9f6eb794fc72d46",
+          "blob": "6848644f749f42e5330ed846ddfe3d5b6ceae118",
+          "git_mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "2658d96237a0919f8d98c185d73957a8cd1650a8ea05c682d2af8fd509fc6779",
+          "blob": "afa29727205c41778bb1849960c272ef075ba4b3",
+          "git_mode": "100644"
+        }
+      ],
+      "notices": [
+        "LICENSE"
+      ],
+      "static_requirements": {},
+      "registry_correspondence": {
+        "status": "runtime_entry_manifest_license_comparison",
+        "matches": {
+          "src/wordcount.js": true,
+          "package.json": true,
+          "LICENSE": true
+        },
+        "git_head": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+        "archive_sha512": "bdf8c74f183a3324576e0cc2a52badce3713498c27bdc09f7954c1a7d25f7d59c77505a7666ae63539e6669ef6fe4509c165716ac55fe11490fe028c4072a47b",
+        "integrity": "sha512-vfjHTxg6MyRXbgzCpSutzjcTSYwnvcCfeVTBp9JffVnHdQWnZmrmNTnmZp72/kUJwWVxasVf4RSQ/gKMQHKkew=="
+      },
+      "root_launcher": null,
+      "tree_paths": [
+        ".eleventy.js",
+        ".eleventyignore",
+        ".github/workflows/test.yml",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "package-lock.json",
+        "package.json",
+        "src/wordcount.js",
+        "test/test.js"
+      ],
+      "static_import_review": null
+    }
+  ],
+  "source_inventory_sha256": "6562d99d953e28ee84701eb2a83f2a0307ba7c9bbe75be86ac4416b45b1ee7cb",
+  "closure_sha256": "783929f36760bdac505001fa7149437cfdbfdd23be3bd0860afa7b7e8f8575ef",
+  "reviews_sha256": "ef95afaf3a13e6dc474cff2003fde7ee1b15d9e7618cc5aa2057901c76d9fdad",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "runner_sha256": "f92a6992d69abacb3eca209cb656dd3af039d343ccba323481a0789392c58cf2",
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d"
+  },
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "dependency": {
+    "package": "is-whitespace-code-point",
+    "version": "1.0.1",
+    "sha512": "8a14b71cd68882cf7e08aaf75787af56ef802dd71019cef5faef4c9cf4b5a6cb36f5680478765c124c417f46a595f8dd49fb749ea851d88014b0cb24ef831341",
+    "registry_integrity": "sha512-ihS3HNaIgs9+CKr3V4evVu+ALdcQGc71+u9MnPS1pss29WgEeHZcEkxBf0allfjdSft0nqhR2IAUsMsk74MTQQ==",
+    "dependencies": {},
+    "license": "MIT",
+    "files": {
+      "package/package.json": "679efb448b1bff22eba074f2304056d76f377c0bf27dc1f90fad69c56d113c23",
+      "package/index.js": "ec7853b81ca8fae09e16f81a4920da72eda9f2f5120e04157cc12b71e76cd9cc",
+      "package/LICENSE": "92e9a9fbb8f898bb6683b77bd63c6e5c84763ae497b77f79ac848e7410fc0e45",
+      "package/readme.md": "f1bbf60e96bd13d27f686c5e602c42a5987a5f95e6f00eaa199f71fd20b0537a"
+    }
+  },
+  "offline_resolution": {
+    "behavior_verified": false,
+    "container_network_disabled_requested": false,
+    "ecosystem": "npm",
+    "evidence": {
+      "archive_bytes_verified": false,
+      "lifecycle_scripts_disabled": true,
+      "lock": {
+        "lockfileVersion": 3,
+        "name": "composer-resolution",
+        "packages": {
+          "": {
+            "dependencies": {
+              "is-whitespace-code-point": "1.0.1"
+            },
+            "name": "composer-resolution",
+            "version": "0.0.0"
+          },
+          "node_modules/is-whitespace-code-point": {
+            "integrity": "sha512-ihS3HNaIgs9+CKr3V4evVu+ALdcQGc71+u9MnPS1pss29WgEeHZcEkxBf0allfjdSft0nqhR2IAUsMsk74MTQQ==",
+            "license": "MIT",
+            "resolved": "https://registry.npmjs.org/is-whitespace-code-point/-/is-whitespace-code-point-1.0.1.tgz",
+            "version": "1.0.1"
+          }
+        },
+        "requires": true,
+        "version": "0.0.0"
+      },
+      "lock_sha256": "7caf490e690da0f223061166b619f46c6f8f53d12f84cc991e6fdd54386e00f7",
+      "manifest": {
+        "dependencies": {
+          "is-whitespace-code-point": "1.0.1"
+        },
+        "name": "composer-resolution",
+        "private": true,
+        "version": "0.0.0"
+      }
+    },
+    "os_network_isolation_verified": false,
+    "package_count": 1,
+    "packages": [
+      {
+        "archive_sha512": "8a14b71cd68882cf7e08aaf75787af56ef802dd71019cef5faef4c9cf4b5a6cb36f5680478765c124c417f46a595f8dd49fb749ea851d88014b0cb24ef831341",
+        "integrity": "sha512-ihS3HNaIgs9+CKr3V4evVu+ALdcQGc71+u9MnPS1pss29WgEeHZcEkxBf0allfjdSft0nqhR2IAUsMsk74MTQQ==",
+        "optional": false,
+        "path": "node_modules/is-whitespace-code-point",
+        "requires": {},
+        "version": "1.0.1"
+      }
+    ],
+    "production_ready": false,
+    "requirements": {
+      "is-whitespace-code-point": "1.0.1"
+    },
+    "resolution_only": true,
+    "schema_version": 1
+  },
+  "advisory": {
+    "queries": [
+      {
+        "package": {
+          "name": "codecrafter",
+          "ecosystem": "PyPI"
+        },
+        "version": "1.0.0"
+      },
+      {
+        "package": {
+          "name": "trimmest",
+          "ecosystem": "npm"
+        },
+        "version": "1.0.1"
+      },
+      {
+        "package": {
+          "name": "larzslugify",
+          "ecosystem": "PyPI"
+        },
+        "version": "0.1.0"
+      },
+      {
+        "package": {
+          "name": "eleventy-plugin-wordcount-extended",
+          "ecosystem": "npm"
+        },
+        "version": "0.2.1"
+      },
+      {
+        "package": {
+          "name": "is-whitespace-code-point",
+          "ecosystem": "npm"
+        },
+        "version": "1.0.1"
+      }
+    ],
+    "results": [
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "advisory_limit": "Git-only Python candidate versions are not established registry releases; advisory absence is not clearance.",
+  "positive_contracts": 24,
+  "end_to_end_cases": 6,
+  "reviewed_source_files": 26,
+  "status": "fresh_single_trial_owner_decision_pending",
+  "execution_authorized": false,
+  "independent_release_certified": false,
+  "source_commit": "5b885fff21590a86b1ddefa3c5ab91374a881035",
+  "executor_sha256": "d3d95af51f2ccf77b3b30857a7c44b0c350c56fc109309a0666b08c181264f09",
+  "executor_bytes": 19217408,
+  "scope": "Request for one new isolated catalog-intake construction trial beyond the exhausted original three-trial budget. No execution before explicit fresh owner authorization for this exact packet. Same four upstream revisions, reviewed caches, pinned runtimes, runner and six-case fixture. No production deployment.",
+  "consumed_trials": 3,
+  "successful_trials": 0,
+  "remaining_authorized_trial_budget": 0,
+  "requested_additional_trials": 1,
+  "previous_review_packet_sha256": "534691eb452fb481ed299ab59ce56b939fec6b64a5a685c36a351bef7787fc9f",
+  "previous_executor_sha256": "dd99a6d59f375df71cfa8f5808475c24d5bb9c753ad68ce25b0cb990d83d05c7",
+  "previous_trial_result_sha256": "37f4abfbf2ac49db29192f25da625092731f98795d46e49e485935f31708018e",
+  "source_integrity_recheck": {
+    "files_matched": 26,
+    "evidence_sha256": "fe2924174541f62acf469b2beaf060ba0d7350c73690f86d9ca3c3f38ccefe7c"
+  },
+  "constructor_build": {
+    "command": "cargo build -p composer-cli --bin composer-discovered-graph --locked --offline -j 1",
+    "exit": 0,
+    "log_sha256": "253990183de438c1b7ee11140eaf24a5b541edd09f8c649b6dcb37ed97dc84dc"
+  },
+  "prior_discovery_verification": {
+    "report_sha256": "f12c61e0ab52e4eb717aff9bbf9df922dd69b4576925d871d23de58c2fe344fa",
+    "commit": "d7534ee882db65e5e984a2e4f23c1f42a6f424ea",
+    "live_recovered": 3,
+    "workspace_passed": 490,
+    "workspace_ignored": 103,
+    "scope": "Recorded earlier discovery and workspace results, not new application acceptance."
+  },
+  "limitations": [
+    "Original three trials failed; none published. No remaining prior authorization.",
+    "Byte integrity is not independent source security or license certification; original advisory limitations remain.",
+    "Discovery benchmark was read-only; search rankings may change.",
+    "Frozen runner does not track cumulative trial budgets; enforce the explicit new decision separately."
+  ]
+}

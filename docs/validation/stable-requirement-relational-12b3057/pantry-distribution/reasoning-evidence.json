@@ -1,0 +1,78 @@
+{
+  "atoms": {
+    "source": "Build a community food pantry distribution tracker. Volunteers manage households (integer id, text name), parcels (integer id, text description), and distributions (integer id, household_id and parcel_id identifying existing household and parcel records, text status). Volunteers can create, retrieve by id, update and delete records for all three resources. A distribution must reference an existing household and parcel. Referenced households and parcels cannot be deleted until the distribution is removed. Volunteers need to look up distributions by exact status and view distributions together with the household name or parcel description. Call the resources households, parcels and distributions. No additional features are required.",
+    "source_sha256": "80cc7a4bf99a7494ac18eee3128de1051f4d3571e5b8354e27b1531968e8cc79",
+    "atoms": [
+      {
+        "kind": "functional",
+        "start_byte": 0,
+        "end_byte": 51,
+        "text": "Build a community food pantry distribution tracker."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 52,
+        "end_byte": 268,
+        "text": "Volunteers manage households (integer id, text name), parcels (integer id, text description), and distributions (integer id, household_id and parcel_id identifying existing household and parcel records, text status)."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 269,
+        "end_byte": 358,
+        "text": "Volunteers can create, retrieve by id, update and delete records for all three resources."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 359,
+        "end_byte": 422,
+        "text": "A distribution must reference an existing household and parcel."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 423,
+        "end_byte": 509,
+        "text": "Referenced households and parcels cannot be deleted until the distribution is removed."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 510,
+        "end_byte": 645,
+        "text": "Volunteers need to look up distributions by exact status and view distributions together with the household name or parcel description."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 646,
+        "end_byte": 703,
+        "text": "Call the resources households, parcels and distributions."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 704,
+        "end_byte": 740,
+        "text": "No additional features are required."
+      }
+    ],
+    "independently_verified": false,
+    "execution_authorized": false
+  },
+  "capability_matches": {
+    "r0_51": "built_in",
+    "r269_358": "built_in",
+    "r359_422": "built_in",
+    "r423_509": "built_in",
+    "r510_645": "built_in",
+    "r52_268": "built_in",
+    "r646_703": "built_in",
+    "r704_740": "built_in"
+  },
+  "coverage": {
+    "r0_51": "covered",
+    "r269_358": "covered",
+    "r359_422": "covered",
+    "r423_509": "covered",
+    "r510_645": "covered",
+    "r52_268": "covered",
+    "r646_703": "covered",
+    "r704_740": "covered"
+  }
+}

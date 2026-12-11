@@ -1,0 +1,78 @@
+{
+  "scope": "Live local model advisory selection on retained native inventory; not a reconstruction of trial 2 choices",
+  "source_commit": "8b304275c37a858dc2d67493a45c5d45a957897d",
+  "model": "qwen2.5:3b-instruct",
+  "candidate_inventory": [
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-0",
+      "symbol": "default"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-1",
+      "symbol": "endIndex"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-2",
+      "symbol": "startIndex"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-3",
+      "symbol": "trimEnd"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-4",
+      "symbol": "trimStart"
+    }
+  ],
+  "selection": {
+    "argument_order": [
+      "decoded"
+    ],
+    "candidate_id": "call-3",
+    "symbol": "trimEnd"
+  },
+  "seconds": 3.532,
+  "oracle_withheld": true,
+  "native_full_trial_consumed": false,
+  "runtime_verified_in_this_probe": true,
+  "runtime_probe": {
+    "image": "sha256:1219dbb693e4039bfe0ce1266316a4577359ce36e7af972b9357a5f3be4a2798",
+    "source_sha256": "6c35b5a0a6d982864362d98732478128be6e5f898407e523de2670ff49f26897",
+    "input": {
+      "decoded": "  Tea & Coffee  "
+    },
+    "expected": {
+      "trimmed": "Tea & Coffee"
+    },
+    "actual": {
+      "trimmed": "  Tea & Coffee"
+    },
+    "exit": 0,
+    "matches": false,
+    "elapsed_seconds": 0.89
+  },
+  "status": "real_model_selected_callable_behavior_mismatch",
+  "reviewed_source_revision": "a35935307cfda710d1350cef6e4e48be87d4224d",
+  "trial_02_evidence_sha256": "5af3da36b51656496db8430030b94dc0f814e1c79bfadea562d23a170600ecab",
+  "remaining_authorized_trials": 1,
+  "limitations": [
+    "The fresh model selected trimEnd; trial 2 did not retain its selected callable and this is not proof of its exact exception.",
+    "The single-variable adapter probe used the retained reviewed Docker runtime and unchanged upstream source; it is not a native constructor replay.",
+    "No implementation changes or full construction trials executed."
+  ]
+}

@@ -1,0 +1,4043 @@
+{
+  "scope": "isolated syntactic comparison; no intent or execution authority",
+  "spacy": "3.8.11",
+  "model": "3.8.0",
+  "baseline_sha256": "00980dadfe1aff6374c0843c1c99d610c2c17fd76487ab104babed81fc5aedf6",
+  "load_seconds": 0.6962915090000052,
+  "groups": {
+    "replay": {
+      "cases": 12,
+      "complete": 11,
+      "fields": {
+        "actor": 11,
+        "predicate": 11,
+        "condition": 12,
+        "coordination": 11
+      }
+    },
+    "fresh": {
+      "cases": 12,
+      "complete": 10,
+      "fields": {
+        "actor": 12,
+        "predicate": 11,
+        "condition": 12,
+        "coordination": 10
+      }
+    },
+    "new": {
+      "cases": 12,
+      "complete": 8,
+      "fields": {
+        "actor": 10,
+        "predicate": 9,
+        "condition": 12,
+        "coordination": 10
+      }
+    },
+    "holdout": {
+      "cases": 8,
+      "complete": 3,
+      "fields": {
+        "actor": 6,
+        "predicate": 6,
+        "condition": 7,
+        "coordination": 4
+      }
+    }
+  },
+  "observations": [
+    {
+      "group": "replay",
+      "source": "Borrowers browse tools and request reservations.",
+      "expected": {
+        "actor": "Borrowers",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Borrowers",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "action",
+        "tokens": [
+          {
+            "text": "Borrowers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "browse",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 16
+          },
+          {
+            "text": "tools",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 17,
+            "end": 22
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 1,
+            "start": 23,
+            "end": 26
+          },
+          {
+            "text": "request",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "conj",
+            "head": 1,
+            "start": 27,
+            "end": 34
+          },
+          {
+            "text": "reservations",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 4,
+            "start": 35,
+            "end": 47
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 47,
+            "end": 48
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.008150991000007934
+    },
+    {
+      "group": "replay",
+      "source": "Librarians inspect drills and saws.",
+      "expected": {
+        "actor": "Librarians",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Librarians",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Librarians",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 10
+          },
+          {
+            "text": "inspect",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 11,
+            "end": 18
+          },
+          {
+            "text": "drills",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 19,
+            "end": 25
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 26,
+            "end": 29
+          },
+          {
+            "text": "saws",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 30,
+            "end": 34
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 34,
+            "end": 35
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.0062205280000000585
+    },
+    {
+      "group": "replay",
+      "source": "When an item is overdue, staff send a notice.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "send",
+        "condition": "When an item is overdue",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "staff",
+        "predicate": "send",
+        "condition": "When an item is overdue",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "When",
+            "pos": "SCONJ",
+            "tag": "WRB",
+            "dep": "advmod",
+            "head": 3,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "text": "an",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 5,
+            "end": 7
+          },
+          {
+            "text": "item",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 8,
+            "end": 12
+          },
+          {
+            "text": "is",
+            "pos": "AUX",
+            "tag": "VBZ",
+            "dep": "advcl",
+            "head": 7,
+            "start": 13,
+            "end": 15
+          },
+          {
+            "text": "overdue",
+            "pos": "ADJ",
+            "tag": "JJ",
+            "dep": "acomp",
+            "head": 3,
+            "start": 16,
+            "end": 23
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 7,
+            "start": 23,
+            "end": 24
+          },
+          {
+            "text": "staff",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 7,
+            "start": 25,
+            "end": 30
+          },
+          {
+            "text": "send",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 7,
+            "start": 31,
+            "end": 35
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 9,
+            "start": 36,
+            "end": 37
+          },
+          {
+            "text": "notice",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 7,
+            "start": 38,
+            "end": 44
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 7,
+            "start": 44,
+            "end": 45
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004648268000011058
+    },
+    {
+      "group": "replay",
+      "source": "Coordinators distribute seeds and compost.",
+      "expected": {
+        "actor": "Coordinators",
+        "predicate": "distribute",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Coordinators",
+        "predicate": "distribute",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Coordinators",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 12
+          },
+          {
+            "text": "distribute",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 13,
+            "end": 23
+          },
+          {
+            "text": "seeds",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 24,
+            "end": 29
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 30,
+            "end": 33
+          },
+          {
+            "text": "compost",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 2,
+            "start": 34,
+            "end": 41
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 41,
+            "end": 42
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.005266577000000439
+    },
+    {
+      "group": "replay",
+      "source": "If stock is depleted, staff record a shortage.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If stock is depleted",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If stock is depleted",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "If",
+            "pos": "SCONJ",
+            "tag": "IN",
+            "dep": "mark",
+            "head": 3,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "stock",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubjpass",
+            "head": 3,
+            "start": 3,
+            "end": 8
+          },
+          {
+            "text": "is",
+            "pos": "AUX",
+            "tag": "VBZ",
+            "dep": "auxpass",
+            "head": 3,
+            "start": 9,
+            "end": 11
+          },
+          {
+            "text": "depleted",
+            "pos": "VERB",
+            "tag": "VBN",
+            "dep": "advcl",
+            "head": 6,
+            "start": 12,
+            "end": 20
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 6,
+            "start": 20,
+            "end": 21
+          },
+          {
+            "text": "staff",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 22,
+            "end": 27
+          },
+          {
+            "text": "record",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 28,
+            "end": 34
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 8,
+            "start": 35,
+            "end": 36
+          },
+          {
+            "text": "shortage",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 6,
+            "start": 37,
+            "end": 45
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 45,
+            "end": 46
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004530961000000389
+    },
+    {
+      "group": "replay",
+      "source": "Visitors browse albums and tracks.",
+      "expected": {
+        "actor": "Visitors",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Visitors",
+        "predicate": "browse",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Visitors",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 8
+          },
+          {
+            "text": "browse",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 9,
+            "end": 15
+          },
+          {
+            "text": "albums",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 16,
+            "end": 22
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 23,
+            "end": 26
+          },
+          {
+            "text": "tracks",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 27,
+            "end": 33
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 33,
+            "end": 34
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.0063912649999906535
+    },
+    {
+      "group": "replay",
+      "source": "When an import fails, editors log an error.",
+      "expected": {
+        "actor": "editors",
+        "predicate": "log",
+        "condition": "When an import fails",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "editors",
+        "predicate": "log",
+        "condition": "When an import fails",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "When",
+            "pos": "SCONJ",
+            "tag": "WRB",
+            "dep": "advmod",
+            "head": 3,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "text": "an",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 5,
+            "end": 7
+          },
+          {
+            "text": "import",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 8,
+            "end": 14
+          },
+          {
+            "text": "fails",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "advcl",
+            "head": 6,
+            "start": 15,
+            "end": 20
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 6,
+            "start": 20,
+            "end": 21
+          },
+          {
+            "text": "editors",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 22,
+            "end": 29
+          },
+          {
+            "text": "log",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 30,
+            "end": 33
+          },
+          {
+            "text": "an",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 8,
+            "start": 34,
+            "end": 36
+          },
+          {
+            "text": "error",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 6,
+            "start": 37,
+            "end": 42
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 42,
+            "end": 43
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.005217696000002547
+    },
+    {
+      "group": "replay",
+      "source": "Technicians register garments and issue collection tickets.",
+      "expected": {
+        "actor": "Technicians",
+        "predicate": "register",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Technicians",
+        "predicate": "register",
+        "condition": null,
+        "coordination": "action",
+        "tokens": [
+          {
+            "text": "Technicians",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 11
+          },
+          {
+            "text": "register",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 12,
+            "end": 20
+          },
+          {
+            "text": "garments",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 21,
+            "end": 29
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 1,
+            "start": 30,
+            "end": 33
+          },
+          {
+            "text": "issue",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "conj",
+            "head": 1,
+            "start": 34,
+            "end": 39
+          },
+          {
+            "text": "collection",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 6,
+            "start": 40,
+            "end": 50
+          },
+          {
+            "text": "tickets",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 4,
+            "start": 51,
+            "end": 58
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 58,
+            "end": 59
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.011605373999998392
+    },
+    {
+      "group": "replay",
+      "source": "Customers choose colours and fabrics.",
+      "expected": {
+        "actor": "Customers",
+        "predicate": "choose",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Customers",
+        "predicate": "choose",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Customers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "choose",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 16
+          },
+          {
+            "text": "colours",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 17,
+            "end": 24
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 25,
+            "end": 28
+          },
+          {
+            "text": "fabrics",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 29,
+            "end": 36
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 36,
+            "end": 37
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004960338000003617
+    },
+    {
+      "group": "replay",
+      "source": "When a machine fails, technicians record the fault.",
+      "expected": {
+        "actor": "technicians",
+        "predicate": "record",
+        "condition": "When a machine fails",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "technicians",
+        "predicate": "record",
+        "condition": "When a machine fails",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "When",
+            "pos": "SCONJ",
+            "tag": "WRB",
+            "dep": "advmod",
+            "head": 3,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 5,
+            "end": 6
+          },
+          {
+            "text": "machine",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 7,
+            "end": 14
+          },
+          {
+            "text": "fails",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "advcl",
+            "head": 6,
+            "start": 15,
+            "end": 20
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 6,
+            "start": 20,
+            "end": 21
+          },
+          {
+            "text": "technicians",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 22,
+            "end": 33
+          },
+          {
+            "text": "record",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 34,
+            "end": 40
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 8,
+            "start": 41,
+            "end": 44
+          },
+          {
+            "text": "fault",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 6,
+            "start": 45,
+            "end": 50
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 50,
+            "end": 51
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.00665790899999763
+    },
+    {
+      "group": "replay",
+      "source": "Coordinators catalog lenses and filters.",
+      "expected": {
+        "actor": "Coordinators",
+        "predicate": "catalog",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Coordinators",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "compound",
+            "head": 2,
+            "start": 0,
+            "end": 12
+          },
+          {
+            "text": "catalog",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 2,
+            "start": 13,
+            "end": 20
+          },
+          {
+            "text": "lenses",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 21,
+            "end": 27
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 28,
+            "end": 31
+          },
+          {
+            "text": "filters",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 32,
+            "end": 39
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 39,
+            "end": 40
+          }
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ],
+      "seconds": 0.006646527999990326
+    },
+    {
+      "group": "replay",
+      "source": "If clouds obstruct the sky, staff record a cancellation.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If clouds obstruct the sky",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "staff",
+        "predicate": "record",
+        "condition": "If clouds obstruct the sky",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "If",
+            "pos": "SCONJ",
+            "tag": "IN",
+            "dep": "mark",
+            "head": 2,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "clouds",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 3,
+            "end": 9
+          },
+          {
+            "text": "obstruct",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "advcl",
+            "head": 7,
+            "start": 10,
+            "end": 18
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 4,
+            "start": 19,
+            "end": 22
+          },
+          {
+            "text": "sky",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 2,
+            "start": 23,
+            "end": 26
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 7,
+            "start": 26,
+            "end": 27
+          },
+          {
+            "text": "staff",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 7,
+            "start": 28,
+            "end": 33
+          },
+          {
+            "text": "record",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 7,
+            "start": 34,
+            "end": 40
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 9,
+            "start": 41,
+            "end": 42
+          },
+          {
+            "text": "cancellation",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 7,
+            "start": 43,
+            "end": 55
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 7,
+            "start": 55,
+            "end": 56
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004792265999995493
+    },
+    {
+      "group": "fresh",
+      "source": "Dispatchers validate permits and notify drivers.",
+      "expected": {
+        "actor": "Dispatchers",
+        "predicate": "validate",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Dispatchers",
+        "predicate": "validate",
+        "condition": null,
+        "coordination": "action",
+        "tokens": [
+          {
+            "text": "Dispatchers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 11
+          },
+          {
+            "text": "validate",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 12,
+            "end": 20
+          },
+          {
+            "text": "permits",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 21,
+            "end": 28
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 29,
+            "end": 32
+          },
+          {
+            "text": "notify",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "conj",
+            "head": 2,
+            "start": 33,
+            "end": 39
+          },
+          {
+            "text": "drivers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 4,
+            "start": 40,
+            "end": 47
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 47,
+            "end": 48
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.007811601000000223
+    },
+    {
+      "group": "fresh",
+      "source": "Engineers inspect pumps and pressure valves.",
+      "expected": {
+        "actor": "Engineers",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Engineers",
+        "predicate": "inspect",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Engineers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "inspect",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 17
+          },
+          {
+            "text": "pumps",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 18,
+            "end": 23
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 24,
+            "end": 27
+          },
+          {
+            "text": "pressure",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 5,
+            "start": 28,
+            "end": 36
+          },
+          {
+            "text": "valves",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 37,
+            "end": 43
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 43,
+            "end": 44
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.008761184000007916
+    },
+    {
+      "group": "fresh",
+      "source": "When a shipment arrives, receivers scan the manifest.",
+      "expected": {
+        "actor": "receivers",
+        "predicate": "scan",
+        "condition": "When a shipment arrives",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "receivers",
+        "predicate": "scan",
+        "condition": "When a shipment arrives",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "When",
+            "pos": "SCONJ",
+            "tag": "WRB",
+            "dep": "advmod",
+            "head": 3,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 5,
+            "end": 6
+          },
+          {
+            "text": "shipment",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 7,
+            "end": 15
+          },
+          {
+            "text": "arrives",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "advcl",
+            "head": 5,
+            "start": 16,
+            "end": 23
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 5,
+            "start": 23,
+            "end": 24
+          },
+          {
+            "text": "receivers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 25,
+            "end": 34
+          },
+          {
+            "text": "scan",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 35,
+            "end": 39
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 8,
+            "start": 40,
+            "end": 43
+          },
+          {
+            "text": "manifest",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 6,
+            "start": 44,
+            "end": 52
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 52,
+            "end": 53
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.008377347000006807
+    },
+    {
+      "group": "fresh",
+      "source": "The archive opened in 1998.",
+      "expected": {
+        "actor": "The archive",
+        "predicate": "opened",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The archive",
+        "predicate": "opened",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "archive",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 4,
+            "end": 11
+          },
+          {
+            "text": "opened",
+            "pos": "VERB",
+            "tag": "VBD",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 12,
+            "end": 18
+          },
+          {
+            "text": "in",
+            "pos": "ADP",
+            "tag": "IN",
+            "dep": "prep",
+            "head": 2,
+            "start": 19,
+            "end": 21
+          },
+          {
+            "text": "1998",
+            "pos": "NUM",
+            "tag": "CD",
+            "dep": "pobj",
+            "head": 3,
+            "start": 22,
+            "end": 26
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 26,
+            "end": 27
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004907344999992347
+    },
+    {
+      "group": "fresh",
+      "source": "The observatory is located on a hill.",
+      "expected": {
+        "actor": "The observatory",
+        "predicate": "is",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The observatory",
+        "predicate": "is",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "observatory",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubjpass",
+            "head": 3,
+            "start": 4,
+            "end": 15
+          },
+          {
+            "text": "is",
+            "pos": "AUX",
+            "tag": "VBZ",
+            "dep": "auxpass",
+            "head": 3,
+            "start": 16,
+            "end": 18
+          },
+          {
+            "text": "located",
+            "pos": "VERB",
+            "tag": "VBN",
+            "dep": "ROOT",
+            "head": 3,
+            "start": 19,
+            "end": 26
+          },
+          {
+            "text": "on",
+            "pos": "ADP",
+            "tag": "IN",
+            "dep": "prep",
+            "head": 3,
+            "start": 27,
+            "end": 29
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 6,
+            "start": 30,
+            "end": 31
+          },
+          {
+            "text": "hill",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "pobj",
+            "head": 4,
+            "start": 32,
+            "end": 36
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 3,
+            "start": 36,
+            "end": 37
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004350617000000057
+    },
+    {
+      "group": "fresh",
+      "source": "Field officers measure rainfall and report flooding.",
+      "expected": {
+        "actor": "Field officers",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Field officers",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Field",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 1,
+            "start": 0,
+            "end": 5
+          },
+          {
+            "text": "officers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 6,
+            "end": 14
+          },
+          {
+            "text": "measure",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 15,
+            "end": 22
+          },
+          {
+            "text": "rainfall",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 2,
+            "start": 23,
+            "end": 31
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 3,
+            "start": 32,
+            "end": 35
+          },
+          {
+            "text": "report",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "compound",
+            "head": 6,
+            "start": 36,
+            "end": 42
+          },
+          {
+            "text": "flooding",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 3,
+            "start": 43,
+            "end": 51
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 51,
+            "end": 52
+          }
+        ]
+      },
+      "errors": [
+        "coordination"
+      ],
+      "seconds": 0.006411612999997374
+    },
+    {
+      "group": "fresh",
+      "source": "If a reading exceeds the limit, analysts review it.",
+      "expected": {
+        "actor": "analysts",
+        "predicate": "review",
+        "condition": "If a reading exceeds the limit",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "analysts",
+        "predicate": "review",
+        "condition": "If a reading exceeds the limit",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "If",
+            "pos": "SCONJ",
+            "tag": "IN",
+            "dep": "mark",
+            "head": 3,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 3,
+            "end": 4
+          },
+          {
+            "text": "reading",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 5,
+            "end": 12
+          },
+          {
+            "text": "exceeds",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "advcl",
+            "head": 8,
+            "start": 13,
+            "end": 20
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 5,
+            "start": 21,
+            "end": 24
+          },
+          {
+            "text": "limit",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 3,
+            "start": 25,
+            "end": 30
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 8,
+            "start": 30,
+            "end": 31
+          },
+          {
+            "text": "analysts",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 8,
+            "start": 32,
+            "end": 40
+          },
+          {
+            "text": "review",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 8,
+            "start": 41,
+            "end": 47
+          },
+          {
+            "text": "it",
+            "pos": "PRON",
+            "tag": "PRP",
+            "dep": "dobj",
+            "head": 8,
+            "start": 48,
+            "end": 50
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 8,
+            "start": 50,
+            "end": 51
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004609095999995816
+    },
+    {
+      "group": "fresh",
+      "source": "Members select books and maps.",
+      "expected": {
+        "actor": "Members",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Members",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Members",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "select",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 8,
+            "end": 14
+          },
+          {
+            "text": "books",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 15,
+            "end": 20
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 21,
+            "end": 24
+          },
+          {
+            "text": "maps",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 25,
+            "end": 29
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 29,
+            "end": 30
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.005983106999991605
+    },
+    {
+      "group": "fresh",
+      "source": "Operators pause and resume.",
+      "expected": {
+        "actor": "Operators",
+        "predicate": "pause",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Operators",
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Operators",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "pause",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 15
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 1,
+            "start": 16,
+            "end": 19
+          },
+          {
+            "text": "resume",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 1,
+            "start": 20,
+            "end": 26
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 26,
+            "end": 27
+          }
+        ]
+      },
+      "errors": [
+        "predicate",
+        "coordination"
+      ],
+      "seconds": 0.0047472419999934345
+    },
+    {
+      "group": "fresh",
+      "source": "The warehouse stores paper and ink.",
+      "expected": {
+        "actor": "The warehouse",
+        "predicate": "stores",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "The warehouse",
+        "predicate": "stores",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "warehouse",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 4,
+            "end": 13
+          },
+          {
+            "text": "stores",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 14,
+            "end": 20
+          },
+          {
+            "text": "paper",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 2,
+            "start": 21,
+            "end": 26
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 3,
+            "start": 27,
+            "end": 30
+          },
+          {
+            "text": "ink",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 3,
+            "start": 31,
+            "end": 34
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 34,
+            "end": 35
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.004058553999996661
+    },
+    {
+      "group": "fresh",
+      "source": "Volunteers photograph exhibits and upload images.",
+      "expected": {
+        "actor": "Volunteers",
+        "predicate": "photograph",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Volunteers",
+        "predicate": "photograph",
+        "condition": null,
+        "coordination": "action",
+        "tokens": [
+          {
+            "text": "Volunteers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 10
+          },
+          {
+            "text": "photograph",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 11,
+            "end": 21
+          },
+          {
+            "text": "exhibits",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 22,
+            "end": 30
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 31,
+            "end": 34
+          },
+          {
+            "text": "upload",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "conj",
+            "head": 2,
+            "start": 35,
+            "end": 41
+          },
+          {
+            "text": "images",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 4,
+            "start": 42,
+            "end": 48
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 48,
+            "end": 49
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.00754208099999687
+    },
+    {
+      "group": "fresh",
+      "source": "The association has three branches.",
+      "expected": {
+        "actor": "The association",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The association",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "association",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 4,
+            "end": 15
+          },
+          {
+            "text": "has",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 16,
+            "end": 19
+          },
+          {
+            "text": "three",
+            "pos": "NUM",
+            "tag": "CD",
+            "dep": "nummod",
+            "head": 4,
+            "start": 20,
+            "end": 25
+          },
+          {
+            "text": "branches",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 2,
+            "start": 26,
+            "end": 34
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 34,
+            "end": 35
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.005528784000006226
+    },
+    {
+      "group": "new",
+      "source": "Survey teams measure slopes and document cracks.",
+      "expected": {
+        "actor": "Survey teams",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Survey teams",
+        "predicate": "measure",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Survey",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 1,
+            "start": 0,
+            "end": 6
+          },
+          {
+            "text": "teams",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 7,
+            "end": 12
+          },
+          {
+            "text": "measure",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 13,
+            "end": 20
+          },
+          {
+            "text": "slopes",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 2,
+            "start": 21,
+            "end": 27
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 3,
+            "start": 28,
+            "end": 31
+          },
+          {
+            "text": "document",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 6,
+            "start": 32,
+            "end": 40
+          },
+          {
+            "text": "cracks",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 3,
+            "start": 41,
+            "end": 47
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 47,
+            "end": 48
+          }
+        ]
+      },
+      "errors": [
+        "coordination"
+      ],
+      "seconds": 0.006961654000008366
+    },
+    {
+      "group": "new",
+      "source": "Curators catalog pottery and antique furniture.",
+      "expected": {
+        "actor": "Curators",
+        "predicate": "catalog",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Curators",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "ROOT",
+            "head": 0,
+            "start": 0,
+            "end": 8
+          },
+          {
+            "text": "catalog",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "compound",
+            "head": 2,
+            "start": 9,
+            "end": 16
+          },
+          {
+            "text": "pottery",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 0,
+            "start": 17,
+            "end": 24
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 25,
+            "end": 28
+          },
+          {
+            "text": "antique",
+            "pos": "ADJ",
+            "tag": "JJ",
+            "dep": "amod",
+            "head": 5,
+            "start": 29,
+            "end": 36
+          },
+          {
+            "text": "furniture",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 2,
+            "start": 37,
+            "end": 46
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 0,
+            "start": 46,
+            "end": 47
+          }
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate"
+      ],
+      "seconds": 0.005469954000005828
+    },
+    {
+      "group": "new",
+      "source": "Operators pause and restart.",
+      "expected": {
+        "actor": "Operators",
+        "predicate": "pause",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Operators",
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Operators",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "pause",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 15
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 1,
+            "start": 16,
+            "end": 19
+          },
+          {
+            "text": "restart",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 1,
+            "start": 20,
+            "end": 27
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 27,
+            "end": 28
+          }
+        ]
+      },
+      "errors": [
+        "predicate",
+        "coordination"
+      ],
+      "seconds": 0.0034839079999926525
+    },
+    {
+      "group": "new",
+      "source": "If the freezer warms, staff inspect the samples.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "inspect",
+        "condition": "If the freezer warms",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "staff",
+        "predicate": "inspect",
+        "condition": "If the freezer warms",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "If",
+            "pos": "SCONJ",
+            "tag": "IN",
+            "dep": "mark",
+            "head": 3,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 3,
+            "end": 6
+          },
+          {
+            "text": "freezer",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 7,
+            "end": 14
+          },
+          {
+            "text": "warms",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "advcl",
+            "head": 6,
+            "start": 15,
+            "end": 20
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 6,
+            "start": 20,
+            "end": 21
+          },
+          {
+            "text": "staff",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 22,
+            "end": 27
+          },
+          {
+            "text": "inspect",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 28,
+            "end": 35
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 8,
+            "start": 36,
+            "end": 39
+          },
+          {
+            "text": "samples",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 6,
+            "start": 40,
+            "end": 47
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 47,
+            "end": 48
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.008409897999996474
+    },
+    {
+      "group": "new",
+      "source": "When a reservation expires, attendants release the seat.",
+      "expected": {
+        "actor": "attendants",
+        "predicate": "release",
+        "condition": "When a reservation expires",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "attendants",
+        "predicate": "release",
+        "condition": "When a reservation expires",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "When",
+            "pos": "SCONJ",
+            "tag": "WRB",
+            "dep": "advmod",
+            "head": 3,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 5,
+            "end": 6
+          },
+          {
+            "text": "reservation",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 7,
+            "end": 18
+          },
+          {
+            "text": "expires",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "advcl",
+            "head": 6,
+            "start": 19,
+            "end": 26
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 6,
+            "start": 26,
+            "end": 27
+          },
+          {
+            "text": "attendants",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 28,
+            "end": 38
+          },
+          {
+            "text": "release",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 39,
+            "end": 46
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 8,
+            "start": 47,
+            "end": 50
+          },
+          {
+            "text": "seat",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 6,
+            "start": 51,
+            "end": 55
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 55,
+            "end": 56
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.007016668000005666
+    },
+    {
+      "group": "new",
+      "source": "The museum was founded in 1974.",
+      "expected": {
+        "actor": "The museum",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The museum",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "museum",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubjpass",
+            "head": 3,
+            "start": 4,
+            "end": 10
+          },
+          {
+            "text": "was",
+            "pos": "AUX",
+            "tag": "VBD",
+            "dep": "auxpass",
+            "head": 3,
+            "start": 11,
+            "end": 14
+          },
+          {
+            "text": "founded",
+            "pos": "VERB",
+            "tag": "VBN",
+            "dep": "ROOT",
+            "head": 3,
+            "start": 15,
+            "end": 22
+          },
+          {
+            "text": "in",
+            "pos": "ADP",
+            "tag": "IN",
+            "dep": "prep",
+            "head": 3,
+            "start": 23,
+            "end": 25
+          },
+          {
+            "text": "1974",
+            "pos": "NUM",
+            "tag": "CD",
+            "dep": "pobj",
+            "head": 4,
+            "start": 26,
+            "end": 30
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 3,
+            "start": 30,
+            "end": 31
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.00542244700000083
+    },
+    {
+      "group": "new",
+      "source": "The workshop has two storage rooms.",
+      "expected": {
+        "actor": "The workshop",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The workshop",
+        "predicate": "has",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "workshop",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 4,
+            "end": 12
+          },
+          {
+            "text": "has",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 13,
+            "end": 16
+          },
+          {
+            "text": "two",
+            "pos": "NUM",
+            "tag": "CD",
+            "dep": "nummod",
+            "head": 5,
+            "start": 17,
+            "end": 20
+          },
+          {
+            "text": "storage",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 5,
+            "start": 21,
+            "end": 28
+          },
+          {
+            "text": "rooms",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 2,
+            "start": 29,
+            "end": 34
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 34,
+            "end": 35
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.00558451700000262
+    },
+    {
+      "group": "new",
+      "source": "Gardeners select pots and ceramic trays.",
+      "expected": {
+        "actor": "Gardeners",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Gardeners",
+        "predicate": "select",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "Gardeners",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "select",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 16
+          },
+          {
+            "text": "pots",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 17,
+            "end": 21
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 22,
+            "end": 25
+          },
+          {
+            "text": "ceramic",
+            "pos": "ADJ",
+            "tag": "JJ",
+            "dep": "amod",
+            "head": 5,
+            "start": 26,
+            "end": 33
+          },
+          {
+            "text": "trays",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 34,
+            "end": 39
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 39,
+            "end": 40
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.007161543999998798
+    },
+    {
+      "group": "new",
+      "source": "Reviewers approve drafts and editors publish summaries.",
+      "expected": {
+        "actor": "Reviewers",
+        "predicate": "approve",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Reviewers",
+        "predicate": "approve",
+        "condition": null,
+        "coordination": "action",
+        "tokens": [
+          {
+            "text": "Reviewers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "approve",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 17
+          },
+          {
+            "text": "drafts",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 18,
+            "end": 24
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 25,
+            "end": 28
+          },
+          {
+            "text": "editors",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 5,
+            "start": 29,
+            "end": 36
+          },
+          {
+            "text": "publish",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "conj",
+            "head": 1,
+            "start": 37,
+            "end": 44
+          },
+          {
+            "text": "summaries",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 5,
+            "start": 45,
+            "end": 54
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 54,
+            "end": 55
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.009012290000001144
+    },
+    {
+      "group": "new",
+      "source": "The supervisor must not disclose private records.",
+      "expected": {
+        "actor": "The supervisor",
+        "predicate": "must",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The supervisor",
+        "predicate": "must",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "supervisor",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 4,
+            "start": 4,
+            "end": 14
+          },
+          {
+            "text": "must",
+            "pos": "AUX",
+            "tag": "MD",
+            "dep": "aux",
+            "head": 4,
+            "start": 15,
+            "end": 19
+          },
+          {
+            "text": "not",
+            "pos": "PART",
+            "tag": "RB",
+            "dep": "neg",
+            "head": 4,
+            "start": 20,
+            "end": 23
+          },
+          {
+            "text": "disclose",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "ROOT",
+            "head": 4,
+            "start": 24,
+            "end": 32
+          },
+          {
+            "text": "private",
+            "pos": "ADJ",
+            "tag": "JJ",
+            "dep": "amod",
+            "head": 6,
+            "start": 33,
+            "end": 40
+          },
+          {
+            "text": "records",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 4,
+            "start": 41,
+            "end": 48
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 4,
+            "start": 48,
+            "end": 49
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.006498011999994446
+    },
+    {
+      "group": "new",
+      "source": "Unless approval arrives, staff hold the shipment.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "hold",
+        "condition": "Unless approval arrives",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "staff",
+        "predicate": "hold",
+        "condition": "Unless approval arrives",
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "Unless",
+            "pos": "SCONJ",
+            "tag": "IN",
+            "dep": "mark",
+            "head": 2,
+            "start": 0,
+            "end": 6
+          },
+          {
+            "text": "approval",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 7,
+            "end": 15
+          },
+          {
+            "text": "arrives",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "advcl",
+            "head": 5,
+            "start": 16,
+            "end": 23
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 5,
+            "start": 23,
+            "end": 24
+          },
+          {
+            "text": "staff",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 5,
+            "start": 25,
+            "end": 30
+          },
+          {
+            "text": "hold",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 5,
+            "start": 31,
+            "end": 35
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 7,
+            "start": 36,
+            "end": 39
+          },
+          {
+            "text": "shipment",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 5,
+            "start": 40,
+            "end": 48
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 5,
+            "start": 48,
+            "end": 49
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.005762548000006973
+    },
+    {
+      "group": "new",
+      "source": "Nurses and technicians review schedules.",
+      "expected": {
+        "actor": "Nurses and technicians",
+        "predicate": "review",
+        "condition": null,
+        "coordination": "unresolved"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Nurses",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 0,
+            "end": 6
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 0,
+            "start": 7,
+            "end": 10
+          },
+          {
+            "text": "technicians",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 0,
+            "start": 11,
+            "end": 22
+          },
+          {
+            "text": "review",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 4,
+            "start": 23,
+            "end": 29
+          },
+          {
+            "text": "schedules",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "ROOT",
+            "head": 4,
+            "start": 30,
+            "end": 39
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 4,
+            "start": 39,
+            "end": 40
+          }
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate"
+      ],
+      "seconds": 0.007316301000003023
+    },
+    {
+      "group": "holdout",
+      "source": "Archivists label cartons and scan receipts.",
+      "expected": {
+        "actor": "Archivists",
+        "predicate": "label",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": null,
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Archivists",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "compound",
+            "head": 2,
+            "start": 0,
+            "end": 10
+          },
+          {
+            "text": "label",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 2,
+            "start": 11,
+            "end": 16
+          },
+          {
+            "text": "cartons",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 17,
+            "end": 24
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 25,
+            "end": 28
+          },
+          {
+            "text": "scan",
+            "pos": "ADJ",
+            "tag": "JJ",
+            "dep": "amod",
+            "head": 5,
+            "start": 29,
+            "end": 33
+          },
+          {
+            "text": "receipts",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 34,
+            "end": 42
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 42,
+            "end": 43
+          }
+        ]
+      },
+      "errors": [
+        "actor",
+        "predicate",
+        "coordination"
+      ],
+      "seconds": 0.00536445900000615
+    },
+    {
+      "group": "holdout",
+      "source": "Mechanics replace worn belts and damaged hoses.",
+      "expected": {
+        "actor": "Mechanics",
+        "predicate": "replace",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "Mechanics",
+        "predicate": "replace",
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Mechanics",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 9
+          },
+          {
+            "text": "replace",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 10,
+            "end": 17
+          },
+          {
+            "text": "worn",
+            "pos": "ADJ",
+            "tag": "JJ",
+            "dep": "amod",
+            "head": 3,
+            "start": 18,
+            "end": 22
+          },
+          {
+            "text": "belts",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 1,
+            "start": 23,
+            "end": 28
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 3,
+            "start": 29,
+            "end": 32
+          },
+          {
+            "text": "damaged",
+            "pos": "VERB",
+            "tag": "VBN",
+            "dep": "amod",
+            "head": 6,
+            "start": 33,
+            "end": 40
+          },
+          {
+            "text": "hoses",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 3,
+            "start": 41,
+            "end": 46
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 46,
+            "end": 47
+          }
+        ]
+      },
+      "errors": [
+        "coordination"
+      ],
+      "seconds": 0.008432724000002167
+    },
+    {
+      "group": "holdout",
+      "source": "When the scanner stalls, clerks record the error.",
+      "expected": {
+        "actor": "clerks",
+        "predicate": "record",
+        "condition": "When the scanner stalls",
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "the scanner stalls, clerks",
+        "predicate": "record",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "When",
+            "pos": "SCONJ",
+            "tag": "WRB",
+            "dep": "advmod",
+            "head": 6,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 3,
+            "start": 5,
+            "end": 8
+          },
+          {
+            "text": "scanner",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "compound",
+            "head": 3,
+            "start": 9,
+            "end": 16
+          },
+          {
+            "text": "stalls",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 5,
+            "start": 17,
+            "end": 23
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 3,
+            "start": 23,
+            "end": 24
+          },
+          {
+            "text": "clerks",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 25,
+            "end": 31
+          },
+          {
+            "text": "record",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 32,
+            "end": 38
+          },
+          {
+            "text": "the",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 8,
+            "start": 39,
+            "end": 42
+          },
+          {
+            "text": "error",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 6,
+            "start": 43,
+            "end": 48
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 48,
+            "end": 49
+          }
+        ]
+      },
+      "errors": [
+        "actor",
+        "condition"
+      ],
+      "seconds": 0.00884113300000422
+    },
+    {
+      "group": "holdout",
+      "source": "If a delivery arrives, staff unload crates and update stock.",
+      "expected": {
+        "actor": "staff",
+        "predicate": "unload",
+        "condition": "If a delivery arrives",
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "staff",
+        "predicate": "unload",
+        "condition": "If a delivery arrives",
+        "coordination": "action",
+        "tokens": [
+          {
+            "text": "If",
+            "pos": "SCONJ",
+            "tag": "IN",
+            "dep": "mark",
+            "head": 3,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "a",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 3,
+            "end": 4
+          },
+          {
+            "text": "delivery",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 3,
+            "start": 5,
+            "end": 13
+          },
+          {
+            "text": "arrives",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "advcl",
+            "head": 6,
+            "start": 14,
+            "end": 21
+          },
+          {
+            "text": ",",
+            "pos": "PUNCT",
+            "tag": ",",
+            "dep": "punct",
+            "head": 6,
+            "start": 21,
+            "end": 22
+          },
+          {
+            "text": "staff",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 6,
+            "start": 23,
+            "end": 28
+          },
+          {
+            "text": "unload",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 6,
+            "start": 29,
+            "end": 35
+          },
+          {
+            "text": "crates",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 6,
+            "start": 36,
+            "end": 42
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 6,
+            "start": 43,
+            "end": 46
+          },
+          {
+            "text": "update",
+            "pos": "VERB",
+            "tag": "VB",
+            "dep": "conj",
+            "head": 6,
+            "start": 47,
+            "end": 53
+          },
+          {
+            "text": "stock",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 9,
+            "start": 54,
+            "end": 59
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 6,
+            "start": 59,
+            "end": 60
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.006338407000001212
+    },
+    {
+      "group": "holdout",
+      "source": "The collection contains pottery and glassware.",
+      "expected": {
+        "actor": "The collection",
+        "predicate": "contains",
+        "condition": null,
+        "coordination": "object"
+      },
+      "actual": {
+        "actor": "The collection",
+        "predicate": "contains",
+        "condition": null,
+        "coordination": "object",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 1,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "collection",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubj",
+            "head": 2,
+            "start": 4,
+            "end": 14
+          },
+          {
+            "text": "contains",
+            "pos": "VERB",
+            "tag": "VBZ",
+            "dep": "ROOT",
+            "head": 2,
+            "start": 15,
+            "end": 23
+          },
+          {
+            "text": "pottery",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "dobj",
+            "head": 2,
+            "start": 24,
+            "end": 31
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 3,
+            "start": 32,
+            "end": 35
+          },
+          {
+            "text": "glassware",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 3,
+            "start": 36,
+            "end": 45
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 2,
+            "start": 45,
+            "end": 46
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.0056866559999946276
+    },
+    {
+      "group": "holdout",
+      "source": "Editors review articles and designers prepare layouts.",
+      "expected": {
+        "actor": "Editors",
+        "predicate": "review",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Editors",
+        "predicate": "review",
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Editors",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "review",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 8,
+            "end": 14
+          },
+          {
+            "text": "articles",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 5,
+            "start": 15,
+            "end": 23
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 2,
+            "start": 24,
+            "end": 27
+          },
+          {
+            "text": "designers",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "conj",
+            "head": 2,
+            "start": 28,
+            "end": 37
+          },
+          {
+            "text": "prepare",
+            "pos": "VERB",
+            "tag": "VBP",
+            "dep": "ccomp",
+            "head": 1,
+            "start": 38,
+            "end": 45
+          },
+          {
+            "text": "layouts",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "dobj",
+            "head": 5,
+            "start": 46,
+            "end": 53
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 5,
+            "start": 53,
+            "end": 54
+          }
+        ]
+      },
+      "errors": [
+        "coordination"
+      ],
+      "seconds": 0.008594443999996315
+    },
+    {
+      "group": "holdout",
+      "source": "The old terminal was closed in 2001.",
+      "expected": {
+        "actor": "The old terminal",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none"
+      },
+      "actual": {
+        "actor": "The old terminal",
+        "predicate": "was",
+        "condition": null,
+        "coordination": "none",
+        "tokens": [
+          {
+            "text": "The",
+            "pos": "DET",
+            "tag": "DT",
+            "dep": "det",
+            "head": 2,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "text": "old",
+            "pos": "ADJ",
+            "tag": "JJ",
+            "dep": "amod",
+            "head": 2,
+            "start": 4,
+            "end": 7
+          },
+          {
+            "text": "terminal",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "nsubjpass",
+            "head": 4,
+            "start": 8,
+            "end": 16
+          },
+          {
+            "text": "was",
+            "pos": "AUX",
+            "tag": "VBD",
+            "dep": "auxpass",
+            "head": 4,
+            "start": 17,
+            "end": 20
+          },
+          {
+            "text": "closed",
+            "pos": "VERB",
+            "tag": "VBN",
+            "dep": "ROOT",
+            "head": 4,
+            "start": 21,
+            "end": 27
+          },
+          {
+            "text": "in",
+            "pos": "ADP",
+            "tag": "IN",
+            "dep": "prep",
+            "head": 4,
+            "start": 28,
+            "end": 30
+          },
+          {
+            "text": "2001",
+            "pos": "NUM",
+            "tag": "CD",
+            "dep": "pobj",
+            "head": 5,
+            "start": 31,
+            "end": 35
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 4,
+            "start": 35,
+            "end": 36
+          }
+        ]
+      },
+      "errors": [],
+      "seconds": 0.007997145999993904
+    },
+    {
+      "group": "holdout",
+      "source": "Assistants sort and label.",
+      "expected": {
+        "actor": "Assistants",
+        "predicate": "sort",
+        "condition": null,
+        "coordination": "action"
+      },
+      "actual": {
+        "actor": "Assistants",
+        "predicate": null,
+        "condition": null,
+        "coordination": "unresolved",
+        "tokens": [
+          {
+            "text": "Assistants",
+            "pos": "NOUN",
+            "tag": "NNS",
+            "dep": "nsubj",
+            "head": 1,
+            "start": 0,
+            "end": 10
+          },
+          {
+            "text": "sort",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "ROOT",
+            "head": 1,
+            "start": 11,
+            "end": 15
+          },
+          {
+            "text": "and",
+            "pos": "CCONJ",
+            "tag": "CC",
+            "dep": "cc",
+            "head": 1,
+            "start": 16,
+            "end": 19
+          },
+          {
+            "text": "label",
+            "pos": "NOUN",
+            "tag": "NN",
+            "dep": "conj",
+            "head": 1,
+            "start": 20,
+            "end": 25
+          },
+          {
+            "text": ".",
+            "pos": "PUNCT",
+            "tag": ".",
+            "dep": "punct",
+            "head": 1,
+            "start": 25,
+            "end": 26
+          }
+        ]
+      },
+      "errors": [
+        "predicate",
+        "coordination"
+      ],
+      "seconds": 0.006118709000006106
+    }
+  ]
+}

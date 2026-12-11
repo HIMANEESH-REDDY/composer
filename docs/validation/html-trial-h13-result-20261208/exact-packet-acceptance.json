@@ -1,0 +1,10 @@
+{
+  "packet_sha256": "ec2abb806880020c7b5f1618abf8022cc97b50026d93babf9fdc8619025b1161",
+  "authorization_sha256": "16b54fb127777e798846e6a690d13bff80e8b267cfdfe923d82cec94c890cd51",
+  "construction_attempts": 1,
+  "runner_exit": 1,
+  "raw_report_sha256": "480d4b1d34c58220caa894de1e568c61fd0b171acd73cc0e56efd9ecebd1db73",
+  "status": "failed",
+  "independent_release_certified": false,
+  "reason": "native acceptance failed"
+}

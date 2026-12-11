@@ -1,0 +1,278 @@
+{
+  "scope": "Full workspace verification and fresh first-party behavioral controls, not new unfamiliar-source acceptance",
+  "verified_commit": "761a0c89c8e7f88aa0b06e6c409b6bdb86b79c6b",
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 492,
+    "failed": 0,
+    "ignored": 104,
+    "suite_results": 52,
+    "log_sha256": "0351ce2e4df19194d843390f4568066f82a0ddb37e1fa6a9889368a1cd7907aa"
+  },
+  "strict_clippy": {
+    "command": "cargo clippy --workspace --all-targets --locked --offline -j 1 -- -D warnings",
+    "exit": 0,
+    "log_sha256": "6fa5d87100328a5a714b58d6711fa853ff76a9ad4c036019169dd7ab86102609"
+  },
+  "exit_capture_note": "CMD echo with numeric redirection yielded empty exit marker files; completed remote process 17632 printed TEST_EXIT=0 CLIPPY_EXIT=0 GATES_EXIT=0 and returned exit 0. Original empty markers preserved.",
+  "live_tests": [
+    {
+      "label": "live-description-regressions",
+      "passed": 2,
+      "failed": 0,
+      "ignored": 0,
+      "exit": 0,
+      "log_sha256": "f308b4530b568c447542e0d326e156c88ba13257be225bdc54c593fb38165432"
+    },
+    {
+      "label": "live-edge-preflight",
+      "passed": 1,
+      "failed": 0,
+      "ignored": 0,
+      "exit": 0,
+      "log_sha256": "001320d95a4289f043fa35698c7c95e10ebed8c6705b1b08eb7d4bb7f57f133b"
+    }
+  ],
+  "live_test_executable_sha256": "7e7831b01ca64e63fc011a37c893a6be6cf4e72712362836cff6bcd0835b7395",
+  "live_test_source_note": "Reused earlier compiled test executable from isolated worktree with the exact correction; current main separately passed full workspace and strict Clippy.",
+  "docker_version": "29.10.1",
+  "behavioral_control": {
+    "scope": "Actual first-party explicit graph control, not requirements-driven upstream discovery",
+    "status": "passed",
+    "executor_sha256": "393f66009edb429ea4e03257b3377de4c375b28d8b40892de97a9df322c2ce39",
+    "fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+    "graph_sha256": "f718a0c6da1c22cbadf46a0e38caac2492a6aa2c7fde69bf796725e3d8b48ce4",
+    "spec_sha256": "8e5438e0388ce37e98c759b7ef30a93095ead52b7a1aaf408916872a62d9eb10",
+    "runtime_images": {
+      "python": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+      "java_script": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+    },
+    "components": 2,
+    "component_contracts_passed": 12,
+    "graph_cases_passed": 6,
+    "graph_node_outputs_verified": 12,
+    "component_outputs": [
+      {
+        "component": 0,
+        "case": 1,
+        "input": {
+          "a": 48,
+          "b": 80
+        },
+        "output": {
+          "tick": 16
+        }
+      },
+      {
+        "component": 0,
+        "case": 2,
+        "input": {
+          "a": 45,
+          "b": 75
+        },
+        "output": {
+          "tick": 15
+        }
+      },
+      {
+        "component": 0,
+        "case": 3,
+        "input": {
+          "a": 7,
+          "b": 11
+        },
+        "output": {
+          "tick": 1
+        }
+      },
+      {
+        "component": 0,
+        "case": 4,
+        "input": {
+          "a": 81,
+          "b": 27
+        },
+        "output": {
+          "tick": 27
+        }
+      },
+      {
+        "component": 0,
+        "case": 5,
+        "input": {
+          "a": 120,
+          "b": 168
+        },
+        "output": {
+          "tick": 24
+        }
+      },
+      {
+        "component": 0,
+        "case": 6,
+        "input": {
+          "a": 256,
+          "b": 1024
+        },
+        "output": {
+          "tick": 256
+        }
+      },
+      {
+        "component": 1,
+        "case": 1,
+        "input": {
+          "tick": 16
+        },
+        "output": {
+          "binary": true
+        }
+      },
+      {
+        "component": 1,
+        "case": 2,
+        "input": {
+          "tick": 15
+        },
+        "output": {
+          "binary": false
+        }
+      },
+      {
+        "component": 1,
+        "case": 3,
+        "input": {
+          "tick": 1
+        },
+        "output": {
+          "binary": true
+        }
+      },
+      {
+        "component": 1,
+        "case": 4,
+        "input": {
+          "tick": 27
+        },
+        "output": {
+          "binary": false
+        }
+      },
+      {
+        "component": 1,
+        "case": 5,
+        "input": {
+          "tick": 24
+        },
+        "output": {
+          "binary": false
+        }
+      },
+      {
+        "component": 1,
+        "case": 6,
+        "input": {
+          "tick": 256
+        },
+        "output": {
+          "binary": true
+        }
+      }
+    ],
+    "graph_outputs": [
+      {
+        "0": {
+          "tick": 16
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      {
+        "0": {
+          "tick": 15
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      {
+        "0": {
+          "tick": 1
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      {
+        "0": {
+          "tick": 27
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      {
+        "0": {
+          "tick": 24
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      {
+        "0": {
+          "tick": 256
+        },
+        "1": {
+          "binary": true
+        }
+      }
+    ],
+    "positive_exit": 0,
+    "positive_seconds": 20.25,
+    "negative_exit": 1,
+    "negative_seconds": 10.75,
+    "negative_publication_refused": true,
+    "evidence_sha256": "b7bec293040ebf42f283f0b2d6bf1a6962c139b32f1e9013a441b4f2666681d9",
+    "source_sha256": {
+      "sampling-gcd": "506d2af44e0db2b6585e6a48547de47f51b1ec1cebde3590b2306477f4ad8ca7",
+      "binary-clock": "c6b400daea12045076cce0d5293912b26ee5438016739b86919188a40be9de22"
+    },
+    "unfamiliar_upstream_credit": 0,
+    "independent_release_certified": false,
+    "raw_report_sha256": "7a594978f629dbc41ed93dc6130f289e51faf01b5e749cc190788429b58b3208",
+    "retained_artifact": "sampling-sync-control-761a0c8-repeat/published",
+    "manifest_files_verified": [
+      {
+        "component": "sampling-gcd",
+        "path": "source/main.py",
+        "sha256": "506d2af44e0db2b6585e6a48547de47f51b1ec1cebde3590b2306477f4ad8ca7"
+      },
+      {
+        "component": "sampling-gcd",
+        "path": "licenses/LICENSE-MIT",
+        "sha256": "6ddb5f6a2646ec2812bad16b151fb2bd124d051f5a217822274a7ae6afa15a46"
+      },
+      {
+        "component": "binary-clock",
+        "path": "source/main.js",
+        "sha256": "c6b400daea12045076cce0d5293912b26ee5438016739b86919188a40be9de22"
+      },
+      {
+        "component": "binary-clock",
+        "path": "licenses/LICENSE-MIT",
+        "sha256": "6ddb5f6a2646ec2812bad16b151fb2bd124d051f5a217822274a7ae6afa15a46"
+      }
+    ],
+    "matches_previous_outputs": true,
+    "independent_reference_node_checks": 12,
+    "negative_stderr_sha256": "f729eca50f575e89d26ec5297c86810f1fb77da11c2912d251364e1a432d91ec"
+  },
+  "limitations": [
+    "104 workspace tests ignored; three selected opt-in tests separately executed, not included in workspace pass count.",
+    "Sampling application uses earlier exact pinned explicit graph executor and first-party implementations, not autonomous public-source selection.",
+    "No new upstream execution or authorization. Broader generalization and independent production certification remain unverified."
+  ]
+}

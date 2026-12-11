@@ -1,0 +1,42 @@
+name: Tokio full dependency provenance acceptance
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - crates/integration/src/registry_provenance.rs
+      - crates/integration/src/strict_workspace.rs
+      - crates/integration/src/contract_driven.rs
+      - tests/test_tokio_full_provenance_public.py
+      - .github/workflows/tokio-provenance.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tokio-provenance:
+    if: github.repository == 'KUNDURUHIMANEESHREDDY/composer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out Composer
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Set up stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+        with:
+          components: rustfmt
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Verify pinned Tokio full dependency closure and provenance
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -u tests/test_tokio_full_provenance_public.py 2>&1 | tee tokio-provenance-evidence.log
+      - name: Retain Tokio evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: tokio-full-provenance-evidence
+          path: tokio-provenance-evidence.log
+          if-no-files-found: warn

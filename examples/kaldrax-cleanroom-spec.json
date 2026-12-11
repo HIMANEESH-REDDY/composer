@@ -1,0 +1,46 @@
+{
+  "name": "KALDRAX clean-room rebuild",
+  "description": "Build an independent local-first engineering system from an empty workspace without copying KALDRAX source or using its Git repository as a capability provider. Reuse independently reviewed upstream libraries and verify against external behavioral contracts.",
+  "capabilities": [
+    {
+      "id": "persistent-memory",
+      "description": "SQLite project-scoped persistent memory, agent-private and shared records, retrieval, approval and expiry.",
+      "priority": "critical"
+    },
+    {
+      "id": "bounded-execution",
+      "description": "Bounded retry loop with feedback, separate evaluator, failure handling and durable run evidence.",
+      "priority": "critical"
+    },
+    {
+      "id": "agent-coordination",
+      "description": "Planner, builder, reviewer and independent evaluator with explicit cycle and budget limits.",
+      "priority": "critical"
+    },
+    {
+      "id": "repository-intelligence",
+      "description": "Read-only multi-language repository inspection, dependency graph, change impact and relevant test selection.",
+      "priority": "high"
+    },
+    {
+      "id": "provider-adapters",
+      "description": "Configurable model provider adapter with timeouts and offline credential-free operation.",
+      "priority": "high"
+    },
+    {
+      "id": "local-cli",
+      "description": "Local CLI for offline runs, memory search, review and run evidence.",
+      "priority": "high"
+    },
+    {
+      "id": "isolated-workspace",
+      "description": "Isolated candidate workspace, explicit verification, safe rollback and no unauthorized deployment.",
+      "priority": "critical"
+    }
+  ],
+  "constraints": {
+    "preferred_languages": [
+      "python"
+    ]
+  }
+}

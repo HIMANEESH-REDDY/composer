@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-09",
+  "scope": "Offline source packet preflight; no new construction execution",
+  "constructor_revision": "c165ca90de65021ca2b5b1e1ad39ebb6bba772e9",
+  "constructor_sha256": "5f3fba5669f66460637ae53529f618b21ec5d5b3df5f1d66c2e965d0709e9629",
+  "build": {
+    "exit_code": 0,
+    "seconds": 62.85
+  },
+  "rust_tests": {
+    "repository": {
+      "passed": 17,
+      "failed": 0,
+      "ignored": 3
+    },
+    "orchestration": {
+      "passed": 330,
+      "failed": 0,
+      "ignored": 95
+    }
+  },
+  "python_runner_tests": {
+    "passed": 23,
+    "failed": 0
+  },
+  "bundles": [
+    {
+      "repository": "https://github.com/dmlls/python-casefy.git",
+      "commit": "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+      "tree": "090cef409640a71fbf6e5197403ab865f12bbf3d",
+      "entrypoint": "casefy/casefy.py",
+      "sha256": "c62d9fb7f8e0482ffbac2ac394ad0ffa675506d356a697ee3364aeedc4baf6e3",
+      "bytes": 160680,
+      "archive_files_verified": 25
+    },
+    {
+      "repository": "https://github.com/miktam/sizeof.git",
+      "commit": "eea97ce853db3820e55eb219d41510698b72fca3",
+      "tree": "c50aa739daffb48b2ff427cfeaeeb59bae0d3f4f",
+      "entrypoint": "index.js",
+      "sha256": "23552aa771ca0f0b09fa4336a4c55ff713c0dd35d204e610878c8619c8c2d77d",
+      "bytes": 508708,
+      "archive_files_verified": 11
+    }
+  ],
+  "bundle_preflight": "Both complete pinned histories passed strict fsck in separate empty bare Git importers. Every tracked blob matched the prior SHA-256-verified archive; runtime-relevant hashes also matched. Initial comparison incorrectly expected the runtime-only hash list to cover the entire source tree; retained failed preparation receipt and repeated static verification using full archive inventory.",
+  "runtime_images_present": 2,
+  "runner_sha256": "8ea7514e51cd63405956a0b373d8d8f9c55f45f696d7f2ed7f729949b5252fb1",
+  "packet_sha256": "8a681f58ee0b5d62472cdb1685ccbbe8d319818496b8bbbcf9b116921efccdbb",
+  "reviews_sha256": "3ce5d6812a7dbeaf303c54b862bf3b4cfedf809958cb5ce6bfdc6636e8958194",
+  "check_only_exit_code": 0,
+  "requested_construction_attempts": 1,
+  "execution_authorized": false,
+  "construction_attempts": 0,
+  "component_contracts_verified": 0,
+  "graph_cases_verified": 0,
+  "upstream_execution": false,
+  "dependency_pins_changed": false,
+  "ci": "skipped",
+  "deployment": false,
+  "limitations": [
+    "Actual source bundles were statically imported by Git, not exercised through the complete native materialization/execution pipeline.",
+    "Network discovery is still required. Hard subprocess and expanded-object resource limits remain open.",
+    "New runner tests use first-party synthetic markers for refusal and replay checks, not live behavior.",
+    "Prior consumed packets unchanged; new exact packet requires explicit authorization.",
+    "Concurrent source changes after constructor revision were preserved; frozen executable deliberately remains at c165ca9, not latest main."
+  ]
+}

@@ -1,0 +1,232 @@
+{
+    "seconds":  55.857878899987554,
+    "exit":  0,
+    "report":  {
+                   "discovery":  {
+                                     "query":  "Score approximate spelling matches with a bonus for a common beginning",
+                                     "function_name":  null,
+                                     "api_kind":  "scalar",
+                                     "selection_mode":  "offline_embedding_reviewed_pool",
+                                     "candidates":  [
+
+                                                    ],
+                                     "inspected_packages":  0,
+                                     "rejected_packages":  0,
+                                     "provenance_limit":  "Offline reviewed archive search; no live registry search"
+                                 },
+                   "reviewed_candidates":  [
+                                               {
+                                                   "package":  "textdistance",
+                                                   "version_requirement":  "1.1.1",
+                                                   "public_symbol":  "str::jaro_winkler",
+                                                   "upstream_repository":  "https://github.com/life4/textdistance.rs",
+                                                   "upstream_commit":  "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6"
+                                               },
+                                               {
+                                                   "package":  "strsim",
+                                                   "version_requirement":  "0.11.1",
+                                                   "public_symbol":  "normalized_damerau_levenshtein",
+                                                   "upstream_repository":  "https://github.com/rapidfuzz/strsim-rs",
+                                                   "upstream_commit":  "76c5a900e6e12cfc605eee5ab6e36300384c8682"
+                                               },
+                                               {
+                                                   "package":  "textdistance",
+                                                   "version_requirement":  "1.1.1",
+                                                   "public_symbol":  "str::jaro",
+                                                   "upstream_repository":  "https://github.com/life4/textdistance.rs",
+                                                   "upstream_commit":  "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6"
+                                               },
+                                               {
+                                                   "package":  "textdistance",
+                                                   "version_requirement":  "1.1.1",
+                                                   "public_symbol":  "str::yujian_bo",
+                                                   "upstream_repository":  "https://github.com/life4/textdistance.rs",
+                                                   "upstream_commit":  "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6"
+                                               },
+                                               {
+                                                   "package":  "textdistance",
+                                                   "version_requirement":  "1.1.1",
+                                                   "public_symbol":  "str::lig3",
+                                                   "upstream_repository":  "https://github.com/life4/textdistance.rs",
+                                                   "upstream_commit":  "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6"
+                                               }
+                                           ],
+                   "unreviewed_discovery_count":  0,
+                   "cached_reviewed_candidates":  [
+
+                                                  ],
+                   "integration":  {
+                                       "completed":  true,
+                                       "output_root":  "\\\\?\\C:\\Users\\himan\\AppData\\Local\\Temp\\composer-large-pool-7h4l_dpk\\out",
+                                       "selected_package":  "textdistance",
+                                       "selected_version":  "1.1.1",
+                                       "selected_symbol":  "str::jaro_winkler",
+                                       "tests_passed":  true,
+                                       "original_target_unchanged":  true,
+                                       "attempts":  [
+                                                        {
+                                                            "package":  "textdistance",
+                                                            "version":  "1.1.1",
+                                                            "public_symbol":  "str::jaro_winkler",
+                                                            "isolated_dependency":  false,
+                                                            "status":  "verified",
+                                                            "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                                        }
+                                                    ],
+                                       "evidence_path":  "\\\\?\\C:\\Users\\himan\\AppData\\Local\\Temp\\composer-large-pool-7h4l_dpk\\out\\composer-recovery-evidence.json",
+                                       "limitation":  "Candidates require independent review; no online repository discovery or provenance matching. Docker is not VM isolation."
+                                   },
+                   "completed":  true,
+                   "semantic_ranking":  [
+                                            {
+                                                "package":  "textdistance",
+                                                "symbol":  "str::jaro_winkler",
+                                                "score":  0.3885471224784851,
+                                                "embedding_score":  0.3885471224784851,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "textdistance",
+                                                "symbol":  "str::jaro",
+                                                "score":  0.3856276869773865,
+                                                "embedding_score":  0.3856276869773865,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "textdistance",
+                                                "symbol":  "str::yujian_bo",
+                                                "score":  0.37035053968429565,
+                                                "embedding_score":  0.37035053968429565,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "strsim",
+                                                "symbol":  "normalized_damerau_levenshtein",
+                                                "score":  0.36748188734054565,
+                                                "embedding_score":  0.36748188734054565,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "textdistance",
+                                                "symbol":  "str::lig3",
+                                                "score":  0.36225444078445435,
+                                                "embedding_score":  0.36225444078445435,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "strsim",
+                                                "symbol":  "normalized_levenshtein",
+                                                "score":  0.33108896017074585,
+                                                "embedding_score":  0.33108896017074585,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "textdistance",
+                                                "symbol":  "str::ratcliff_obershelp",
+                                                "score":  0.3308788239955902,
+                                                "embedding_score":  0.3308788239955902,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "strsim",
+                                                "symbol":  "jaro",
+                                                "score":  0.315993070602417,
+                                                "embedding_score":  0.315993070602417,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            },
+                                            {
+                                                "package":  "strsim",
+                                                "symbol":  "sorensen_dice",
+                                                "score":  0.29048439860343933,
+                                                "embedding_score":  0.29048439860343933,
+                                                "reranker_logit":  null,
+                                                "source_context":  true,
+                                                "helper_context":  false
+                                            }
+                                        ],
+                   "compiler_admission":  [
+                                              {
+                                                  "package":  "textdistance",
+                                                  "symbol":  "str::jaro",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  2.6858615,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "textdistance",
+                                                  "symbol":  "str::ratcliff_obershelp",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  2.1179636,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "textdistance",
+                                                  "symbol":  "str::yujian_bo",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  2.0165005,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "textdistance",
+                                                  "symbol":  "str::lig3",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  2.0697586,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "strsim",
+                                                  "symbol":  "jaro",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  2.0186045,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "strsim",
+                                                  "symbol":  "normalized_levenshtein",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  1.4999231,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "strsim",
+                                                  "symbol":  "normalized_damerau_levenshtein",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  1.5661872,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "strsim",
+                                                  "symbol":  "sorensen_dice",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  1.6842321,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              },
+                                              {
+                                                  "package":  "textdistance",
+                                                  "symbol":  "str::jaro_winkler",
+                                                  "admitted":  true,
+                                                  "elapsed_seconds":  2.6636801,
+                                                  "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                              }
+                                          ],
+                   "limitation":  "Bounded live registry discovery plus exact reviewed cached API search; compiler and target tests select compatible APIs. Registry-to-Git provenance is not authenticated, and tests do not establish universal semantic equivalence."
+               },
+    "original_preserved":  true,
+    "stderr":  ""
+}

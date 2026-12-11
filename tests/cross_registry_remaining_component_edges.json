@@ -1,0 +1,31 @@
+{
+  "roman-parity": [
+    [],
+    [
+      {
+        "input": {
+          "number": 0
+        },
+        "expected_output": {
+          "even": true
+        }
+      },
+      {
+        "input": {
+          "number": -2
+        },
+        "expected_output": {
+          "even": true
+        }
+      },
+      {
+        "input": {
+          "number": -3
+        },
+        "expected_output": {
+          "even": false
+        }
+      }
+    ]
+  ]
+}

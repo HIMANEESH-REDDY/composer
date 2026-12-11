@@ -1,0 +1,46 @@
+{
+  "scope": "Latest native CLI build and complete default Rust workspace regression; no new autonomous application execution",
+  "source_commit": "dc9efa529fb9197369b08e3b42c885db72907fd3",
+  "cli_build": {
+    "command": "cargo build -p composer-cli --bin composer-discovered-graph --locked --offline -j 1",
+    "exit": 0,
+    "cargo_seconds": 20.36,
+    "executor_sha256": "89840572fff7d66119e9328794e1474e7308e1222d7049eebf0062932f289438"
+  },
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 465,
+    "failed": 0,
+    "ignored": 93,
+    "groups": 50,
+    "outer_seconds": 239.04,
+    "log_sha256": "101ea16ec65abe9b5e2572948dcfe3ffb6da1237378b73bc43b57aa181242e96"
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "remaining_gates": {
+    "number_to_words": {
+      "prior_successful_trials": 2,
+      "third_trial": "not_started_memory_precheck",
+      "available_kib": 1182224,
+      "required_kib": 3145728
+    },
+    "roman_parity": {
+      "status": "not_executed",
+      "reason": "No exact execution authorization located in the reviewed repository records or designated local review directories; existing advisory source/closure review is not authorization."
+    },
+    "nested_dependencies": {
+      "status": "unsupported_by_current_native_manifest_dispatch",
+      "evidence": "crates/integration/src/manifest_runtime.rs selects a root-level static manifest and checks its digest; nested dependency-bearing provisioning was not live-tested."
+    }
+  },
+  "new_live_applications_verified": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "The 93 ignored tests include opt-in live Docker/model/network tests.",
+    "No additional acceptance trial launched because measured available RAM was below the construction threshold; competing model processes were left intact.",
+    "No code changes; full CLI build refers to the discovered graph entrypoint.",
+    "Root manifest restriction identified by source inspection, not a new live negative test."
+  ]
+}

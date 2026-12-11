@@ -1,0 +1,47 @@
+{
+  "schema": {
+    "tables": {
+      "artifacts": {
+        "columns": {
+          "gallery_id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "label": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      },
+      "galleries": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "title": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": [
+    {
+      "table": "artifacts",
+      "column": "gallery_id",
+      "references": "galleries"
+    }
+  ]
+}

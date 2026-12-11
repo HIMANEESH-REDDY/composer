@@ -1,0 +1,17 @@
+{
+  "round": "regression-2",
+  "app": "museum-catalog",
+  "model": "qwen2.5:3b-instruct",
+  "requirement_sha256": "71e4e1c2227b313f32ba207fb188e97ac7d627e79dce2b5575a40bd19672330d",
+  "oracle_sha256": "e69b47fe51666d67e9682575b9391c3d83ca76793bc3f7213b2c0db8308370b0",
+  "published": true,
+  "oracle_cases": 16,
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 16,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 37.02
+}

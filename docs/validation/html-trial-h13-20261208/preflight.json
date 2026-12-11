@@ -1,0 +1,31 @@
+{
+  "base_commit": "7ca950ba31ffb6aad1dc81c803769335f98543f0",
+  "packet_sha256": "ec2abb806880020c7b5f1618abf8022cc97b50026d93babf9fdc8619025b1161",
+  "executor_sha256": "2d799e83d7d103490313452077a430bdf1769ea38d69a932b6245e83a2945633",
+  "reviews_sha256": "beda135ef705665523224ac8e70a0d45255ba2d70c446811517be9a63a5ed7c1",
+  "historical_review_sha256": "d20a0faf2aea4255cc839abf3b57e9695182e8086ff77dc5540028fdb73d0933",
+  "historical_deterministic_review_sha256": "d702c0b60fee931c559d9eac0bde9a769d2dff72a0a1e9d79ad3bf6ad748c4ec",
+  "historical_report_sha256": "c926990342151e6736bcc2e64802009df19d79eecd66e4886596b5b3f8321f61",
+  "prior_audit_component_outputs": 6,
+  "prior_audit_graph_node_outputs": 10,
+  "reviewed_file_count": 26,
+  "verified_archives": 2,
+  "source_capsule_inventory_verified": true,
+  "dependency_provisioning_inventory_verified": true,
+  "entrypoints_narrowed_from_historical_review": true,
+  "check_only_exit": 0,
+  "check_only_verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+  "wrong_packet_hash_control_passed": true,
+  "output_exists": false,
+  "construction_attempts": 0,
+  "authorization_received": false,
+  "same_constructor_passed_workloads": [
+    "roman-parity",
+    "number-to-words"
+  ],
+  "main_ci": {
+    "run": 48117063925,
+    "conclusion": "success"
+  },
+  "independent_release_certified": false
+}

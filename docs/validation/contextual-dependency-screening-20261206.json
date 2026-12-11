@@ -1,0 +1,805 @@
+{
+  "scope": "OSV PyPI exact-version screening only; excludes model wheel and native vendored components",
+  "queries": [
+    {
+      "package": {
+        "name": "annotated-doc",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.0.7"
+    },
+    {
+      "package": {
+        "name": "annotated-types",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.8.0"
+    },
+    {
+      "package": {
+        "name": "blis",
+        "ecosystem": "PyPI"
+      },
+      "version": "1.3.4"
+    },
+    {
+      "package": {
+        "name": "catalogue",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.0.10"
+    },
+    {
+      "package": {
+        "name": "certifi",
+        "ecosystem": "PyPI"
+      },
+      "version": "2026.11.20"
+    },
+    {
+      "package": {
+        "name": "charset-normalizer",
+        "ecosystem": "PyPI"
+      },
+      "version": "3.5.3"
+    },
+    {
+      "package": {
+        "name": "cloudpathlib",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.26.0"
+    },
+    {
+      "package": {
+        "name": "confection",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.1.5"
+    },
+    {
+      "package": {
+        "name": "cymem",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.0.16"
+    },
+    {
+      "package": {
+        "name": "idna",
+        "ecosystem": "PyPI"
+      },
+      "version": "3.21"
+    },
+    {
+      "package": {
+        "name": "Jinja2",
+        "ecosystem": "PyPI"
+      },
+      "version": "3.1.6"
+    },
+    {
+      "package": {
+        "name": "markdown-it-py",
+        "ecosystem": "PyPI"
+      },
+      "version": "4.3.0"
+    },
+    {
+      "package": {
+        "name": "MarkupSafe",
+        "ecosystem": "PyPI"
+      },
+      "version": "3.0.4"
+    },
+    {
+      "package": {
+        "name": "mdurl",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.1.2"
+    },
+    {
+      "package": {
+        "name": "murmurhash",
+        "ecosystem": "PyPI"
+      },
+      "version": "1.0.16"
+    },
+    {
+      "package": {
+        "name": "numpy",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.5.5"
+    },
+    {
+      "package": {
+        "name": "packaging",
+        "ecosystem": "PyPI"
+      },
+      "version": "26.4"
+    },
+    {
+      "package": {
+        "name": "preshed",
+        "ecosystem": "PyPI"
+      },
+      "version": "3.0.16"
+    },
+    {
+      "package": {
+        "name": "pydantic",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.14.4"
+    },
+    {
+      "package": {
+        "name": "pydantic_core",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.50.5"
+    },
+    {
+      "package": {
+        "name": "Pygments",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.21.0"
+    },
+    {
+      "package": {
+        "name": "requests",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.34.2"
+    },
+    {
+      "package": {
+        "name": "rich",
+        "ecosystem": "PyPI"
+      },
+      "version": "15.0.0"
+    },
+    {
+      "package": {
+        "name": "setuptools",
+        "ecosystem": "PyPI"
+      },
+      "version": "84.2.1"
+    },
+    {
+      "package": {
+        "name": "shellingham",
+        "ecosystem": "PyPI"
+      },
+      "version": "1.5.4"
+    },
+    {
+      "package": {
+        "name": "smart_open",
+        "ecosystem": "PyPI"
+      },
+      "version": "7.7.1"
+    },
+    {
+      "package": {
+        "name": "spacy",
+        "ecosystem": "PyPI"
+      },
+      "version": "3.8.11"
+    },
+    {
+      "package": {
+        "name": "spacy-legacy",
+        "ecosystem": "PyPI"
+      },
+      "version": "3.0.12"
+    },
+    {
+      "package": {
+        "name": "spacy-loggers",
+        "ecosystem": "PyPI"
+      },
+      "version": "1.0.5"
+    },
+    {
+      "package": {
+        "name": "srsly",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.5.6"
+    },
+    {
+      "package": {
+        "name": "thinc",
+        "ecosystem": "PyPI"
+      },
+      "version": "8.3.11"
+    },
+    {
+      "package": {
+        "name": "tqdm",
+        "ecosystem": "PyPI"
+      },
+      "version": "4.70.1"
+    },
+    {
+      "package": {
+        "name": "typer",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.29.3"
+    },
+    {
+      "package": {
+        "name": "typer-slim",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.24.0"
+    },
+    {
+      "package": {
+        "name": "typing_extensions",
+        "ecosystem": "PyPI"
+      },
+      "version": "4.16.0"
+    },
+    {
+      "package": {
+        "name": "typing-inspection",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.4.5"
+    },
+    {
+      "package": {
+        "name": "urllib3",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.8.0"
+    },
+    {
+      "package": {
+        "name": "wasabi",
+        "ecosystem": "PyPI"
+      },
+      "version": "1.1.3"
+    },
+    {
+      "package": {
+        "name": "weasel",
+        "ecosystem": "PyPI"
+      },
+      "version": "0.4.3"
+    },
+    {
+      "package": {
+        "name": "wrapt",
+        "ecosystem": "PyPI"
+      },
+      "version": "2.5.2"
+    },
+    {
+      "package": {
+        "name": "click",
+        "ecosystem": "PyPI"
+      },
+      "version": "8.3.1"
+    }
+  ],
+  "results": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "status": "completed",
+  "license_inventory": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "annotated_doc-0.0.7.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "annotated_types-0.8.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "blis",
+      "version": "1.3.4",
+      "declared_license": "BSD",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_like_paths": [
+        "blis-1.3.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "catalogue",
+      "version": "2.0.10",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "catalogue-2.0.10.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "declared_license": "MPL-2.0",
+      "classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "license_like_paths": [
+        "certifi-2026.11.20.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "cloudpathlib",
+      "version": "0.26.0",
+      "declared_license": "",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "cloudpathlib-0.26.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "confection",
+      "version": "0.1.5",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "confection-0.1.5.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "cymem",
+      "version": "2.0.16",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "cymem-2.0.16.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "en_core_web_sm",
+      "version": "3.8.0",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "en_core_web_sm/en_core_web_sm-3.8.0/LICENSE",
+        "en_core_web_sm/en_core_web_sm-3.8.0/LICENSES_SOURCES",
+        "en_core_web_sm-3.8.0.dist-info/LICENSE",
+        "en_core_web_sm-3.8.0.dist-info/LICENSES_SOURCES"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.21",
+      "declared_license": "BSD-3-Clause",
+      "classifiers": [],
+      "license_like_paths": [
+        "idna-3.21.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "declared_license": "",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_like_paths": [
+        "jinja2-3.1.6.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "declared_license": "",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "markdown_it_py-4.3.0.dist-info/licenses/LICENSE",
+        "markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it"
+      ]
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "declared_license": "BSD-3-Clause",
+      "classifiers": [],
+      "license_like_paths": [
+        "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "declared_license": "",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "mdurl-0.1.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "murmurhash",
+      "version": "1.0.16",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "murmurhash-1.0.16.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "declared_license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "classifiers": [],
+      "license_like_paths": [
+        "numpy/_core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "declared_license": "Apache-2.0 OR BSD-2-Clause",
+      "classifiers": [],
+      "license_like_paths": [
+        "packaging-26.4.dist-info/licenses/LICENSE",
+        "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+        "packaging-26.4.dist-info/licenses/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "preshed",
+      "version": "3.0.16",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "preshed-3.0.16.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "pydantic-2.14.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "declared_license": "BSD-2-Clause",
+      "classifiers": [],
+      "license_like_paths": [
+        "pygments-2.21.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "declared_license": "Apache-2.0",
+      "classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_like_paths": [
+        "requests-2.34.2.dist-info/licenses/LICENSE",
+        "requests-2.34.2.dist-info/licenses/NOTICE"
+      ]
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "rich-15.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+        "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+        "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
+        "setuptools/config/NOTICE",
+        "setuptools/config/_validate_pyproject/NOTICE",
+        "setuptools-84.2.1.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+        "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "declared_license": "ISC License",
+      "classifiers": [
+        "License :: OSI Approved :: ISC License (ISCL)"
+      ],
+      "license_like_paths": [
+        "shellingham-1.5.4.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "smart_open",
+      "version": "7.7.1",
+      "declared_license": "",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "smart_open-7.7.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "spacy",
+      "version": "3.8.11",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "spacy/lang/hr/lemma_lookup_license.txt",
+        "spacy/lang/sr/lemma_lookup_licence.txt",
+        "spacy-3.8.11.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "spacy-legacy",
+      "version": "3.0.12",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "spacy_legacy-3.0.12.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "spacy-loggers",
+      "version": "1.0.5",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "spacy_loggers-1.0.5.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "srsly",
+      "version": "2.5.6",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "srsly-2.5.6.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "thinc",
+      "version": "8.3.11",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "thinc-8.3.11.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "declared_license": "MPL-2.0 AND MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "tqdm-4.70.1.dist-info/licenses/LICENCE"
+      ]
+    },
+    {
+      "name": "typer",
+      "version": "0.29.3",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "typer-0.29.3.dist-info/licenses/LICENSE",
+        "typer/_click/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "typer-slim",
+      "version": "0.24.0",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "typer_slim-0.24.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "declared_license": "PSF-2.0",
+      "classifiers": [],
+      "license_like_paths": [
+        "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "wasabi",
+      "version": "1.1.3",
+      "declared_license": "MIT",
+      "classifiers": [],
+      "license_like_paths": [
+        "wasabi-1.1.3.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "weasel",
+      "version": "0.4.3",
+      "declared_license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_like_paths": [
+        "weasel-0.4.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "wrapt",
+      "version": "2.5.2",
+      "declared_license": "BSD-2-Clause",
+      "classifiers": [],
+      "license_like_paths": [
+        "wrapt-2.5.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.3.1",
+      "declared_license": "BSD-3-Clause",
+      "classifiers": [],
+      "license_like_paths": [
+        "click-8.3.1.dist-info/licenses/LICENSE.txt"
+      ]
+    }
+  ],
+  "license_inventory_scope": "archive filename inventory and declared metadata, not legal or native dependency clearance",
+  "model_wheel_excluded_from_osv": true
+}

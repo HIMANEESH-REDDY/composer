@@ -1,0 +1,67 @@
+{
+  "source_sha256": "72c53151d64f7e05af6ad4b05a1715f61baf88e4c3ed554651db36951e249100",
+  "fields": [
+    {
+      "table": "balances",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 61,
+      "end_byte": 63,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "balances",
+      "column": "received",
+      "kind": "integer",
+      "start_byte": 73,
+      "end_byte": 81,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "balances",
+      "column": "used",
+      "kind": "integer",
+      "start_byte": 91,
+      "end_byte": 95,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "computed_evidence": [
+    {
+      "start_byte": 149,
+      "end_byte": 198,
+      "field": {
+        "table": "balances",
+        "name": "total",
+        "left": "received",
+        "operation": "add",
+        "right": "used"
+      }
+    },
+    {
+      "start_byte": 199,
+      "end_byte": 253,
+      "field": {
+        "table": "balances",
+        "name": "remaining",
+        "left": "received",
+        "operation": "subtract",
+        "right": "used"
+      }
+    }
+  ],
+  "audit": {
+    "r0_35": "supported",
+    "r149_198": "supported",
+    "r199_253": "supported",
+    "r254_281": "supported",
+    "r36_97": "supported",
+    "r98_148": "supported"
+  }
+}

@@ -1,0 +1,2542 @@
+{
+  "scope": "One exact owner-authorized isolated requirements-driven construction trial 03; published and retained after independent audit; development acceptance only",
+  "verified_base_commit": "4df99d541f4387adf27bcb6c516e609e7d94e57f",
+  "authorization_packet_sha256": "73ab20d209609f5f9e1a1d6a184b3adeef9637bdab8d29e4b3b93c55b73d4446",
+  "authorization_receipt_sha256": "4ea139b32325870f43aaa2d6f298db18975329766ffa7c306ae326f208ec06f0",
+  "consumed_marker_sha256": "75e465b0a4000668415630403e1ba2e1688f8d61f37ff70f8ad004b612af7d69",
+  "raw_report_sha256": "d77194ec9d9e76627fb16e06ee54545d25bc08646f8b8fd3c510dded10888c00",
+  "raw_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "driver_log_sha256": "a1a5fb7a9899d34457a6c0e85bac92ab49477a3fefd79f8af1907c76709f72d9",
+  "status": "passed",
+  "native_exit": 0,
+  "runner_exit": 0,
+  "elapsed_seconds": 356.922,
+  "construction_attempts": 1,
+  "remaining_authorized_trials": 0,
+  "stage_timing": [
+    {
+      "stage": "model_api",
+      "elapsed_ms": 9180,
+      "ok": true
+    },
+    {
+      "stage": "architecture_inference",
+      "elapsed_ms": 9192,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 4683,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 4810,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5103,
+      "ok": true
+    },
+    {
+      "stage": "graph_binding",
+      "elapsed_ms": 14603,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 4603,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 1533,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 1239,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5960,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 1591,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 700,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 597,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 582,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 657,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 641,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 621,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 598,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 575,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 623,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 582,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 970,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 741,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 637,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 597,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 597,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 645,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 658,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 654,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 556,
+      "ok": true
+    },
+    {
+      "stage": "discovery",
+      "elapsed_ms": 181910,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 0,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2715,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 53,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 9662,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6480,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 17288,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 36565,
+      "ok": true
+    },
+    {
+      "stage": "component_preflight",
+      "elapsed_ms": 16711,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 0,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 4690,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 9243,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 462,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 7513,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 10381,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 33046,
+      "ok": true
+    },
+    {
+      "stage": "component_preflight",
+      "elapsed_ms": 9652,
+      "ok": true
+    },
+    {
+      "stage": "graph_verification",
+      "elapsed_ms": 53993,
+      "ok": true
+    },
+    {
+      "stage": "atomic_publication",
+      "elapsed_ms": 2,
+      "ok": true
+    }
+  ],
+  "observed": {
+    "architecture_inference_passed": true,
+    "discovery_passed": true,
+    "exact_source_acquisitions_passed": 2,
+    "source_analyses_passed": 2,
+    "dependency_provisioning_passed": 2,
+    "component_contracts_passed": 30,
+    "graph_cases_passed": 15,
+    "graph_node_outputs_passed": 30,
+    "published": true,
+    "retained_application": true,
+    "manual_component_catalog_supplied": false,
+    "independent_source_and_runtime_integrity_audit_passed": true,
+    "all_retained_graph_cases_rechecked_against_math_oracle": true
+  },
+  "component_contracts": [
+    {
+      "component": 0,
+      "case": 1,
+      "input": {
+        "a": 48,
+        "b": 80
+      },
+      "output": {
+        "tick": 16
+      }
+    },
+    {
+      "component": 0,
+      "case": 2,
+      "input": {
+        "a": 45,
+        "b": 75
+      },
+      "output": {
+        "tick": 15
+      }
+    },
+    {
+      "component": 0,
+      "case": 3,
+      "input": {
+        "a": 7,
+        "b": 11
+      },
+      "output": {
+        "tick": 1
+      }
+    },
+    {
+      "component": 0,
+      "case": 4,
+      "input": {
+        "a": 81,
+        "b": 27
+      },
+      "output": {
+        "tick": 27
+      }
+    },
+    {
+      "component": 0,
+      "case": 5,
+      "input": {
+        "a": 120,
+        "b": 168
+      },
+      "output": {
+        "tick": 24
+      }
+    },
+    {
+      "component": 0,
+      "case": 6,
+      "input": {
+        "a": 256,
+        "b": 1024
+      },
+      "output": {
+        "tick": 256
+      }
+    },
+    {
+      "component": 0,
+      "case": 7,
+      "input": {
+        "a": 4294967296,
+        "b": 4294967296
+      },
+      "output": {
+        "tick": 4294967296
+      }
+    },
+    {
+      "component": 0,
+      "case": 8,
+      "input": {
+        "a": 4294967297,
+        "b": 4294967297
+      },
+      "output": {
+        "tick": 4294967297
+      }
+    },
+    {
+      "component": 0,
+      "case": 9,
+      "input": {
+        "a": 4294967298,
+        "b": 4294967298
+      },
+      "output": {
+        "tick": 4294967298
+      }
+    },
+    {
+      "component": 0,
+      "case": 10,
+      "input": {
+        "a": 4503599627370496,
+        "b": 4503599627370496
+      },
+      "output": {
+        "tick": 4503599627370496
+      }
+    },
+    {
+      "component": 0,
+      "case": 11,
+      "input": {
+        "a": 4503599627370495,
+        "b": 4503599627370495
+      },
+      "output": {
+        "tick": 4503599627370495
+      }
+    },
+    {
+      "component": 0,
+      "case": 12,
+      "input": {
+        "a": 9007199254740991,
+        "b": 9007199254740991
+      },
+      "output": {
+        "tick": 9007199254740991
+      }
+    },
+    {
+      "component": 0,
+      "case": 13,
+      "input": {
+        "a": 4294967296,
+        "b": 8589934592
+      },
+      "output": {
+        "tick": 4294967296
+      }
+    },
+    {
+      "component": 0,
+      "case": 14,
+      "input": {
+        "a": 4294967297,
+        "b": 8589934594
+      },
+      "output": {
+        "tick": 4294967297
+      }
+    },
+    {
+      "component": 0,
+      "case": 15,
+      "input": {
+        "a": 9007199254740991,
+        "b": 9007199254740990
+      },
+      "output": {
+        "tick": 1
+      }
+    },
+    {
+      "component": 1,
+      "case": 1,
+      "input": {
+        "tick": 16
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 2,
+      "input": {
+        "tick": 15
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 3,
+      "input": {
+        "tick": 1
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 4,
+      "input": {
+        "tick": 27
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 5,
+      "input": {
+        "tick": 24
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 6,
+      "input": {
+        "tick": 256
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 7,
+      "input": {
+        "tick": 4294967296
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 8,
+      "input": {
+        "tick": 4294967297
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 9,
+      "input": {
+        "tick": 4294967298
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 10,
+      "input": {
+        "tick": 4503599627370496
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 11,
+      "input": {
+        "tick": 4503599627370495
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 12,
+      "input": {
+        "tick": 9007199254740991
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 13,
+      "input": {
+        "tick": 4294967296
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 14,
+      "input": {
+        "tick": 4294967297
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 15,
+      "input": {
+        "tick": 1
+      },
+      "output": {
+        "binary": true
+      }
+    }
+  ],
+  "graph_nodes": [
+    {
+      "component": 0,
+      "case": 1,
+      "input": {
+        "a": 48,
+        "b": 80
+      },
+      "output": {
+        "tick": 16
+      }
+    },
+    {
+      "component": 0,
+      "case": 2,
+      "input": {
+        "a": 45,
+        "b": 75
+      },
+      "output": {
+        "tick": 15
+      }
+    },
+    {
+      "component": 0,
+      "case": 3,
+      "input": {
+        "a": 7,
+        "b": 11
+      },
+      "output": {
+        "tick": 1
+      }
+    },
+    {
+      "component": 0,
+      "case": 4,
+      "input": {
+        "a": 81,
+        "b": 27
+      },
+      "output": {
+        "tick": 27
+      }
+    },
+    {
+      "component": 0,
+      "case": 5,
+      "input": {
+        "a": 120,
+        "b": 168
+      },
+      "output": {
+        "tick": 24
+      }
+    },
+    {
+      "component": 0,
+      "case": 6,
+      "input": {
+        "a": 256,
+        "b": 1024
+      },
+      "output": {
+        "tick": 256
+      }
+    },
+    {
+      "component": 0,
+      "case": 7,
+      "input": {
+        "a": 4294967296,
+        "b": 4294967296
+      },
+      "output": {
+        "tick": 4294967296
+      }
+    },
+    {
+      "component": 0,
+      "case": 8,
+      "input": {
+        "a": 4294967297,
+        "b": 4294967297
+      },
+      "output": {
+        "tick": 4294967297
+      }
+    },
+    {
+      "component": 0,
+      "case": 9,
+      "input": {
+        "a": 4294967298,
+        "b": 4294967298
+      },
+      "output": {
+        "tick": 4294967298
+      }
+    },
+    {
+      "component": 0,
+      "case": 10,
+      "input": {
+        "a": 4503599627370496,
+        "b": 4503599627370496
+      },
+      "output": {
+        "tick": 4503599627370496
+      }
+    },
+    {
+      "component": 0,
+      "case": 11,
+      "input": {
+        "a": 4503599627370495,
+        "b": 4503599627370495
+      },
+      "output": {
+        "tick": 4503599627370495
+      }
+    },
+    {
+      "component": 0,
+      "case": 12,
+      "input": {
+        "a": 9007199254740991,
+        "b": 9007199254740991
+      },
+      "output": {
+        "tick": 9007199254740991
+      }
+    },
+    {
+      "component": 0,
+      "case": 13,
+      "input": {
+        "a": 4294967296,
+        "b": 8589934592
+      },
+      "output": {
+        "tick": 4294967296
+      }
+    },
+    {
+      "component": 0,
+      "case": 14,
+      "input": {
+        "a": 4294967297,
+        "b": 8589934594
+      },
+      "output": {
+        "tick": 4294967297
+      }
+    },
+    {
+      "component": 0,
+      "case": 15,
+      "input": {
+        "a": 9007199254740991,
+        "b": 9007199254740990
+      },
+      "output": {
+        "tick": 1
+      }
+    },
+    {
+      "component": 1,
+      "case": 1,
+      "input": {
+        "tick": 16
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 2,
+      "input": {
+        "tick": 15
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 3,
+      "input": {
+        "tick": 1
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 4,
+      "input": {
+        "tick": 27
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 5,
+      "input": {
+        "tick": 24
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 6,
+      "input": {
+        "tick": 256
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 7,
+      "input": {
+        "tick": 4294967296
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 8,
+      "input": {
+        "tick": 4294967297
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 9,
+      "input": {
+        "tick": 4294967298
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 10,
+      "input": {
+        "tick": 4503599627370496
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 11,
+      "input": {
+        "tick": 4503599627370495
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 12,
+      "input": {
+        "tick": 9007199254740991
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 13,
+      "input": {
+        "tick": 4294967296
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 14,
+      "input": {
+        "tick": 4294967297
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 15,
+      "input": {
+        "tick": 1
+      },
+      "output": {
+        "binary": true
+      }
+    }
+  ],
+  "graph_case_results": [
+    {
+      "case": 1,
+      "a": 48,
+      "b": 80,
+      "tick": 16,
+      "binary": true
+    },
+    {
+      "case": 2,
+      "a": 45,
+      "b": 75,
+      "tick": 15,
+      "binary": false
+    },
+    {
+      "case": 3,
+      "a": 7,
+      "b": 11,
+      "tick": 1,
+      "binary": true
+    },
+    {
+      "case": 4,
+      "a": 81,
+      "b": 27,
+      "tick": 27,
+      "binary": false
+    },
+    {
+      "case": 5,
+      "a": 120,
+      "b": 168,
+      "tick": 24,
+      "binary": false
+    },
+    {
+      "case": 6,
+      "a": 256,
+      "b": 1024,
+      "tick": 256,
+      "binary": true
+    },
+    {
+      "case": 7,
+      "a": 4294967296,
+      "b": 4294967296,
+      "tick": 4294967296,
+      "binary": true
+    },
+    {
+      "case": 8,
+      "a": 4294967297,
+      "b": 4294967297,
+      "tick": 4294967297,
+      "binary": false
+    },
+    {
+      "case": 9,
+      "a": 4294967298,
+      "b": 4294967298,
+      "tick": 4294967298,
+      "binary": false
+    },
+    {
+      "case": 10,
+      "a": 4503599627370496,
+      "b": 4503599627370496,
+      "tick": 4503599627370496,
+      "binary": true
+    },
+    {
+      "case": 11,
+      "a": 4503599627370495,
+      "b": 4503599627370495,
+      "tick": 4503599627370495,
+      "binary": false
+    },
+    {
+      "case": 12,
+      "a": 9007199254740991,
+      "b": 9007199254740991,
+      "tick": 9007199254740991,
+      "binary": false
+    },
+    {
+      "case": 13,
+      "a": 4294967296,
+      "b": 8589934592,
+      "tick": 4294967296,
+      "binary": true
+    },
+    {
+      "case": 14,
+      "a": 4294967297,
+      "b": 8589934594,
+      "tick": 4294967297,
+      "binary": false
+    },
+    {
+      "case": 15,
+      "a": 9007199254740991,
+      "b": 9007199254740990,
+      "tick": 1,
+      "binary": true
+    }
+  ],
+  "capsules": [
+    {
+      "component": 0,
+      "source": [
+        "https://github.com/nitrobrain/gcd-calculator.git",
+        "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "src/gcd_calculator/gcd.py"
+      ],
+      "manifest_sha256": "3fcb5e049fa779520924d412b704d98398702ee3aab0f10f2781e438cf2315eb",
+      "files_verified": 5
+    },
+    {
+      "component": 1,
+      "source": [
+        "https://github.com/trekhleb/javascript-algorithms.git",
+        "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+        "src/algorithms/math/is-power-of-two/isPowerOfTwo.js"
+      ],
+      "manifest_sha256": "0f68257f65fe4911aaa34d24a049b661d688f84878a8b0de9fab9127f4289c4c",
+      "files_verified": 4
+    }
+  ],
+  "retained_publication": {
+    "relative_to_trial_directory": "bundles/sampling-sync-kdn145ut/published",
+    "file_count": 264,
+    "total_bytes": 208088,
+    "inventory_sha256": "a28b34272bfce16790cea96cdda92fbda1b7390009855e516055a752f363a1ad",
+    "file_inventory": [
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-1-request/input.json",
+        "bytes": 15,
+        "sha256": "3be1a1e8c6d9ba3b0795a566a8b3f936c31a7c16405edc6ffb62705556a8f8fe"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-10-request/input.json",
+        "bytes": 43,
+        "sha256": "34e65eee2cb52b02ef6d530259c8f6c6fa2d200c3259d2178073b7008c064411"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-11-request/input.json",
+        "bytes": 43,
+        "sha256": "41900561959a8c05f8b7658315d035e0f1015b9c118242a50c75c2314b0ce60c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-12-request/input.json",
+        "bytes": 43,
+        "sha256": "e31f396c1ac112815a8843ade885bccbd27062a2f28199640e80e09b43f9cc60"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-13-request/input.json",
+        "bytes": 31,
+        "sha256": "0a2e16a80abd0972140fb37471e9fdd56e40a03780fe59fb6d2a5fd327d64e2d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-14-request/input.json",
+        "bytes": 31,
+        "sha256": "ef0c6ad5c7013cb673ee147a6a058ca0b0dd2270fe18f8cb64c20d09a5270ce8"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-15-request/input.json",
+        "bytes": 43,
+        "sha256": "3f2ca494565b5aab37013494a370d69ca21b9e29da63e2b869466cb18b0e32d9"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-2-request/input.json",
+        "bytes": 15,
+        "sha256": "17d203a6bf5c297e1a5c636327dc7dcb820268c7a652f7ea33c26fa98c88739e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-3-request/input.json",
+        "bytes": 14,
+        "sha256": "c497c246c764db1f9dd57f3f45e2e984fb755d39cb110c64160e207f0df5ef63"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-4-request/input.json",
+        "bytes": 15,
+        "sha256": "3a808e2c1779df86660b933c5c378616dfec9c51548abf537b7b8b58dc1dfcbd"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-5-request/input.json",
+        "bytes": 17,
+        "sha256": "f38b851981ae0fa1cbb6d952019d0798789502b3eb1c68d47e0cb349cf90d6ae"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-6-request/input.json",
+        "bytes": 18,
+        "sha256": "367ca3cba8d0be6d3acf5c94d62db37cc7acac12906f3448e7b3ebab8518bf32"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-7-request/input.json",
+        "bytes": 31,
+        "sha256": "eb0e414533c1d31f5d09a0672f1f0750a3f38e1ce362d31fe10760817cd17bbc"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-8-request/input.json",
+        "bytes": 31,
+        "sha256": "6ce201938207009d2e8c4d61beb522b5a3aab36bc6f8beb5781ffd02268a75d0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.contract-9-request/input.json",
+        "bytes": 31,
+        "sha256": "580c1ef1a79b50bffb68e4c477738181953826326145277a9ff20e71c1e04af1"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-1-node-0-request/input.json",
+        "bytes": 15,
+        "sha256": "3be1a1e8c6d9ba3b0795a566a8b3f936c31a7c16405edc6ffb62705556a8f8fe"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-10-node-0-request/input.json",
+        "bytes": 43,
+        "sha256": "34e65eee2cb52b02ef6d530259c8f6c6fa2d200c3259d2178073b7008c064411"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-11-node-0-request/input.json",
+        "bytes": 43,
+        "sha256": "41900561959a8c05f8b7658315d035e0f1015b9c118242a50c75c2314b0ce60c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-12-node-0-request/input.json",
+        "bytes": 43,
+        "sha256": "e31f396c1ac112815a8843ade885bccbd27062a2f28199640e80e09b43f9cc60"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-13-node-0-request/input.json",
+        "bytes": 31,
+        "sha256": "0a2e16a80abd0972140fb37471e9fdd56e40a03780fe59fb6d2a5fd327d64e2d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-14-node-0-request/input.json",
+        "bytes": 31,
+        "sha256": "ef0c6ad5c7013cb673ee147a6a058ca0b0dd2270fe18f8cb64c20d09a5270ce8"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-15-node-0-request/input.json",
+        "bytes": 43,
+        "sha256": "3f2ca494565b5aab37013494a370d69ca21b9e29da63e2b869466cb18b0e32d9"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-2-node-0-request/input.json",
+        "bytes": 15,
+        "sha256": "17d203a6bf5c297e1a5c636327dc7dcb820268c7a652f7ea33c26fa98c88739e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-3-node-0-request/input.json",
+        "bytes": 14,
+        "sha256": "c497c246c764db1f9dd57f3f45e2e984fb755d39cb110c64160e207f0df5ef63"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-4-node-0-request/input.json",
+        "bytes": 15,
+        "sha256": "3a808e2c1779df86660b933c5c378616dfec9c51548abf537b7b8b58dc1dfcbd"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-5-node-0-request/input.json",
+        "bytes": 17,
+        "sha256": "f38b851981ae0fa1cbb6d952019d0798789502b3eb1c68d47e0cb349cf90d6ae"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-6-node-0-request/input.json",
+        "bytes": 18,
+        "sha256": "367ca3cba8d0be6d3acf5c94d62db37cc7acac12906f3448e7b3ebab8518bf32"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-7-node-0-request/input.json",
+        "bytes": 31,
+        "sha256": "eb0e414533c1d31f5d09a0672f1f0750a3f38e1ce362d31fe10760817cd17bbc"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-8-node-0-request/input.json",
+        "bytes": 31,
+        "sha256": "6ce201938207009d2e8c4d61beb522b5a3aab36bc6f8beb5781ffd02268a75d0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/.graph-9-node-0-request/input.json",
+        "bytes": 31,
+        "sha256": "580c1ef1a79b50bffb68e4c477738181953826326145277a9ff20e71c1e04af1"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/capsule/context/manifests/setup.py",
+        "bytes": 672,
+        "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/capsule/licenses/LICENSE",
+        "bytes": 1072,
+        "sha256": "a3cec166a8ba31e5cbb5f34fa5e5563c5af7f1a48f0be6a1376034d57f8c1a87"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/capsule/manifest.json",
+        "bytes": 2923,
+        "sha256": "3fcb5e049fa779520924d412b704d98398702ee3aab0f10f2781e438cf2315eb"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/capsule/source/composer_library_process.py",
+        "bytes": 3335,
+        "sha256": "7521983951c6aee6568c9c4a43f88582e273251f6cdc6e9c58710021b2935baa"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/capsule/source/src/gcd_calculator/__init__.py",
+        "bytes": 49,
+        "sha256": "1af7829ca8e4059a68566bcff311bc93c998f021f8ea0b7966007ac68827014f"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/capsule/source/src/gcd_calculator/gcd.py",
+        "bytes": 81,
+        "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-1/output.json",
+        "bytes": 12,
+        "sha256": "942c32331f190b4b47afdc7b83a42cdaa6dca59eabfb32ef254dc82fad12cb9d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-1/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-10/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-10/output.json",
+        "bytes": 26,
+        "sha256": "1b3ea5350ffa89b0368e791f4ad0b35fa9df079c63a699bd72335edc19b56bd6"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-10/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-11/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-11/output.json",
+        "bytes": 26,
+        "sha256": "16a452a24f0fd1aba127c12f4ec29e4e04f6c9b493af2969d7684aa90cf629dc"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-11/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-12/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-12/output.json",
+        "bytes": 26,
+        "sha256": "459245095ba61afd3b2d249e53a1e52429166c8c614ca6f3237f78b45b0540a5"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-12/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-13/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-13/output.json",
+        "bytes": 20,
+        "sha256": "5a57be879f6d136f939f3e0ac445cd27d5c16530cadf00830d18d2feac4e35e0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-13/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-14/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-14/output.json",
+        "bytes": 20,
+        "sha256": "2d9c8f74f1d9ba5319ce6117d4f071f5ae6bb4caa678bfb48cd7012203f5bb7b"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-14/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-15/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-15/output.json",
+        "bytes": 11,
+        "sha256": "7a2aff1eefddbe29456851525e4ae03e4eae2e1fda84dacfbe62ce81d50ce503"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-15/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-2/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-2/output.json",
+        "bytes": 12,
+        "sha256": "e376913880ea758d53cb34f4f7e50609b276a64edc0701f7ffdafb0a72fd1f59"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-2/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-3/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-3/output.json",
+        "bytes": 11,
+        "sha256": "7a2aff1eefddbe29456851525e4ae03e4eae2e1fda84dacfbe62ce81d50ce503"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-3/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-4/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-4/output.json",
+        "bytes": 12,
+        "sha256": "753889032ba2637a67af55ade3ff28f2f9337fc5b9f71f113f9cf9820dbc96b0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-4/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-5/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-5/output.json",
+        "bytes": 12,
+        "sha256": "021ae90212f9eb4ddce34a0f67911eff3e7d5e5f5f3734ec51de23f48d1d2537"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-5/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-6/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-6/output.json",
+        "bytes": 13,
+        "sha256": "326f38eda2f75e5ae0ce82426b3d2c1a15e5d5528a49263f118407a7019e160c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-6/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-7/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-7/output.json",
+        "bytes": 20,
+        "sha256": "5a57be879f6d136f939f3e0ac445cd27d5c16530cadf00830d18d2feac4e35e0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-7/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-8/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-8/output.json",
+        "bytes": 20,
+        "sha256": "2d9c8f74f1d9ba5319ce6117d4f071f5ae6bb4caa678bfb48cd7012203f5bb7b"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-8/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-9/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-9/output.json",
+        "bytes": 20,
+        "sha256": "cbdfa0cbbcf5943829909004fe88cf2bd9a12695ee051c34f2237e13476fae7d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/contract-9/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-1-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-1-node-0/output.json",
+        "bytes": 12,
+        "sha256": "942c32331f190b4b47afdc7b83a42cdaa6dca59eabfb32ef254dc82fad12cb9d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-1-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-10-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-10-node-0/output.json",
+        "bytes": 26,
+        "sha256": "1b3ea5350ffa89b0368e791f4ad0b35fa9df079c63a699bd72335edc19b56bd6"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-10-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-11-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-11-node-0/output.json",
+        "bytes": 26,
+        "sha256": "16a452a24f0fd1aba127c12f4ec29e4e04f6c9b493af2969d7684aa90cf629dc"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-11-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-12-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-12-node-0/output.json",
+        "bytes": 26,
+        "sha256": "459245095ba61afd3b2d249e53a1e52429166c8c614ca6f3237f78b45b0540a5"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-12-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-13-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-13-node-0/output.json",
+        "bytes": 20,
+        "sha256": "5a57be879f6d136f939f3e0ac445cd27d5c16530cadf00830d18d2feac4e35e0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-13-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-14-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-14-node-0/output.json",
+        "bytes": 20,
+        "sha256": "2d9c8f74f1d9ba5319ce6117d4f071f5ae6bb4caa678bfb48cd7012203f5bb7b"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-14-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-15-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-15-node-0/output.json",
+        "bytes": 11,
+        "sha256": "7a2aff1eefddbe29456851525e4ae03e4eae2e1fda84dacfbe62ce81d50ce503"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-15-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-2-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-2-node-0/output.json",
+        "bytes": 12,
+        "sha256": "e376913880ea758d53cb34f4f7e50609b276a64edc0701f7ffdafb0a72fd1f59"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-2-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-3-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-3-node-0/output.json",
+        "bytes": 11,
+        "sha256": "7a2aff1eefddbe29456851525e4ae03e4eae2e1fda84dacfbe62ce81d50ce503"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-3-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-4-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-4-node-0/output.json",
+        "bytes": 12,
+        "sha256": "753889032ba2637a67af55ade3ff28f2f9337fc5b9f71f113f9cf9820dbc96b0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-4-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-5-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-5-node-0/output.json",
+        "bytes": 12,
+        "sha256": "021ae90212f9eb4ddce34a0f67911eff3e7d5e5f5f3734ec51de23f48d1d2537"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-5-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-6-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-6-node-0/output.json",
+        "bytes": 13,
+        "sha256": "326f38eda2f75e5ae0ce82426b3d2c1a15e5d5528a49263f118407a7019e160c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-6-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-7-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-7-node-0/output.json",
+        "bytes": 20,
+        "sha256": "5a57be879f6d136f939f3e0ac445cd27d5c16530cadf00830d18d2feac4e35e0"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-7-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-8-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-8-node-0/output.json",
+        "bytes": 20,
+        "sha256": "2d9c8f74f1d9ba5319ce6117d4f071f5ae6bb4caa678bfb48cd7012203f5bb7b"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-8-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-9-node-0/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-9-node-0/output.json",
+        "bytes": 20,
+        "sha256": "cbdfa0cbbcf5943829909004fe88cf2bd9a12695ee051c34f2237e13476fae7d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/graph-9-node-0/stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/runtime/composer_library_process.py",
+        "bytes": 3335,
+        "sha256": "7521983951c6aee6568c9c4a43f88582e273251f6cdc6e9c58710021b2935baa"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/runtime/setup.py",
+        "bytes": 672,
+        "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/runtime/src/gcd_calculator/__init__.py",
+        "bytes": 49,
+        "sha256": "1af7829ca8e4059a68566bcff311bc93c998f021f8ea0b7966007ac68827014f"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-0/runtime/src/gcd_calculator/gcd.py",
+        "bytes": 81,
+        "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-1-request/input.json",
+        "bytes": 11,
+        "sha256": "d2509ac0ab1549d433a8205e8d3c4d1cff6cdb427c7876cad26cad212c464f38"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-10-request/input.json",
+        "bytes": 25,
+        "sha256": "c34adf4a8399a9897738b1d7e99cc81d924d991239bdbe0d041bf122a20ed19d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-11-request/input.json",
+        "bytes": 25,
+        "sha256": "58868e9375fa697ae6993413c14ecad28904d8c54c2a9e2dcebae136483e3e0e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-12-request/input.json",
+        "bytes": 25,
+        "sha256": "385942fe269dc6f9c8c29793a5d5ad55858b0539ccf17b532893ba3600829540"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-13-request/input.json",
+        "bytes": 19,
+        "sha256": "a9cf0d1845f3b6fbcdd71dd8a2dc84b1b32d50749a653a5d6e25e014ffd69cba"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-14-request/input.json",
+        "bytes": 19,
+        "sha256": "db373c3939283539900924ec9b44bbf91b784c4ea417d1f9d59e9856d1e7bc4f"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-15-request/input.json",
+        "bytes": 10,
+        "sha256": "b66af75e10be46aa4c5e6b6373bc678f9b6e129fd7693f57182e7af144161a28"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-2-request/input.json",
+        "bytes": 11,
+        "sha256": "3451eddaa2edafcc505211f3dc261231b9f6cfcdd046bc9165e226e2e06c4d71"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-3-request/input.json",
+        "bytes": 10,
+        "sha256": "b66af75e10be46aa4c5e6b6373bc678f9b6e129fd7693f57182e7af144161a28"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-4-request/input.json",
+        "bytes": 11,
+        "sha256": "0c88d201e8ab7a17fdc1de97df2c12fcd0e1bbfac8ca5829884d36fe1901eb0b"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-5-request/input.json",
+        "bytes": 11,
+        "sha256": "820cce41cf52a9fa6d771c57b93461ce4796d9de76310f659b1a03f63e1e7c64"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-6-request/input.json",
+        "bytes": 12,
+        "sha256": "fd71068979468b53da30262ac7ce198207afbb90771a190ddc591e5c9ab6d806"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-7-request/input.json",
+        "bytes": 19,
+        "sha256": "a9cf0d1845f3b6fbcdd71dd8a2dc84b1b32d50749a653a5d6e25e014ffd69cba"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-8-request/input.json",
+        "bytes": 19,
+        "sha256": "db373c3939283539900924ec9b44bbf91b784c4ea417d1f9d59e9856d1e7bc4f"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.contract-9-request/input.json",
+        "bytes": 19,
+        "sha256": "ddc4752a8e469b7eccf661563bf2f4ed7f2ad203bcd32a192d1eecbc13c7c599"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-1-node-1-request/input.json",
+        "bytes": 11,
+        "sha256": "d2509ac0ab1549d433a8205e8d3c4d1cff6cdb427c7876cad26cad212c464f38"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-10-node-1-request/input.json",
+        "bytes": 25,
+        "sha256": "c34adf4a8399a9897738b1d7e99cc81d924d991239bdbe0d041bf122a20ed19d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-11-node-1-request/input.json",
+        "bytes": 25,
+        "sha256": "58868e9375fa697ae6993413c14ecad28904d8c54c2a9e2dcebae136483e3e0e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-12-node-1-request/input.json",
+        "bytes": 25,
+        "sha256": "385942fe269dc6f9c8c29793a5d5ad55858b0539ccf17b532893ba3600829540"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-13-node-1-request/input.json",
+        "bytes": 19,
+        "sha256": "a9cf0d1845f3b6fbcdd71dd8a2dc84b1b32d50749a653a5d6e25e014ffd69cba"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-14-node-1-request/input.json",
+        "bytes": 19,
+        "sha256": "db373c3939283539900924ec9b44bbf91b784c4ea417d1f9d59e9856d1e7bc4f"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-15-node-1-request/input.json",
+        "bytes": 10,
+        "sha256": "b66af75e10be46aa4c5e6b6373bc678f9b6e129fd7693f57182e7af144161a28"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-2-node-1-request/input.json",
+        "bytes": 11,
+        "sha256": "3451eddaa2edafcc505211f3dc261231b9f6cfcdd046bc9165e226e2e06c4d71"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-3-node-1-request/input.json",
+        "bytes": 10,
+        "sha256": "b66af75e10be46aa4c5e6b6373bc678f9b6e129fd7693f57182e7af144161a28"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-4-node-1-request/input.json",
+        "bytes": 11,
+        "sha256": "0c88d201e8ab7a17fdc1de97df2c12fcd0e1bbfac8ca5829884d36fe1901eb0b"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-5-node-1-request/input.json",
+        "bytes": 11,
+        "sha256": "820cce41cf52a9fa6d771c57b93461ce4796d9de76310f659b1a03f63e1e7c64"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-6-node-1-request/input.json",
+        "bytes": 12,
+        "sha256": "fd71068979468b53da30262ac7ce198207afbb90771a190ddc591e5c9ab6d806"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-7-node-1-request/input.json",
+        "bytes": 19,
+        "sha256": "a9cf0d1845f3b6fbcdd71dd8a2dc84b1b32d50749a653a5d6e25e014ffd69cba"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-8-node-1-request/input.json",
+        "bytes": 19,
+        "sha256": "db373c3939283539900924ec9b44bbf91b784c4ea417d1f9d59e9856d1e7bc4f"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/.graph-9-node-1-request/input.json",
+        "bytes": 19,
+        "sha256": "ddc4752a8e469b7eccf661563bf2f4ed7f2ad203bcd32a192d1eecbc13c7c599"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/capsule/context/manifests/package.json",
+        "bytes": 1408,
+        "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/capsule/licenses/LICENSE",
+        "bytes": 1083,
+        "sha256": "fa87ec64a7ecbf02d8c195e8fef346c09d234857abdf5b084955a1fb7f8c15ad"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/capsule/manifest.json",
+        "bytes": 2689,
+        "sha256": "0f68257f65fe4911aaa34d24a049b661d688f84878a8b0de9fab9127f4289c4c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/capsule/source/composer_library_process.cjs",
+        "bytes": 1575,
+        "sha256": "0ec3e6203406a8fa9c0959e2f8489ecad56192acb33c88b5b2bb69f7edcc33a8"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/capsule/source/src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+        "bytes": 573,
+        "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-10/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-10/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-10/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-11/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-11/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-11/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-12/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-12/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-12/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-13/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-13/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-13/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-14/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-14/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-14/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-15/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-15/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-15/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-2/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-2/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-2/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-3/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-3/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-3/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-4/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-4/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-4/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-5/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-5/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-5/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-6/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-6/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-6/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-7/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-7/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-7/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-8/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-8/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-8/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-9/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-9/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/contract-9/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-1-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-1-node-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-1-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-10-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-10-node-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-10-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-11-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-11-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-11-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-12-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-12-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-12-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-13-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-13-node-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-13-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-14-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-14-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-14-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-15-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-15-node-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-15-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-2-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-2-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-2-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-3-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-3-node-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-3-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-4-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-4-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-4-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-5-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-5-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-5-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-6-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-6-node-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-6-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-7-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-7-node-1/output.json",
+        "bytes": 15,
+        "sha256": "ece3096d8d62137db2a4d429452b7c60ffd264967b8ce003aad1bc5f0f82884e"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-7-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-8-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-8-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-8-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-9-node-1/docker.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-9-node-1/output.json",
+        "bytes": 16,
+        "sha256": "b0a5f79e83f4c55f20da193d96fa5ad5c0a0ac20dd18d787c3dd95aa3844a73c"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/graph-9-node-1/stderr.log",
+        "bytes": 420,
+        "sha256": "329aea9e698b79ea2b5688024db7d5e2a75296a6f2e9ac6580b81bd404470b6d"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/runtime/composer_library_process.cjs",
+        "bytes": 1575,
+        "sha256": "0ec3e6203406a8fa9c0959e2f8489ecad56192acb33c88b5b2bb69f7edcc33a8"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/runtime/package.json",
+        "bytes": 1408,
+        "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308"
+      },
+      {
+        "path": "application/.composer/polyglot/components/discovered-process-1/runtime/src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+        "bytes": 573,
+        "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a"
+      },
+      {
+        "path": "application/.composer/polyglot/evidence.json",
+        "bytes": 2985,
+        "sha256": "1afc9939a73571d42f73bc9296e926c01f63f34be7a6bdf6dfd68ac6a9b52934"
+      },
+      {
+        "path": "application/README.md",
+        "bytes": 413,
+        "sha256": "4a78efeb99a9c2d2eea868c204c99305a35be7a08073e457c46bef26faee2b65"
+      },
+      {
+        "path": "architecture-plan.json",
+        "bytes": 130926,
+        "sha256": "c8c83145cc33d2b2adfa8e5cabb6c52bb28473dd25780519340df86df9f19636"
+      },
+      {
+        "path": "composer-construction-evidence.json",
+        "bytes": 8921,
+        "sha256": "c730b3accaf7d8ed9a5c23d7075f3eea19ae6e23ba27d545f85a5701dc162229"
+      },
+      {
+        "path": "development-authorization.json",
+        "bytes": 439,
+        "sha256": "e64a42134b8c071b17b9115b131f704245c57b06986ddba71647df71a0c033d9"
+      },
+      {
+        "path": "polyglot-graph-model.json",
+        "bytes": 26329,
+        "sha256": "de99515786c507da634bef10b15ba15d1d618dce47fd9e7b953a46dd29a33713"
+      }
+    ]
+  },
+  "native_acceptance_flags": {
+    "application_kind": "inferred-polyglot-graph",
+    "application_bundle_verified": true,
+    "architecture_decisions_verified": 0,
+    "whole_architecture_verified": false,
+    "unverified_architecture_decisions": [
+      "product-contract-boundary",
+      "product-contract-contract",
+      "product-contract-state",
+      "product-contract-failure",
+      "product-contract-security",
+      "product-contract-observability",
+      "product-contract-performance",
+      "product-contract-acceptance",
+      "architecture-boundaries-boundary",
+      "architecture-boundaries-contract",
+      "architecture-boundaries-state",
+      "architecture-boundaries-failure",
+      "architecture-boundaries-security",
+      "architecture-boundaries-observability",
+      "architecture-boundaries-performance",
+      "architecture-boundaries-acceptance",
+      "configuration-boundary",
+      "configuration-contract",
+      "configuration-state",
+      "configuration-failure",
+      "configuration-security",
+      "configuration-observability",
+      "configuration-performance",
+      "configuration-acceptance",
+      "data-model-boundary",
+      "data-model-contract",
+      "data-model-state",
+      "data-model-failure",
+      "data-model-security",
+      "data-model-observability",
+      "data-model-performance",
+      "data-model-acceptance",
+      "api-boundary-boundary",
+      "api-boundary-contract",
+      "api-boundary-state",
+      "api-boundary-failure",
+      "api-boundary-security",
+      "api-boundary-observability",
+      "api-boundary-performance",
+      "api-boundary-acceptance",
+      "state-management-boundary",
+      "state-management-contract",
+      "state-management-state",
+      "state-management-failure",
+      "state-management-security",
+      "state-management-observability",
+      "state-management-performance",
+      "state-management-acceptance",
+      "error-handling-boundary",
+      "error-handling-contract",
+      "error-handling-state",
+      "error-handling-failure",
+      "error-handling-security",
+      "error-handling-observability",
+      "error-handling-performance",
+      "error-handling-acceptance",
+      "security-boundary",
+      "security-contract",
+      "security-state",
+      "security-failure",
+      "security-security",
+      "security-observability",
+      "security-performance",
+      "security-acceptance",
+      "observability-boundary",
+      "observability-contract",
+      "observability-state",
+      "observability-failure",
+      "observability-security",
+      "observability-observability",
+      "observability-performance",
+      "observability-acceptance",
+      "performance-boundary",
+      "performance-contract",
+      "performance-state",
+      "performance-failure",
+      "performance-security",
+      "performance-observability",
+      "performance-performance",
+      "performance-acceptance",
+      "testing-boundary",
+      "testing-contract",
+      "testing-state",
+      "testing-failure",
+      "testing-security",
+      "testing-observability",
+      "testing-performance",
+      "testing-acceptance",
+      "build-system-boundary",
+      "build-system-contract",
+      "build-system-state",
+      "build-system-failure",
+      "build-system-security",
+      "build-system-observability",
+      "build-system-performance",
+      "build-system-acceptance",
+      "release-boundary",
+      "release-contract",
+      "release-state",
+      "release-failure",
+      "release-security",
+      "release-observability",
+      "release-performance",
+      "release-acceptance",
+      "operations-boundary",
+      "operations-contract",
+      "operations-state",
+      "operations-failure",
+      "operations-security",
+      "operations-observability",
+      "operations-performance",
+      "operations-acceptance",
+      "documentation-boundary",
+      "documentation-contract",
+      "documentation-state",
+      "documentation-failure",
+      "documentation-security",
+      "documentation-observability",
+      "documentation-performance",
+      "documentation-acceptance",
+      "inferred-gcd-compute-boundary",
+      "inferred-gcd-compute-contract",
+      "inferred-gcd-compute-state",
+      "inferred-gcd-compute-failure",
+      "inferred-gcd-compute-security",
+      "inferred-gcd-compute-observability",
+      "inferred-gcd-compute-performance",
+      "inferred-gcd-compute-acceptance",
+      "inferred-gcd-is-power-of-two-boundary",
+      "inferred-gcd-is-power-of-two-contract",
+      "inferred-gcd-is-power-of-two-state",
+      "inferred-gcd-is-power-of-two-failure",
+      "inferred-gcd-is-power-of-two-security",
+      "inferred-gcd-is-power-of-two-observability",
+      "inferred-gcd-is-power-of-two-performance",
+      "inferred-gcd-is-power-of-two-acceptance"
+    ],
+    "published": true
+  },
+  "prior_failed_trials": [
+    1,
+    2
+  ],
+  "independent_release_certified": false,
+  "limitations": [
+    "One successful sampling-sync construction trial, not three repeatability runs.",
+    "The retained publication is an isolated Python/JavaScript process graph bundle; no hosted deployment, GUI, or independent production release certification.",
+    "Post-retention audit is read-only; no additional upstream callable execution or construction performed.",
+    "The first retained-path audit failed because a nested JavaScript source path was 263 characters. Extended Windows path syntax allowed the identical unchanged audit to complete; ordinary long-path access remains a usability issue.",
+    "Acceptance is bounded to the 15 frozen graph cases and 30 component contracts, not arbitrary inputs or all possible applications.",
+    "Historical trial 02 exception was not recovered; trial 03 proves the corrected path works for this reviewed source pair."
+  ]
+}

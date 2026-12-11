@@ -1,0 +1,29 @@
+﻿{
+    "source_revision":  "ac6efe9dc89a1e0c5fbc5566519b5bdb7d519982",
+    "command":  "cargo test --workspace --locked --offline -j 1",
+    "platform":  "Windows",
+    "elapsed_seconds":  285.3887411,
+    "exit_code":  0,
+    "passed":  672,
+    "failed":  0,
+    "ignored":  147,
+    "test_result_sections":  59,
+    "workspace_members":  7,
+    "resolved_packages":  167,
+    "format_check_exit":  0,
+    "locked_metadata_exit":  0,
+    "test_log_sha256":  "d88e22ea3693405d5d3dc5a7fe95e12c5e56cc7820f86ebc3615dbb3c36646e0",
+    "cargo_lock_sha256":  "b7350f86ee710d93d8bc62a0ee544ebdaf094761339abfbadea52cf468f31b3d",
+    "warnings":  [
+                     "Four unused-code warnings in native_cv01_receipts integration test"
+                 ],
+    "limitations":  [
+                        "Default workspace tests only; opt-in ignored tests not run",
+                        "Not a release build or clean-machine installer qualification",
+                        "No new external source construction or application acceptance"
+                    ],
+    "production_source_changed":  false,
+    "dependency_pins_changed":  false,
+    "new_upstream_execution":  false,
+    "deployment":  false
+}

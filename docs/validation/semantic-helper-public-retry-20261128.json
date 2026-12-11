@@ -1,0 +1,509 @@
+{
+    "cases":  [
+                  {
+                      "target":  "version_check",
+                      "target_sha":  "d77ef9f27cc336719b2d839d09ee6635dd22f758",
+                      "domain":  "approximate matching",
+                      "query":  "Return a similarity in the unit interval based on the fewest insertions, deletions and substitutions",
+                      "expected_package":  "strsim",
+                      "expected_symbol":  "normalized_levenshtein",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "compiler_admission":  [
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  3.4432561,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro_winkler",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.8406992,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "sorensen_dice",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.6371055,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "normalized_levenshtein",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.8010568,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 }
+                                             ],
+                      "ranking":  [
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "normalized_levenshtein",
+                                          "score":  -3.5297813415527344,
+                                          "embedding_score":  0.2943982481956482,
+                                          "reranker_logit":  -3.5297813415527344,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro",
+                                          "score":  -4.050075531005859,
+                                          "embedding_score":  0.3218228220939636,
+                                          "reranker_logit":  -4.050075531005859,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "sorensen_dice",
+                                          "score":  -6.864512920379639,
+                                          "embedding_score":  0.285163015127182,
+                                          "reranker_logit":  -6.864512920379639,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro_winkler",
+                                          "score":  -8.030248641967773,
+                                          "embedding_score":  0.2436560094356537,
+                                          "reranker_logit":  -8.030248641967773,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "normalized_levenshtein",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "normalized_levenshtein"
+                  },
+                  {
+                      "target":  "version_check",
+                      "target_sha":  "d77ef9f27cc336719b2d839d09ee6635dd22f758",
+                      "domain":  "approximate matching",
+                      "query":  "Match nearby characters while accounting for transpositions without a prefix bonus",
+                      "expected_package":  "strsim",
+                      "expected_symbol":  "jaro",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "compiler_admission":  [
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  3.1629729,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro_winkler",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.6459274,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "sorensen_dice",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.2166522,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "normalized_levenshtein",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.2410932,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 }
+                                             ],
+                      "ranking":  [
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro",
+                                          "score":  -10.186849594116213,
+                                          "embedding_score":  0.21763956546783447,
+                                          "reranker_logit":  -10.186849594116213,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro_winkler",
+                                          "score":  -10.984458923339844,
+                                          "embedding_score":  0.25690019130706787,
+                                          "reranker_logit":  -10.984458923339844,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "normalized_levenshtein",
+                                          "score":  -11.441176414489746,
+                                          "embedding_score":  0.18299588561058044,
+                                          "reranker_logit":  -11.441176414489746,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "sorensen_dice",
+                                          "score":  -11.474584579467772,
+                                          "embedding_score":  0.2620317339897156,
+                                          "reranker_logit":  -11.474584579467772,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "jaro",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "jaro"
+                  },
+                  {
+                      "target":  "version_check",
+                      "target_sha":  "d77ef9f27cc336719b2d839d09ee6635dd22f758",
+                      "domain":  "data integrity",
+                      "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                      "expected_package":  "crc32fast",
+                      "expected_symbol":  "hash",
+                      "ranking_pass":  false,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "compiler_admission":  [
+                                                 {
+                                                     "package":  "adler2",
+                                                     "symbol":  "adler32_slice",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.0423836,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "crc32fast",
+                                                     "symbol":  "hash",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  2.6428004,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 }
+                                             ],
+                      "ranking":  [
+                                      {
+                                          "package":  "adler2",
+                                          "symbol":  "adler32_slice",
+                                          "score":  -9.78509521484375,
+                                          "embedding_score":  0.31761056184768677,
+                                          "reranker_logit":  -9.78509521484375,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "crc32fast",
+                                          "symbol":  "hash",
+                                          "score":  -10.248867988586426,
+                                          "embedding_score":  0.3432243764400482,
+                                          "reranker_logit":  -10.248867988586426,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "adler2",
+                                           "version":  "2.0.1",
+                                           "public_symbol":  "adler32_slice",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "crc32fast",
+                                           "version":  "1.5.5",
+                                           "public_symbol":  "hash",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "hash"
+                  },
+                  {
+                      "target":  "either",
+                      "target_sha":  "1e4326df5972eb4a0ced66cb3b67fa0c5aca8493",
+                      "domain":  "approximate matching",
+                      "query":  "Return a similarity in the unit interval based on the fewest insertions, deletions and substitutions",
+                      "expected_package":  "strsim",
+                      "expected_symbol":  "normalized_levenshtein",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "compiler_admission":  [
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  8.3735672,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro_winkler",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  10.6477567,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "sorensen_dice",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  9.7883155,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "normalized_levenshtein",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  9.7795428,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 }
+                                             ],
+                      "ranking":  [
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "normalized_levenshtein",
+                                          "score":  -3.5297813415527344,
+                                          "embedding_score":  0.2943982481956482,
+                                          "reranker_logit":  -3.5297813415527344,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro",
+                                          "score":  -4.050075531005859,
+                                          "embedding_score":  0.3218228220939636,
+                                          "reranker_logit":  -4.050075531005859,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "sorensen_dice",
+                                          "score":  -6.864512920379639,
+                                          "embedding_score":  0.285163015127182,
+                                          "reranker_logit":  -6.864512920379639,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro_winkler",
+                                          "score":  -8.030248641967773,
+                                          "embedding_score":  0.2436560094356537,
+                                          "reranker_logit":  -8.030248641967773,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "normalized_levenshtein",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "normalized_levenshtein"
+                  },
+                  {
+                      "target":  "either",
+                      "target_sha":  "1e4326df5972eb4a0ced66cb3b67fa0c5aca8493",
+                      "domain":  "approximate matching",
+                      "query":  "Match nearby characters while accounting for transpositions without a prefix bonus",
+                      "expected_package":  "strsim",
+                      "expected_symbol":  "jaro",
+                      "ranking_pass":  true,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "compiler_admission":  [
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  7.2889889,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "jaro_winkler",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  7.3329711,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "sorensen_dice",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  9.6921255,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "strsim",
+                                                     "symbol":  "normalized_levenshtein",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  9.6548296,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 }
+                                             ],
+                      "ranking":  [
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro",
+                                          "score":  -10.186849594116213,
+                                          "embedding_score":  0.21763956546783447,
+                                          "reranker_logit":  -10.186849594116213,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "jaro_winkler",
+                                          "score":  -10.984458923339844,
+                                          "embedding_score":  0.25690019130706787,
+                                          "reranker_logit":  -10.984458923339844,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "normalized_levenshtein",
+                                          "score":  -11.441176414489746,
+                                          "embedding_score":  0.18299588561058044,
+                                          "reranker_logit":  -11.441176414489746,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "strsim",
+                                          "symbol":  "sorensen_dice",
+                                          "score":  -11.474584579467772,
+                                          "embedding_score":  0.2620317339897156,
+                                          "reranker_logit":  -11.474584579467772,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "strsim",
+                                           "version":  "0.11.1",
+                                           "public_symbol":  "jaro",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "jaro"
+                  },
+                  {
+                      "target":  "either",
+                      "target_sha":  "1e4326df5972eb4a0ced66cb3b67fa0c5aca8493",
+                      "domain":  "data integrity",
+                      "query":  "Calculate the ZIP format polynomial redundancy value for a byte buffer",
+                      "expected_package":  "crc32fast",
+                      "expected_symbol":  "hash",
+                      "ranking_pass":  false,
+                      "integration_pass":  true,
+                      "exit":  0,
+                      "original_preserved":  true,
+                      "compiler_admission":  [
+                                                 {
+                                                     "package":  "adler2",
+                                                     "symbol":  "adler32_slice",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  8.385952,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 },
+                                                 {
+                                                     "package":  "crc32fast",
+                                                     "symbol":  "hash",
+                                                     "admitted":  true,
+                                                     "elapsed_seconds":  7.3107331,
+                                                     "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                                 }
+                                             ],
+                      "ranking":  [
+                                      {
+                                          "package":  "adler2",
+                                          "symbol":  "adler32_slice",
+                                          "score":  -9.78509521484375,
+                                          "embedding_score":  0.31761056184768677,
+                                          "reranker_logit":  -9.78509521484375,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      },
+                                      {
+                                          "package":  "crc32fast",
+                                          "symbol":  "hash",
+                                          "score":  -10.248867988586426,
+                                          "embedding_score":  0.3432243764400482,
+                                          "reranker_logit":  -10.248867988586426,
+                                          "source_context":  true,
+                                          "helper_context":  true
+                                      }
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "adler2",
+                                           "version":  "2.0.1",
+                                           "public_symbol":  "adler32_slice",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion `left == right` failed"
+                                       },
+                                       {
+                                           "package":  "crc32fast",
+                                           "version":  "1.5.5",
+                                           "public_symbol":  "hash",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "selected":  "hash"
+                  }
+              ],
+    "ranking_top1":  4,
+    "verified_integrations":  6,
+    "total":  6,
+    "model":  "Matthieufromparis/bge-small-code-search-v1@e1a4d1213decff82b028833a677aa2410a5c67ed",
+    "reranker":  "cross-encoder/ms-marco-MiniLM-L6-v2@233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "source_context":  false,
+    "helper_context":  true
+}

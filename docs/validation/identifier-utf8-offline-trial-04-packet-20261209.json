@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 4,
+  "constructor_revision": "25f011002c099c671df98d7d8324d9344dc1ace9",
+  "executor_sha256": "3f92bea2239a4625ae15c5bab36ca66eed22fa2ab75aa8b158db157ad6ab8734",
+  "build": {
+    "exit_code": 0,
+    "elapsed_reported": "1m 16s"
+  },
+  "tests": {
+    "repository": {
+      "passed": 21,
+      "failed": 0,
+      "ignored": 3
+    },
+    "orchestration": {
+      "passed": 335,
+      "failed": 0,
+      "ignored": 96
+    },
+    "exact_js_static": {
+      "passed": 1,
+      "failed": 0,
+      "seconds": 1.99,
+      "top_level_symbols": 12,
+      "selected_seeds": 1,
+      "binding": "sizeof",
+      "runtime_export": "default",
+      "verified_files": 3,
+      "manifest_sha256": "8b43a3dd93b4a6174ae11db90364b990ac8e21087115bd8a07c4afced82fdd77"
+    }
+  },
+  "packet_sha256": "dd1e3bd241caa1209a3b3a4bc545cde2de812890cba542f8ef2195b03c5ef831",
+  "reviews_sha256": "7f92e70ef3e16587fa9ac709b44f0215e9743f851706112daf5fad3a761caf55",
+  "reviewed_bundle_sha256": [
+    "c62d9fb7f8e0482ffbac2ac394ad0ffa675506d356a697ee3364aeedc4baf6e3",
+    "23552aa771ca0f0b09fa4336a4c55ff713c0dd35d204e610878c8619c8c2d77d"
+  ],
+  "runtime_images_verified": 2,
+  "source_pins_and_bound_files_unchanged_from_trial_3": true,
+  "prior_authorization_consumed": true,
+  "check_only_exit_code": 0,
+  "requested_construction_attempts": 1,
+  "execution_authorized": false,
+  "construction_attempts": 0,
+  "application_acceptance": {
+    "verified": 0,
+    "required": 15
+  },
+  "upstream_execution": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Frozen constructor includes reviewed export recovery and newer object-size admission guards. No new source changes in this preparation.",
+    "JavaScript runtime behavior and final independent publication audit remain unverified.",
+    "Manifest UUID and creation timestamp vary; byte reproducibility not established.",
+    "Model identity must be checked again immediately before authorized execution; network discovery remains necessary."
+  ]
+}

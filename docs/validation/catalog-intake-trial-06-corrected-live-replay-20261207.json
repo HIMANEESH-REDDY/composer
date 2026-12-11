@@ -1,0 +1,539 @@
+{
+  "scope": "Owner-authorized corrected fixture live replay of retained trial 6 application; not new construction or production certification",
+  "trial": 6,
+  "construction_report_sha256": "d6a32ff56089bf8ac8a513df42b511063c005affb47b8622a2049988ddd57b2d",
+  "construction_review_packet_sha256": "24fecc917521d03b0c0855a856ecef106d85288ea1cd1b349281cfe0c175f490",
+  "replay_request_sha256": "5bc82a798966ee547fad8e03d4e039b8129a97b3e67d81cd1ab602021b2fb934",
+  "replay_authorization_sha256": "a40f8de00bd5fca8337eea066fdc48b367f9cf7a4570eec01da3db5b416e78f2",
+  "original_fixture_sha256": "6c68414d56b01a627fe24644aad478daf3e9e243afa3f7f8df68a04d05460df8",
+  "corrected_fixture_sha256": "6ea4db376a8eee65b290a624d6cb3d9094c27185bd723f481f56f7bd15a20aba",
+  "retained_bundle": "bundles/catalog-intake-jdv42ylw/published",
+  "construction_contracts": 24,
+  "construction_graph_cases": 6,
+  "original_fresh_replay": {
+    "cases": 6,
+    "cases_passed": 5,
+    "node_executions": 24,
+    "node_outputs_passed": 22
+  },
+  "capsules": [
+    {
+      "component": 0,
+      "manifest_sha256": "269adcb86933ef6019e0d4fb522d1e4a1d7fbe802d2ebe615c53d735948614a3",
+      "upstream_files_verified": 13,
+      "generated_adapters_verified": 1,
+      "image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    {
+      "component": 1,
+      "manifest_sha256": "c575e3681cd3c8689406fc9b71e1a2f596a86be32d365609eb221e45d494aea0",
+      "upstream_files_verified": 3,
+      "generated_adapters_verified": 1,
+      "image": "sha256:cec2332ec013e8b86b0d9d9edf44657adef56ca096bf80fe4a8c699c43ef73df"
+    },
+    {
+      "component": 2,
+      "manifest_sha256": "7cf404d35735befaaff3cb9a19c077b3c6e833594c9fc5da2a9927264f68a746",
+      "upstream_files_verified": 4,
+      "generated_adapters_verified": 1,
+      "image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    {
+      "component": 3,
+      "manifest_sha256": "444646c0fca65fa8148ea7eebe88b502d46aea3063d60174fbfb958344345da0",
+      "upstream_files_verified": 3,
+      "generated_adapters_verified": 1,
+      "image": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+    }
+  ],
+  "observations": [
+    {
+      "case": 1,
+      "input": {
+        "encoded": " \t&#x4d;int &amp; Lime \r\n"
+      },
+      "expected": {
+        "0": {
+          "decoded": " \tMint & Lime \r\n"
+        },
+        "1": {
+          "trimmed": "Mint & Lime"
+        },
+        "2": {
+          "slug": "mint-lime"
+        },
+        "3": {
+          "count": 3
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 9.9714,
+          "stdout_sha256": "6b1b1e81a59b37179aebedc7f4f3cf0387572232cf216ad3e1e644337fb65ee5",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": " \tMint & Lime \r\n"
+          },
+          "component": 0,
+          "input": {
+            "encoded": " \t&#x4d;int &amp; Lime \r\n"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.8423,
+          "stdout_sha256": "fb28457ac3d0746dda2903946ae29d80880fab1804e1827053d3d242f111b83d",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "trimmed": "Mint & Lime"
+          },
+          "component": 1,
+          "input": {
+            "decoded": " \tMint & Lime \r\n"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.8168,
+          "stdout_sha256": "aa7a23d73fa0297eb28ac763ea5942985daaecdcd9f16b75aac4e05cfb1f800e",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "slug": "mint-lime"
+          },
+          "component": 2,
+          "input": {
+            "trimmed": "Mint & Lime"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7039,
+          "stdout_sha256": "0c07187ea6d064441225b3cba26a7b1e8bc702fcf332b457dae8e26892ba68a6",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "count": 3
+          },
+          "component": 3,
+          "input": {
+            "trimmed": "Mint & Lime"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "input": {
+        "encoded": "  Cr&#232;me   Br&#251;l&#233;e "
+      },
+      "expected": {
+        "0": {
+          "decoded": "  Cr\u00e8me   Br\u00fbl\u00e9e "
+        },
+        "1": {
+          "trimmed": "Cr\u00e8me   Br\u00fbl\u00e9e"
+        },
+        "2": {
+          "slug": "creme-brulee"
+        },
+        "3": {
+          "count": 2
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.0995,
+          "stdout_sha256": "7b71ecbe9233a577103236f717b1bf8be1d014ec3f7f53313c8f42105fc091c6",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": "  Cr\u00e8me   Br\u00fbl\u00e9e "
+          },
+          "component": 0,
+          "input": {
+            "encoded": "  Cr&#232;me   Br&#251;l&#233;e "
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6954,
+          "stdout_sha256": "d6af9985090d6dc71cdae32e99ab155d83b4e20dd83d3c0ba605ada2e2660df0",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "trimmed": "Cr\u00e8me   Br\u00fbl\u00e9e"
+          },
+          "component": 1,
+          "input": {
+            "decoded": "  Cr\u00e8me   Br\u00fbl\u00e9e "
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.791,
+          "stdout_sha256": "ad664bd6827837b4ca8d5b18c1070d664742a2acbe0ef4099f2f9d14c1178ed8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "slug": "creme-brulee"
+          },
+          "component": 2,
+          "input": {
+            "trimmed": "Cr\u00e8me   Br\u00fbl\u00e9e"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7484,
+          "stdout_sha256": "57413ce83ee1d989e384dfd3a82c6e2d9052a23c4204706bd2d7df11aa4c2d7c",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "count": 2
+          },
+          "component": 3,
+          "input": {
+            "trimmed": "Cr\u00e8me   Br\u00fbl\u00e9e"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "input": {
+        "encoded": "&#x20;&#9;&#10;"
+      },
+      "expected": {
+        "0": {
+          "decoded": " \t\n"
+        },
+        "1": {
+          "trimmed": ""
+        },
+        "2": {
+          "slug": ""
+        },
+        "3": {
+          "count": 0
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.0946,
+          "stdout_sha256": "9e9df5ba2c031aab0cfd20bd28680b5993a0d78a57ebd0f96f96a296f3b5a523",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": " \t\n"
+          },
+          "component": 0,
+          "input": {
+            "encoded": "&#x20;&#9;&#10;"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.707,
+          "stdout_sha256": "1004f141fe0a274e346512a1f77975a1de334b806ef198b7a81e005ec9187c5d",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "trimmed": ""
+          },
+          "component": 1,
+          "input": {
+            "decoded": " \t\n"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7961,
+          "stdout_sha256": "42224d37e3bb8ac0902dbd8622f4b5b6039945be0a038b71dea9da4bf21d1611",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "slug": ""
+          },
+          "component": 2,
+          "input": {
+            "trimmed": ""
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7031,
+          "stdout_sha256": "618de7d9f46f3f697d827a1b6d84974760d5deda62e4e592adaa3c646602a94c",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "count": 0
+          },
+          "component": 3,
+          "input": {
+            "trimmed": ""
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "input": {
+        "encoded": "  Desk&#9;Lamp  "
+      },
+      "expected": {
+        "0": {
+          "decoded": "  Desk\tLamp  "
+        },
+        "1": {
+          "trimmed": "Desk\tLamp"
+        },
+        "2": {
+          "slug": "desk-lamp"
+        },
+        "3": {
+          "count": 2
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.0302,
+          "stdout_sha256": "c841619d22d8cad650be01e989c082846290432a81a1badfff26484ee6713c7d",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": "  Desk\tLamp  "
+          },
+          "component": 0,
+          "input": {
+            "encoded": "  Desk&#9;Lamp  "
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.5998,
+          "stdout_sha256": "219305c59bafdfe182f7b5362370e921c308872f770514049845fbdfbe4d9fe7",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "trimmed": "Desk\tLamp"
+          },
+          "component": 1,
+          "input": {
+            "decoded": "  Desk\tLamp  "
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7729,
+          "stdout_sha256": "6cc1fa77b6a9fab461596242b86e6de4f64534f77a7ce0bf20ad4081d8c5e391",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "slug": "desk-lamp"
+          },
+          "component": 2,
+          "input": {
+            "trimmed": "Desk\tLamp"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6701,
+          "stdout_sha256": "57413ce83ee1d989e384dfd3a82c6e2d9052a23c4204706bd2d7df11aa4c2d7c",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "count": 2
+          },
+          "component": 3,
+          "input": {
+            "trimmed": "Desk\tLamp"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "input": {
+        "encoded": "  BOX&#45;42&#32;&#32;XL "
+      },
+      "expected": {
+        "0": {
+          "decoded": "  BOX-42  XL "
+        },
+        "1": {
+          "trimmed": "BOX-42  XL"
+        },
+        "2": {
+          "slug": "box-42-xl"
+        },
+        "3": {
+          "count": 2
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.0433,
+          "stdout_sha256": "1af65bdb9f0185b6bc1072e048344aa8d8f978d05cd6b46296fe897a613d53db",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": "  BOX-42  XL "
+          },
+          "component": 0,
+          "input": {
+            "encoded": "  BOX&#45;42&#32;&#32;XL "
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6585,
+          "stdout_sha256": "9fc88a883901412d256f8cba170a99e56cfaa7f372f64c47f991dac149d55f9d",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "trimmed": "BOX-42  XL"
+          },
+          "component": 1,
+          "input": {
+            "decoded": "  BOX-42  XL "
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7889,
+          "stdout_sha256": "d83878ad59feeeccd16e9e3f66b74bdfb5ba8a83be91f8f6f4a60b260d7f3104",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "slug": "box-42-xl"
+          },
+          "component": 2,
+          "input": {
+            "trimmed": "BOX-42  XL"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6778,
+          "stdout_sha256": "57413ce83ee1d989e384dfd3a82c6e2d9052a23c4204706bd2d7df11aa4c2d7c",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "count": 2
+          },
+          "component": 3,
+          "input": {
+            "trimmed": "BOX-42  XL"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 6,
+      "input": {
+        "encoded": "&#x41;pple &quot;Juice&quot;"
+      },
+      "expected": {
+        "0": {
+          "decoded": "Apple \"Juice\""
+        },
+        "1": {
+          "trimmed": "Apple \"Juice\""
+        },
+        "2": {
+          "slug": "apple-juice"
+        },
+        "3": {
+          "count": 2
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 1.0459,
+          "stdout_sha256": "642a99e775c7784f655a1d27841d56ce03dd4a5bbc9fda75ccd4a1b6340adbe3",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "decoded": "Apple \"Juice\""
+          },
+          "component": 0,
+          "input": {
+            "encoded": "&#x41;pple &quot;Juice&quot;"
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6518,
+          "stdout_sha256": "f95945f657b8461a1ef66779e5d87993b672eb78785ff29d16b6f63cbc5a1ef8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "trimmed": "Apple \"Juice\""
+          },
+          "component": 1,
+          "input": {
+            "decoded": "Apple \"Juice\""
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.796,
+          "stdout_sha256": "d4e7a2596d34ec87ad3e170ab3d450845d891f0c6467fdde67a727073a8e1320",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "slug": "apple-juice"
+          },
+          "component": 2,
+          "input": {
+            "trimmed": "Apple \"Juice\""
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6519,
+          "stdout_sha256": "57413ce83ee1d989e384dfd3a82c6e2d9052a23c4204706bd2d7df11aa4c2d7c",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "count": 2
+          },
+          "component": 3,
+          "input": {
+            "trimmed": "Apple \"Juice\""
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "independent_release_certified": false,
+  "summary": {
+    "cases": 6,
+    "cases_passed": 6,
+    "node_executions": 24,
+    "node_outputs_passed": 24
+  },
+  "status": "passed",
+  "limitations": [
+    "Corrected fixture derived from bounded independent reference; original failed fixture preserved.",
+    "Fresh replay is not new construction.",
+    "Trial 7 not evaluated by this report.",
+    "No independent human source/security certification."
+  ]
+}

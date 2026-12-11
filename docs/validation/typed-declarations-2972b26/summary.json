@@ -1,0 +1,18 @@
+{
+  "qwen2.5-3b": {
+    "trials": 7,
+    "published": 1,
+    "planned_http_cases": 106,
+    "verified_http_cases": 14,
+    "computed_negative_control": true,
+    "sum_application_seconds": 144.71
+  },
+  "gemma3-4b": {
+    "trials": 7,
+    "published": 5,
+    "planned_http_cases": 106,
+    "verified_http_cases": 81,
+    "computed_negative_control": true,
+    "sum_application_seconds": 112.21
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "scope": "Read-only native discovery using ESM-normalized constructor; not construction",
+  "verified_base_commit": "bf4654f5f87f11c6c8f79f03452b3fe415c5a9c4",
+  "constructor_correction_report_sha256": "d7ce9e991705a9717469a128a6c3345f14c9e422f7ec0cc5b63b810bc2d6bd59",
+  "native_discovery": {
+    "status": "passed",
+    "scope": "Read-only discovery using corrected ESM constructor; no upstream execution",
+    "executor_sha256": "dd15a26966d837c8fb43eef1939717172edf9fe4721ef189255eb2068550d7ac",
+    "request_sha256": "43dae2e3f3fdbe0e1250cc934e14444c9245c835ee79769e7f54d2b2b04b3680",
+    "raw_discovery_sha256": "8604c05a3f87fd8d49533c7b3a406786600982b8aefc05ced30ec94a7b1bc26a",
+    "stderr_sha256": "6036c1a651977c6859bbc2b0bfbff46b03767df81d7689c1b16c8fd43b189df6",
+    "elapsed_seconds": 221.14,
+    "qualified_identities_recovered": 2,
+    "candidate_counts": [
+      5,
+      19
+    ],
+    "execution_authorized": false,
+    "behavior_verified": false
+  },
+  "exact_sources": [
+    {
+      "repository": "https://github.com/NitroBrain/gcd-calculator.git",
+      "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+      "entrypoint": "src/gcd_calculator/gcd.py",
+      "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+      "files": [
+        {
+          "path": "src/gcd_calculator/gcd.py",
+          "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+          "bytes": 81
+        },
+        {
+          "path": "setup.py",
+          "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+          "bytes": 672
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a3cec166a8ba31e5cbb5f34fa5e5563c5af7f1a48f0be6a1376034d57f8c1a87",
+          "bytes": 1072
+        },
+        {
+          "path": "src/gcd_calculator/__init__.py",
+          "sha256": "1af7829ca8e4059a68566bcff311bc93c998f021f8ea0b7966007ac68827014f",
+          "bytes": 49
+        }
+      ],
+      "declared_license": "MIT",
+      "runtime_dependencies": {},
+      "tree_file_count": 18,
+      "max_file_parts": 4
+    },
+    {
+      "repository": "https://github.com/trekhleb/javascript-algorithms.git",
+      "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+      "entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+      "tree": "3e70a82e1655c0c2ef1659bde094f94cc55eaf4f",
+      "files": [
+        {
+          "path": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+          "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+          "bytes": 573
+        },
+        {
+          "path": "package.json",
+          "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308",
+          "bytes": 1408
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "fa87ec64a7ecbf02d8c195e8fef346c09d234857abdf5b084955a1fb7f8c15ad",
+          "bytes": 1083
+        }
+      ],
+      "declared_license": "MIT",
+      "runtime_dependencies": {},
+      "tree_file_count": 679,
+      "max_file_parts": 6
+    }
+  ],
+  "construction_attempts": 0,
+  "independent_release_certified": false
+}

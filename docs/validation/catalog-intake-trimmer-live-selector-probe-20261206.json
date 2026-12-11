@@ -1,0 +1,62 @@
+{
+  "scope": "Live local model advisory selection on retained native inventory; not a reconstruction of trial 2 choices",
+  "source_commit": "8b304275c37a858dc2d67493a45c5d45a957897d",
+  "model": "qwen2.5:3b-instruct",
+  "candidate_inventory": [
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-0",
+      "symbol": "default"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-1",
+      "symbol": "endIndex"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-2",
+      "symbol": "startIndex"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-3",
+      "symbol": "trimEnd"
+    },
+    {
+      "argument_order": [
+        "decoded"
+      ],
+      "candidate_id": "call-4",
+      "symbol": "trimStart"
+    }
+  ],
+  "selection": {
+    "argument_order": [
+      "decoded"
+    ],
+    "candidate_id": "call-3",
+    "symbol": "trimEnd"
+  },
+  "seconds": 3.532,
+  "oracle_withheld": true,
+  "native_full_trial_consumed": false,
+  "runtime_verified_in_this_probe": false,
+  "runtime_probe_blocker": "Reviewed derived Docker runtime could not be inspected; daemon or image unavailable.",
+  "status": "advisory_selection_mismatch_runtime_unverified",
+  "trial_02_evidence_sha256": "5af3da36b51656496db8430030b94dc0f814e1c79bfadea562d23a170600ecab",
+  "remaining_authorized_trials": 1,
+  "limitations": [
+    "The selection is a fresh direct local model probe of the retained inventory and prompt, not a recovered trial 2 selection.",
+    "The chosen symbol describes a trailing-only operation rather than both boundaries. No runtime result was measured because Docker was unavailable.",
+    "No production implementation change, new executor, or additional full construction trial."
+  ]
+}

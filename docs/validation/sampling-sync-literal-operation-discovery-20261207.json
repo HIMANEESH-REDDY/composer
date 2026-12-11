@@ -1,0 +1,354 @@
+{
+  "scope": "Native live discovery only, unchanged numerical requirements, no approved sources or upstream execution",
+  "status": "completed",
+  "executor_sha256": "29102a9bd296739eb11cbdf2e21d4bf833e3adeb7f8a212b8f8fd14c889b1718",
+  "request_sha256": "43dae2e3f3fdbe0e1250cc934e14444c9245c835ee79769e7f54d2b2b04b3680",
+  "fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+  "baseline_report_sha256": "6c91e2390143606ff908e56a97619053f2e2bde94784b0ec73ab7590edd75229",
+  "new_report_sha256": "6844db93635f64dec36b843df59c98b3e786d18f2a3b2c65d2ccd8fe756ed39c",
+  "elapsed_seconds": 273.031,
+  "slots": [
+    {
+      "slot": 0,
+      "queries": [
+        "greatest common divisor",
+        "euclidean algorithm gcd",
+        "compute greatest",
+        "positive integers"
+      ],
+      "before": 6,
+      "after": 5,
+      "novel_candidates": [
+        {
+          "repository": "https://github.com/NitroBrain/gcd-calculator.git",
+          "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+          "entrypoint": "src/gcd_calculator/gcd.py"
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "queries": [
+        "is power of two",
+        "check if number is power of two",
+        "determine if integer is exact power of two",
+        "check whether",
+        "including one",
+        "check including",
+        "one",
+        "including"
+      ],
+      "before": 22,
+      "after": 21,
+      "novel_candidates": [
+        {
+          "repository": "https://github.com/mattdesl/is-power-of-two.git",
+          "commit": "6ee700c337bf8a1769a41e7b38b9fdea21f272d2",
+          "entrypoint": "index.js"
+        },
+        {
+          "repository": "https://github.com/uckkk/dsh-is-power-of-two.git",
+          "commit": "08e46955bf10934655b4d59157b134ef134d2535",
+          "entrypoint": "lib/index.js"
+        }
+      ]
+    }
+  ],
+  "execution_authorized": false,
+  "behavior_verified": false,
+  "source_base_commit": "0dd80b8c2c54c542beb894308bab3473317a6599",
+  "modified_source_sha256": "d05a11bb1f8cd81fa1073ff4c501126ff93bdb8b195ddf9bc76d5883e8ea5085",
+  "source_review": [
+    {
+      "repository": "https://github.com/NitroBrain/gcd-calculator.git",
+      "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+      "entrypoint": "src/gcd_calculator/gcd.py",
+      "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+      "source_sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+      "source_bytes": 81,
+      "disposition": "scalar GCD function; packaging and admission remain pending",
+      "source_executed": false
+    },
+    {
+      "repository": "https://github.com/mattdesl/is-power-of-two.git",
+      "commit": "6ee700c337bf8a1769a41e7b38b9fdea21f272d2",
+      "entrypoint": "index.js",
+      "tree": "26486e45a1085198aa7c2362d3649fe903da7674",
+      "source_sha256": "cd7cd6862c5369a5d98ae3e5886ebf8ec1b0cb3ef4a212a6576b85e2fd8bcde9",
+      "source_bytes": 99,
+      "disposition": "32-bit bitwise arithmetic is incompatible with full positive safe-integer contract",
+      "source_executed": false
+    },
+    {
+      "repository": "https://github.com/uckkk/dsh-is-power-of-two.git",
+      "commit": "08e46955bf10934655b4d59157b134ef134d2535",
+      "entrypoint": "lib/index.js",
+      "tree": "616a2e044c4f4d235fffd4ea0d6af5a851fbeb3e",
+      "source_sha256": "ef0dc5c5631fcfc2eda4d7a742664efb509e3a670eef939dfd283eaa28096184",
+      "source_bytes": 711,
+      "disposition": "plugin registration interface and 32-bit bitwise arithmetic are incompatible",
+      "source_executed": false
+    }
+  ],
+  "red_green": {
+    "before": {
+      "Compute the greatest common divisor of two positive integers": {
+        "status": "FAIL",
+        "queries": [
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "compute greatest",
+          "compute positive",
+          "integers",
+          "positive",
+          "two"
+        ]
+      },
+      "Calculate the weighted arithmetic mean of three values": {
+        "status": "FAIL",
+        "queries": [
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "calculate weighted",
+          "three values",
+          "calculate three",
+          "values",
+          "three"
+        ]
+      },
+      "Find the shortest path of a weighted graph": {
+        "status": "FAIL",
+        "queries": [
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "find shortest",
+          "weighted graph",
+          "find weighted",
+          "graph",
+          "weighted"
+        ]
+      },
+      "Check whether a positive integer is an exact power of two including one": {
+        "status": "FAIL",
+        "queries": [
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "check whether",
+          "including one",
+          "check including",
+          "one",
+          "including"
+        ]
+      },
+      "Check whether a string is a valid email address": {
+        "status": "FAIL",
+        "queries": [
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "check whether",
+          "email address",
+          "check email",
+          "address",
+          "email"
+        ]
+      },
+      "Check whether a date is a public holiday": {
+        "status": "FAIL",
+        "queries": [
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "check whether",
+          "public holiday",
+          "check public",
+          "holiday",
+          "public"
+        ]
+      },
+      "Decode HTML named and numeric character references": {
+        "status": "PASS",
+        "queries": [
+          "hint0",
+          "html entities encoding decoding",
+          "hint1",
+          "decode html",
+          "character references",
+          "decode character",
+          "references",
+          "character"
+        ]
+      },
+      "Decode named character references": {
+        "status": "PASS",
+        "queries": [
+          "hint0",
+          "hint1",
+          "decode named",
+          "character references",
+          "decode character",
+          "references",
+          "character",
+          "named"
+        ]
+      },
+      "Measure soil moisture": {
+        "status": "PASS",
+        "queries": [
+          "hint0",
+          "hint1",
+          "measure soil",
+          "soil moisture",
+          "moisture",
+          "soil",
+          "measure"
+        ]
+      }
+    },
+    "after": {
+      "Compute the greatest common divisor of two positive integers": {
+        "status": "PASS",
+        "queries": [
+          "greatest common divisor",
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "compute greatest",
+          "compute positive",
+          "integers",
+          "positive"
+        ]
+      },
+      "Calculate the weighted arithmetic mean of three values": {
+        "status": "PASS",
+        "queries": [
+          "weighted arithmetic mean",
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "calculate weighted",
+          "three values",
+          "calculate three",
+          "values"
+        ]
+      },
+      "Find the shortest path of a weighted graph": {
+        "status": "PASS",
+        "queries": [
+          "shortest path",
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "find shortest",
+          "weighted graph",
+          "find weighted",
+          "graph"
+        ]
+      },
+      "Check whether a positive integer is an exact power of two including one": {
+        "status": "PASS",
+        "queries": [
+          "is power of two",
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "check whether",
+          "including one",
+          "check including",
+          "one"
+        ]
+      },
+      "Check whether a string is a valid email address": {
+        "status": "PASS",
+        "queries": [
+          "is valid email address",
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "check whether",
+          "email address",
+          "check email",
+          "address"
+        ]
+      },
+      "Check whether a date is a public holiday": {
+        "status": "PASS",
+        "queries": [
+          "is public holiday",
+          "generic utility",
+          "positive integers",
+          "misc math",
+          "check whether",
+          "public holiday",
+          "check public",
+          "holiday"
+        ]
+      },
+      "Decode HTML named and numeric character references": {
+        "status": "PASS",
+        "queries": [
+          "hint0",
+          "html entities encoding decoding",
+          "hint1",
+          "decode html",
+          "character references",
+          "decode character",
+          "references",
+          "character"
+        ]
+      },
+      "Decode named character references": {
+        "status": "PASS",
+        "queries": [
+          "hint0",
+          "hint1",
+          "decode named",
+          "character references",
+          "decode character",
+          "references",
+          "character",
+          "named"
+        ]
+      },
+      "Measure soil moisture": {
+        "status": "PASS",
+        "queries": [
+          "hint0",
+          "hint1",
+          "measure soil",
+          "soil moisture",
+          "moisture",
+          "soil",
+          "measure"
+        ]
+      }
+    }
+  },
+  "native_build": {
+    "exit": 0,
+    "command": "cargo build -p composer-cli --bin composer-discovered-graph --locked --offline -j 2",
+    "log_sha256": "ac336d06bc64cb8d6ef7444783d772755cb79a2377ed65ce61f1e43c8b218247"
+  },
+  "focused_tests": {
+    "passed": 8,
+    "failed": 0,
+    "ignored": 2,
+    "log_sha256": "e1f13c0b1e8686da382674030860081acaa30912b84f76419d5ed5f8858561dd"
+  },
+  "wider_discovery_tests": {
+    "passed": 28,
+    "failed": 0,
+    "ignored": 12,
+    "log_sha256": "a0f8f2482aa902df931c85715d5878eebdd1a9dfb6465d3c29df117422315e58"
+  },
+  "limitations": [
+    "One live workload, not general recall benchmark; retrieval counts decreased from 28 to 26 while three new identities appeared.",
+    "Static suitability review, not behavioral verification of newly discovered sources.",
+    "No upstream execution, no new autonomous application constructed, no production certification.",
+    "Full workspace test suite and strict Clippy were not run in this iteration."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": {
+    "tables": {
+      "sessions": {
+        "columns": {
+          "completed": {
+            "kind": "boolean",
+            "nullable": false
+          },
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "tutor_id": {
+            "kind": "integer",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      },
+      "tutors": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "name": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": [
+    {
+      "table": "sessions",
+      "column": "tutor_id",
+      "references": "tutors"
+    }
+  ]
+}

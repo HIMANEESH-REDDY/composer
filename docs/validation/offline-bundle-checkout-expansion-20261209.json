@@ -1,0 +1,37 @@
+﻿{
+    "base_revision":  "b1eebc3e68aa337ce88c91ff21ea0cf9128c892e",
+    "scope":  "Offline Git expanded tree admission before checkout",
+    "max_tree_entries":  20000,
+    "max_captured_tree_inventory_bytes":  1048576,
+    "max_aggregate_checkout_blob_bytes":  536870912,
+    "repository_tests_passed":  23,
+    "failed":  0,
+    "ignored":  3,
+    "elapsed_seconds":  8.0424802,
+    "integrated_log_sha256":  "261091b66ba830db6478da4047d08e6f9e64f993e96c28e51b28f45b7691f75b",
+    "source_sha256":  {
+                          "module":  "060e14896a0fb906867f7765a47e91d58267fce2205aa686ea39da0fae65f971",
+                          "repository":  "62f7ee9145b0da8d73a048ad5ce9617afa28c0b0a8fd750913f9439a5a4df46a"
+                      },
+    "real_authored_repeated_blob_fixture":  {
+                                                "paths":  17,
+                                                "unique_blob_bytes":  33554432,
+                                                "refused_before_checkout":  true,
+                                                "expanded_logical_bytes":  570425344
+                                            },
+    "normal_reviewed_bundle_test_passed":  true,
+    "hard_git_deadlines_verified":  false,
+    "import_decompression_limits_verified":  false,
+    "full_workspace_rerun":  false,
+    "additional_construction_attempts":  0,
+    "upstream_execution":  false,
+    "authorization_consumed":  false,
+    "dependency_changes":  false,
+    "deployment":  false,
+    "limitations":  [
+                        "Counts each expanded tree entry and logical blob reference, not actual disk allocation or checkout filter output",
+                        "Limits are conservative policy defaults",
+                        "Git import and fsck occur before the new tree check; no hard subprocess deadline or decompression limit",
+                        "Only Windows repository suite was run; opt-in tests skipped"
+                    ]
+}

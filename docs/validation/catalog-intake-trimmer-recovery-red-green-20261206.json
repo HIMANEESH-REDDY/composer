@@ -1,0 +1,119 @@
+{
+  "scope": "Native adverse-selection red-green diagnostic on actual reviewed upstream source. Pending live-model and full workspace verification; implementation remains local.",
+  "status": "adverse_selection_regression_passed_live_model_pending",
+  "base_commit": "8b304275c37a858dc2d67493a45c5d45a957897d",
+  "local_candidate_source_sha256": "18c2baf7696a43e54c7862f7d2ac858ae58c44305486e5a8f4a1d1058ee3720e",
+  "reviewed_source_commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "cache_sha256": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d",
+  "red": {
+    "exit": 101,
+    "seconds": 19.61,
+    "selections": [
+      "trimEnd",
+      "trimStart",
+      "startIndex"
+    ],
+    "log_sha256": "cb8cbf7f127d4299acdc3f57de3aad108aca79012be9a535939743c098261ddc"
+  },
+  "green": {
+    "exit": 0,
+    "seconds": 31.8,
+    "initial_selection": "trimEnd",
+    "initial_actual": {
+      "trimmed": "  Tea & Coffee"
+    },
+    "recovery_selection": "default",
+    "preflight_cases_passed": 6,
+    "final_replay_cases_passed": 6,
+    "observations": [
+      {
+        "case": 1,
+        "input": {
+          "decoded": "  Tea & Coffee  "
+        },
+        "expected": {
+          "trimmed": "Tea & Coffee"
+        },
+        "actual": {
+          "trimmed": "Tea & Coffee"
+        }
+      },
+      {
+        "case": 2,
+        "input": {
+          "decoded": "Caf\u00e9  Beans "
+        },
+        "expected": {
+          "trimmed": "Caf\u00e9  Beans"
+        },
+        "actual": {
+          "trimmed": "Caf\u00e9  Beans"
+        }
+      },
+      {
+        "case": 3,
+        "input": {
+          "decoded": "  Red Blue "
+        },
+        "expected": {
+          "trimmed": "Red Blue"
+        },
+        "actual": {
+          "trimmed": "Red Blue"
+        }
+      },
+      {
+        "case": 4,
+        "input": {
+          "decoded": " One "
+        },
+        "expected": {
+          "trimmed": "One"
+        },
+        "actual": {
+          "trimmed": "One"
+        }
+      },
+      {
+        "case": 5,
+        "input": {
+          "decoded": "    "
+        },
+        "expected": {
+          "trimmed": ""
+        },
+        "actual": {
+          "trimmed": ""
+        }
+      },
+      {
+        "case": 6,
+        "input": {
+          "decoded": "  A-B  Box  "
+        },
+        "expected": {
+          "trimmed": "A-B  Box"
+        },
+        "actual": {
+          "trimmed": "A-B  Box"
+        }
+      }
+    ],
+    "wrong_oracle_rejected": true,
+    "log_sha256": "176ef75e07564072e16045795eae6fcf0ec4561792e07d52de1851d8d2cae3bb"
+  },
+  "live_model": {
+    "started": false,
+    "reason": "Memory guard: 2972656 KiB available at last attempted launch, below 3145728 KiB threshold."
+  },
+  "full_workspace_rerun": false,
+  "remaining_authorized_trials": 1,
+  "successful_full_constructions": 0,
+  "limitations": [
+    "The adverse selector is deterministic test-only input, not live model inference.",
+    "Recovery code and tests remain in the isolated checkout, not merged. The live Qwen test and complete workspace regression must pass before promotion.",
+    "Actual trial 2 callable and underlying exception were not retained; this diagnostic reproduces a bounded recovery failure, not an exact trial 2 trace.",
+    "No extra construction trial consumed. No independent release certification."
+  ]
+}

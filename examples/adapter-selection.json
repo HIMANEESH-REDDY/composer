@@ -1,0 +1,25 @@
+{
+  "mode": "policy_only",
+  "policy": {"offline_only": true},
+  "candidates": [
+    {
+      "kind": "process_bridge",
+      "source": "python",
+      "target": "javascript",
+      "evidence": {
+        "pinned_source": true,
+        "reviewed_license": true,
+        "reviewed_dependencies": true,
+        "independent_contract": true,
+        "reviewed_interface": true,
+        "pinned_runtime": true
+      }
+    },
+    {
+      "kind": "webassembly",
+      "source": "python",
+      "target": "javascript",
+      "evidence": {}
+    }
+  ]
+}

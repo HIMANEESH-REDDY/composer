@@ -1,0 +1,10 @@
+# Advisory dependency intelligence
+
+Set COMPOSER_DEPS_DEV=1 before invoking composer-construct-polyglot with a reviewed request to opt in to public deps.dev v3 dependency-graph metadata for selected exact PyPI, npm, or Cargo versions. No extra network lookup is made by default. The existing bounded HTTPS registry transport is reused, with no redirects or new dependency.
+
+The report attaches an advisory graph summary per selected stage before the existing dependency-aware runtime verification. The graph root must match the exact selected release, edges must refer to existing nodes, all nodes must be reachable, and explicit provider errors are rejected. Missing or invalid results are marked unavailable_or_invalid; unsupported ecosystems are marked unsupported_ecosystem. No credentials, local paths, requirements, or acceptance values are submitted to the new API, only selected public package identities. Metadata is not license review, target-specific closure, artifact integrity, or proof of behavior. Existing reviewed native caches and independent verification remain mandatory.
+
+The separate composer-construct-unified reviewed-catalog CLI is unchanged. This is a bounded step towards consolidating discovery and execution paths, not an autonomous unified-construction claim.
+
+## Validation
+The public API may canonicalize numeric PyPI release segments (idna 3.11 as 3.11.0); the validator accepts only numeric zero-padding equivalence for PyPI, records the observed root version, and keeps exact matching for npm/Cargo. Actual HTTPS stage-enrichment test passed for is-odd 3.0.1 (2 nodes, 1 edge), idna 3.11 (1 node, 0 edges), and itoa 1.0.15 (6 nodes, 8 edges); Go was explicitly marked unsupported. This verifies metadata integration, not package execution. Reproduce: cargo test -p composer-orchestration --lib live_deps_dev_stage_evidence --locked --offline -- --ignored --nocapture.

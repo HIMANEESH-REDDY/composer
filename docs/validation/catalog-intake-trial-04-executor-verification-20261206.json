@@ -1,0 +1,229 @@
+{
+  "scope": "Fresh corrected native executable build, exact frozen input recheck and authorization refusal tests. No new construction trial.",
+  "status": "awaiting_explicit_owner_authorization",
+  "source_commit": "5b885fff21590a86b1ddefa3c5ab91374a881035",
+  "executor_sha256": "d3d95af51f2ccf77b3b30857a7c44b0c350c56fc109309a0666b08c181264f09",
+  "executor_bytes": 19217408,
+  "review_packet_sha256": "7e443a5d6a01031c2017d5d5a5673c8af43d0d35bf231d2d5f439b2fb16115de",
+  "constructor_build": {
+    "command": "cargo build -p composer-cli --bin composer-discovered-graph --locked --offline -j 1",
+    "exit": 0,
+    "log_sha256": "253990183de438c1b7ee11140eaf24a5b541edd09f8c649b6dcb37ed97dc84dc"
+  },
+  "source_integrity_recheck": {
+    "files_matched": 26,
+    "evidence_sha256": "fe2924174541f62acf469b2beaf060ba0d7350c73690f86d9ca3c3f38ccefe7c"
+  },
+  "source_observations": [
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/modules/html_module.py",
+      "sha256": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/__init__.py",
+      "sha256": "d4b5cd45ce2dcbecd3f1d73b484c7a5444a186fd4aa3b9c0a05bc1f6da98d746"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/modules/__init__.py",
+      "sha256": "db181c529620b6514c7942cf3cd8435e34fbf2d1b36ba0170a6338ef225def66"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "requirements.txt",
+      "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "setup.py",
+      "sha256": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "LICENSE",
+      "sha256": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/__main__.py",
+      "sha256": "2de2aae5dc5cb54266ff10bc7b7cbef33371c2c3d512864bc44f81b950912f71"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/banners.py",
+      "sha256": "9d10499f2d2b2aa2c6d5da261449c0ed1cac2946c232d5fc5c9c2171933a0597"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/main.py",
+      "sha256": "b68ecf124dfd3e077b5deae81cbdd1f664d52c226541b70c41a0f33abe8a69ed"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/modules/base64_module.py",
+      "sha256": "d368d12605194d4cd46ba11d78914183230889b3e8ab237c2faad2e70a249aaa"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/modules/binary_module.py",
+      "sha256": "f2fe155e4ce8f2f2fa80afae4a74e9edc95efe0c111e3d2da1697327206db22c"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/modules/hex_module.py",
+      "sha256": "93c79ae0bba273a9a91305bfc37f63f55fa4a1f0ca47343176131e7f21857abe"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/modules/rot_module.py",
+      "sha256": "026ab768a9bda2c7e3c93c2b88c6abfad67bb2c66406ebb59b7c8aa9a6048594"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "codecrafter/modules/url_module.py",
+      "sha256": "8c4477ec30ded3686c5484ad5a6df12c386b37868b44feb94b234a24d6c9ca2a"
+    },
+    {
+      "repository": "https://github.com/jridgewell/trimmest.git",
+      "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "path": "index.js",
+      "sha256": "6c35b5a0a6d982864362d98732478128be6e5f898407e523de2670ff49f26897"
+    },
+    {
+      "repository": "https://github.com/jridgewell/trimmest.git",
+      "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "path": "package.json",
+      "sha256": "1988f35df03834361ef9f3c5efb4803b7535b95098b426e1c1206f4578aa96d5"
+    },
+    {
+      "repository": "https://github.com/jridgewell/trimmest.git",
+      "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "path": "LICENSE",
+      "sha256": "92e9a9fbb8f898bb6683b77bd63c6e5c84763ae497b77f79ac848e7410fc0e45"
+    },
+    {
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "path": "larzslugify/core.py",
+      "sha256": "a24b6cc8b13fd211a6fc82ccb05ad53028ece682b5020749645fd84fe38eda2d"
+    },
+    {
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "path": "larzslugify/__init__.py",
+      "sha256": "7d943b1b4e20f1f54dbfd0cc72ffc1cddc999ec7801d62741637ef417b59639d"
+    },
+    {
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "path": "pyproject.toml",
+      "sha256": "e13757367059e1922171c8029b4e4b5c3c5bc2e19de49ae35e846fcdf8f0851c"
+    },
+    {
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "path": "LICENSE",
+      "sha256": "c6cc299a1b6df64ff9ec7222d0299e914b002b5cfcf79cb977adb5a18e75a158"
+    },
+    {
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "path": "src/wordcount.js",
+      "sha256": "c2e839bfe37a588df966406ff59c2e4bce11afec46a0dcccedf3135f908dac06"
+    },
+    {
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "path": "package.json",
+      "sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f"
+    },
+    {
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "path": ".eleventy.js",
+      "sha256": "987521324c855a81f492e9c9aa19a0e100066ab2addb93eaa9f6eb794fc72d46"
+    },
+    {
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "path": "LICENSE",
+      "sha256": "2658d96237a0919f8d98c185d73957a8cd1650a8ea05c682d2af8fd509fc6779"
+    },
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "path": "CodeCrafter.py",
+      "sha256": "72d86c8e6ff361a32e91dc7600bbf13a08532f1799a73b96effdd665a2ab16a5"
+    }
+  ],
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d"
+  },
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "review_fixture_runner_hashes_match": true,
+  "refusal_checks": {
+    "native_empty_approval": {
+      "exit": 1,
+      "reason": "exact approved sources, pinned runtimes and independent component/graph contracts required",
+      "published": false,
+      "report_sha256": null
+    },
+    "old_authorization": {
+      "exit": 1,
+      "reason": "owner decision must identify exact review packet digest",
+      "published": false,
+      "report_sha256": "0134735de7a11e836c07a3223f293592ff1660fcf27f7a333acbf7c6e304d467"
+    },
+    "missing_authorization": {
+      "exit": 1,
+      "reason": "No such file or directory",
+      "published": false,
+      "report_sha256": "146dea60ab904241ebf4d32c856b7135f2943940b8b5201cc42be2f235741a23"
+    },
+    "old_executor": {
+      "exit": 1,
+      "reason": "reviewed executable mismatch",
+      "published": false,
+      "report_sha256": null
+    }
+  },
+  "prior_discovery_verification": {
+    "report_sha256": "f12c61e0ab52e4eb717aff9bbf9df922dd69b4576925d871d23de58c2fe344fa",
+    "commit": "d7534ee882db65e5e984a2e4f23c1f42a6f424ea",
+    "live_recovered": 3,
+    "workspace_passed": 490,
+    "workspace_ignored": 103,
+    "scope": "Recorded earlier discovery and workspace results, not new application acceptance."
+  },
+  "application_published": false,
+  "remaining_authorized_trials": 0,
+  "requested_additional_trials": 1,
+  "independent_release_certified": false,
+  "limitations": [
+    "Fresh build and four fail-closed checks passed; no full construction or fresh workspace suite was run.",
+    "Docker Linux engine initially stopped; launched installed Docker Desktop and confirmed both immutable runtime image IDs.",
+    "Original count check excluded one separately recorded root launcher; corrected source inventory verification matched 25 reviewed files plus launcher.",
+    "Another session created unrelated untracked files after build; preserved them and verified relevant tracked files were unchanged.",
+    "No independent source/security certification."
+  ]
+}

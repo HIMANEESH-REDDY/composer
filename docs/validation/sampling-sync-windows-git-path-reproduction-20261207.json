@@ -1,0 +1,325 @@
+{
+  "scope": "Reproduce Windows Git acquisition failure on first-party fixture; no production code change, upstream execution, or construction retry",
+  "verified_commit": "3f674f7ff7dd61a010d559a0b69e4eba9ee3c24a",
+  "prior_failure_report_sha256": "3c9b9d6d4ff547ab0b159a3734e261b3341caf16fe2323bd2e8d58a0ff847f56",
+  "runner": "tests/reproduce_windows_git_acquisition.py",
+  "runner_sha256": "fa3a85eff78cebb7d0c339171d971521fbd4b29f886faca39773111fc0f3a0bd",
+  "command": "python -u tests/reproduce_windows_git_acquisition.py <fresh-report.json>",
+  "runner_exit": 0,
+  "runner_elapsed_seconds": 8.78,
+  "raw_probe_sha256": "31d24ba4195fdae1b7b44bf587b16153b72a60b5b010e580872b4b8e7993a534",
+  "probe": {
+    "scope": "First-party offline Git fixture; no new upstream execution or construction",
+    "git_version": "git version 2.56.1.windows.1",
+    "fixture_commit": "469a3065167ea5b0f336ab3a5d42613e58a384e3",
+    "fixture_tree": "a9d773ae5eb422905ed04c9b54d45e21a8568062",
+    "fixture_files": {
+      "README.md": "a2f7d0cb3d9818793a6492deb29101d9afaf67a11fc2431a5026da206baa6f1c",
+      "src/gcd_calculator/gcd.py": "1046ab479264c5f5725caa31155836fc8ad7790c90dd23df66cf811bb51afcc1",
+      "setup.py": "2e50b1489666b9efb16a4b91f05a8e85df354cd180e2cdce608e1392d4c6ba24",
+      "LICENSE": "b3529b83073a5d01023b1f5d4e9b4abea7a7e344d5f3c3b866b5bd52aaad7dc2"
+    },
+    "cases": [
+      {
+        "destination_utf16_units": 194,
+        "mode": "absolute",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 0,
+        "elapsed_ms": 328,
+        "stderr": "Cloning into '<fixture-root>\\p194-absolute-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\n",
+        "integrity_verified": true,
+        "pinned_steps": [
+          {
+            "command": "fetch",
+            "exit": 0,
+            "stderr": "From file:///<fixture-root>/source\n * branch            469a3065167ea5b0f336ab3a5d42613e58a384e3 -> FETCH_HEAD\n"
+          },
+          {
+            "command": "checkout",
+            "exit": 0,
+            "stderr": "HEAD is now at 469a306 fixture\n"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "469a3065167ea5b0f336ab3a5d42613e58a384e3"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "a9d773ae5eb422905ed04c9b54d45e21a8568062"
+          }
+        ],
+        "file_checks": {
+          "README.md": true,
+          "src/gcd_calculator/gcd.py": true,
+          "setup.py": true,
+          "LICENSE": true
+        }
+      },
+      {
+        "destination_utf16_units": 194,
+        "mode": "relative",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 0,
+        "elapsed_ms": 328,
+        "stderr": "Cloning into 'gcd-calculator-00000000-0000-0000-0000-000000000000'...\n",
+        "integrity_verified": true,
+        "pinned_steps": [
+          {
+            "command": "fetch",
+            "exit": 0,
+            "stderr": "From file:///<fixture-root>/source\n * branch            469a3065167ea5b0f336ab3a5d42613e58a384e3 -> FETCH_HEAD\n"
+          },
+          {
+            "command": "checkout",
+            "exit": 0,
+            "stderr": "HEAD is now at 469a306 fixture\n"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "469a3065167ea5b0f336ab3a5d42613e58a384e3"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "a9d773ae5eb422905ed04c9b54d45e21a8568062"
+          }
+        ],
+        "file_checks": {
+          "README.md": true,
+          "src/gcd_calculator/gcd.py": true,
+          "setup.py": true,
+          "LICENSE": true
+        }
+      },
+      {
+        "destination_utf16_units": 194,
+        "mode": "absolute-disabled",
+        "repeat": 1,
+        "longpaths": false,
+        "clone_exit": 128,
+        "elapsed_ms": 266,
+        "stderr": "Cloning into '<fixture-root>\\p194-absolute-disabled-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: cannot write keep file '<fixture-root>/p194-absolute-disabled-1/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/gcd-calculator-00000000-0000-0000-0000-000000000000/.git/objects/pack/pack-8b0e345c25b5c3cbc055ad7d3d57a46562029c0e.keep': Filename too long\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 230,
+        "mode": "absolute",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 265,
+        "stderr": "Cloning into '<fixture-root>\\p230-absolute-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 230,
+        "mode": "relative",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 250,
+        "stderr": "Cloning into 'gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 230,
+        "mode": "absolute-disabled",
+        "repeat": 1,
+        "longpaths": false,
+        "clone_exit": 128,
+        "elapsed_ms": 63,
+        "stderr": "Cloning into '<fixture-root>\\p230-absolute-disabled-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: cannot stat '<fixture-root>/p230-absolute-disabled-1/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/gcd-calculator-00000000-0000-0000-0000-000000000000/.git/hooks/applypatch-msg.sample': Filename too long\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 252,
+        "mode": "absolute",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 219,
+        "stderr": "Cloning into '<fixture-root>\\p252-absolute-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 252,
+        "mode": "relative",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 203,
+        "stderr": "Cloning into 'gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 252,
+        "mode": "absolute-disabled",
+        "repeat": 1,
+        "longpaths": false,
+        "clone_exit": 128,
+        "elapsed_ms": 63,
+        "stderr": "fatal: could not create work tree dir '<fixture-root>\\p252-absolute-disabled-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000': Filename too long\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 265,
+        "mode": "absolute",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 250,
+        "stderr": "Cloning into '<fixture-root>\\p265-absolute-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 265,
+        "mode": "relative",
+        "repeat": 1,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 203,
+        "stderr": "Cloning into 'gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 265,
+        "mode": "absolute-disabled",
+        "repeat": 1,
+        "longpaths": false,
+        "clone_exit": 128,
+        "elapsed_ms": 63,
+        "stderr": "fatal: could not create work tree dir '<fixture-root>\\p265-absolute-disabled-1\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000': Filename too long\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 252,
+        "mode": "absolute",
+        "repeat": 2,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 281,
+        "stderr": "Cloning into '<fixture-root>\\p252-absolute-2\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 194,
+        "mode": "absolute",
+        "repeat": 2,
+        "longpaths": true,
+        "clone_exit": 0,
+        "elapsed_ms": 266,
+        "stderr": "Cloning into '<fixture-root>\\p194-absolute-2\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\n",
+        "integrity_verified": true,
+        "pinned_steps": [
+          {
+            "command": "fetch",
+            "exit": 0,
+            "stderr": "From file:///<fixture-root>/source\n * branch            469a3065167ea5b0f336ab3a5d42613e58a384e3 -> FETCH_HEAD\n"
+          },
+          {
+            "command": "checkout",
+            "exit": 0,
+            "stderr": "HEAD is now at 469a306 fixture\n"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "469a3065167ea5b0f336ab3a5d42613e58a384e3"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "a9d773ae5eb422905ed04c9b54d45e21a8568062"
+          }
+        ],
+        "file_checks": {
+          "README.md": true,
+          "src/gcd_calculator/gcd.py": true,
+          "setup.py": true,
+          "LICENSE": true
+        }
+      },
+      {
+        "destination_utf16_units": 252,
+        "mode": "absolute",
+        "repeat": 3,
+        "longpaths": true,
+        "clone_exit": 128,
+        "elapsed_ms": 250,
+        "stderr": "Cloning into '<fixture-root>\\p252-absolute-3\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\nfatal: '$GIT_DIR' too big\nfatal: fetch-pack: invalid index-pack output\n",
+        "integrity_verified": false
+      },
+      {
+        "destination_utf16_units": 194,
+        "mode": "absolute",
+        "repeat": 3,
+        "longpaths": true,
+        "clone_exit": 0,
+        "elapsed_ms": 359,
+        "stderr": "Cloning into '<fixture-root>\\p194-absolute-3\\xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\gcd-calculator-00000000-0000-0000-0000-000000000000'...\n",
+        "integrity_verified": true,
+        "pinned_steps": [
+          {
+            "command": "fetch",
+            "exit": 0,
+            "stderr": "From file:///<fixture-root>/source\n * branch            469a3065167ea5b0f336ab3a5d42613e58a384e3 -> FETCH_HEAD\n"
+          },
+          {
+            "command": "checkout",
+            "exit": 0,
+            "stderr": "HEAD is now at 469a306 fixture\n"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "469a3065167ea5b0f336ab3a5d42613e58a384e3"
+          },
+          {
+            "command": "rev-parse",
+            "exit": 0,
+            "stderr": "",
+            "observed": "a9d773ae5eb422905ed04c9b54d45e21a8568062"
+          }
+        ],
+        "file_checks": {
+          "README.md": true,
+          "src/gcd_calculator/gcd.py": true,
+          "setup.py": true,
+          "LICENSE": true
+        }
+      }
+    ],
+    "reproduced_at_252_three_times": true,
+    "short_path_verified_three_times": true,
+    "fixture_cleanup_verified": true
+  },
+  "summary": {
+    "experiments": 16,
+    "successful_pinned_acquisitions": 4,
+    "failed_clones": 12,
+    "deep_252_absolute_reproductions": 3,
+    "short_194_absolute_verified": 3,
+    "relative_path_mitigation_failed": true,
+    "source_file_checks_passed": 16,
+    "construction_retries": 0
+  },
+  "limitations": [
+    "Local file transport fixture isolates Git path handling but is not the production HTTPS route; original clone stderr was truncated, so the reproduced diagnostic is not proven identical to the earlier upstream error.",
+    "The original constructor remains unchanged and unverified after this reproduction.",
+    "Two exploratory harness executions hit a padding assertion and read-only-pack cleanup failure, respectively; the final corrected runner completed and removed its generated fixture.",
+    "No global Git configuration or Windows registry setting changed."
+  ],
+  "next_gate": "Implement bounded short acquisition workspaces and verify the actual repository acquisition seam, including exact pinned revision, cleanup, and security invariants, before requesting a fresh construction authorization."
+}

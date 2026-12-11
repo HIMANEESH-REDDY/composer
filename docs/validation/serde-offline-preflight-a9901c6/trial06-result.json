@@ -1,0 +1,54 @@
+﻿{
+    "trial":  6,
+    "authorized_trials":  1,
+    "runner_invocations":  1,
+    "base_revision":  "320cf15049f0977a6a27849d6912e0ccedb2c833",
+    "cli_sha256":  "d7a96913cd7ee6fc5dbb6d34158f83f32134c8ec023037deecb5c6da6a7c4e54",
+    "patch_sha256":  "0670d9965514ad13d8918388baf9863e8051e96db7cd32a5418311d7ea016610",
+    "candidate_inventory_sha256":  "185d5ee5cd43c51b077e2bafb6919a0d50d8f8482382f96455910fd13318daca",
+    "active_inventory_sha256":  "6ee2acdaac10f042d90ce3b6810146119fe480c52d5ea9c077933d4d50ea0cd0",
+    "runner_sha256":  "85843faf9430d0137bd34871a236357d7dc6f94fdde525286c858323297e7480",
+    "image_id":  "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7",
+    "preflight_receipt_sha256":  "705ae6ac3e840e601cffce20a8a13e131e936bd5b90bdc27875e2982b9dd02e0",
+    "log_sha256":  "8eec55a34ac4d027ac4e10922a97bf146db6f8ffeb1b14279700a068002a0653",
+    "exit_code":  0,
+    "runner_seconds":  174.968,
+    "total_seconds":  187.9300117,
+    "frozen_build_seconds":  2.313,
+    "behavioral_acceptance":  true,
+    "offline_container_inspected":  true,
+    "read_only_rootfs_inspected":  true,
+    "evidence":  {
+                     "trials":  [
+                                    {
+                                        "trial":  1,
+                                        "target":  "https://github.com/dtolnay/thiserror.git",
+                                        "target_sha":  "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+                                        "selected":  [
+                                                         "jaro",
+                                                         "hex"
+                                                     ],
+                                        "workspace_all_targets":  true,
+                                        "local_packages":  [
+                                                               "thiserror",
+                                                               "thiserror-impl",
+                                                               "thiserror_no_std_test"
+                                                           ],
+                                        "lock_packages":  37,
+                                        "registry_packages":  34,
+                                        "archive_files":  1365,
+                                        "seconds":  [
+                                                        65.5497595,
+                                                        53.7107591
+                                                    ],
+                                        "original_preserved":  true,
+                                        "both_contracts_preserved":  true
+                                    }
+                                ],
+                     "passed":  1
+                 },
+    "additional_trials":  0,
+    "permanent_dependency_changes":  false,
+    "deployment":  false,
+    "scope":  "One reviewed workspace trial; temporary runner output not retained as a release artifact; repeatability not established."
+}

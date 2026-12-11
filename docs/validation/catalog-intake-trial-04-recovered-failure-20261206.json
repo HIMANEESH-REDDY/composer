@@ -1,0 +1,85 @@
+{
+  "scope": "Recovery of previously completed catalog trial 4 and fresh read-only investigation of the failed word-count component. No new upstream execution, construction trial, or code fix in this session.",
+  "prior_authorization_commit": "7ec92fa1a8e56fcb3a30931ad804db6ae08f0b71",
+  "input_identity_recheck": {
+    "executor_sha256": "d3d95af51f2ccf77b3b30857a7c44b0c350c56fc109309a0666b08c181264f09",
+    "packet_sha256": "7e443a5d6a01031c2017d5d5a5673c8af43d0d35bf231d2d5f439b2fb16115de",
+    "reviews_sha256": "ef95afaf3a13e6dc474cff2003fde7ee1b15d9e7618cc5aa2057901c76d9fdad",
+    "runner_sha256": "f92a6992d69abacb3eca209cb656dd3af039d343ccba323481a0789392c58cf2",
+    "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+    "note": "Actual hashes printed by Get-FileHash match the earlier recorded packet; PowerShell packet parsing failed, so automatic comparisons other than packet digest did not complete. These hashes do not prove which executable ran the retained trial."
+  },
+  "retained_trial": {
+    "directory_label": "ci4",
+    "report_sha256": "52d1221ecc686e6af089f63df91e7ab09eaba5887899f6b67db6efbdf550bf4d",
+    "status": "failed",
+    "elapsed_seconds": 483.547,
+    "output_exists": false,
+    "observed_component_preflight": [
+      {
+        "slot": 0,
+        "source": "https://github.com/PtechAmanja/codecrafter.git",
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "entry": "codecrafter/modules/html_module.py",
+        "contracts_required": 6,
+        "outcome": "passed",
+        "prior_wrong_candidate_rejected": "base64_module.py: library callable output mismatch at independent case 1"
+      },
+      {
+        "slot": 1,
+        "source": "https://github.com/jridgewell/trimmest.git",
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "entry": "index.js",
+        "contracts_required": 6,
+        "outcome": "passed"
+      },
+      {
+        "slot": 2,
+        "source": "https://github.com/larz-scripter/larzslugify.git",
+        "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+        "entry": "larzslugify/core.py",
+        "contracts_required": 6,
+        "outcome": "passed"
+      },
+      {
+        "slot": 3,
+        "source": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+        "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+        "entry": "src/wordcount.js",
+        "outcome": "rejected",
+        "stage": "materialization",
+        "reason": "capsule provenance, license evidence or entrypoint incomplete"
+      }
+    ],
+    "passed_component_preflights": 3,
+    "contracts_covered_by_passing_preflights": 18,
+    "full_graph_acceptance": "not reached",
+    "additional_trial_budget": "do not reuse existing single-trial authorization; retained ci4 result exists"
+  },
+  "fresh_static_probe": {
+    "checkout_revision": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+    "checkout_options": "core.autocrlf=false; hooks disabled; detached commit",
+    "recommendation": {
+      "capability_id": "word-count",
+      "description": "Count whitespace separated words in text",
+      "limit": 30,
+      "result_count": 0
+    },
+    "analyzed_top_level_symbols": [
+      "wordcount",
+      "wordcountWithoutSpace"
+    ],
+    "native_capsule_probe": "not completed; Desktop Commander disconnected before command could run"
+  },
+  "code_inspection": {
+    "package_initialization": "Existing analyzer includes Python ancestor __init__.py files and transitive imports; existing process wrapper imports nested modules using qualified package identity. Skipping package initialization is not generally equivalent.",
+    "failed_gate": "crates/orchestration/src/discovered_polyglot_graph.rs materialize checks commit, tree, normalized repository URL, license evidence and entrypoint inclusion in one combined error. Exact failing predicate not established.",
+    "recommendation_gap": "Native CLI recommendation returned no candidates although analyzer indexed two top-level functions. This is a separate observed failure, not proven cause of trial 4 materialization failure."
+  },
+  "limitations": [
+    "No new application publication, no fresh full suite, no semantic isolation fix or independently certified release.",
+    "No assumption that all upstream packages can be isolated without initializer effects.",
+    "Desktop Commander disconnected during the static probe; no more native execution possible at end of session."
+  ],
+  "next": "Reproduce each provenance predicate with the exact pinned word-count source and the native materialization path, add focused red-green regression, preserve package semantics, then obtain fresh exact authorization for a corrected construction trial."
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "Live architecture-only acceptance for new four-capability catalog intake requirement; not upstream application execution",
+  "source_commit": "ea6d6689b017f4226211525bce35d36c1eb6bb0d",
+  "model": "qwen3.5:0.8b",
+  "architecture_exit": 0,
+  "architecture_seconds": 16.8978345,
+  "architecture_executor_sha256": "5beacd47bbdc482066ccf7eeea96fd36d47e820561f76f98c0abfb97e16b0d93",
+  "architecture_artifact_sha256": "f74b936f1a4bcc3b0d54cc2a76fe415a87d625a88e46ad780e69edbbb7158419",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "verified_request_sha256": "cb491825d320f63370cf344a8879870133aa8cfdccebc4d465a5c1dce22ab995",
+  "original_request_sha256": "1c8b6d200ff524b23ad7359ff004fde07f427a18b0ca281b1872e5d5425d61a9",
+  "fixture_correction": "Pre-execution staging encoding replaced accented character with question mark; restored literal U+00E9 and independently cross-checked all six vectors before discovery. No application execution or oracle adaptation to model outputs.",
+  "actual_nodes": [
+    {
+      "id": "inferred-html-entity-decoder",
+      "purpose": "Decodes HTML entity references (e.g., &amp;, &lt;) into their corresponding characters in the title.",
+      "depends_on": []
+    },
+    {
+      "id": "inferred-whitespace-trimmer",
+      "purpose": "Removes leading and trailing whitespace from the decoded title while preserving internal spacing.",
+      "depends_on": [
+        "inferred-html-entity-decoder"
+      ]
+    },
+    {
+      "id": "inferred-url-slug-generator",
+      "purpose": "Generates an ASCII lowercase hyphen-separated URL slug from the trimmed title using accent transliteration.",
+      "depends_on": [
+        "inferred-whitespace-trimmer"
+      ]
+    },
+    {
+      "id": "inferred-word-counter",
+      "purpose": "Counts the number of whitespace-separated words in the title.",
+      "depends_on": [
+        "inferred-whitespace-trimmer"
+      ]
+    }
+  ],
+  "capabilities_verified": 4,
+  "dependency_edges_verified": 3,
+  "component_contracts_prepared": 24,
+  "graph_cases_prepared": 6,
+  "oracle_crosscheck": "Python standard library HTML decode, trim, NFKD ASCII slug normalization and split; independent of Composer and upstream packages",
+  "execution_authorized": false,
+  "application_outputs_verified": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Architecture requirements explicitly describe dependencies in natural language and required languages; no binding JSON was supplied.",
+    "Independent interface shapes provided as reviewed contract inputs; interface inference not yet verified.",
+    "Existing architecture CLI used, not rebuilt in this turn.",
+    "No new upstream execution; exact source and dependency review and owner authorization required."
+  ]
+}

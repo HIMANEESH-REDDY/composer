@@ -1,0 +1,23 @@
+﻿{
+    "base_revision":  "ab56d7c317b64c0ae92525ac71ca330adb7947a9",
+    "defect":  "Advisory Python discovery separately fetches pinned root listing before mandatory recursive pinned tree",
+    "correction":  "Use bounded complete pinned tree for root regular license-file existence evidence; reject nested, symlink, empty, oversized or missing licenses; preserve legacy construction, standalone and registry paths",
+    "prior_github_metadata_calls":  49,
+    "prior_github_metadata_elapsed_ms":  33852,
+    "expected_removed_root_listing_per_eligible_advisory_python_repository":  1,
+    "standalone_tests_passed":  8,
+    "integrated_tests_passed":  31,
+    "distinct_tests_passed":  31,
+    "failed":  0,
+    "integration_elapsed_seconds":  42.5493204,
+    "standalone_log_sha256":  "761e57d7f36ef198cc49f99d2f6cd298fd31bf79692f916dc6cb290bc42e7eaa",
+    "integration_log_sha256":  "c4c99bd3cf80ab8b2a4f2a3049751bf294aa6d424e01c319a9c80a3f7870973b",
+    "discovery_source_sha256":  "dc3483a8aa218daced2765a03f0b9a58e03d31850513426caf2f8aa369426d04",
+    "tree_source_sha256":  "79ccdee632cb29ab9912655706132f73272839ddf7572d64a1cdce120d5d91c0",
+    "live_retrieval_verified":  false,
+    "full_suite_verified":  false,
+    "independent_license_review_required":  true,
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

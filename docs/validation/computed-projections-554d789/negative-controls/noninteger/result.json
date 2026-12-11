@@ -1,0 +1,6 @@
+{
+  "control": "noninteger",
+  "exit_code": 1,
+  "rejected": true,
+  "requirement_sha256": "b5cfc3b57ac25a4fa64c1b9c0f45a5b75206c2ff3e8224f5692c96afc1849921"
+}

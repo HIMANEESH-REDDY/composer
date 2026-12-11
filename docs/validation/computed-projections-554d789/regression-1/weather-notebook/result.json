@@ -1,0 +1,19 @@
+{
+  "app": "weather-notebook",
+  "cohort": "regression-1",
+  "model": "gemma3:4b",
+  "requirement_sha256": "86636f24714e42ac7a528c6adc58697f604e5dfc60f6b0dbe5d23d8db7f40391",
+  "oracle_sha256": "9e212ebfa4eb3e8d1886accfb02d6134cfc49796aaf6b5f462272673326bb88d",
+  "oracle_cases": 14,
+  "published": true,
+  "infer_sha256": "4b47371a298523eba84c1afaabc68b9f1c632af4a42078ad19b86b2788176bdf",
+  "compiler_sha256": "a9d0f7f1c32bed963500340803b7e80aef73daf3a0191adcc47c0725a33daa4d",
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 14,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 10.12
+}

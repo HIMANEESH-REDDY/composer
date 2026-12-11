@@ -1,0 +1,80 @@
+{
+  "observed_date": "2026-12-01",
+  "marker_evaluator": {
+    "environment": {
+      "python_full_version": "3.13.18",
+      "platform_system": "Linux",
+      "platform_machine": "x86_64"
+    },
+    "active_references": 4,
+    "inactive_references": 13,
+    "missing_active_target_rejected": true,
+    "raw_evidence_sha256": "2cdd79a22760db20f162d7caba58a3f46e16ef5c3872068b58381687766d84f8",
+    "rust_live_target_marker_graph": {
+      "passed": true,
+      "unresolved_references": 0,
+      "seconds": 6.02
+    }
+  },
+  "integration_regression": {
+    "passed": 140,
+    "failed": 0,
+    "ignored": 20
+  },
+  "orchestration_source_selection_regression": {
+    "passed": 1,
+    "failed": 0
+  },
+  "discovery_cli_build": {
+    "passed": true,
+    "existing_warning": "discovery_queries unused"
+  },
+  "requirements_only_discovery": {
+    "model": "qwen3.5:0.8b",
+    "planned": 10,
+    "attempted": 1,
+    "discovery_verified": 0,
+    "applications_verified": 0,
+    "results": [
+      {
+        "id": "normalized-digest",
+        "discovery_verified": false,
+        "application_verified": false,
+        "observed_languages": [
+          "Rust",
+          "Rust"
+        ],
+        "selections": [
+          {
+            "candidate_count": 0,
+            "candidates": [],
+            "capability_id": "text-normalize",
+            "language": "Rust",
+            "query": "text normalize ascii lowerhex",
+            "selected": null
+          },
+          {
+            "candidate_count": 0,
+            "candidates": [],
+            "capability_id": "sha256-digest",
+            "language": "Rust",
+            "query": "sha256 hex digest python",
+            "selected": null
+          }
+        ],
+        "error": "AssertionError",
+        "seconds": 38.56
+      }
+    ],
+    "scope": "public metadata discovery only; no executable constructor bound to this gate"
+  },
+  "applications_verified": 0,
+  "limitations": [
+    "one live discovery attempt; nine not attempted",
+    "live local model selected the wrong language and produced no repository candidates",
+    "metadata selection only; executable autonomous source-to-application construction remains unbound",
+    "host-based dependency resolution; target-mismatched closure rejected",
+    "non-Python conditional dependency normalization not exhaustive",
+    "five-language application suite not rerun after marker patch"
+  ]
+}

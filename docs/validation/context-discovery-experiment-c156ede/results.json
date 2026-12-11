@@ -1,0 +1,1109 @@
+{
+  "base_commit": "c156ede267e949981dbac319244990035fbb19f4",
+  "method": "test-only full stage context query generation",
+  "production_routing_changed": false,
+  "upstream_execution_attempted": false,
+  "roman_trial_attempted": false,
+  "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "fixture_provenance": "unchanged assistant-authored frozen cohort; not independent external requirements",
+  "prior_literal_baseline": {
+    "verified": 3,
+    "total": 20,
+    "elapsed_seconds": 197.64
+  },
+  "initial_round_validity": "infrastructure outage; not a semantic accuracy measurement",
+  "service_recovery": "local tags endpoint connection refused; started installed Ollama desktop app; tags endpoint recovered with same model digest",
+  "recovered_round_validity": "completed live benchmark; acceptance failed",
+  "raw_invalid_terms_retained": false,
+  "regression_tests": {
+    "passed": 33,
+    "failed": 0,
+    "ignored": 12
+  },
+  "orchestration_clippy": "passed",
+  "fmt": "passed",
+  "diff_check": "passed",
+  "prior_ci": {
+    "main_run": 48083068918,
+    "main_conclusion": "success",
+    "bridge_run": 48083068835,
+    "bridge_conclusion": "failure"
+  },
+  "rounds": [
+    {
+      "fixture_sha256": "942d3c804ea39a3704917a134fcc55e8f30fb3a7173a68a9a417c3758eec7c24",
+      "executable_sha256": "a77dd34d8683e301d8c2a90cf676f01cd2f531221237e0d8c88a362cad85f30d",
+      "model": "gemma3:4b",
+      "method": "context",
+      "round": 1,
+      "total": 20,
+      "case_timeout_seconds": 40,
+      "budget_seconds": 300,
+      "cases": [
+        {
+          "id": "py-yaml",
+          "language": "python",
+          "expected": "pyyaml",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 5.47,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "pyyaml",
+              "id": "py-yaml",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "8712d552fd039c03709f708afeaacf645b208b351c5cdbd20112e46c07b803b4"
+        },
+        {
+          "id": "js-csv",
+          "language": "javascript",
+          "expected": "csv-parse",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 1.22,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "csv-parse",
+              "id": "js-csv",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "7f6f57070ea22610412ca7924f6767bb71f7db09af162e00a8d4af9c73c86598"
+        },
+        {
+          "id": "rust-sha",
+          "language": "rust",
+          "expected": "sha2",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 1.28,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "sha2",
+              "id": "rust-sha",
+              "language": "rust",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "5c9424d40a396cdbbe0e965846a8e0c8c8fb35035f1f5a5ebf09968bf8a6461e"
+        },
+        {
+          "id": "go-slug",
+          "language": "go",
+          "expected": "github.com/gosimple/slug",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "github.com/gosimple/slug",
+              "id": "go-slug",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "bf96b4ca86e5b891c171300c539faec75f8f9f61bcf63c13c064c241ca0c280f"
+        },
+        {
+          "id": "c-png",
+          "language": "c",
+          "expected": "libpng",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 0.06,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "libpng",
+              "id": "c-png",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "4c95a4c5ccd0f0d66936b3c254d03ac3ef354cbc5b82574807f389781242e91f"
+        },
+        {
+          "id": "py-markdown",
+          "language": "python",
+          "expected": "markdown",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "markdown",
+              "id": "py-markdown",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "3b610c07a74cfb0130a8512c609988710a2bdc8ee191f0d098942ea7dc07e4e0"
+        },
+        {
+          "id": "js-html",
+          "language": "javascript",
+          "expected": "escape-html",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "escape-html",
+              "id": "js-html",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "15388bc4301300c7d9080fde2535c350c20a1c93cc5f50360c7d1bec4a3dde57"
+        },
+        {
+          "id": "rust-gzip",
+          "language": "rust",
+          "expected": "flate2",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "flate2",
+              "id": "rust-gzip",
+              "language": "rust",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "abb169f3f90f136392307c2d683caf81306c04bab55303c4585e1e441b776f25"
+        },
+        {
+          "id": "go-markdown",
+          "language": "go",
+          "expected": "github.com/yuin/goldmark",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "github.com/yuin/goldmark",
+              "id": "go-markdown",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "03da91fb244a3b6ebc5fe7da47fcdfbc139c613dd06651ba31ea577f3c5cc7e0"
+        },
+        {
+          "id": "c-jpeg",
+          "language": "c",
+          "expected": "libjpeg",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 0.08,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "libjpeg",
+              "id": "c-jpeg",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "4d2070e29f46e5bc17cba5135b6ca878ed8f1d85075bfc545acd45a118a117a6"
+        },
+        {
+          "id": "py-toml",
+          "language": "python",
+          "expected": "toml",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.06,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "toml",
+              "id": "py-toml",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "39c61d4499de37016912ba42461938e7f15a7573ab640aa13dc62797dc09e8c9"
+        },
+        {
+          "id": "js-semver",
+          "language": "javascript",
+          "expected": "semver",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "semver",
+              "id": "js-semver",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "ade85d2ae07947f6f4de27f14a80564b16ed1253a343d119a7a7c30607dacdf7"
+        },
+        {
+          "id": "rust-regex",
+          "language": "rust",
+          "expected": "regex",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "regex",
+              "id": "rust-regex",
+              "language": "rust",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "f4d5c0fbf5d701837af23728216ba04e156b452c62e8e521614a4f0c12f24ca2"
+        },
+        {
+          "id": "go-cli",
+          "language": "go",
+          "expected": "github.com/spf13/cobra",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.06,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "github.com/spf13/cobra",
+              "id": "go-cli",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "1a946f2d17f608a8f40020d4d1970be32e266c98fbf133ec2e0190299b3c72a0"
+        },
+        {
+          "id": "c-sql",
+          "language": "c",
+          "expected": "sqlite3",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 0.03,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "sqlite3",
+              "id": "c-sql",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "268445552bf1a059d51251c6700ccc2675d0237f829694fc22b20f577a9cf8bf"
+        },
+        {
+          "id": "py-schema",
+          "language": "python",
+          "expected": "jsonschema",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "jsonschema",
+              "id": "py-schema",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "24d2f72d5b6d6351f433f881e8606212104da9717fa700186cedad5d8fbfbdcf"
+        },
+        {
+          "id": "js-camel",
+          "language": "javascript",
+          "expected": "camelcase",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "camelcase",
+              "id": "js-camel",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "787256a67bb4efc282d1d4ce5007b18706d1b3b6393234ebe23841416a9027f7"
+        },
+        {
+          "id": "rust-time",
+          "language": "rust",
+          "expected": "chrono",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.06,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "chrono",
+              "id": "rust-time",
+              "language": "rust",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "f69b4517887b04bf7f84ba6db36c78a0ff204a34b574c9ed3b8fb3b89b397c99"
+        },
+        {
+          "id": "go-validate",
+          "language": "go",
+          "expected": "github.com/asaskevich/govalidator",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 0.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "github.com/asaskevich/govalidator",
+              "id": "go-validate",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "4de877c0028714db7cec992d7705dde098a719c285bcf258dc89b9b6cd4284a2"
+        },
+        {
+          "id": "c-xz",
+          "language": "c",
+          "expected": "liblzma",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 0.06,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "local provider transient transport failure",
+              "expected": "liblzma",
+              "id": "c-xz",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "0ac68d2e89c9a012ba54719b17dc4f57662d5331f3e7bf486c4c0b909c26b810"
+        }
+      ],
+      "upstream_execution_attempted": false,
+      "elapsed_seconds": 8.89,
+      "completed": 20,
+      "verified": 0,
+      "errors": {
+        "local provider transient transport failure": 20
+      }
+    },
+    {
+      "fixture_sha256": "942d3c804ea39a3704917a134fcc55e8f30fb3a7173a68a9a417c3758eec7c24",
+      "executable_sha256": "a77dd34d8683e301d8c2a90cf676f01cd2f531221237e0d8c88a362cad85f30d",
+      "model": "gemma3:4b",
+      "method": "context",
+      "round": 1,
+      "total": 20,
+      "case_timeout_seconds": 40,
+      "budget_seconds": 300,
+      "cases": [
+        {
+          "id": "py-yaml",
+          "language": "python",
+          "expected": "pyyaml",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 11.99,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "pyyaml",
+              "id": "py-yaml",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "d45bb09bcd8cf1c00ad2db24f58396d294129780f9212a5fe7869d335c72252d"
+        },
+        {
+          "id": "js-csv",
+          "language": "javascript",
+          "expected": "csv-parse",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.01,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "csv-parse",
+              "id": "js-csv",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "3a58ee68dc926f55abe4fdc14207903c4721103b03957c181a79232a25871aa9"
+        },
+        {
+          "id": "rust-sha",
+          "language": "rust",
+          "expected": "sha2",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.7,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "sha2",
+              "id": "rust-sha",
+              "language": "rust",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "9d158c6552a8c516edef843ab717cca8ddafc58ecc8f1236df775a62828ecfe4"
+        },
+        {
+          "id": "go-slug",
+          "language": "go",
+          "expected": "github.com/gosimple/slug",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.08,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "github.com/gosimple/slug",
+              "id": "go-slug",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "d7e8d015b87d42bde5b8d1c628fcca856ae09a27173ea856309e492d30db6ef4"
+        },
+        {
+          "id": "c-png",
+          "language": "c",
+          "expected": "libpng",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 2.17,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "libpng",
+              "id": "c-png",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "889b467fc562bc1e20e37bc9a64bda7b7441f880e5561af7dbe82a6b846e01bf"
+        },
+        {
+          "id": "py-markdown",
+          "language": "python",
+          "expected": "markdown",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.12,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "markdown",
+              "id": "py-markdown",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "bdd96d6889af7ff00c58540e1ec600fae788ab759d691f42f8012918dd5eff9c"
+        },
+        {
+          "id": "js-html",
+          "language": "javascript",
+          "expected": "escape-html",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.22,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "escape-html",
+              "id": "js-html",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "b67f211b0bbe7e6a5cad2ada51d1490900505d4a586b2244d6db5218b00272c1"
+        },
+        {
+          "id": "rust-gzip",
+          "language": "rust",
+          "expected": "flate2",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.2,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "flate2",
+              "id": "rust-gzip",
+              "language": "rust",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "4651ff06647da378c25bb44fea3c6953b7b5c843ed04a69d143364e6b74effe8"
+        },
+        {
+          "id": "go-markdown",
+          "language": "go",
+          "expected": "github.com/yuin/goldmark",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 10.73,
+          "events": [
+            {
+              "event": "BENCH_TRACE",
+              "id": "go-markdown",
+              "method": "context",
+              "operation": "complete_stage_context",
+              "terms": [
+                "markdown-to-html",
+                "html-renderer",
+                "go-markdown"
+              ]
+            },
+            {
+              "event": "BENCH_POOL",
+              "id": "go-markdown",
+              "names": [
+                "github.com/gomarkdown/markdown",
+                "github.com/yusukebe/gh-markdown-preview",
+                "github.com/antchfx/htmlquery",
+                "github.com/buildkite/terminal-to-html",
+                "github.com/jaytaylor/html2text",
+                "github.com/grafana/grafana-image-renderer",
+                "github.com/thedevsaddam/renderer",
+                "github.com/reka-ai/cs2-dem-renderer"
+              ]
+            },
+            {
+              "event": "BENCH_BATCH",
+              "id": "go-markdown",
+              "names": [
+                "github.com/gomarkdown/markdown",
+                "github.com/jaytaylor/html2text",
+                "github.com/thedevsaddam/renderer"
+              ]
+            },
+            {
+              "event": "BENCH_BATCH",
+              "id": "go-markdown",
+              "names": [
+                "github.com/yusukebe/gh-markdown-preview",
+                "github.com/buildkite/terminal-to-html",
+                "github.com/reka-ai/cs2-dem-renderer"
+              ]
+            },
+            {
+              "event": "BENCH_BATCH",
+              "id": "go-markdown",
+              "names": [
+                "github.com/grafana/grafana-image-renderer",
+                "github.com/antchfx/htmlquery"
+              ]
+            },
+            {
+              "event": "BENCH_RESULT",
+              "error": null,
+              "expected": "github.com/yuin/goldmark",
+              "id": "go-markdown",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "bacd2de92d12b2ed53e6b1b22f3d1da829e240ed64b178c0b3d30e7f85050805"
+        },
+        {
+          "id": "c-jpeg",
+          "language": "c",
+          "expected": "libjpeg",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 2.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "libjpeg",
+              "id": "c-jpeg",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "c4a78b77fd21d945cfe571c33f4dae63a4c85dcb482ce39067ed7c2575a7b5b4"
+        },
+        {
+          "id": "py-toml",
+          "language": "python",
+          "expected": "toml",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.03,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "toml",
+              "id": "py-toml",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "a50a6969b514f8b8c49af52b1a770ecf07cd30f5c95147e009c09fadf49c0a14"
+        },
+        {
+          "id": "js-semver",
+          "language": "javascript",
+          "expected": "semver",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.05,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "semver",
+              "id": "js-semver",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "599d89b3d9972e49e8ea051532c91876bf196b87baf6ccf86f9483b386c86890"
+        },
+        {
+          "id": "rust-regex",
+          "language": "rust",
+          "expected": "regex",
+          "status": "passed",
+          "exit_code": 0,
+          "elapsed_seconds": 21.83,
+          "events": [
+            {
+              "event": "BENCH_TRACE",
+              "id": "rust-regex",
+              "method": "context",
+              "operation": "complete_stage_context",
+              "terms": [
+                "regex-matching",
+                "substring-search",
+                "pattern-matching"
+              ]
+            },
+            {
+              "event": "BENCH_POOL",
+              "id": "rust-regex",
+              "names": [
+                "pattern-matching",
+                "regex",
+                "substring",
+                "pattern",
+                "stage",
+                "limiteron",
+                "twoway",
+                "globcmp-lib",
+                "dtool",
+                "subslice",
+                "globcmp",
+                "easy-install",
+                "tix-tracker",
+                "pyglobcmp",
+                "mdquiz",
+                "rustdocs-mcp"
+              ]
+            },
+            {
+              "event": "BENCH_BATCH",
+              "id": "rust-regex",
+              "names": [
+                "regex",
+                "twoway",
+                "subslice"
+              ]
+            },
+            {
+              "event": "BENCH_RESULT",
+              "error": null,
+              "expected": "regex",
+              "id": "rust-regex",
+              "language": "rust",
+              "metadata_confirmed": true,
+              "native_advisory_only": false,
+              "passed": true,
+              "selected": true
+            }
+          ],
+          "log_sha256": "5c1f25d664613a829b30afa12c34f5ce432ac88345f6c67fa9e58e258ede5d97"
+        },
+        {
+          "id": "go-cli",
+          "language": "go",
+          "expected": "github.com/spf13/cobra",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.48,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "github.com/spf13/cobra",
+              "id": "go-cli",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "35f27232759a60e00f0882e61dc278f099f28abb49b9e5cba671ddf754d3c62e"
+        },
+        {
+          "id": "c-sql",
+          "language": "c",
+          "expected": "sqlite3",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 1.41,
+          "events": [
+            {
+              "event": "BENCH_TRACE",
+              "id": "c-sql",
+              "method": "context",
+              "operation": "complete_stage_context",
+              "terms": [
+                "sqlite3",
+                "dbapi",
+                "sqlite"
+              ]
+            },
+            {
+              "event": "BENCH_POOL",
+              "id": "c-sql",
+              "names": [
+                "sqlite3",
+                "dbapi",
+                "sqlite"
+              ]
+            },
+            {
+              "event": "BENCH_BATCH",
+              "id": "c-sql",
+              "names": [
+                "sqlite3",
+                "sqlite"
+              ]
+            },
+            {
+              "event": "BENCH_RESULT",
+              "error": null,
+              "expected": "sqlite3",
+              "id": "c-sql",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": true
+            }
+          ],
+          "log_sha256": "555572f49fbc9b1dd553a4c662504a602b723a9e4c76e37d91e0cc2fc50e6d19"
+        },
+        {
+          "id": "py-schema",
+          "language": "python",
+          "expected": "jsonschema",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.3,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "jsonschema",
+              "id": "py-schema",
+              "language": "python",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "047d4e6468b1fea18308c910a99e930c2f9def1fbee3376a4bb75483471ab318"
+        },
+        {
+          "id": "js-camel",
+          "language": "javascript",
+          "expected": "camelcase",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.19,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "camelcase",
+              "id": "js-camel",
+              "language": "javascript",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "cdb912ff288d0704601b252edf1506821469052e092f4d9892cdcb2e0411a7bc"
+        },
+        {
+          "id": "rust-time",
+          "language": "rust",
+          "expected": "chrono",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 1.95,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "chrono",
+              "id": "rust-time",
+              "language": "rust",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "6dc15c945a5460b43b04bf3a4940b83711989ddd8e237bba7a43a627d7b4c1c6"
+        },
+        {
+          "id": "go-validate",
+          "language": "go",
+          "expected": "github.com/asaskevich/govalidator",
+          "status": "failed",
+          "exit_code": 101,
+          "elapsed_seconds": 2.08,
+          "events": [
+            {
+              "event": "BENCH_RESULT",
+              "error": "model proposal rejected after three attempts: invalid bounded public search keywords",
+              "expected": "github.com/asaskevich/govalidator",
+              "id": "go-validate",
+              "language": "go",
+              "metadata_confirmed": false,
+              "native_advisory_only": false,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "4b8ef75fd2e0b974e2a7e32db5cf8343932009b60b8fc04de235f3b6f19f664c"
+        },
+        {
+          "id": "c-xz",
+          "language": "c",
+          "expected": "liblzma",
+          "status": "native_advisory",
+          "exit_code": 101,
+          "elapsed_seconds": 3.51,
+          "events": [
+            {
+              "event": "BENCH_TRACE",
+              "id": "c-xz",
+              "method": "context",
+              "operation": "complete_stage_context",
+              "terms": [
+                "xz-decompress",
+                "xz-lib",
+                "xz-parser"
+              ]
+            },
+            {
+              "event": "BENCH_POOL",
+              "id": "c-xz",
+              "names": [
+                "xz-decompress",
+                "xz-lib",
+                "xz-parser"
+              ]
+            },
+            {
+              "event": "BENCH_BATCH",
+              "id": "c-xz",
+              "names": [
+                "xz-lib",
+                "xz-parser"
+              ]
+            },
+            {
+              "event": "BENCH_BATCH",
+              "id": "c-xz",
+              "names": [
+                "xz-decompress"
+              ]
+            },
+            {
+              "event": "BENCH_RESULT",
+              "error": null,
+              "expected": "liblzma",
+              "id": "c-xz",
+              "language": "c",
+              "metadata_confirmed": false,
+              "native_advisory_only": true,
+              "passed": false,
+              "selected": false
+            }
+          ],
+          "log_sha256": "ff94541277d5b8068ea6dba7bb7cc99a5399453f9d05f0fea96aadd390168e09"
+        }
+      ],
+      "upstream_execution_attempted": false,
+      "elapsed_seconds": 82.16,
+      "completed": 20,
+      "verified": 1,
+      "errors": {
+        "model proposal rejected after three attempts: invalid bounded public search keywords": 16,
+        "none": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Workspace and existing pinned Git dependency batches
+
+Use the existing compose-discovered-batch command. A root library package in an explicitly listed Cargo workspace is selected by default. For a virtual workspace use --target-member crates/example; contract paths are relative to that package. All workspace members run cargo test --workspace --all-targets in the final stage. Explicit target member paths are checked against Cargo metadata. Workspace members, local dependency identities, registry pins and original contracts must all be preserved.
+
+For existing Git dependencies, provide --git-cache <CARGO_HOME>/git and add git_tree_pins to the reviewed schema-2 inventory. Each key is the exact Cargo.lock Git source (git+HTTPS URL?rev=FULL_COMMIT#FULL_COMMIT); each value is the independently reviewed 40-character Git tree object ID. Only canonical GitHub repositories with a full exact revision are allowed. The resolved Cargo metadata manifest must be in the mounted cache checkout, which must match the complete pinned regular-file Git tree. No new Git-only capability is discovered or added by this mode.
+
+Every external dependency is checked before and after the locked offline test. Unsupported layouts, missing pins, extra cached source files, or incompatible contracts fail closed. Generated evidence is not a security attestation. See workspace-git-batch-20261128.json for actual acceptance outcomes, including any pending retests.

@@ -1,0 +1,534 @@
+{
+  "scope": "Assisted live public metadata recovery and native admission diagnostic; no upstream execution",
+  "status": "blocked_native_nested_javascript_discovery",
+  "base_commit": "ae2e5e80070cc0df86f46b5e6c7776a5d0b89aab",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "registry_search": {
+    "queries": [
+      "word count whitespace split",
+      "count words whitespace separated",
+      "word-count",
+      "word counter whitespace tokens"
+    ],
+    "unique_packages": 67,
+    "report_sha256": "e8d0fa5258b28ef0aca5fae3f907885f8f7da30faef3cb1513f00b54fe3288e9"
+  },
+  "focused_github_report_sha256": "bec60cf95b28b272f6f423a1da8f2998e4b560866a6c0d25800b8c092d1da4d9",
+  "exact_registry_probe_sha256": "e789be849d0996fac3b8e9bb75eb95255adc89f53a5136cc435d7056401ffc98",
+  "registry_correspondence": [
+    {
+      "package": "@nikitababko/text-analyzer",
+      "version": "1.0.0",
+      "repository": "nikitababko/text-analyzer",
+      "commit": "332fbdd63b3ae2cb053b70c2c0474ef9e28554be",
+      "registry_git_head": "332fbdd63b3ae2cb053b70c2c0474ef9e28554be",
+      "archive_sha512": "026c5f83ca472c92fee95c563dfebcb6b370d3040914b119a7dcdd0384142178a71ed7dbda195b1fb5340b9e32dda1f085c0da52ce8fc585f7e324ad304e7435",
+      "integrity": "sha512-Amxfg8pHLJL+6VxWPf68trNw0wQJFLEZp9zdA4QUIXinHtfb2hlbH7U0C54y3aHwhcDaUs6PxYX34yStME50NQ==",
+      "dependencies": {},
+      "lifecycle_hooks": {
+        "prepare": "npx husky install"
+      },
+      "comparisons": {
+        "dist/index.js": {
+          "git_sha256": "01517cd7d9e2f735bf805d648bcb73147524050cf1835cb18f220d73003298d5",
+          "archive_sha256": "01517cd7d9e2f735bf805d648bcb73147524050cf1835cb18f220d73003298d5",
+          "matches": true
+        },
+        "package.json": {
+          "git_sha256": "390d40f42d3b717e00c862a2c1aebc01aabd9343983e7bf157376df8c1b93958",
+          "archive_sha256": "390d40f42d3b717e00c862a2c1aebc01aabd9343983e7bf157376df8c1b93958",
+          "matches": true
+        },
+        "LICENSE": {
+          "git_sha256": "7ecd16d2f74eaec2afc57e3098311898436b2d14e0b6e603fa453665f99f1eb2",
+          "archive_sha256": "7ecd16d2f74eaec2afc57e3098311898436b2d14e0b6e603fa453665f99f1eb2",
+          "matches": true
+        }
+      },
+      "archive_paths": [
+        "LICENSE",
+        "README.md",
+        "dist/index.d.ts",
+        "dist/index.d.ts.map",
+        "dist/index.js",
+        "dist/index.js.map",
+        "package.json"
+      ]
+    },
+    {
+      "package": "eleventy-plugin-wordcount-extended",
+      "version": "0.2.1",
+      "repository": "tenheadedlion/eleventy-plugin-wordcount-extended",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "registry_git_head": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "archive_sha512": "bdf8c74f183a3324576e0cc2a52badce3713498c27bdc09f7954c1a7d25f7d59c77505a7666ae63539e6669ef6fe4509c165716ac55fe11490fe028c4072a47b",
+      "integrity": "sha512-vfjHTxg6MyRXbgzCpSutzjcTSYwnvcCfeVTBp9JffVnHdQWnZmrmNTnmZp72/kUJwWVxasVf4RSQ/gKMQHKkew==",
+      "dependencies": {},
+      "lifecycle_hooks": {},
+      "comparisons": {
+        "src/wordcount.js": {
+          "git_sha256": "c2e839bfe37a588df966406ff59c2e4bce11afec46a0dcccedf3135f908dac06",
+          "archive_sha256": "c2e839bfe37a588df966406ff59c2e4bce11afec46a0dcccedf3135f908dac06",
+          "matches": true
+        },
+        ".eleventy.js": {
+          "git_sha256": "987521324c855a81f492e9c9aa19a0e100066ab2addb93eaa9f6eb794fc72d46",
+          "archive_sha256": "987521324c855a81f492e9c9aa19a0e100066ab2addb93eaa9f6eb794fc72d46",
+          "matches": true
+        },
+        "package.json": {
+          "git_sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f",
+          "archive_sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f",
+          "matches": true
+        },
+        "LICENSE": {
+          "git_sha256": "2658d96237a0919f8d98c185d73957a8cd1650a8ea05c682d2af8fd509fc6779",
+          "archive_sha256": "2658d96237a0919f8d98c185d73957a8cd1650a8ea05c682d2af8fd509fc6779",
+          "matches": true
+        }
+      },
+      "archive_paths": [
+        ".eleventy.js",
+        ".eleventyignore",
+        ".github/workflows/test.yml",
+        "LICENSE",
+        "README.md",
+        "package.json",
+        "src/wordcount.js",
+        "test/test.js"
+      ]
+    }
+  ],
+  "manifest_and_import_closure_review": [
+    {
+      "repository": "PtechAmanja/codecrafter",
+      "revision": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "entrypoint": "codecrafter/modules/html_module.py",
+      "tree": [
+        ".gitignore",
+        "CodeCrafter.bat",
+        "CodeCrafter.py",
+        "INSTALL.md",
+        "LICENSE",
+        "README.md",
+        "USAGE_EXAMPLES.md",
+        "codecrafter/__init__.py",
+        "codecrafter/__main__.py",
+        "codecrafter/banners.py",
+        "codecrafter/main.py",
+        "codecrafter/modules/__init__.py",
+        "codecrafter/modules/base64_module.py",
+        "codecrafter/modules/binary_module.py",
+        "codecrafter/modules/hex_module.py",
+        "codecrafter/modules/html_module.py",
+        "codecrafter/modules/rot_module.py",
+        "codecrafter/modules/url_module.py",
+        "requirements.txt",
+        "setup.py",
+        "test_codecrafter.py"
+      ],
+      "files": [
+        {
+          "path": "codecrafter/modules/html_module.py",
+          "sha256": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502",
+          "blob": "c38130e27d10440df376f5c93fb80c25654c38fd"
+        },
+        {
+          "path": "codecrafter/__init__.py",
+          "sha256": "d4b5cd45ce2dcbecd3f1d73b484c7a5444a186fd4aa3b9c0a05bc1f6da98d746",
+          "blob": "8c0a7b77fd2480eb9a9a7a109c67a2650c7b4c0d"
+        },
+        {
+          "path": "codecrafter/modules/__init__.py",
+          "sha256": "db181c529620b6514c7942cf3cd8435e34fbf2d1b36ba0170a6338ef225def66",
+          "blob": "9b32436ef53b3547834afef81d416c92cb44c4c7"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a",
+          "blob": "2f0934bc151cba950845d6ae6d0b650a1971d9f7"
+        },
+        {
+          "path": "setup.py",
+          "sha256": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8",
+          "blob": "628dffaa5ae54b441b46716dfb73516fb2060e8b"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435",
+          "blob": "06955dc40f3b178e670f96c327b4d888eab6bb9d"
+        },
+        {
+          "path": "codecrafter/__main__.py",
+          "sha256": "2de2aae5dc5cb54266ff10bc7b7cbef33371c2c3d512864bc44f81b950912f71",
+          "blob": "b3c5ffb15128b27b94938bf530bb680995a8d782"
+        },
+        {
+          "path": "codecrafter/banners.py",
+          "sha256": "9d10499f2d2b2aa2c6d5da261449c0ed1cac2946c232d5fc5c9c2171933a0597",
+          "blob": "197a9b0133c91b8bfb35cd8a9fe72984c4cb3d6a"
+        },
+        {
+          "path": "codecrafter/main.py",
+          "sha256": "b68ecf124dfd3e077b5deae81cbdd1f664d52c226541b70c41a0f33abe8a69ed",
+          "blob": "eec9f4b0f3f633312164f4d56cd35019a2694c9c"
+        },
+        {
+          "path": "codecrafter/modules/base64_module.py",
+          "sha256": "d368d12605194d4cd46ba11d78914183230889b3e8ab237c2faad2e70a249aaa",
+          "blob": "d66e4c75939961559672537a7e78b606b5627ef3"
+        },
+        {
+          "path": "codecrafter/modules/binary_module.py",
+          "sha256": "f2fe155e4ce8f2f2fa80afae4a74e9edc95efe0c111e3d2da1697327206db22c",
+          "blob": "8e59084742b16b5fceff134220f3c6218f3807e5"
+        },
+        {
+          "path": "codecrafter/modules/hex_module.py",
+          "sha256": "93c79ae0bba273a9a91305bfc37f63f55fa4a1f0ca47343176131e7f21857abe",
+          "blob": "04455afad5815cce11fd22c92fef0d8d628c1bc1"
+        },
+        {
+          "path": "codecrafter/modules/rot_module.py",
+          "sha256": "026ab768a9bda2c7e3c93c2b88c6abfad67bb2c66406ebb59b7c8aa9a6048594",
+          "blob": "9c8b9d0e2066b14e21168a8da22f332c21ede03c"
+        },
+        {
+          "path": "codecrafter/modules/url_module.py",
+          "sha256": "8c4477ec30ded3686c5484ad5a6df12c386b37868b44feb94b234a24d6c9ca2a",
+          "blob": "704c2a303854382251ff276ff9e2921556837e80"
+        }
+      ],
+      "static_import_review": [
+        {
+          "path": "codecrafter/__init__.py",
+          "imports": [
+            "from . import modules",
+            "from .main import main"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/__main__.py",
+          "imports": [
+            "from .main import main"
+          ],
+          "process_related_calls": [],
+          "top_level_control": [
+            "If:if __name__ == '__main__':\n    main()"
+          ]
+        },
+        {
+          "path": "codecrafter/banners.py",
+          "imports": [
+            "import random"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/main.py",
+          "imports": [
+            "import sys",
+            "import subprocess",
+            "import argparse",
+            "from pathlib import Path",
+            "from .banners import get_banner",
+            "from .modules import base64_module",
+            "from .modules import binary_module",
+            "from .modules import hex_module",
+            "from .modules import rot_module",
+            "from .modules import url_module",
+            "from .modules import html_module"
+          ],
+          "process_related_calls": [
+            "open",
+            "subprocess.run"
+          ],
+          "top_level_control": [
+            "If:if __name__ == '__main__':\n    sys.exit(main())"
+          ]
+        },
+        {
+          "path": "codecrafter/modules/__init__.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/base64_module.py",
+          "imports": [
+            "import base64"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/binary_module.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/hex_module.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/html_module.py",
+          "imports": [
+            "import html"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/rot_module.py",
+          "imports": [],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "codecrafter/modules/url_module.py",
+          "imports": [
+            "import urllib.parse"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "setup.py",
+          "imports": [
+            "from setuptools import setup, find_packages",
+            "import os"
+          ],
+          "process_related_calls": [
+            "open"
+          ],
+          "top_level_control": []
+        }
+      ],
+      "static_manifest_requirements": {},
+      "static_manifest_evidence": {
+        "path": "requirements.txt",
+        "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a"
+      }
+    },
+    {
+      "repository": "jridgewell/trimmest",
+      "revision": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "entrypoint": "index.js",
+      "tree": [
+        ".editorconfig",
+        ".gitignore",
+        ".travis.yml",
+        "LICENSE",
+        "index.js",
+        "package-lock.json",
+        "package.json",
+        "readme.md",
+        "test.js"
+      ],
+      "files": [
+        {
+          "path": "index.js",
+          "sha256": "6c35b5a0a6d982864362d98732478128be6e5f898407e523de2670ff49f26897",
+          "blob": "2049dcb70efedda44cbc3ba83524a0e47268bc74"
+        },
+        {
+          "path": "package.json",
+          "sha256": "1988f35df03834361ef9f3c5efb4803b7535b95098b426e1c1206f4578aa96d5",
+          "blob": "5103d19f0ccbbf6c6a8ceb839bba5e2edb41f2f1"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "92e9a9fbb8f898bb6683b77bd63c6e5c84763ae497b77f79ac848e7410fc0e45",
+          "blob": "8675e794e151109b23fb3f4fa6f1172d1b049503"
+        }
+      ],
+      "static_manifest_requirements": {
+        "is-whitespace-code-point": "1.0.1"
+      },
+      "static_manifest_evidence": {
+        "path": "package.json",
+        "sha256": "1988f35df03834361ef9f3c5efb4803b7535b95098b426e1c1206f4578aa96d5"
+      }
+    },
+    {
+      "repository": "larz-scripter/larzslugify",
+      "revision": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "entrypoint": "larzslugify/core.py",
+      "tree": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/publish.yml",
+        ".gitignore",
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.md",
+        "larzslugify/__init__.py",
+        "larzslugify/core.py",
+        "pyproject.toml",
+        "tests/test_larzslugify.py"
+      ],
+      "files": [
+        {
+          "path": "larzslugify/core.py",
+          "sha256": "a24b6cc8b13fd211a6fc82ccb05ad53028ece682b5020749645fd84fe38eda2d",
+          "blob": "728fdae0e0f6bbaf401a8c8acf920c4ca3005ead"
+        },
+        {
+          "path": "larzslugify/__init__.py",
+          "sha256": "7d943b1b4e20f1f54dbfd0cc72ffc1cddc999ec7801d62741637ef417b59639d",
+          "blob": "e70649dd6ed228d8df8ee1efd1b1a9812047d69e"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "e13757367059e1922171c8029b4e4b5c3c5bc2e19de49ae35e846fcdf8f0851c",
+          "blob": "a7fd736bed9636a80d785d22e57fd76d430f518b"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c6cc299a1b6df64ff9ec7222d0299e914b002b5cfcf79cb977adb5a18e75a158",
+          "blob": "b419ceb2ee05ff11f465806f5e3615f3a7c56b17"
+        }
+      ],
+      "static_import_review": [
+        {
+          "path": "larzslugify/__init__.py",
+          "imports": [
+            "from .core import slug, unique_slug"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        },
+        {
+          "path": "larzslugify/core.py",
+          "imports": [
+            "import re"
+          ],
+          "process_related_calls": [],
+          "top_level_control": []
+        }
+      ],
+      "static_manifest_requirements": {},
+      "static_manifest_evidence": {
+        "path": "pyproject.toml",
+        "sha256": "e13757367059e1922171c8029b4e4b5c3c5bc2e19de49ae35e846fcdf8f0851c"
+      }
+    },
+    {
+      "repository": "tenheadedlion/eleventy-plugin-wordcount-extended",
+      "revision": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "entrypoint": "src/wordcount.js",
+      "tree": [
+        ".eleventy.js",
+        ".eleventyignore",
+        ".github/workflows/test.yml",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "package-lock.json",
+        "package.json",
+        "src/wordcount.js",
+        "test/test.js"
+      ],
+      "files": [
+        {
+          "path": "src/wordcount.js",
+          "sha256": "c2e839bfe37a588df966406ff59c2e4bce11afec46a0dcccedf3135f908dac06",
+          "blob": "684a1234a17b60d9526b8404f5485b9c61628a37"
+        },
+        {
+          "path": "package.json",
+          "sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f",
+          "blob": "39104d7134890e04dedd7386457c10aa165fbe1e"
+        },
+        {
+          "path": ".eleventy.js",
+          "sha256": "987521324c855a81f492e9c9aa19a0e100066ab2addb93eaa9f6eb794fc72d46",
+          "blob": "6848644f749f42e5330ed846ddfe3d5b6ceae118"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "2658d96237a0919f8d98c185d73957a8cd1650a8ea05c682d2af8fd509fc6779",
+          "blob": "afa29727205c41778bb1849960c272ef075ba4b3"
+        }
+      ],
+      "static_manifest_requirements": {},
+      "static_manifest_evidence": {
+        "path": "package.json",
+        "sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f"
+      }
+    }
+  ],
+  "advisory": {
+    "status": "queried",
+    "queries": [
+      {
+        "package": {
+          "name": "@nikitababko/text-analyzer",
+          "ecosystem": "npm"
+        },
+        "version": "1.0.0"
+      },
+      {
+        "package": {
+          "name": "eleventy-plugin-wordcount-extended",
+          "ecosystem": "npm"
+        },
+        "version": "0.2.1"
+      }
+    ],
+    "results": [
+      {},
+      {}
+    ]
+  },
+  "native_diagnostic": {
+    "exit": 101,
+    "elapsed_seconds": 13.27,
+    "github": {
+      "query": "eleventy plugin wordcount extended",
+      "language": "JavaScript",
+      "candidates": [],
+      "examined": 1,
+      "inspection_failures": 0,
+      "search_incomplete": false
+    },
+    "github_rejections": {
+      "no_candidate_path": 1
+    },
+    "npm_candidates": [],
+    "npm_rejections": {
+      "pinned_manifest_identity_mismatch": 1,
+      "release_tag_missing_or_ambiguous": 1
+    },
+    "log_sha256": "9f94b785def9619d42ae1df0388bd886b733b1721725834ddaeedf97a72c9332",
+    "initial_invalid_query_corrected": true,
+    "initial_memory_block_kib": 1816904,
+    "test_source_sha256": "0665535ce049f6f9ffba78c34ca585c0efc799ee6c1450c7f20b419d93aea90e"
+  },
+  "default_integration_suite": {
+    "passed": 173,
+    "failed": 0,
+    "ignored": 27,
+    "exit": 0
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "findings": [
+    "text-analyzer getCountWords uses trim, whitespace split, empty-token filtering and returns integer; statically suitable for the six frozen inputs, but dist/index.js is excluded by native inventory and prepare hook requires disabled lifecycle scripts.",
+    "eleventy-plugin-wordcount-extended src/wordcount.js is a scalar callable with no declared runtime dependencies, but treats high-codepoint characters individually; only bounded short Latin development inputs are plausible. Native discovery rejected the repository path.",
+    "Four root manifests pass existing static parser. CodeCrafter initializer imports broader CLI module with subprocess and file operations; no execution or complete admission approval.",
+    "larzslugify defaults to 70-character truncation and limited Latin transliteration. No change to requirement or expected values.",
+    "Direct public metadata searches were assistant-guided, not automatic Composer discovery. Native diagnostic is intentionally opt-in and failed.",
+    "No independent certification or execution authorization; no complete four-source security clearance."
+  ],
+  "execution_authorized": false,
+  "application_published": false,
+  "actual_component_tests": 0,
+  "actual_graph_tests": 0,
+  "new_live_applications_verified": 0
+}

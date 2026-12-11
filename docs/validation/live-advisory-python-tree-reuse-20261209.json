@@ -1,0 +1,213 @@
+﻿{
+    "run":  {
+                "source_revision":  "ef4c4f63c6aa86d28f49228a021fd7c287e1cccb",
+                "executable_sha256":  "92f05ebc63f0712945fc952204c7b92898f0dc5eba1bd954ebc9824336d4fe72",
+                "model":  "qwen2.5:3b-instruct",
+                "model_digest":  "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+                "request_sha256":  "383d8b0923d7a5e5bb508aedda9715af17edb4329154596fcb045459c1baa59b",
+                "baseline_request_sha256":  "476837d1348d43c95e9ed9bf21e1b9154ec799be0dcb3e0238b68ccc997bd226",
+                "elapsed_seconds":  61.1880000000001,
+                "exit_code":  0,
+                "metadata_budget_ms":  20000,
+                "deadline_seconds":  120,
+                "target_unchanged":  true,
+                "publication_absent":  true,
+                "execution_authorized":  false,
+                "behavior_verified":  false,
+                "report_sha256":  "e9e2ca51214a4ae4302f30c76fe3e1b82054e2e49fd8ef86b5422c185f772191",
+                "trace_sha256":  "1044048c0fcd18f716c65f6282b31bfce78c11d1b13ae38efedeb463b415a0f5"
+            },
+    "baseline_revision":  "2c97e3957170f70ac3a9b7c0238bbabc57044459",
+    "baseline_receipt_sha256":  "bcad27e3bf9d059cddfc4b2ede0c85c503ed1e74506c94efbd26757ffccb250d",
+    "baseline_seconds":  62.234,
+    "current_seconds":  61.1880000000001,
+    "baseline_metadata":  [
+                              {
+                                  "elapsed_ms":  1449,
+                                  "stage":  "pypi_metadata",
+                                  "calls":  4
+                              },
+                              {
+                                  "elapsed_ms":  33852,
+                                  "stage":  "github_metadata",
+                                  "calls":  49
+                              },
+                              {
+                                  "elapsed_ms":  4599,
+                                  "stage":  "npm_metadata",
+                                  "calls":  19
+                              }
+                          ],
+    "current_metadata":  [
+                             {
+                                 "elapsed_ms":  1605,
+                                 "stage":  "pypi_metadata",
+                                 "calls":  6
+                             },
+                             {
+                                 "elapsed_ms":  32419,
+                                 "stage":  "github_metadata",
+                                 "calls":  43
+                             },
+                             {
+                                 "elapsed_ms":  5788,
+                                 "stage":  "npm_metadata",
+                                 "calls":  19
+                             }
+                         ],
+    "previous_candidate_entries":  7,
+    "current_candidate_entries":  8,
+    "retained_previous_candidate_entries":  7,
+    "retained_previously_statically_reviewed_slots":  2,
+    "total_slots":  2,
+    "new_candidate_identity":  [
+                                   "https://github.com/jdavisclark/CaseConversion.git|457da2617c4d6dff060c0e31b124d6699cbcac50|case_conversion.py"
+                               ],
+    "new_candidate_independent_review":  false,
+    "diagnostics":  [
+                        {
+                            "distinct_repositories":  4,
+                            "search_failures":  0,
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "convert camelcase"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "snake case"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "convert snake"
+                                                      }
+                                                  ],
+                            "eligible_candidates":  5,
+                            "search_incomplete":  true,
+                            "metadata_elapsed_ms":  20021,
+                            "slot":  0,
+                            "metadata_budget_exhausted":  true
+                        },
+                        {
+                            "distinct_repositories":  3,
+                            "search_failures":  2,
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count utf 8 bytes"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count utf8 bytes string"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count utf"
+                                                      }
+                                                  ],
+                            "eligible_candidates":  3,
+                            "search_incomplete":  true,
+                            "metadata_elapsed_ms":  20032,
+                            "slot":  1,
+                            "metadata_budget_exhausted":  true
+                        }
+                    ],
+    "slots":  [
+                  {
+                      "candidates":  [
+                                         {
+                                             "entrypoint":  "casefy/casefy.py",
+                                             "commit":  "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+                                             "repository":  "https://github.com/dmlls/python-casefy.git"
+                                         },
+                                         {
+                                             "entrypoint":  "src/caseutil/cases.py",
+                                             "commit":  "79b91361862dc1af6a9bb6643dcb4b07fce9684f",
+                                             "repository":  "https://github.com/makukha/caseutil.git"
+                                         },
+                                         {
+                                             "entrypoint":  "camel_and_snake/converter.py",
+                                             "commit":  "d688bf280f9c4b206d6036ba9b1174462167fba8",
+                                             "repository":  "https://github.com/Cphayim/camel-and-snake.git"
+                                         },
+                                         {
+                                             "entrypoint":  "case_conversion.py",
+                                             "commit":  "457da2617c4d6dff060c0e31b124d6699cbcac50",
+                                             "repository":  "https://github.com/jdavisclark/CaseConversion.git"
+                                         },
+                                         {
+                                             "entrypoint":  "docsubfile.py",
+                                             "commit":  "79b91361862dc1af6a9bb6643dcb4b07fce9684f",
+                                             "repository":  "https://github.com/makukha/caseutil.git"
+                                         }
+                                     ],
+                      "description":  "Convert camelCase identifier to snake_case"
+                  },
+                  {
+                      "candidates":  [
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "caa6c6253d48d593e46347ca68e3530f87173670",
+                                             "repository":  "https://github.com/RReverser/buffer-utf8-length.git"
+                                         },
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "1467cee87fbd4a3c9491434629678ca4089d3c03",
+                                             "repository":  "https://github.com/kuaai/amazon-search-terms-bytes-counter.git"
+                                         },
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "eea97ce853db3820e55eb219d41510698b72fca3",
+                                             "repository":  "https://github.com/miktam/sizeof.git"
+                                         }
+                                     ],
+                      "description":  "Count UTF-8 bytes in a string"
+                  }
+              ],
+    "cli_build_seconds":  57.3765683,
+    "cli_build_log_sha256":  "71a77b392812b931ed023791de533f70922716fa5588431554b7b8ff3a87383c",
+    "distinct_regressions_passed":  71,
+    "ignored_opt_in":  5,
+    "test_evidence":  [
+                          {
+                              "suite":  "tree-integration-tests",
+                              "sha256":  "c4c99bd3cf80ab8b2a4f2a3049751bf294aa6d424e01c319a9c80a3f7870973b",
+                              "failed":  0,
+                              "passed":  31
+                          },
+                          {
+                              "suite":  "tree-metadata-regressions",
+                              "sha256":  "4b6e0dfd84bf375e487cbf990d71ee155065fd1858e7d6f4b5702a849bc7ab2e",
+                              "failed":  0,
+                              "passed":  16
+                          },
+                          {
+                              "suite":  "tree-verified-regressions",
+                              "sha256":  "225ff022a23c51e8c55265b24ff4e9657b89030e5546b6d13c0dfd5d7a08bc36",
+                              "failed":  0,
+                              "passed":  14
+                          },
+                          {
+                              "suite":  "tree-registry_provenance-regressions",
+                              "sha256":  "c9e854110186bc9806408559c7c2c3a1faf3a205d3c5bdf81426da762430c4e8",
+                              "failed":  0,
+                              "passed":  5
+                          },
+                          {
+                              "suite":  "tree-strict_workspace-regressions",
+                              "sha256":  "f917f9bf48d4804bd54d674565e6934e1cafb1ecd4f0ab90628fa516f1bb0ed4",
+                              "failed":  0,
+                              "passed":  5
+                          }
+                      ],
+    "limitations":  [
+                        "Single matched observational replay, not statistical latency qualification",
+                        "Both slot budgets exhausted",
+                        "New candidate not independently reviewed",
+                        "No unfamiliar application behavioral acceptance",
+                        "Full workspace suite and release verification remain outstanding"
+                    ],
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

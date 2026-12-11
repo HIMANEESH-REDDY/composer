@@ -1,0 +1,137 @@
+{
+    "scope":  "new authored 5-component checkout graph; not autonomous discovery",
+    "components":  5,
+    "graph_cases":  6,
+    "node_outputs_verified":  30,
+    "observed":  [
+                     {
+                         "0":  {
+                                   "subtotal":  3997,
+                                   "weight":  8
+                               },
+                         "1":  {
+                                   "net":  3997,
+                                   "discount":  0
+                               },
+                         "2":  {
+                                   "tax":  719
+                               },
+                         "3":  {
+                                   "shipping":  600
+                               },
+                         "4":  {
+                                   "total":  5316
+                               }
+                     },
+                     {
+                         "0":  {
+                                   "subtotal":  9999,
+                                   "weight":  1
+                               },
+                         "1":  {
+                                   "net":  9999,
+                                   "discount":  0
+                               },
+                         "2":  {
+                                   "tax":  1800
+                               },
+                         "3":  {
+                                   "shipping":  300
+                               },
+                         "4":  {
+                                   "total":  12099
+                               }
+                     },
+                     {
+                         "0":  {
+                                   "subtotal":  10000,
+                                   "weight":  4
+                               },
+                         "1":  {
+                                   "net":  9000,
+                                   "discount":  1000
+                               },
+                         "2":  {
+                                   "tax":  1620
+                               },
+                         "3":  {
+                                   "shipping":  400
+                               },
+                         "4":  {
+                                   "total":  11020
+                               }
+                     },
+                     {
+                         "0":  {
+                                   "subtotal":  19998,
+                                   "weight":  4
+                               },
+                         "1":  {
+                                   "net":  17999,
+                                   "discount":  1999
+                               },
+                         "2":  {
+                                   "tax":  3240
+                               },
+                         "3":  {
+                                   "shipping":  400
+                               },
+                         "4":  {
+                                   "total":  21639
+                               }
+                     },
+                     {
+                         "0":  {
+                                   "subtotal":  20000,
+                                   "weight":  6
+                               },
+                         "1":  {
+                                   "net":  18000,
+                                   "discount":  2000
+                               },
+                         "2":  {
+                                   "tax":  3240
+                               },
+                         "3":  {
+                                   "shipping":  0
+                               },
+                         "4":  {
+                                   "total":  21240
+                               }
+                     },
+                     {
+                         "0":  {
+                                   "subtotal":  0,
+                                   "weight":  0
+                               },
+                         "1":  {
+                                   "net":  0,
+                                   "discount":  0
+                               },
+                         "2":  {
+                                   "tax":  0
+                               },
+                         "3":  {
+                                   "shipping":  300
+                               },
+                         "4":  {
+                                   "total":  300
+                               }
+                     }
+                 ],
+    "positive_exit":  0,
+    "negative_exit":  1,
+    "negative_publication_refused":  true,
+    "published":  true,
+    "executor_sha256":  "393f66009edb429ea4e03257b3377de4c375b28d8b40892de97a9df322c2ce39",
+    "evidence_sha256":  "8f1a111f299fdc768526230bdb1d7eb41a3971b551fad91db58f49f25cca5ae2",
+    "spec_sha256":  "a8d2dbf20c44c33c44cfb861f0d374a1fe235e38941edc756783ef4d23ae860b",
+    "graph_sha256":  "f323199c282dac49d6778cd2e3e31f3423d2dcd4aac35203ca775140839eba5d",
+    "positive_seconds":  39.484,
+    "negative_seconds":  10.578,
+    "component_contracts_passed":  5,
+    "negative_error":  "composer-polyglot: contract case 0 failed for cross-language-graph: independent node 4 output mismatch",
+    "independent_release_certified":  false,
+    "unfamiliar_source_acceptance_credit":  0,
+    "fixture_runner":  "tests/run_checkout_graph_acceptance.py"
+}

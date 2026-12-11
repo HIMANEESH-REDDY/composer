@@ -1,0 +1,71 @@
+{
+  "schema": {
+    "tables": {
+      "distributions": {
+        "columns": {
+          "household_id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "parcel_id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "status": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      },
+      "households": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "name": {
+            "kind": "text",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      },
+      "parcels": {
+        "columns": {
+          "description": {
+            "kind": "text",
+            "nullable": false
+          },
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": [
+    {
+      "table": "distributions",
+      "column": "household_id",
+      "references": "households"
+    },
+    {
+      "table": "distributions",
+      "column": "parcel_id",
+      "references": "parcels"
+    }
+  ]
+}

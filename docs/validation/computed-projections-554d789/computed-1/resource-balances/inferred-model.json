@@ -1,0 +1,42 @@
+{
+  "schema": {
+    "tables": {
+      "balances": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "received": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "used": {
+            "kind": "integer",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": [],
+  "computed_fields": [
+    {
+      "table": "balances",
+      "name": "total",
+      "left": "received",
+      "operation": "add",
+      "right": "used"
+    },
+    {
+      "table": "balances",
+      "name": "remaining",
+      "left": "received",
+      "operation": "subtract",
+      "right": "used"
+    }
+  ]
+}

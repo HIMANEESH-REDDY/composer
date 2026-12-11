@@ -1,0 +1,119 @@
+{
+  "scope": "Live native Qwen callable recovery and independent actual upstream contracts; not full catalog construction",
+  "status": "targeted_live_and_isolated_workspace_regressions_passed",
+  "base_commit": "8b304275c37a858dc2d67493a45c5d45a957897d",
+  "isolated_tested_source_sha256": "18c2baf7696a43e54c7862f7d2ac858ae58c44305486e5a8f4a1d1058ee3720e",
+  "main_reconciled_source_sha256": "9d4d7213e966ce6e6c2fb3dc90b71033834c9c141644876a10d47c28591ebdd7",
+  "main_reconciliation": "Preserve two pre-existing equivalent Clippy simplifications; no other differences in target file.",
+  "red_green_evidence_sha256": "d7f50f1424c1dc0550baeab41609e5aceb9cdabaa4e95e1aab0f6c204fe7457c",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "reviewed_source_revision": "a35935307cfda710d1350cef6e4e48be87d4224d",
+  "reviewed_cache_sha256": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d",
+  "live_model": "qwen2.5:3b-instruct",
+  "initial_model_choice": "trimEnd",
+  "initial_actual": {
+    "trimmed": "  Tea & Coffee"
+  },
+  "recovery_callable": "default",
+  "model_oracles_withheld": true,
+  "live_runtime_seconds": 34.94,
+  "live_exit": 0,
+  "live_log_sha256": "0ac7d0e84129f55f97acebae193fdb4054f973d78ce0af9379fce8716c5702d1",
+  "runtime_image_id": "sha256:531e5927310afe31c27bfc3471bdb25dc397533786f983e8d4809013a26ac6cc",
+  "actual_observations": [
+    {
+      "case": 1,
+      "input": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "expected": {
+        "trimmed": "Tea & Coffee"
+      },
+      "actual": {
+        "trimmed": "Tea & Coffee"
+      }
+    },
+    {
+      "case": 2,
+      "input": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "expected": {
+        "trimmed": "Caf\u00e9  Beans"
+      },
+      "actual": {
+        "trimmed": "Caf\u00e9  Beans"
+      }
+    },
+    {
+      "case": 3,
+      "input": {
+        "decoded": "  Red Blue "
+      },
+      "expected": {
+        "trimmed": "Red Blue"
+      },
+      "actual": {
+        "trimmed": "Red Blue"
+      }
+    },
+    {
+      "case": 4,
+      "input": {
+        "decoded": " One "
+      },
+      "expected": {
+        "trimmed": "One"
+      },
+      "actual": {
+        "trimmed": "One"
+      }
+    },
+    {
+      "case": 5,
+      "input": {
+        "decoded": "    "
+      },
+      "expected": {
+        "trimmed": ""
+      },
+      "actual": {
+        "trimmed": ""
+      }
+    },
+    {
+      "case": 6,
+      "input": {
+        "decoded": "  A-B  Box  "
+      },
+      "expected": {
+        "trimmed": "A-B  Box"
+      },
+      "actual": {
+        "trimmed": "A-B  Box"
+      }
+    }
+  ],
+  "recovered_preflight_cases": 6,
+  "final_replay_cases": 6,
+  "wrong_oracle_rejected": true,
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 473,
+    "failed": 0,
+    "ignored": 101,
+    "groups": 50,
+    "log_sha256": "4b78e8f7e5f4f09f9e039163b1ad25a0e3c8bf99ca1a74d0d74843ae81b63a84"
+  },
+  "remaining_authorized_trials": 1,
+  "successful_full_constructions": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Live model diagnostic uses known reviewed upstream component, not fresh autonomous whole-application discovery.",
+    "The full workspace suite ran in the isolated 8b30427 checkout plus this patch; newer unrelated main changes are not covered by this run. The main target retains two previously committed semantically equivalent lint simplifications.",
+    "Manual scoped code review, not independent reviewer certification.",
+    "Only source-evidenced direct default exports and unambiguous argument order receive the bounded recovery preference; this is not general dynamic export resolution.",
+    "Replacement constructor has not been built or authorized. The final trial remains unused."
+  ]
+}

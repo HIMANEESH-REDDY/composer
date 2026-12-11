@@ -1,0 +1,403 @@
+{
+  "base_commit": "d850b7c1732c5a029f9289c4a52d231661725b79",
+  "constructor_source_commit": "becb09be0951f07b4aa5a5da85c0dd6d9c389eb2",
+  "packet_sha256": "af569317892420ef7e83ae5e7688eecc11641316d0656a82fcf44ef31d9fc776",
+  "authorization_sha256": "85178b74ad5a546dc8b0e709fc871ffeb58fdfe8dd05f094cba2b71e28d0f298",
+  "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "reviews_sha256": "beda135ef705665523224ac8e70a0d45255ba2d70c446811517be9a63a5ed7c1",
+  "raw_report_sha256": "bf0ba601dfbd4cc31ee84b789c748affed7e2ff6d090b9b3bce752f8aaa658e2",
+  "guard_report_sha256": "56658b819a5ef171324fb87754ec0b271d39c891040eb7160872a8592412f00b",
+  "summary_sha256": "6fa7ab74dddc7d004480a19e91c8527e9cc5af42515e1f773b783b87ba684637",
+  "construction_attempts": 1,
+  "authorization_consumed": true,
+  "further_execution_authorized": false,
+  "production_deployment_authorized": false,
+  "status": "passed",
+  "runner_exit": 0,
+  "elapsed_seconds": 345.922,
+  "fixture_sha256": "16246dde4223b4bb5999a4616cdb6d1942426c43f6ac4fcf6195245602d322f5",
+  "component_contract_sha256": "bc06dd21f5edfbe60344069eba1756199fc7409290857cf7468c6ea41a83d346",
+  "sources": [
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "entrypoint": "codecrafter/modules/html_module.py"
+    },
+    {
+      "repository": "https://github.com/jstransformers/jstransformer-escape-html.git",
+      "commit": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+      "entrypoint": "index.js"
+    }
+  ],
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "1bd4d6c7b34f8d8de649c34c498e007e66f8a3e6fddf2dd2878aa7184ad04fef"
+  },
+  "component_contracts_passed": [
+    3,
+    3
+  ],
+  "graph_cases_passed": 5,
+  "graph_node_outputs_verified": 10,
+  "retained_bundle": "bundles/entity-escape-pmwyy465/published",
+  "retained_file_count": 106,
+  "retained_bytes": 265623,
+  "post_trial_file_hash_audit": "106/106",
+  "stage_timing": {
+    "scope": "completed native spans; inclusive, nested durations are not additive",
+    "events": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 9938,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 10002,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4879,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4848,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4775,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 14507,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5599,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 1821,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 699,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 575,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 609,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 606,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 637,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 638,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5876,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2160,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 610,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 692,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 632,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 637,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 602,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 568,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 623,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 563,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 641,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 635,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 617,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 658,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 802,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 681,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 625,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 657,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 795,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 599,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 665,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 597,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 663,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 226384,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 2907,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 92,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 454,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6332,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 8613,
+        "ok": false
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6127,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 6273,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 31428,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 6073,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 3068,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 2,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 23035,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6581,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 3971,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 37020,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 3884,
+        "ok": true
+      },
+      {
+        "stage": "graph_verification",
+        "elapsed_ms": 16403,
+        "ok": true
+      },
+      {
+        "stage": "atomic_publication",
+        "elapsed_ms": 1,
+        "ok": true
+      }
+    ]
+  },
+  "same_constructor_verified_workloads": [
+    "entity-escape"
+  ],
+  "same_constructor_three_application_gate_passed": false,
+  "prior_constructor_verified_workloads": [
+    "roman-parity",
+    "number-to-words"
+  ],
+  "followup_check_only": [
+    {
+      "case": "roman-parity",
+      "trial": "05",
+      "packet_sha256": "6b8337528c62d83b24e0577066f93be68aa52fd9b93ed9283eb83f0aec73e649",
+      "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+      "previous_packet_sha256": "ab38ca62a1948fae5b3ca39c14ed1dda18b6a4d7ae7672fd199b98e25343835f",
+      "reviews_sha256": "16c4d1c055f0cb32f71c28391b3634161d272127e5b5800bba7f763c7c8eebba",
+      "check_only_exit": 0,
+      "verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+      "output_exists": false,
+      "execution_authorized": false,
+      "construction_attempts": 0,
+      "component_contracts": 9,
+      "graph_cases": 5
+    },
+    {
+      "case": "number-to-words",
+      "trial": "06",
+      "packet_sha256": "ad38f680b684f4e304c289a44e464132c94c5447f3dbc65bb5025eebb1b47ae5",
+      "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+      "previous_packet_sha256": "3102f3b63216be3d9ceb2e8dc05b0f986bb990e545c7a0b51a2f2e05b2d60b8f",
+      "reviews_sha256": "e390a97d4328b9df8e62ca5a044b31346313f6c82f9f6b6eda1b22ef9c41c2af",
+      "check_only_exit": 0,
+      "verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+      "output_exists": false,
+      "execution_authorized": false,
+      "construction_attempts": 0,
+      "component_contracts": 6,
+      "graph_cases": 5
+    }
+  ],
+  "independent_release_certified": false,
+  "main_ci": {
+    "run": 48210631652,
+    "conclusion": "success"
+  },
+  "previous_external_selection_workflow": {
+    "run": 48207592654,
+    "job": 147975315809,
+    "conclusion": "failure",
+    "diagnostic": "offline Cargo resolver could not select serde_core =1.0.229; exact archive pins exist in fixture; cache/index or resolver cause not established"
+  },
+  "windows_docker": {
+    "server_version": "29.10.1",
+    "operating_system": "Docker Desktop",
+    "os_type": "linux",
+    "runsc_registered": false,
+    "host_configuration_changed": false
+  },
+  "release_issues": {
+    "35": "open",
+    "40": "open"
+  }
+}

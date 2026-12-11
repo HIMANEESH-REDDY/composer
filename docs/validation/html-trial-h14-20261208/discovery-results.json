@@ -1,0 +1,717 @@
+{
+  "scope": "actual new constructor executable, discover mode only; reviewed source eligibility, no construction or behavior verification; reviewed descriptions rather than construction-inferred purposes",
+  "executable_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "fixture_sha256": "5e984fe4b54c247f9653dc238a4b4884c9b109e827855ecaa2c28fd77b251558",
+  "cases": [
+    {
+      "case": "entity-escape",
+      "status": "exact_sources_retrieved",
+      "matches": [
+        {
+          "expected": {
+            "repository": "https://github.com/PtechAmanja/codecrafter.git",
+            "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+            "entrypoint": "codecrafter/modules/html_module.py"
+          },
+          "found": true,
+          "candidate_count": 6
+        },
+        {
+          "expected": {
+            "repository": "https://github.com/jstransformers/jstransformer-escape-html.git",
+            "commit": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+            "entrypoint": "index.js"
+          },
+          "found": true,
+          "candidate_count": 19
+        }
+      ],
+      "report_sha256": "2f5b513715df77f22ea0343ce85061b0c8237b8a057e52babe48078e63f06d72",
+      "stage_timing": [
+        {
+          "stage": "model_api",
+          "elapsed_ms": 7178,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 2170,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 642,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 618,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 679,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 667,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 1094,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 679,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 6397,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 2330,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 654,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 666,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 770,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 613,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 575,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 921,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 606,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 566,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 642,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 637,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 664,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 599,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 670,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 640,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 624,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 556,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 708,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 806,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 666,
+          "ok": true
+        },
+        {
+          "stage": "discovery",
+          "elapsed_ms": 221575,
+          "ok": true
+        }
+      ],
+      "elapsed_seconds": 230.375,
+      "output_exists": false,
+      "diagnostics": [
+        {
+          "slot": 0,
+          "approved_candidates": 1,
+          "queries_attempted": 2,
+          "attempted_queries": [
+            {
+              "description_search": false,
+              "query": "decode html entities"
+            },
+            {
+              "description_search": false,
+              "query": "html entities encoding decoding"
+            }
+          ],
+          "registry_recovery_attempts": 0,
+          "registry_recovered_candidates": 0
+        },
+        {
+          "slot": 1,
+          "approved_candidates": 1,
+          "queries_attempted": 8,
+          "attempted_queries": [
+            {
+              "description_search": false,
+              "query": "html escape ampersand"
+            },
+            {
+              "description_search": false,
+              "query": "html escape angle bracket"
+            },
+            {
+              "description_search": false,
+              "query": "escape ampersands"
+            },
+            {
+              "description_search": false,
+              "query": "text content"
+            },
+            {
+              "description_search": false,
+              "query": "escape text"
+            },
+            {
+              "description_search": false,
+              "query": "content"
+            },
+            {
+              "description_search": false,
+              "query": "text"
+            },
+            {
+              "description_search": false,
+              "query": "escape html",
+              "reviewed_registry_context": true
+            }
+          ],
+          "registry_recovery_attempts": 2,
+          "registry_recovered_candidates": 0
+        }
+      ]
+    },
+    {
+      "case": "number-to-words",
+      "status": "exact_sources_retrieved",
+      "matches": [
+        {
+          "expected": {
+            "repository": "https://github.com/bendrucker/parse-int.git",
+            "commit": "65aa75418551570a249817ab1b6fe103441ad6da",
+            "entrypoint": "index.js"
+          },
+          "found": true,
+          "candidate_count": 17
+        },
+        {
+          "expected": {
+            "repository": "https://github.com/RealAoss/spelledout.git",
+            "commit": "f3353e0eb89c4ff48dca89fda8641050c93ce88c",
+            "entrypoint": "src/spelledout/api.py"
+          },
+          "found": true,
+          "candidate_count": 10
+        }
+      ],
+      "report_sha256": "b882b7848c7c0d5b2bf318a556a116707e40caa9602f27eafc66c452800cd1ad",
+      "stage_timing": [
+        {
+          "stage": "model_api",
+          "elapsed_ms": 6143,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 2090,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 613,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 734,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 1139,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 623,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 669,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 623,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 646,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 554,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 625,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 602,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 630,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 659,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 616,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 659,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 643,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 769,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 571,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 5879,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 1904,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 633,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 647,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 852,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 643,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 666,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 607,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 631,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 725,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 627,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 603,
+          "ok": true
+        },
+        {
+          "stage": "discovery",
+          "elapsed_ms": 206562,
+          "ok": true
+        }
+      ],
+      "elapsed_seconds": 208.109,
+      "output_exists": false,
+      "diagnostics": [
+        {
+          "slot": 0,
+          "approved_candidates": 1,
+          "queries_attempted": 4,
+          "attempted_queries": [
+            {
+              "description_search": false,
+              "query": "rust integer string parsing"
+            },
+            {
+              "description_search": false,
+              "query": "parse base"
+            },
+            {
+              "description_search": false,
+              "query": "integer string"
+            },
+            {
+              "description_search": false,
+              "query": "parse integer"
+            }
+          ],
+          "registry_recovery_attempts": 2,
+          "registry_recovered_candidates": 2
+        },
+        {
+          "slot": 1,
+          "approved_candidates": 1,
+          "queries_attempted": 8,
+          "attempted_queries": [
+            {
+              "description_search": false,
+              "query": "convert integer to english words"
+            },
+            {
+              "description_search": false,
+              "query": "convert nonnegative"
+            },
+            {
+              "description_search": false,
+              "query": "cardinal words"
+            },
+            {
+              "description_search": false,
+              "query": "convert cardinal"
+            },
+            {
+              "description_search": false,
+              "query": "words"
+            },
+            {
+              "description_search": false,
+              "query": "cardinal"
+            },
+            {
+              "description_search": false,
+              "query": "english"
+            },
+            {
+              "description_search": true,
+              "query": "numbers words english"
+            }
+          ],
+          "registry_recovery_attempts": 0,
+          "registry_recovered_candidates": 0
+        }
+      ]
+    },
+    {
+      "case": "roman-parity",
+      "status": "exact_sources_retrieved",
+      "matches": [
+        {
+          "expected": {
+            "repository": "https://github.com/jcarbaugh/python-serpente.git",
+            "commit": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+            "entrypoint": "serpente.py"
+          },
+          "found": true,
+          "candidate_count": 15
+        },
+        {
+          "expected": {
+            "repository": "https://github.com/i-voted-for-trump/is-even.git",
+            "commit": "a94a9be2783fdd77fa37195e4fabb22fc51e573e",
+            "entrypoint": "index.js"
+          },
+          "found": true,
+          "candidate_count": 1
+        }
+      ],
+      "report_sha256": "9eaed7fe26a4e5e90ac00e4546967ffae503729d5935794cd6e18910703c2e58",
+      "stage_timing": [
+        {
+          "stage": "model_api",
+          "elapsed_ms": 6215,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 2049,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 628,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 618,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 700,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 732,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 630,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 647,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 578,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 555,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 578,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 656,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 616,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 603,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 703,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 666,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 644,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 6641,
+          "ok": true
+        },
+        {
+          "stage": "model_api",
+          "elapsed_ms": 1723,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 619,
+          "ok": true
+        },
+        {
+          "stage": "pinned_source_inspection",
+          "elapsed_ms": 605,
+          "ok": true
+        },
+        {
+          "stage": "discovery",
+          "elapsed_ms": 173574,
+          "ok": true
+        }
+      ],
+      "elapsed_seconds": 174.75,
+      "output_exists": false,
+      "diagnostics": [
+        {
+          "slot": 0,
+          "approved_candidates": 1,
+          "queries_attempted": 8,
+          "attempted_queries": [
+            {
+              "description_search": false,
+              "query": "roman numeral to integer conversion"
+            },
+            {
+              "description_search": false,
+              "query": "convert valid"
+            },
+            {
+              "description_search": false,
+              "query": "numeral integer"
+            },
+            {
+              "description_search": false,
+              "query": "convert numeral"
+            },
+            {
+              "description_search": false,
+              "query": "integer"
+            },
+            {
+              "description_search": false,
+              "query": "numeral"
+            },
+            {
+              "description_search": false,
+              "query": "roman"
+            },
+            {
+              "description_search": true,
+              "query": "roman numeral encoder decoder"
+            }
+          ],
+          "registry_recovery_attempts": 0,
+          "registry_recovered_candidates": 0
+        },
+        {
+          "slot": 1,
+          "approved_candidates": 1,
+          "queries_attempted": 1,
+          "attempted_queries": [
+            {
+              "description_search": false,
+              "query": "is even"
+            }
+          ],
+          "registry_recovery_attempts": 1,
+          "registry_recovered_candidates": 0
+        }
+      ]
+    }
+  ],
+  "base_commit": "becb09be0951f07b4aa5a5da85c0dd6d9c389eb2",
+  "model": "qwen2.5:3b-instruct",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "packet_sha256": "af569317892420ef7e83ae5e7688eecc11641316d0656a82fcf44ef31d9fc776",
+  "new_application_constructions": 0,
+  "new_constructor_behavioral_acceptance": 0,
+  "prior_constructor_behavioral_acceptance": 2,
+  "packet_check_only": "passed",
+  "wrong_packet_hash_control": "rejected; exit 1",
+  "main_ci": {
+    "run": 48207592548,
+    "conclusion": "success"
+  },
+  "external_selection_workflow": {
+    "run": 48207592654,
+    "conclusion": "failure"
+  },
+  "retrieval_passed_workloads": 3
+}

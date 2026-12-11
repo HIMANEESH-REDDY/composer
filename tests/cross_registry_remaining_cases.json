@@ -1,0 +1,443 @@
+[
+  [
+    "number-to-words",
+    "JavaScript",
+    "Parse a base-ten integer string",
+    "Convert a nonnegative integer to English cardinal words",
+    [
+      "text",
+      "text"
+    ],
+    [
+      "number",
+      "integer"
+    ],
+    [
+      "number",
+      "integer"
+    ],
+    [
+      "words",
+      "text"
+    ],
+    [
+      [
+        "7",
+        7,
+        "seven"
+      ],
+      [
+        "42",
+        42,
+        "forty-two"
+      ],
+      [
+        "100",
+        100,
+        "one hundred"
+      ],
+      [
+        "19",
+        19,
+        "nineteen"
+      ],
+      [
+        "81",
+        81,
+        "eighty-one"
+      ]
+    ]
+  ],
+  [
+    "roman-parity",
+    "Python",
+    "Convert a valid Roman numeral to an integer",
+    "Check whether an integer is even",
+    [
+      "roman",
+      "text"
+    ],
+    [
+      "number",
+      "integer"
+    ],
+    [
+      "number",
+      "integer"
+    ],
+    [
+      "even",
+      "boolean"
+    ],
+    [
+      [
+        "IV",
+        4,
+        true
+      ],
+      [
+        "IX",
+        9,
+        false
+      ],
+      [
+        "XII",
+        12,
+        true
+      ],
+      [
+        "XX",
+        20,
+        true
+      ],
+      [
+        "XXI",
+        21,
+        false
+      ]
+    ]
+  ],
+  [
+    "entity-escape",
+    "Python",
+    "Decode HTML named and numeric character references",
+    "Escape ampersands and angle brackets for HTML text content",
+    [
+      "text",
+      "text"
+    ],
+    [
+      "decoded",
+      "text"
+    ],
+    [
+      "text",
+      "text"
+    ],
+    [
+      "escaped",
+      "text"
+    ],
+    [
+      [
+        "&lt;b&gt;",
+        "<b>",
+        "&lt;b&gt;"
+      ],
+      [
+        "A &amp; B",
+        "A & B",
+        "A &amp; B"
+      ],
+      [
+        "&#65;",
+        "A",
+        "A"
+      ],
+      [
+        "&#38;",
+        "&",
+        "&amp;"
+      ],
+      [
+        "&lt;tag&gt; &amp; text",
+        "<tag> & text",
+        "&lt;tag&gt; &amp; text"
+      ]
+    ]
+  ],
+  [
+    "base64-roundtrip",
+    "JavaScript",
+    "Encode UTF-8 text as padded standard Base64",
+    "Decode standard Base64 into UTF-8 text",
+    [
+      "text",
+      "text"
+    ],
+    [
+      "encoded",
+      "text"
+    ],
+    [
+      "encoded",
+      "text"
+    ],
+    [
+      "decoded",
+      "text"
+    ],
+    [
+      [
+        "cat",
+        "Y2F0",
+        "cat"
+      ],
+      [
+        "hello",
+        "aGVsbG8=",
+        "hello"
+      ],
+      [
+        "café",
+        "Y2Fmw6k=",
+        "café"
+      ],
+      [
+        "snow",
+        "c25vdw==",
+        "snow"
+      ],
+      [
+        "ñ",
+        "w7E=",
+        "ñ"
+      ]
+    ]
+  ],
+  [
+    "title-word-count",
+    "Python",
+    "Convert ASCII lower-case words to title case",
+    "Count space-separated words",
+    [
+      "text",
+      "text"
+    ],
+    [
+      "title",
+      "text"
+    ],
+    [
+      "text",
+      "text"
+    ],
+    [
+      "count",
+      "integer"
+    ],
+    [
+      [
+        "hello world",
+        "Hello World",
+        2
+      ],
+      [
+        "red",
+        "Red",
+        1
+      ],
+      [
+        "a b c",
+        "A B C",
+        3
+      ],
+      [
+        "three little birds",
+        "Three Little Birds",
+        3
+      ],
+      [
+        "morning light",
+        "Morning Light",
+        2
+      ]
+    ]
+  ],
+  [
+    "parse-factorial",
+    "JavaScript",
+    "Parse a nonnegative base-ten integer string",
+    "Calculate factorial for a nonnegative integer",
+    [
+      "text",
+      "text"
+    ],
+    [
+      "number",
+      "integer"
+    ],
+    [
+      "number",
+      "integer"
+    ],
+    [
+      "factorial",
+      "integer"
+    ],
+    [
+      [
+        "0",
+        0,
+        1
+      ],
+      [
+        "5",
+        5,
+        120
+      ],
+      [
+        "7",
+        7,
+        5040
+      ],
+      [
+        "3",
+        3,
+        6
+      ],
+      [
+        "6",
+        6,
+        720
+      ]
+    ]
+  ],
+  [
+    "slug-uppercase",
+    "Python",
+    "Slugify text into an ASCII URL slug",
+    "Convert ASCII text to upper case",
+    [
+      "text",
+      "text"
+    ],
+    [
+      "slug",
+      "text"
+    ],
+    [
+      "text",
+      "text"
+    ],
+    [
+      "uppercase",
+      "text"
+    ],
+    [
+      [
+        "Two Words",
+        "two-words",
+        "TWO-WORDS"
+      ],
+      [
+        "Café",
+        "cafe",
+        "CAFE"
+      ],
+      [
+        "abc",
+        "abc",
+        "ABC"
+      ],
+      [
+        "Golden Hour",
+        "golden-hour",
+        "GOLDEN-HOUR"
+      ],
+      [
+        "Résumé",
+        "resume",
+        "RESUME"
+      ]
+    ]
+  ],
+  [
+    "strip-count",
+    "Python",
+    "Strip HTML tags and retain plain text without tags",
+    "Count ASCII characters in text",
+    [
+      "html",
+      "text"
+    ],
+    [
+      "text",
+      "text"
+    ],
+    [
+      "text",
+      "text"
+    ],
+    [
+      "length",
+      "integer"
+    ],
+    [
+      [
+        "<p>abc</p>",
+        "abc",
+        3
+      ],
+      [
+        "<b>hello</b>",
+        "hello",
+        5
+      ],
+      [
+        "<span></span>",
+        "",
+        0
+      ],
+      [
+        "<i>seven</i>",
+        "seven",
+        5
+      ],
+      [
+        "<p>two words</p>",
+        "two words",
+        9
+      ]
+    ]
+  ],
+  [
+    "trim-palindrome",
+    "JavaScript",
+    "Remove leading and trailing whitespace from text",
+    "Check whether an ASCII string is an exact palindrome",
+    [
+      "text",
+      "text"
+    ],
+    [
+      "trimmed",
+      "text"
+    ],
+    [
+      "text",
+      "text"
+    ],
+    [
+      "palindrome",
+      "boolean"
+    ],
+    [
+      [
+        "  level  ",
+        "level",
+        true
+      ],
+      [
+        " cat ",
+        "cat",
+        false
+      ],
+      [
+        " a ",
+        "a",
+        true
+      ],
+      [
+        " radar ",
+        "radar",
+        true
+      ],
+      [
+        " apple ",
+        "apple",
+        false
+      ]
+    ]
+  ]
+]

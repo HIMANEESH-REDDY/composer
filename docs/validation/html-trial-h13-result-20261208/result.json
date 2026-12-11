@@ -1,0 +1,317 @@
+{
+  "base_commit": "963b9579d0b689bde3b68391f567054b9e562561",
+  "packet_sha256": "ec2abb806880020c7b5f1618abf8022cc97b50026d93babf9fdc8619025b1161",
+  "authorization_sha256": "16b54fb127777e798846e6a690d13bff80e8b267cfdfe923d82cec94c890cd51",
+  "executor_sha256": "2d799e83d7d103490313452077a430bdf1769ea38d69a932b6245e83a2945633",
+  "reviews_sha256": "beda135ef705665523224ac8e70a0d45255ba2d70c446811517be9a63a5ed7c1",
+  "raw_report_sha256": "480d4b1d34c58220caa894de1e568c61fd0b171acd73cc0e56efd9ecebd1db73",
+  "guard_report_sha256": "3110d0823f68175b4e448892ed30af2dbcd01d287d33ebf0bed8116106561378",
+  "summary_sha256": "d0b83086a21eb170662773541580c4be570993dd2160b852eeb011ef1e5db50d",
+  "construction_attempts": 1,
+  "authorization_consumed": true,
+  "further_execution_authorized": false,
+  "production_deployment_authorized": false,
+  "status": "failed",
+  "runner_exit": 1,
+  "elapsed_seconds": 303.875,
+  "fixture_sha256": "16246dde4223b4bb5999a4616cdb6d1942426c43f6ac4fcf6195245602d322f5",
+  "component_contract_sha256": "bc06dd21f5edfbe60344069eba1756199fc7409290857cf7468c6ea41a83d346",
+  "sources": [
+    {
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "entrypoint": "codecrafter/modules/html_module.py"
+    },
+    {
+      "repository": "https://github.com/jstransformers/jstransformer-escape-html.git",
+      "commit": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+      "entrypoint": "index.js"
+    }
+  ],
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "1bd4d6c7b34f8d8de649c34c498e007e66f8a3e6fddf2dd2878aa7184ad04fef"
+  },
+  "stage_timing": {
+    "scope": "completed native spans; inclusive, nested durations are not additive",
+    "events": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 11008,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 11030,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4912,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 9081,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6379,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 20377,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4608,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 1869,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 617,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 603,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 690,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 623,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 661,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 645,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6657,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2168,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 747,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 624,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 664,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 539,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 575,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 635,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 1078,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 657,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 633,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 629,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 651,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 636,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 634,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 684,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 602,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 732,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 1053,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 600,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 604,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 679,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 620,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 597,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 752,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 623,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 664,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 232432,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 3234,
+        "ok": true
+      },
+      {
+        "stage": "source_analysis",
+        "elapsed_ms": 184,
+        "ok": true
+      },
+      {
+        "stage": "dependency_provisioning",
+        "elapsed_ms": 459,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6914,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 9534,
+        "ok": false
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 6015,
+        "ok": true
+      },
+      {
+        "stage": "callable_preflight",
+        "elapsed_ms": 6463,
+        "ok": true
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 33351,
+        "ok": true
+      },
+      {
+        "stage": "component_preflight",
+        "elapsed_ms": 6533,
+        "ok": true
+      }
+    ]
+  },
+  "same_constructor_three_application_gate_passed": false,
+  "same_constructor_verified_workloads": [
+    "roman-parity",
+    "number-to-words"
+  ],
+  "independent_release_certified": false,
+  "base_main_ci": {
+    "run": 48203702107,
+    "conclusion": "success"
+  },
+  "external_selection_workflow": {
+    "run": 48203702047,
+    "conclusion": "failure"
+  },
+  "native_status": "failed",
+  "failure_reason": "Error: Custom { kind: Other, error: \"slot 1: approved candidate recovery exhausted; rejected=0; gap_diagnostic={\\\"bounded_search_complete\\\":false,\\\"component_preflight_verified\\\":false,\\\"decision\\\":\\\"resolve_discovery_uncertainty\\\",\\\"dependency_blocked\\\":false,\\\"eligible_remaining\\\":0,\\\"execution_uncertain\\\":false,\\\"generation_authorized\\\":false,\\\"global_absence_proven\\\":false,\\\"search_uncertain\\\":true,\\\"source_review_blocked\\\":true}; discovery_diagnostics={\\\"approved_candidates\\\":0,\\\"attempted_queries\\\":[{\\\"description_search\\\":false,\\\"query\\\":\\\"html escaping\\\"},{\\\"description_search\\\":false,\\\"query\\\":\\\"decode and escape HTML entities\\\"},{\\\"description_search\\\":false,\\\"query\\\":\\\"escape ampersands\\\"},{\\\"description_search\\\":false,\\\"query\\\":\\\"text content\\\"},{\\\"description_search\\\":false,\\\"query\\\":\\\"escape text\\\"},{\\\"description_search\\\":false,\\\"query\\\":\\\"content\\\"},{\\\"description_search\\\":false,\\\"query\\\":\\\"text\\\"},{\\\"description_search\\\":false,\\\"query\\\":\\\"html\\\"}],\\\"capability_gap\\\":{\\\"bounded_search_complete\\\":false,\\\"component_preflight_verified\\\":false,\\\"decision\\\":\\\"resolve_discovery_uncertainty\\\",\\\"dependency_blocked\\\":false,\\\"eligible_remaining\\\":0,\\\"execution_uncertain\\\":false,\\\"generation_authorized\\\":false,\\\"global_absence_proven\\\":false,\\\"search_uncertain\\\":true,\\\"source_review_blocked\\\":true},\\\"contract_search_context\\\":\\\"Consumes decoded HTML character references and escapes them for HTML text content.\\\",\\\"distinct_repositories\\\":21,\\\"eligible_candidates\\\":25,\\\"github_rejections\\\":{\\\"js_probe_budget\\\":33,\\\"license_file_missing\\\":2,\\\"license_not_allowed_or_missing\\\":19,\\\"no_candidate_path\\\":10,\\\"no_repository_results\\\":1,\\\"protocol_not_eligible_or_unavailable\\\":1,\\\"repository_policy\\\":1,\\\"tree_entry_limit\\\":1},\\\"graph_protocol_rejections\\\":0,\\\"inferred_purpose\\\":\\\"Consumes decoded HTML character references and escapes them for HTML text content.\\\",\\\"npm_rejections\\\":{},\\\"npm_release_tag_review_hints\\\":[],\\\"protocol_inspection_cache_hits\\\":101,\\\"pypi_rejections\\\":{},\\\"queries_attempted\\\":8,\\\"ranking_evidence\\\":[{\\\"behavior_verified\\\":false,\\\"callable_observations\\\":null,\\\"commit\\\":\\\"b42947eefa79efff01b3fe988c4c7e7b051ec8d8\\\",\\\"declared_type_shortlist\\\":false,\\\"entrypoint\\\":\\\"index.js\\\",\\\"metadata_match_score\\\":78,\\\"multi_argument_observations\\\":null,\\\"repository\\\":\\\"https://github.com/component/escape-html.git\\\"},{\\\"behavior_verified\\\":false,\\\"callable_observations\\\":null,\\\"commit\\\":\\\"72ef66d4ccc47c9607140a9f3c33c2bbe695c0ca\\\",\\\"declared_type_shortlist\\\":false,\\\"entrypoint\\\":\\\"lib/index.js\\\",\\\"metadata_match_score\\\":150,\\\"multi_argument_observations\\\":null,\\\"repository\\\":\\\"https://github.com/agnoster/ansi2html.git\\\"},{\\\"behavior_verified\\\":false,\\\"callable_observations\\\":null,\\\"commit\\\":\\\"c6e2b50d7b6f486afb3ddc92bfcfec89857b75d7\\\",\\\"declared_type_shortlist\\\":false,\\\"entrypoint\\\":\\\"index.js\\\",\\\"metadata_match_score\\\":76,\\\"multi_argument_observations\\\":null,\\\"repository\\\":\\\"https://github.com/WebReflection/html-escaper.git\\\"},{\\\"behavior_verified\\\":false,\\\"callable_observations\\\":null,\\\"commit\\\":\\\"15a3b3ffb0c0ead9e999e215780f70c37a2d502f\\\",\\\"declared_type_shortlist\\\":false,\\\"entrypoint\\\":\\\"index.js\\\",\\\"metadata_match_score\\\":153,\\\"multi_argument_observations\\\":null,\\\"repository\\\":\\\"https://github.com/wooorm/decode-named-character-reference.git\\\"},{\\\"behavior_verified\\\":false,\\\"callable_observations\\\":null,\\\"commit\\\":\\\"7ac2ea3977fcac3d4c5be8d2a037812820c65f28\\\",\\\"declared_type_shortlist\\\":false,\\\"entrypoint\\\":\\\"index.js\\\",\\\"metadata_match_score\\\":78,\\\"multi_argument_observations\\\":null,\\\"repository\\\":\\\"https://github.com/component/escape-html.git\\\"},{\\\"behavior_verified\\\":false,\\\"callable_observations\\\":null,\\\"commit\\\":\\\"ba9a4473850cb367936417e97f1f2191b7cc67dd\\\",\\\"declared_type_shortlist\\\":false,\\\"entrypoint\\\":\\\"index.js\\\",\\\"metadata_match_score\\\":0,\\\"multi_argument_observations\\\":null,\\\"repository\\\":\\\"https://github.com/sindresorhus/escape-string-regexp.git\\\"},{\\\"behavior_verified\\\":false,\\\"callable_observations\\\":nul",
+  "output_exists": false
+}

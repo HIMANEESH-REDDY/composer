@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-09",
+  "base_revision": "231a9c19aa4ae18717d1a5c94a93889c021eaba0",
+  "scope": "Metadata, source archive integrity, static provisioning, runtime identity and independent fixture preflight. No upstream execution authorization.",
+  "candidates": [
+    {
+      "repository": "https://github.com/dmlls/python-casefy.git",
+      "commit": "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+      "tree": "090cef409640a71fbf6e5197403ab865f12bbf3d",
+      "entrypoint": "casefy/casefy.py",
+      "version": "1.1.0",
+      "license": "MIT",
+      "archive_sha256": "1714a18adc3743cfec35e76b1dc0b737d89d09fa4aa561818d90546a64943379",
+      "archive_regular_files": 25,
+      "all_archive_blobs_match_git": true,
+      "files_sha256": {
+        "casefy/casefy.py": "c4931001a5a157b903c052a3425d5d61e50cce66fe8cc1429587c4a7edcaf3b2",
+        "casefy/__init__.py": "e289aa0945e7756157f61b228312e1bda66da46d642931776f4d70d2cbbd63ab",
+        "LICENSE": "9b0f44bfc655d49c038c7be315573b4c2b4c815f762a0b15379538e737386aac",
+        "pyproject.toml": "0f88648e85bc9140cc4b51d354bd9cef4ee17614384df7596c23ac017f73eac4"
+      },
+      "registry": {
+        "ecosystem": "PyPI",
+        "filename": "casefy-1.1.0-py3-none-any.whl",
+        "sha256": "a3dfcb14d85902d90702db1e9835760237f6a73ec0ae3b7e991ad767513a3cbc",
+        "matching_files": [
+          "casefy/casefy.py",
+          "casefy/__init__.py",
+          "casefy/py.typed"
+        ],
+        "yanked": false
+      },
+      "static_runtime_dependencies": {},
+      "static_provisioning_exit": 0,
+      "empty_cache_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+      "runtime_version": "Python 3.13.18",
+      "notes": [
+        "AST parse only: re, typing and relative casefy import.",
+        "Hatchling is a build dependency; no build or install performed, runtime-only closure does not authorize packaging.",
+        "Default argument binding for snakecase still requires qualification."
+      ]
+    },
+    {
+      "repository": "https://github.com/miktam/sizeof.git",
+      "commit": "eea97ce853db3820e55eb219d41510698b72fca3",
+      "tree": "c50aa739daffb48b2ff427cfeaeeb59bae0d3f4f",
+      "entrypoint": "index.js",
+      "version": "3.0.1",
+      "license": "MIT",
+      "archive_sha256": "ee0fa953a058558287a91faa165d3523a64a77199e11bf9383c26d355d1e0539",
+      "archive_regular_files": 11,
+      "all_archive_blobs_match_git": true,
+      "files_sha256": {
+        "index.js": "7018db61d4bc81f02db2b8025395a06760e03815fd83e5677325edd86ea9aee6",
+        "LICENSE.md": "9f5527069790ee33d179ed076f63e541b0452c7a616081e9dd70d5a69d14b1f3",
+        "package-lock.json": "2e49011ab07214371484c4930ee0b5b276bd6492e5aea99e678dfc273692834a",
+        "package.json": "74575b45588fe18d5609c4b280f9da23afc7026c5849c7000cc968100c2ef80f"
+      },
+      "registry": {
+        "ecosystem": "npm",
+        "package": "object-sizeof",
+        "sha256": "a584ac8572c3f1c6a6beb3b961909f1cd2865e305ea94359c712aba045c377d8",
+        "integrity": "sha512-YD85507hGtRptDyNcemDUXgKTtNT5pdtyOLuGc7GlN2eeDRuqIji+2PqX+Xl3ZAVN3yw4HpZ68n/bvTsGXPnRw==",
+        "matching_files": [
+          "index.js",
+          "index.d.ts",
+          "ts41/index.d.ts"
+        ],
+        "deprecated": null
+      },
+      "static_runtime_dependencies": {},
+      "static_provisioning_exit": 0,
+      "empty_cache_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+      "runtime_version": "v22.23.5",
+      "notes": [
+        "Root lock and manifest declare no runtime dependencies; lock has 418 entries, including development dependencies.",
+        "Only the text input contract is proposed; no object traversal contract approved."
+      ]
+    }
+  ],
+  "osv": {
+    "endpoint": "https://api.osv.dev/v1/querybatch",
+    "queries": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "casefy"
+        },
+        "version": "1.1.0"
+      },
+      {
+        "package": {
+          "ecosystem": "npm",
+          "name": "object-sizeof"
+        },
+        "version": "3.0.1"
+      }
+    ],
+    "results": [
+      {},
+      {}
+    ],
+    "limitation": "No indexed package advisories returned; not a full security audit or runtime image scan."
+  },
+  "static_manifest_admission": {
+    "tests_passed": 9,
+    "exit": 0,
+    "seconds": 0.364
+  },
+  "fixture": {
+    "case": [
+      "identifier-utf8",
+      "Python",
+      "Convert a camelCase identifier to snake_case",
+      "Count UTF-8 bytes in a string",
+      [
+        "text",
+        "text"
+      ],
+      [
+        "converted",
+        "text"
+      ],
+      [
+        "converted",
+        "text"
+      ],
+      [
+        "bytes",
+        "integer"
+      ],
+      [
+        [
+          "camelCase",
+          "camel_case",
+          10
+        ],
+        [
+          "already_snake",
+          "already_snake",
+          13
+        ],
+        [
+          "simple",
+          "simple",
+          6
+        ],
+        [
+          "longVariableName",
+          "long_variable_name",
+          18
+        ],
+        [
+          "twoWords",
+          "two_words",
+          9
+        ]
+      ]
+    ],
+    "component_edges": [
+      [],
+      [
+        {
+          "input": {
+            "converted": ""
+          },
+          "expected_output": {
+            "bytes": 0
+          }
+        },
+        {
+          "input": {
+            "converted": "café"
+          },
+          "expected_output": {
+            "bytes": 5
+          }
+        },
+        {
+          "input": {
+            "converted": "😀"
+          },
+          "expected_output": {
+            "bytes": 4
+          }
+        },
+        {
+          "input": {
+            "converted": "中文"
+          },
+          "expected_output": {
+            "bytes": 6
+          }
+        }
+      ]
+    ],
+    "oracle_consistency_checks_passed": 9,
+    "component_contracts": [
+      3,
+      7
+    ],
+    "graph_cases": 5,
+    "captured_requests": 1,
+    "runner_capture_expected_exit": 1,
+    "fixture_preflight_exit": 0,
+    "qualification": "Request-capture in disposable copy of existing runner; subprocess deliberately returned failure, never launched constructor. Original fixtures unchanged to preserve existing authorization hashes. This is not end-to-end acceptance."
+  },
+  "execution_authorized": false,
+  "upstream_execution": false,
+  "behavior_verified": false,
+  "application_published": false,
+  "production_code_changed": false,
+  "dependency_pins_changed": false,
+  "ci": "skipped",
+  "deployment": false,
+  "limitations": [
+    "Initial PowerShell archive argument failed; corrected to explicit -o. Initial ZIP Unix-mode check failed on Windows Git archives, which omit mode metadata; corrected to compare every regular Git-tree path and blob digest against archive bytes. Both corrected preflights passed.",
+    "Registry archives were retrieved in memory for digest and runtime-file comparisons; source ZIPs and preflight receipts retained locally. Source ZIP digests are environment-specific, not canonical registry archive digests.",
+    "Direct-source runtime closure only; full source/security review and runtime-image security qualification not complete.",
+    "Fixture is prepared evidence, not integrated into the bound production acceptance runner. Existing case inventory and runner hashes were deliberately preserved. A new exact runner/executable/fixture binding and explicit owner authorization must precede isolated execution."
+  ]
+}

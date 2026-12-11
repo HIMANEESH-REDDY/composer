@@ -1,0 +1,19 @@
+﻿{
+    "base_revision":  "b1f6006ea987961f5322e7ac0e4f1e367aefff96",
+    "trial05_failure":  "Cargo metadata curl 28 timeout",
+    "patch_sha256":  "52fe4711dec404a0e42c5e9d2daa2532f41e6655e0263b3f1fe5868c5d328067",
+    "test_log_sha256":  "994f3e59c80e43e0ec2ececd37cef54d68e2fe748de72e317ce20f6c635998d8",
+    "test_command":  "cargo test --locked --offline -j 2 -p composer-integration --lib external_discovery::tests::",
+    "tests_passed":  13,
+    "tests_failed":  0,
+    "filtered_out":  214,
+    "test_seconds":  1.11,
+    "retry_limit_per_discovery":  2,
+    "backoff_milliseconds":  250,
+    "per_command_timeout_seconds":  45,
+    "live_registry_recovery_verified":  false,
+    "upstream_execution":  false,
+    "behavioral_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

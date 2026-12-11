@@ -1,0 +1,72 @@
+{
+  "atoms": {
+    "source": "Build a small garden-care tracker. A plant record has an integer id, a text name and a boolean watered value. Staff need to add a plant, retrieve it by id, edit its name and watered value, and remove it. Reject duplicate identifiers. Keep records across requests. Call the resource plants. No other features are required.",
+    "source_sha256": "a93ad5bcb22bf8e68c542e51905c12fb706af2ca657453f26a7bb38d275338bf",
+    "atoms": [
+      {
+        "kind": "functional",
+        "start_byte": 0,
+        "end_byte": 34,
+        "text": "Build a small garden-care tracker."
+      },
+      {
+        "kind": "dependency",
+        "start_byte": 35,
+        "end_byte": 109,
+        "text": "A plant record has an integer id, a text name and a boolean watered value."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 110,
+        "end_byte": 203,
+        "text": "Staff need to add a plant, retrieve it by id, edit its name and watered value, and remove it."
+      },
+      {
+        "kind": "constraint",
+        "start_byte": 204,
+        "end_byte": 233,
+        "text": "Reject duplicate identifiers."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 234,
+        "end_byte": 263,
+        "text": "Keep records across requests."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 264,
+        "end_byte": 289,
+        "text": "Call the resource plants."
+      },
+      {
+        "kind": "optional",
+        "start_byte": 290,
+        "end_byte": 321,
+        "text": "No other features are required."
+      }
+    ],
+    "independently_verified": false,
+    "execution_authorized": false
+  },
+  "capability_matches": {
+    "r0_34": "built_in",
+    "r110_203": "built_in",
+    "r204_233": "built_in",
+    "r234_263": "built_in",
+    "r264_289": "built_in",
+    "r290_321": "optional",
+    "r35_109": "built_in"
+  },
+  "coverage": {
+    "r0_34": "covered",
+    "r110_203": "covered",
+    "r204_233": "covered",
+    "r234_263": "covered",
+    "r264_289": "covered",
+    "r290_321": "not_required",
+    "r35_109": "covered"
+  },
+  "relationship_candidates": [],
+  "relationship_decisions": {}
+}

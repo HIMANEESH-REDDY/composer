@@ -1,0 +1,250 @@
+{
+  "base_commit": "8e5cbdfba9af6922928fd5f4cf2583c2d7154ecf",
+  "model": "qwen2.5:3b-instruct",
+  "scope": "read-only registry metadata and local model inference",
+  "candidate_patch_sha256": "5735087f599f2fe4a147456a9a3e813b0bed1473a4dce255276f024d7e9456b3",
+  "candidate_promoted": false,
+  "regression_tests": {
+    "passed": 32,
+    "failed": 0,
+    "ignored": 9
+  },
+  "live_passed": 2,
+  "live_total": 4,
+  "trials": [
+    {
+      "cohort": "regression",
+      "passed": 1,
+      "total": 2,
+      "events": [
+        {
+          "event": "CI_STAGE_SEARCH",
+          "language": "rust",
+          "terms": [
+            "uuid-levenshtein-distance",
+            "upstream-crate-levenshtein",
+            "rust-uuid-comparison"
+          ]
+        },
+        {
+          "event": "CI_STAGE_POOL",
+          "language": "rust",
+          "names": [
+            "uuid",
+            "levenshtein",
+            "distance",
+            "upstream",
+            "stage",
+            "authentik-client",
+            "nulid",
+            "short-uuid",
+            "mti",
+            "newtype-uuid",
+            "gts-macros"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "rust",
+          "names": [
+            "mti",
+            "nulid",
+            "uuid"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "rust",
+          "names": [
+            "levenshtein",
+            "distance",
+            "authentik-client"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "rust",
+          "names": [
+            "stage",
+            "gts-macros"
+          ]
+        },
+        {
+          "event": "CI_STAGE_RESULT",
+          "error": null,
+          "expected": "strsim",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "CI_STAGE_SEARCH",
+          "language": "javascript",
+          "terms": [
+            "is-length-odd"
+          ]
+        },
+        {
+          "event": "CI_STAGE_POOL",
+          "language": "javascript",
+          "names": [
+            "length",
+            "is-length",
+            "odd",
+            "is-odd",
+            "typed-array-length",
+            "array-buffer-byte-length",
+            "wide-align",
+            "set-function-length",
+            "utf8-byte-length",
+            "data-view-byte-length"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "javascript",
+          "names": [
+            "is-odd",
+            "array-buffer-byte-length",
+            "utf8-byte-length"
+          ]
+        },
+        {
+          "event": "CI_STAGE_RESULT",
+          "error": null,
+          "expected": "is-odd",
+          "language": "javascript",
+          "passed": true
+        }
+      ],
+      "log_sha256": "7cedc1907b74151296cb340b73d9b04d7d0bf8423987e8b7dfdf3614b655e5d1"
+    },
+    {
+      "cohort": "holdout",
+      "passed": 1,
+      "total": 2,
+      "events": [
+        {
+          "event": "CI_STAGE_SEARCH",
+          "language": "rust",
+          "terms": [
+            "base64",
+            "rust-crate",
+            "arbitrary-bytes"
+          ]
+        },
+        {
+          "event": "CI_STAGE_POOL",
+          "language": "rust",
+          "names": [
+            "base64",
+            "arbitrary",
+            "bytes",
+            "stage",
+            "rmcp",
+            "educe",
+            "pyo3",
+            "serde-saphyr",
+            "prost",
+            "alkahest-cas",
+            "weavatrix-scan",
+            "workspacer-export",
+            "delta-kit",
+            "txcript",
+            "quai-abi",
+            "knolo-agent-core"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "rust",
+          "names": [
+            "base64",
+            "bytes",
+            "rmcp"
+          ]
+        },
+        {
+          "event": "CI_STAGE_RESULT",
+          "error": null,
+          "expected": "base64",
+          "language": "rust",
+          "passed": true
+        },
+        {
+          "event": "CI_STAGE_SEARCH",
+          "language": "rust",
+          "terms": [
+            "percent-encode",
+            "uri-reserved",
+            "reusable-crate"
+          ]
+        },
+        {
+          "event": "CI_STAGE_POOL",
+          "language": "rust",
+          "names": [
+            "percent",
+            "encode",
+            "uri",
+            "reusable",
+            "stage",
+            "percent-encoding-rfc3986",
+            "pct-str",
+            "qubit-codec-misc",
+            "oxixml-text",
+            "ai-usagebar",
+            "solverforge-maps",
+            "chemical-formula",
+            "rune-url-encode",
+            "pct",
+            "percent-encoding-command",
+            "encodeurl"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "rust",
+          "names": [
+            "percent",
+            "rune-url-encode",
+            "encodeurl"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "rust",
+          "names": [
+            "percent-encoding-rfc3986",
+            "encode",
+            "stage"
+          ]
+        },
+        {
+          "event": "CI_STAGE_BATCH",
+          "language": "rust",
+          "names": [
+            "pct-str",
+            "pct",
+            "oxixml-text"
+          ]
+        },
+        {
+          "event": "CI_STAGE_RESULT",
+          "error": null,
+          "expected": "percent-encoding",
+          "language": "rust",
+          "passed": false
+        }
+      ],
+      "log_sha256": "2d2af6c0a3dc141a919be98bc5ca5b95f4c5152dab3fbfe16f19efffa44a3fbd"
+    }
+  ],
+  "upstream_execution_attempted": false,
+  "previous_ci": {
+    "run": 48069792422,
+    "conclusion": "failure",
+    "two_language_step": "success",
+    "five_language_step": "failure",
+    "failure": "Rust reviewed package absent from selected candidates; invalid Go identity in open proposal"
+  }
+}

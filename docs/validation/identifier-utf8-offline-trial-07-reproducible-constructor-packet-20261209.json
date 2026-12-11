@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 7,
+  "scope": "Live qualification of updated deterministic-manifest constructor; one construction with unchanged reviewed sources, fixture, runtime images and model",
+  "constructor_revision": "c55b6e9303a0792f275cc0062eb2a1d99f7100bf",
+  "executor_sha256": "7d3481569d8ab95580d240ab88e68531b55a88fe40ec01b5aedf23d05290e273",
+  "architecture_cli_sha256": "2b7a265e67c21efaa2a0d933b7020bb162329fd7bd3a59b2ef9cac21eeaab6f6",
+  "build": {
+    "profile": "dev",
+    "locked": true,
+    "offline": true,
+    "exit_code": 0,
+    "reported_duration_seconds": 70
+  },
+  "regression": {
+    "repository": {
+      "passed": 28,
+      "failed": 0,
+      "ignored": 3
+    },
+    "integration": {
+      "passed": 209,
+      "failed": 0,
+      "ignored": 31
+    },
+    "intelligence": {
+      "passed": 32,
+      "failed": 0,
+      "ignored": 0
+    },
+    "orchestration": {
+      "passed": 335,
+      "failed": 0,
+      "ignored": 97
+    },
+    "separate_static_reproducibility": {
+      "passed": 1,
+      "failed": 0
+    },
+    "previous_evidence": "c55b6e9303a0792f275cc0062eb2a1d99f7100bf"
+  },
+  "baseline_repeatability_evidence": "b4c07ebf26a7b0975041dfdf10684ef4d5757bf9",
+  "baseline_repeatability_audit_sha256": "15dc8fffd3e68c7bf1e1d3033a1598bfdbe1444d46fd1e2fbcae319cf422d3d9",
+  "packet_sha256": "486fdd689bf4ad3a78e3e4d88e077463c4969d8a086252b3cf616262f47cf713",
+  "reviews_sha256": "a0c516febf63408aa5b9f63413116f3845ae1c8cefd4e0018c282d77c78c0f5b",
+  "previous_packet_sha256": "54ab3b7f24eb1586098412a03100d0d74505445acdf3a5225de8cf15d31f24c4",
+  "packet_comparison": "All fields except executor digest, reviews digest and output match trial 6; review changes allocate fresh bundle and empty cache paths.",
+  "runtime_images_verified": 2,
+  "offline_bundles_verified": 2,
+  "bound_files_verified": 6,
+  "check_only_exit_code": 0,
+  "requested_construction_attempts": 1,
+  "execution_authorized": false,
+  "updated_constructor_live_successes": 0,
+  "old_constructor_successes": 3,
+  "new_upstream_execution": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Development build, not release installer.",
+    "One live trial cannot establish repeated byte-identical manifest generation in live construction.",
+    "Cross-platform reproducibility, broader generalization and full architecture acceptance remain unverified.",
+    "Model identity and packet require recheck immediately before execution."
+  ]
+}

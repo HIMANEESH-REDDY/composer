@@ -1,0 +1,17 @@
+{
+  "scope": "owner-authorized-isolated-behavioral-replay",
+  "decision": "authorize-corrected-fixture-replay",
+  "owner": "Repository owner (current chat user)",
+  "date": "2026-12-07",
+  "evidence": "User response: \"yeah, before saying its done, prove me with the actual apps or complex tests, then push directly to main\" to the explicit question authorizing the corrected Unicode fixture in commit 6c076b8d7295b9d01d2fc5ea090859d2e3acb870 for isolated behavioral replays of retained applications from trials 6 and 7, provided trial 7 succeeds.",
+  "request_sha256": "5bc82a798966ee547fad8e03d4e039b8129a97b3e67d81cd1ab602021b2fb934",
+  "corrected_fixture_sha256": "6ea4db376a8eee65b290a624d6cb3d9094c27185bd723f481f56f7bd15a20aba",
+  "original_fixture_sha256": "6c68414d56b01a627fe24644aad478daf3e9e243afa3f7f8df68a04d05460df8",
+  "construction_authorization_sha256": "22e646b836099791d703a82fb6f0913ec7ab834c6bd148953989fc81c3d2ecb1",
+  "trial_ids": [
+    6,
+    7
+  ],
+  "additional_construction_attempts": 0,
+  "independent_release_certified": false
+}

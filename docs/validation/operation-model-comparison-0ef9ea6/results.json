@@ -1,0 +1,738 @@
+{
+  "base_commit": "0ef9ea6512d92c537af3fb7299a5553e993df589",
+  "scope": "test-only local model inference and public registry metadata",
+  "production_routing_changed": false,
+  "upstream_execution_attempted": false,
+  "regression_tests": {
+    "passed": 32,
+    "failed": 0,
+    "ignored": 10
+  },
+  "orchestration_clippy": "passed",
+  "trials": [
+    {
+      "method": "phrase_no_schema",
+      "model": "qwen2.5:3b-instruct",
+      "passed": 0,
+      "total": 4,
+      "elapsed_seconds": 7.89,
+      "events": [
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: invalid JSON schema",
+          "expected": "strsim",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: invalid JSON schema",
+          "expected": "is-odd",
+          "language": "javascript",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: invalid JSON schema",
+          "expected": "base64",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: invalid JSON schema",
+          "expected": "percent-encoding",
+          "language": "rust",
+          "passed": false
+        }
+      ],
+      "log_sha256": "6391a221ffe61bd7e19642c1923226311e1c748f6c638900b137a4f6b25b6d03"
+    },
+    {
+      "method": "phrase",
+      "model": "qwen2.5:3b-instruct",
+      "passed": 1,
+      "total": 4,
+      "elapsed_seconds": 11.43,
+      "events": [
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: operation must be a short exact source phrase",
+          "expected": "strsim",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: operation must be a short exact source phrase",
+          "expected": "is-odd",
+          "language": "javascript",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "base64",
+          "purpose": "encode arbitrary bytes using the standard RFC 4648 Base64 alphabet in a reusable Rust crate",
+          "terms": [
+            "base64"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "base64",
+            "stage",
+            "encodify",
+            "base64-ng",
+            "base64-turbo",
+            "base64-stream",
+            "tls-helpers",
+            "base64-url",
+            "qubit-codec-misc"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "base64-ng",
+            "base64-turbo",
+            "base64-url"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "base64",
+            "encodify",
+            "base64-stream"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "base64",
+          "language": "rust",
+          "passed": true
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: operation must be a short exact source phrase",
+          "expected": "percent-encoding",
+          "language": "rust",
+          "passed": false
+        }
+      ],
+      "log_sha256": "bd45034a2422a1fffc38efb580dced33aa0c4521bdec2f5c400941e82cae8989"
+    },
+    {
+      "method": "phrase",
+      "model": "gemma3:4b",
+      "passed": 4,
+      "total": 4,
+      "elapsed_seconds": 73.41,
+      "events": [
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "Levenshtein distance",
+          "purpose": "computes the Levenshtein distance of that UUID string from the nil UUID string using an upstream crate",
+          "terms": [
+            "levenshtein-distance",
+            "levenshtein",
+            "distance"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "levenshtein",
+            "distance",
+            "stage",
+            "levenshtein-distance",
+            "fuzzt",
+            "simsimd",
+            "levenshtein-rs",
+            "liblevenshtein",
+            "rapidgeo-distance",
+            "oxideav-cli-convert",
+            "levenshtein-diff",
+            "glyphux",
+            "celers-cli",
+            "fuzzy-score",
+            "seiza-cli",
+            "strsim"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "levenshtein",
+            "levenshtein-distance",
+            "levenshtein-rs"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "liblevenshtein",
+            "levenshtein-diff",
+            "strsim"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "strsim",
+          "language": "rust",
+          "passed": true
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "javascript",
+          "operation": "odd",
+          "purpose": "use a reusable npm library to return whether that integer length is odd",
+          "terms": [
+            "odd"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "javascript",
+          "names": [
+            "odd",
+            "is-odd",
+            "pi-odd-worktree",
+            "odd-ds",
+            "is-odd-ai"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "javascript",
+          "names": [
+            "odd",
+            "is-odd",
+            "is-odd-ai"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "is-odd",
+          "language": "javascript",
+          "passed": true
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "Base64",
+          "purpose": "encode arbitrary bytes using the standard RFC 4648 Base64 alphabet in a reusable Rust crate",
+          "terms": [
+            "base64"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "base64",
+            "stage",
+            "encodify",
+            "base64-ng",
+            "base64-turbo",
+            "base64-stream",
+            "tls-helpers",
+            "base64-url",
+            "qubit-codec-misc"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "base64-turbo",
+            "encodify",
+            "base64-ng"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "base64",
+            "base64-stream",
+            "base64-url"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "base64",
+          "language": "rust",
+          "passed": true
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "percent encoding",
+          "purpose": "encode text for a URI by percent encoding reserved bytes using a reusable crate",
+          "terms": [
+            "percent-encoding",
+            "percent",
+            "encoding"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "percent-encoding",
+            "percent",
+            "encoding",
+            "stage",
+            "pct-str",
+            "percent-encoding-rfc3986",
+            "encodify",
+            "rune-url-encode",
+            "qubit-codec-misc",
+            "bpe",
+            "pct",
+            "oxixml-text",
+            "oxicode",
+            "percent-encoding-command",
+            "ai-usagebar",
+            "rasn"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "pct",
+            "percent",
+            "percent-encoding-rfc3986"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "pct-str",
+            "percent-encoding",
+            "percent-encoding-command"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "percent-encoding",
+          "language": "rust",
+          "passed": true
+        }
+      ],
+      "log_sha256": "e1712d55c5d16184974990a5a17ee8eb6a8bc984179e40ede3c67e556242595a"
+    },
+    {
+      "method": "indexed_span",
+      "model": "qwen2.5:3b-instruct",
+      "passed": 0,
+      "total": 4,
+      "elapsed_seconds": 12.31,
+      "events": [
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: choose an existing contiguous operation span of one to four words",
+          "expected": "strsim",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: choose an existing contiguous operation span of one to four words",
+          "expected": "is-odd",
+          "language": "javascript",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: choose an existing contiguous operation span of one to four words",
+          "expected": "base64",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: choose an existing contiguous operation span of one to four words",
+          "expected": "percent-encoding",
+          "language": "rust",
+          "passed": false
+        }
+      ],
+      "log_sha256": "cf8a6f3afdf8036695078d18ebce01eb921569de7738196617b3491dfbbd3cd4"
+    },
+    {
+      "method": "indexed_span",
+      "model": "gemma3:4b",
+      "passed": 0,
+      "total": 4,
+      "elapsed_seconds": 44.25,
+      "events": [
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "computes the Levenshtein",
+          "purpose": "computes the Levenshtein distance of that UUID string from the nil UUID string using an upstream crate",
+          "terms": [
+            "computes-the-levenshtein",
+            "computes",
+            "the"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "the",
+            "levenshtein",
+            "stage",
+            "winterfell",
+            "either",
+            "oxiblas-lapack",
+            "prometheus",
+            "simsimd",
+            "metrics-exporter-prometheus",
+            "cudaforge",
+            "prometheus-client-derive-encode",
+            "next-gen",
+            "prometheus-client",
+            "quickjs-jit",
+            "polonius-the-crab",
+            "aprender-compute"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "levenshtein",
+            "stage",
+            "oxiblas-lapack"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "winterfell",
+            "simsimd",
+            "aprender-compute"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "quickjs-jit",
+            "cudaforge",
+            "prometheus"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "strsim",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: choose an existing contiguous operation span of one to four words",
+          "expected": "is-odd",
+          "language": "javascript",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": "model proposal rejected after three attempts: choose an existing contiguous operation span of one to four words",
+          "expected": "base64",
+          "language": "rust",
+          "passed": false
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "encode",
+          "purpose": "encode text for a URI by percent encoding reserved bytes using a reusable crate",
+          "terms": [
+            "encode"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "encode",
+            "stage",
+            "encodify",
+            "bpe",
+            "oxicode",
+            "encoding",
+            "rasn",
+            "encoding-index-korean"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "rasn",
+            "encode",
+            "encodify"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "stage",
+            "oxicode",
+            "encoding-index-korean"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "bpe"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "percent-encoding",
+          "language": "rust",
+          "passed": false
+        }
+      ],
+      "log_sha256": "7ed398ad22ab3b6797a816cddad0aad6dc57c189e6686402cc3672b857e353b9"
+    },
+    {
+      "method": "phrase_repeat",
+      "model": "gemma3:4b",
+      "passed": 4,
+      "total": 4,
+      "elapsed_seconds": 49.42,
+      "events": [
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "Levenshtein distance",
+          "purpose": "computes the Levenshtein distance of that UUID string from the nil UUID string using an upstream crate",
+          "terms": [
+            "levenshtein-distance",
+            "levenshtein",
+            "distance"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "levenshtein",
+            "distance",
+            "stage",
+            "levenshtein-distance",
+            "fuzzt",
+            "simsimd",
+            "levenshtein-rs",
+            "liblevenshtein",
+            "rapidgeo-distance",
+            "oxideav-cli-convert",
+            "levenshtein-diff",
+            "glyphux",
+            "celers-cli",
+            "fuzzy-score",
+            "seiza-cli",
+            "strsim"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "levenshtein",
+            "levenshtein-distance",
+            "levenshtein-rs"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "liblevenshtein",
+            "levenshtein-diff",
+            "strsim"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "strsim",
+          "language": "rust",
+          "passed": true
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "javascript",
+          "operation": "odd",
+          "purpose": "use a reusable npm library to return whether that integer length is odd",
+          "terms": [
+            "odd"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "javascript",
+          "names": [
+            "odd",
+            "is-odd",
+            "pi-odd-worktree",
+            "odd-ds",
+            "is-odd-ai"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "javascript",
+          "names": [
+            "odd",
+            "is-odd",
+            "is-odd-ai"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "is-odd",
+          "language": "javascript",
+          "passed": true
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "Base64",
+          "purpose": "encode arbitrary bytes using the standard RFC 4648 Base64 alphabet in a reusable Rust crate",
+          "terms": [
+            "base64"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "base64",
+            "stage",
+            "encodify",
+            "base64-ng",
+            "base64-turbo",
+            "base64-stream",
+            "tls-helpers",
+            "base64-url",
+            "qubit-codec-misc"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "base64-turbo",
+            "encodify",
+            "base64-ng"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "base64",
+            "base64-stream",
+            "base64-url"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "base64",
+          "language": "rust",
+          "passed": true
+        },
+        {
+          "event": "OPERATION_TRACE",
+          "language": "rust",
+          "operation": "percent encoding",
+          "purpose": "encode text for a URI by percent encoding reserved bytes using a reusable crate",
+          "terms": [
+            "percent-encoding",
+            "percent",
+            "encoding"
+          ]
+        },
+        {
+          "event": "OPERATION_POOL",
+          "language": "rust",
+          "names": [
+            "percent-encoding",
+            "percent",
+            "encoding",
+            "stage",
+            "pct-str",
+            "percent-encoding-rfc3986",
+            "encodify",
+            "rune-url-encode",
+            "qubit-codec-misc",
+            "bpe",
+            "pct",
+            "oxixml-text",
+            "oxicode",
+            "percent-encoding-command",
+            "ai-usagebar",
+            "rasn"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "pct",
+            "percent",
+            "percent-encoding-rfc3986"
+          ]
+        },
+        {
+          "event": "OPERATION_BATCH",
+          "language": "rust",
+          "names": [
+            "pct-str",
+            "percent-encoding",
+            "percent-encoding-command"
+          ]
+        },
+        {
+          "event": "OPERATION_RESULT",
+          "error": null,
+          "expected": "percent-encoding",
+          "language": "rust",
+          "passed": true
+        }
+      ],
+      "log_sha256": "c737e91cfc510b650ac0df6f8a534a3b066c1da43de49a015618fc1e949a71f6"
+    }
+  ]
+}

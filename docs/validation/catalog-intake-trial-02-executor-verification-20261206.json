@@ -1,0 +1,125 @@
+{
+  "scope": "Clean build, actual upstream component diagnostic and fail-closed authorization tests. No construction trial consumed.",
+  "review_packet_sha256": "11549139760b8d2b8b6966ece3b8da2ef0e60d7463a04bc1e48979f50e46512a",
+  "executor_sha256": "1c4ffda70b83467db1afe15dd344458ffe899751208c2dc9418dcbe540174f7c",
+  "source_commit": "8b304275c37a858dc2d67493a45c5d45a957897d",
+  "refusal_checks": {
+    "old_authorization": {
+      "exit": 1,
+      "reason": "owner decision must identify exact review packet digest",
+      "published": false,
+      "report_sha256": "c1ab74edf3a444beaebf8771be4141b323575e7403b214f6023433ced96bd2ae"
+    },
+    "missing_authorization": {
+      "exit": 1,
+      "reason": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\himan\\\\catalog-intake-review-20261206\\\\four-source-exact-review\\\\replacement-executor-refusal-checks\\\\absent-authorization.json'",
+      "published": false,
+      "report_sha256": "787cb5ff9e64d978c7093ea8d09956eddec0fa9636e4af4394f8bd67cffbad7f"
+    },
+    "old_executor": {
+      "exit": 1,
+      "reason": "reviewed executable mismatch",
+      "published": false
+    },
+    "native_empty_approval": {
+      "exit": 1,
+      "reason": "Error: Custom { kind: Other, error: \"exact approved sources, pinned runtimes and independent component/graph contracts required\" }",
+      "published": false
+    }
+  },
+  "workspace": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 473,
+    "failed": 0,
+    "ignored": 99,
+    "groups": 50,
+    "log_sha256": "49a2aa8472b30473ce83495838e29cc62325d304b4038ca2337e290db7619ad9"
+  },
+  "fresh_trimmer": {
+    "test": "live_reviewed_default_export_with_dependency",
+    "exit": 0,
+    "seconds": 38.06,
+    "test_binary_sha256": "f3ecd18b8b0b0cf2cf3fed53cd705e5562bb936bca36527897b8a8fc11d071d9",
+    "runtime_image_id": "sha256:1219dbb693e4039bfe0ce1266316a4577359ce36e7af972b9357a5f3be4a2798",
+    "log_sha256": "01a2f3135768d4d54d941b240f8af754d5d3bbda5401cb350a569a4da79db214",
+    "observations": [
+      {
+        "case": 1,
+        "input": {
+          "decoded": "  Tea & Coffee  "
+        },
+        "expected": {
+          "trimmed": "Tea & Coffee"
+        },
+        "actual": {
+          "trimmed": "Tea & Coffee"
+        }
+      },
+      {
+        "case": 2,
+        "input": {
+          "decoded": "Caf\u00e9  Beans "
+        },
+        "expected": {
+          "trimmed": "Caf\u00e9  Beans"
+        },
+        "actual": {
+          "trimmed": "Caf\u00e9  Beans"
+        }
+      },
+      {
+        "case": 3,
+        "input": {
+          "decoded": "  Red Blue "
+        },
+        "expected": {
+          "trimmed": "Red Blue"
+        },
+        "actual": {
+          "trimmed": "Red Blue"
+        }
+      },
+      {
+        "case": 4,
+        "input": {
+          "decoded": " One "
+        },
+        "expected": {
+          "trimmed": "One"
+        },
+        "actual": {
+          "trimmed": "One"
+        }
+      },
+      {
+        "case": 5,
+        "input": {
+          "decoded": "    "
+        },
+        "expected": {
+          "trimmed": ""
+        },
+        "actual": {
+          "trimmed": ""
+        }
+      },
+      {
+        "case": 6,
+        "input": {
+          "decoded": "  A-B  Box  "
+        },
+        "expected": {
+          "trimmed": "A-B  Box"
+        },
+        "actual": {
+          "trimmed": "A-B  Box"
+        }
+      }
+    ],
+    "wrong_oracle_rejected": true
+  },
+  "remaining_trials": 2,
+  "successful_full_constructions": 0,
+  "independent_release_certified": false
+}

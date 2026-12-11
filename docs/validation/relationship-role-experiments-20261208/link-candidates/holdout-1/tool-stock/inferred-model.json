@@ -1,0 +1,26 @@
+{
+  "schema": {
+    "tables": {
+      "tools": {
+        "columns": {
+          "id": {
+            "kind": "integer",
+            "nullable": false
+          },
+          "label": {
+            "kind": "text",
+            "nullable": false
+          },
+          "quantity": {
+            "kind": "integer",
+            "nullable": false
+          }
+        },
+        "primary_key": [
+          "id"
+        ]
+      }
+    }
+  },
+  "foreign_keys": []
+}

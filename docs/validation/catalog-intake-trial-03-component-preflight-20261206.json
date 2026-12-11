@@ -1,0 +1,202 @@
+{
+  "scope": "Direct isolated execution of exact reviewed source callables against frozen contracts, no model selection or Composer graph construction",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "reports": [
+    {
+      "slot": 2,
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "source_sha256": "a24b6cc8b13fd211a6fc82ccb05ad53028ece682b5020749645fd84fe38eda2d",
+      "runtime_image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+      "exit": 0,
+      "seconds": 7.125,
+      "observations": [
+        {
+          "case": 1,
+          "input": {
+            "trimmed": "Tea & Coffee"
+          },
+          "expected": {
+            "slug": "tea-coffee"
+          },
+          "actual": {
+            "slug": "tea-coffee"
+          },
+          "match": true
+        },
+        {
+          "case": 2,
+          "input": {
+            "trimmed": "Caf\u00e9  Beans"
+          },
+          "expected": {
+            "slug": "cafe-beans"
+          },
+          "actual": {
+            "slug": "cafe-beans"
+          },
+          "match": true
+        },
+        {
+          "case": 3,
+          "input": {
+            "trimmed": "Red Blue"
+          },
+          "expected": {
+            "slug": "red-blue"
+          },
+          "actual": {
+            "slug": "red-blue"
+          },
+          "match": true
+        },
+        {
+          "case": 4,
+          "input": {
+            "trimmed": "One"
+          },
+          "expected": {
+            "slug": "one"
+          },
+          "actual": {
+            "slug": "one"
+          },
+          "match": true
+        },
+        {
+          "case": 5,
+          "input": {
+            "trimmed": ""
+          },
+          "expected": {
+            "slug": ""
+          },
+          "actual": {
+            "slug": ""
+          },
+          "match": true
+        },
+        {
+          "case": 6,
+          "input": {
+            "trimmed": "A-B  Box"
+          },
+          "expected": {
+            "slug": "a-b-box"
+          },
+          "actual": {
+            "slug": "a-b-box"
+          },
+          "match": true
+        }
+      ],
+      "passed": 6
+    },
+    {
+      "slot": 3,
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "source_sha256": "c2e839bfe37a588df966406ff59c2e4bce11afec46a0dcccedf3135f908dac06",
+      "runtime_image": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+      "exit": 0,
+      "seconds": 0.89,
+      "observations": [
+        {
+          "case": 1,
+          "input": {
+            "trimmed": "Tea & Coffee"
+          },
+          "expected": {
+            "count": 3
+          },
+          "actual": {
+            "count": 3
+          },
+          "match": true
+        },
+        {
+          "case": 2,
+          "input": {
+            "trimmed": "Caf\u00e9  Beans"
+          },
+          "expected": {
+            "count": 2
+          },
+          "actual": {
+            "count": 2
+          },
+          "match": true
+        },
+        {
+          "case": 3,
+          "input": {
+            "trimmed": "Red Blue"
+          },
+          "expected": {
+            "count": 2
+          },
+          "actual": {
+            "count": 2
+          },
+          "match": true
+        },
+        {
+          "case": 4,
+          "input": {
+            "trimmed": "One"
+          },
+          "expected": {
+            "count": 1
+          },
+          "actual": {
+            "count": 1
+          },
+          "match": true
+        },
+        {
+          "case": 5,
+          "input": {
+            "trimmed": ""
+          },
+          "expected": {
+            "count": 0
+          },
+          "actual": {
+            "count": 0
+          },
+          "match": true
+        },
+        {
+          "case": 6,
+          "input": {
+            "trimmed": "A-B  Box"
+          },
+          "expected": {
+            "count": 2
+          },
+          "actual": {
+            "count": 2
+          },
+          "match": true
+        }
+      ],
+      "passed": 6
+    }
+  ],
+  "full_trial_consumed": false,
+  "limitations": [
+    "Known callables invoked by diagnostic harness; no autonomous discovery or adapter selection.",
+    "Only frozen short Latin inputs; not general Unicode word counting or arbitrary slug length verification.",
+    "No graph publication or production certification."
+  ],
+  "source_commit": "0cbc4b54ab8c338461c81d3bce32aec8f8da2de7",
+  "replacement_executor_sha256": "dd99a6d59f375df71cfa8f5808475c24d5bb9c753ad68ce25b0cb990d83d05c7",
+  "constructor_build_exit": 0,
+  "constructor_build_log_sha256": "4ddf837c14a95b822b0e56be2fe2da6c359e128f72f2d3872f73d1548f9668c0",
+  "workspace_verification": "in_progress_at_checkpoint",
+  "reviewed_inputs_revalidated": true,
+  "remaining_authorized_trials": 1,
+  "new_executor_authorized": false,
+  "successful_full_constructions": 0,
+  "independent_release_certified": false
+}

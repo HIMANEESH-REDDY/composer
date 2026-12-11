@@ -1,0 +1,17 @@
+{
+  "round": "regression-2",
+  "app": "garden-care",
+  "model": "qwen2.5:3b-instruct",
+  "requirement_sha256": "a93ad5bcb22bf8e68c542e51905c12fb706af2ca657453f26a7bb38d275338bf",
+  "oracle_sha256": "fd19c8cc3b72c716ba23794100769c5692f02c44b34d0abdf38d3b0618a0f566",
+  "published": true,
+  "oracle_cases": 6,
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 6,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 28.14
+}

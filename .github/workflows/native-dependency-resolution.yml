@@ -1,0 +1,68 @@
+name: Native dependency resolver acceptance
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/resolve-native-dependencies.py
+      - scripts/provision-discovered-manifest.py
+      - tests/test_static_manifest_admission.py
+      - tests/test_native_dependency_resolution.py
+      - crates/integration/src/native_resolution.rs
+      - crates/orchestration/src/model.rs
+      - crates/orchestration/src/executor.rs
+      - crates/orchestration/src/assisted.rs
+      - crates/orchestration/src/scheduler.rs
+      - .github/workflows/native-dependency-resolution.yml
+
+permissions:
+  contents: read
+
+jobs:
+  native-resolvers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Verify native toolchain availability
+        run: |
+          set -euo pipefail
+          python3 --version
+          npm --version
+          go version
+          pkg-config --version
+      - name: Reject ambiguous static manifest dependency declarations
+        run: python3 -u tests/test_static_manifest_admission.py -v
+      - name: Exercise native solvers with transitive constraints and negative controls
+        env:
+          COMPOSER_NPM_LIVE: '1'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/composer-native-venv"
+          source "$RUNNER_TEMP/composer-native-venv/bin/activate"
+          python -u tests/test_native_dependency_resolution.py \
+            NativeResolutionTests.test_unsafe_input_refused \
+            NativeResolutionTests.test_cpp_package_planners_refuse_unconfigured_image \
+            NativeResolutionTests.test_python_real_solver_transitive_and_conflict \
+            NativeResolutionTests.test_direct_url_wheel_rejected_before_pip \
+            NativeResolutionTests.test_go_local_proxy_minimum_version_selection \
+            NativeResolutionTests.test_npm_real_registry_transitive_and_peer_conflict \
+            NativeResolutionTests.test_native_cpp_public_private_and_conflict 2>&1 | tee native-resolution.log
+          grep -q '^OK$' native-resolution.log
+      - name: Retain observed acceptance evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-resolver-acceptance
+          path: native-resolution.log
+          if-no-files-found: warn
+  orchestration-binding:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+      - run: cargo test --locked -j 2 -p composer-orchestration --lib native_resolution_binding_tests
+      - run: cargo test --locked -j 2 -p composer-integration --lib native_resolution_refuses_unreviewed_cache_before_launch

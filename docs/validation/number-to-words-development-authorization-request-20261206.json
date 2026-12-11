@@ -1,0 +1,259 @@
+{
+  "case": "number-to-words",
+  "status": "static_review_complete_owner_decision_pending",
+  "execution_authorized": false,
+  "independent_release_certified": false,
+  "candidate_revisions": {
+    "bendrucker/parse-int": "65aa75418551570a249817ab1b6fe103441ad6da",
+    "parshap/js-is-integer": "e9ace1119557f8d942448cd0251b77bb508c6edb",
+    "sindresorhus/is-finite": "1001187ed027a76051c066408358e769fb61786e",
+    "RealAoss/spelledout": "f3353e0eb89c4ff48dca89fda8641050c93ce88c"
+  },
+  "candidate_versions": {
+    "parse-int": "1.0.3",
+    "is-integer": "1.0.7",
+    "is-finite": "1.1.0",
+    "spelledout": "0.2.3"
+  },
+  "source_evidence": {
+    "execution_authorized": false,
+    "python": {
+      "wheel_sha256": "deb11f676274c165805e56a41df94f21755d22fa7036dba6914a7ebd06eedfbb",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "279459f0b8845adb47891e9202e08e598715f92a1ca306483647cb2e0cc392a4"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "e561031b6975460f72e68c29683563f8ac18f342cc3295e5e43d5deb8d1964da"
+        },
+        {
+          "path": "src/spelledout/__init__.py",
+          "sha256": "2c376cbcd5f4d4e0984e1173c8e14bd079aa6f6d4b6336cdb4a9261a756a3bb7"
+        },
+        {
+          "path": "src/spelledout/__main__.py",
+          "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+        },
+        {
+          "path": "src/spelledout/_parse_ar.py",
+          "sha256": "3baee2cce292b2dfacccf0a27a383dd2c378792745349aa3a8664c2c6c738de9"
+        },
+        {
+          "path": "src/spelledout/_parse_base.py",
+          "sha256": "e9ca90d00a78c2c5425e771fdd8138c5f1f4c219ce047eade4a5c42cb6f7c9dd"
+        },
+        {
+          "path": "src/spelledout/_parse_en.py",
+          "sha256": "5b2f06c047627f8f44a45cef72953737960d4522ec4eac9fd9c347ea9e07e8ff"
+        },
+        {
+          "path": "src/spelledout/api.py",
+          "sha256": "967bdd857b892b3ee6c40982adc0d96ac8546cc9fef03d32ca703101c9321e59"
+        },
+        {
+          "path": "src/spelledout/cli.py",
+          "sha256": "462c718b376480a90b05678300d9e8eb2763068bc7eb405be482c18b01d73322"
+        },
+        {
+          "path": "src/spelledout/currency.py",
+          "sha256": "6b8b87096f84767d4cbb6522083c97adcf5a696addb56b30c48405734af5452a"
+        },
+        {
+          "path": "src/spelledout/errors.py",
+          "sha256": "f8acf870cc3e5fb41296ba27350d37b8e00b13ded1a00fb4a8c26a21b3f3ed9c"
+        },
+        {
+          "path": "src/spelledout/lang/__init__.py",
+          "sha256": "16d2440bdab4500a92584dd9538634aa94f96082e4357ba5a2ba561c148e8290"
+        },
+        {
+          "path": "src/spelledout/lang/ar.py",
+          "sha256": "72f025cb792c7cd8c6e592b342c70608d9b9c979736932803efc60b0ad206eb8"
+        },
+        {
+          "path": "src/spelledout/lang/base.py",
+          "sha256": "e5baa462b9d9804cdee6cc478251930b1e4272498af08e4709143cf653e5379c"
+        },
+        {
+          "path": "src/spelledout/lang/en.py",
+          "sha256": "3f9db3f4bd8b251663d8cf335456a710919def58a64817ed67f1c80ddb23d901"
+        },
+        {
+          "path": "src/spelledout/numfmt.py",
+          "sha256": "749c104c8f828d3fa6140d3a3db7154e9285c565aa88967a6b446a29b4d581d4"
+        },
+        {
+          "path": "src/spelledout/parsing.py",
+          "sha256": "9591d56d3d4084ff1bab62636c96728e42a5e93a2800b627db97bbbf16f38b5b"
+        }
+      ],
+      "requires_python": ">=3.10",
+      "dependency_count": 0,
+      "wheel_license_matches_git": true
+    },
+    "npm": [
+      {
+        "name": "parse-int",
+        "version": "1.0.3",
+        "repo": "bendrucker/parse-int",
+        "pin": "65aa75418551570a249817ab1b6fe103441ad6da",
+        "integrity": "sha512-TfDLnW/E7Hu53nxclRtgCvvjCyA+iRqlzEbpDDRpTFSc1ovRSL/EDpgpRaEhxrGOx2w1k9bkE189FXt6PnOUUQ==",
+        "files": [
+          {
+            "path": "package.json",
+            "archive_sha256": "cbdfb8cf61a8a14a6ced0dc99a3f7bad7e7cee666ca2b78c6aeb980c8e5f89c7",
+            "git_comparison": "match"
+          },
+          {
+            "path": "index.js",
+            "archive_sha256": "d0c8cd537b39fc390040774e87582b418d55afcecdec3d879e355a2377398ed7",
+            "git_comparison": "match"
+          },
+          {
+            "path": "license",
+            "archive_sha256": "f057f36739d53d228a746de4440c1e0c644ecde06d6beab45337d39c9d12a393",
+            "git_comparison": "match"
+          }
+        ],
+        "dependencies": {
+          "is-integer": "^1.0.4"
+        },
+        "license": "MIT"
+      },
+      {
+        "name": "is-integer",
+        "version": "1.0.7",
+        "repo": "parshap/js-is-integer",
+        "pin": "e9ace1119557f8d942448cd0251b77bb508c6edb",
+        "integrity": "sha512-RPQc/s9yBHSvpi+hs9dYiJ2cuFeU6x3TyyIp8O2H6SKEltIvJOzRj9ToyvcStDvPR/pS4rxgr1oBFajQjZ2Szg==",
+        "files": [
+          {
+            "path": "package.json",
+            "archive_sha256": "f7811fe195db569e32b2c05ddc2f9f3021ebff82d826a581784c0b9d1a8d039b",
+            "git_comparison": "match"
+          },
+          {
+            "path": "LICENSE",
+            "archive_sha256": "0e33ab588fe07569aaad872a2e6fc4c54093357511b380263f64bae4aecf4dc8",
+            "git_comparison": "match"
+          },
+          {
+            "path": "index.js",
+            "archive_sha256": "3d6b9cd50bd69902f32235c7b27ced64264b1bb73048452fd23dd64cea4f96d5",
+            "git_comparison": "match"
+          },
+          {
+            "path": "LICENSE.md",
+            "archive_sha256": "69dbd0bb60112fbdd6da878a5ecddee7ddac764d669591d7846cb0310c6e7be8",
+            "git_comparison": "match"
+          }
+        ],
+        "dependencies": {
+          "is-finite": "^1.0.0"
+        },
+        "license": "WTFPL OR ISC"
+      },
+      {
+        "name": "is-finite",
+        "version": "1.1.0",
+        "repo": "sindresorhus/is-finite",
+        "pin": "1001187ed027a76051c066408358e769fb61786e",
+        "integrity": "sha512-cdyMtqX/BOqqNBBiKlIVkytNHm49MtMlYyn1zxzvJKWmFMlGzm+ry5BBfYyeY9YmNKbRSo/o7OX9w9ale0wg3w==",
+        "files": [
+          {
+            "path": "license",
+            "archive_sha256": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0",
+            "git_comparison": "match"
+          },
+          {
+            "path": "index.js",
+            "archive_sha256": "2d2ea352798417aea3154205ae58e5abea8598936d898eed5bca773f2bdab7b2",
+            "git_comparison": "match"
+          },
+          {
+            "path": "package.json",
+            "archive_sha256": "2d7061fd2cc17d2af30e831fcaf7752b2406f1b6a3ec1a2726ebad89b8047644",
+            "git_comparison": "match"
+          }
+        ],
+        "dependencies": {},
+        "license": "MIT"
+      }
+    ],
+    "osv": {
+      "results": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "limitations": [
+      "Static source review only; no upstream imports or code execution",
+      "Dynamic language module discovery requires whole reviewed package closure",
+      "Runtime behavioral contracts pending",
+      "Reviewed cache and explicit owner decision pending"
+    ]
+  },
+  "python_stdlib_import_roots": [
+    "__future__",
+    "argparse",
+    "dataclasses",
+    "decimal",
+    "fractions",
+    "importlib",
+    "json",
+    "math",
+    "pkgutil",
+    "re",
+    "sys",
+    "unicodedata"
+  ],
+  "reviewed_cache_digests": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "2dca91d487e3dc1c7947bb098dcae121a2fbb6f75ad42d1e5584d43b9440f84d"
+  },
+  "reviewed_cache_locations": {
+    "python_cache": "<TEMP>/composer-words-exact-review-q6rgq35g/empty-python-cache",
+    "npm_cache": "<TEMP>/composer-words-exact-review-q6rgq35g/reviewed-npm-cache"
+  },
+  "offline_lock_sha256": "c26246cb8404da28f984b8e543bc559c9b8aa25665979b1b2bb18e4b76e54f25",
+  "offline_lock_packages": {
+    "node_modules/is-finite": {
+      "version": "1.1.0",
+      "resolved": "https://registry.npmjs.org/is-finite/-/is-finite-1.1.0.tgz",
+      "integrity": "sha512-cdyMtqX/BOqqNBBiKlIVkytNHm49MtMlYyn1zxzvJKWmFMlGzm+ry5BBfYyeY9YmNKbRSo/o7OX9w9ale0wg3w==",
+      "license": "MIT",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "funding": {
+        "url": "https://github.com/sponsors/sindresorhus"
+      }
+    },
+    "node_modules/is-integer": {
+      "version": "1.0.7",
+      "resolved": "https://registry.npmjs.org/is-integer/-/is-integer-1.0.7.tgz",
+      "integrity": "sha512-RPQc/s9yBHSvpi+hs9dYiJ2cuFeU6x3TyyIp8O2H6SKEltIvJOzRj9ToyvcStDvPR/pS4rxgr1oBFajQjZ2Szg==",
+      "license": "WTFPL OR ISC",
+      "dependencies": {
+        "is-finite": "^1.0.0"
+      }
+    }
+  },
+  "runtime_images": {
+    "python_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "fixture_sha256": "305885f81b9e012bbc5196a1d34b7407f976861cd9a7939083f557b32063a33d",
+  "component_contract_sha256": "06c28740422ff6e4da66c80160c4b0721f1ba87f419fd4b4f93d1cc59a2d96cb",
+  "limitations": [
+    "Scoped nonnegative decimal integer conversion only; parser uses JS Number, generated bridge must reject non-safe-integer output; runtime boundary behavior not yet tested.",
+    "spelledout language loader dynamically enumerates package modules; all 15 package files reviewed, require actual capsule and callable verification; no guarantee that extractor includes complete closure.",
+    "is-integer dual WTFPL OR ISC; use ISC option and preserve both distributed notices.",
+    "No upstream code executed or installed. OSV no known advisories for exact versions at query time, not security clearance.",
+    "Separate independent production certification mandatory."
+  ]
+}

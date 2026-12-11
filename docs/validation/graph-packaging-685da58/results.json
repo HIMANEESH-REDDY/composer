@@ -1,0 +1,22 @@
+{
+  "base_commit": "685da58ecf83466a8d765788c011b9c73acdf35b",
+  "scope": "local disposable ZIP roundtrip with existing debug executables, not a release build or NSIS installation",
+  "yaml_parsed": [
+    "second-target-installer.yml",
+    "multisource-attested-cli.yml"
+  ],
+  "powershell_blocks_parsed": 10,
+  "pinned_graph_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "existing_debug_cli_sha256": "6f78cb68957ab1daa99216305858e212099a20aae2aa7031ec1e6ccac2648c10",
+  "graph_smoke_cases_passed": 5,
+  "wrong_digest_rejected": true,
+  "both_extracted_hashes_match": true,
+  "existing_cli_version": "composer 0.1.0",
+  "constructor_source_changed": false,
+  "new_valid_construction_requests": 0,
+  "new_upstream_execution": false,
+  "local_nsis_installed": false,
+  "clean_runner_installer_verified": false,
+  "new_release_binary_verified": false,
+  "release_authorized": false
+}

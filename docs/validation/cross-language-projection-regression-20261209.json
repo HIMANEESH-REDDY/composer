@@ -1,0 +1,30 @@
+﻿{
+    "source_revision":  "3cab0780d81846623f712370ae91d10be8d60337",
+    "compiled_candidate_base_revision":  "cbe264c5030de09dbcb1b0cbacb11681e4e346bc",
+    "tested_binary_sha256":  "a600ecb49024999757d81132a9ceeb2dba2825106148821ae6dbac9d26b1a90a",
+    "prior_receipt_sha256":  "d9dff2d885d64e45e5269ab47efa42a4eb308e95f5b535b61e1bab9bca2390f7",
+    "test_log_sha256":  "1b2cf83c14334ae96c49cfa0636cc3f43763ed53368d796624b5eea70bcb28d0",
+    "new_distinct_runtime_tests_passed":  4,
+    "combined_distinct_rust_tests_passed":  63,
+    "failed":  0,
+    "ignored_in_run":  0,
+    "local_js_positive_cases":  8,
+    "local_js_negative_cases":  14,
+    "docker_positive_cases":  6,
+    "wrong_oracles_rejected":  2,
+    "parent_capsules_unchanged":  true,
+    "node_image_id":  "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+    "suite_seconds":  9.72,
+    "source_changes":  false,
+    "selector":  "Deterministic first-party fixture selector",
+    "unfamiliar_application_acceptance":  false,
+    "full_workspace_verified":  false,
+    "limitations":  [
+                        "Reused compiled test binary; rebased core interop test changes were not rerun",
+                        "No live LLM selection or unfamiliar source execution",
+                        "No production release qualification"
+                    ],
+    "upstream_execution_count":  0,
+    "dependency_changes":  false,
+    "deployment":  false
+}

@@ -1,0 +1,87 @@
+{
+  "scope": "Exact-packet guard preflight, historical retained source/dependency verification; no upstream execution",
+  "base_commit": "e5d8838a625e0cb121ec549eb983f984b5250801",
+  "packet_sha256": "b7a5cd6228e9e66bbd2239469affb6183b4e455d443ec17fe68a6649646d1c54",
+  "reviewed_python_files": 17,
+  "npm_archive_files": 10,
+  "archives_verified": 4,
+  "cache_digests_verified": 2,
+  "pinned_base_images_verified": 2,
+  "prior_retained_successes_reaudited": 2,
+  "source_capsule_inventory_verified": true,
+  "dependency_resolution_inventory_verified": true,
+  "controls": {
+    "exact_packet": {
+      "exit": 0,
+      "expected_rejection": null,
+      "stdout_sha256": "15fefb6056ffe52887897ed0146dc70633f1b39cd8bd5f0a470168f9d293288b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "missing_auth": {
+      "exit": 1,
+      "expected_rejection": "explicit construction authorization required",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "76f5498a264aa84c02b985fbe177ca83aefc13cf7389b75b53652fc92a959aa9"
+    },
+    "wrong_output": {
+      "exit": 1,
+      "expected_rejection": "exact fresh home-relative output required",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "f19c32c67bb357d758967f1f24971479a7ef9e47bc16a4864e7bd4b473f3e575"
+    },
+    "wrong_exe": {
+      "exit": 1,
+      "expected_rejection": "executor mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "098684669914dd0135e56b5c2e1351705c11b21c46e30037bb91bd46af4dd938"
+    },
+    "wrong_packet_hash": {
+      "exit": 1,
+      "expected_rejection": "packet hash mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d9d625d8dd0e63f1797924a01a069173c0382b872b2b8cb7a05bf718c9ebb3c5"
+    },
+    "old_receipt": {
+      "exit": 1,
+      "expected_rejection": "invalid owner authorization fields",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "a6b8cb18831a4f0e0b91e98713de60d49a0b32579834ed97cd823f82647c7875"
+    },
+    "changed_review": {
+      "exit": 1,
+      "expected_rejection": "review bytes mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "fb9a88d921ce84a266fb2c5dd51a8d105e918553ceb2fd9aae0387bd99cecee0"
+    },
+    "cache": {
+      "exit": 1,
+      "expected_rejection": "cache digest mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c93cea50f75d026348f2a37b32a4584c04c1af1c1134a03cad74f5a111a67e1c"
+    },
+    "fixture": {
+      "exit": 1,
+      "expected_rejection": "fixture digest mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "0e05b17d615650210ed9f567b5b2bb898d35ddb43c94986739420aced128b177"
+    },
+    "source": {
+      "exit": 1,
+      "expected_rejection": "exact source approval mismatch",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ea3d4758927df32e0290e83057fc88427c6d0a0d604c28096e41af958e1446e8"
+    }
+  },
+  "negative_controls_passed": 9,
+  "output_created": false,
+  "construction_attempts": 0,
+  "limitations": [
+    "No new upstream execution, fresh discovery or construction in packet preparation.",
+    "Historical source review and exact archive bytes rechecked; not independent human certification or fresh vulnerability scan.",
+    "Historical parse-int capsule uses CRLF line endings; reviewed archive and retained source match after LF normalization, while future capsule is bound to exact historical retained bytes.",
+    "Same-version repeatability requires separately authorized actual construction.",
+    "New guard execution path has only read-only and rejection tests; actual success path needs separately authorized trial.",
+    "Original runner remains unchanged; operator guard is not a native security boundary.",
+    "Initial Git whitespace gate rejected an extra blank line at EOF. Removed it, rebound the packet hash and reran all exact-packet checks before commit."
+  ]
+}

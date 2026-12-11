@@ -1,0 +1,41 @@
+﻿{
+    "base_revision":  "67c0f0b76fd26dfd3a38ae22e9907d2f6762ffb0",
+    "operations":  [
+                       "list_length"
+                   ],
+    "scope":  "JavaScript exported unary array evidence, reviewed count interface, text list to integer, enumerated model candidate, required independent preflight",
+    "initial_compile_error":  "ApiScalar has no PartialEq; corrected with enum pattern matching",
+    "source_sha256":  {
+                          "library_process":  "cf166396b7487341095ffae73dabe2fb2c06f9435fceedb9c70b4f0e5bcdd39c",
+                          "callable_evidence":  "1bed9263b77e11a1b9366e3de1b5f4c2776ae86ccc3226b7170dee5a01f9a302"
+                      },
+    "test_log_sha256":  {
+                            "projection-bridge-retest":  "6a51b7333ba869204ba1bda3b9799661269d8320d197a2fafe387e11c71cd1eb",
+                            "projection-runtime-tests":  "f69ac718629d413a725aba1fa0b93bef71c0ba92fd885eddb86d85d622dd8097",
+                            "projection-evidence-tests":  "f6eaef168297fcc83149100c4f3ef51105ac723d6c86c958aa9e125aab3d0ddb",
+                            "projection-capsule-preflight":  "a55a66987b65600bff73c59e2352a56f59e476bdb46b239f3dd90c3286a2bc59"
+                        },
+    "static_evidence_tests_passed":  6,
+    "integration_tests_passed":  2,
+    "owned_node_tests_passed":  1,
+    "owned_docker_tests_passed":  1,
+    "node_positive_cases":  4,
+    "node_rejection_cases":  7,
+    "docker_positive_cases":  3,
+    "docker_wrong_oracle_rejected":  true,
+    "docker_image_id":  "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+    "parent_capsule_unchanged":  true,
+    "selector":  "First-party deterministic test selector, not live LLM",
+    "max_items":  4096,
+    "max_encoded_item_bytes_total":  1048560,
+    "limitations":  [
+                        "No Python collection bridge, nonempty or record-field bridge yet",
+                        "Static array hint is not proof of all return paths or element type",
+                        "Independent first-party tests do not establish unfamiliar-source behavior",
+                        "No fresh public discovery replay or upstream construction",
+                        "No full workspace qualification"
+                    ],
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

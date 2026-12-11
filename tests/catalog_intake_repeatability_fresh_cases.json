@@ -1,0 +1,119 @@
+{
+  "scope": "Authored held-out behavior expectations, separate from frozen construction fixture; never include expected outputs in discovery/model prompts. Not independently human-adjudicated.",
+  "cases": [
+    {
+      "input": {
+        "encoded": " \t&#x4d;int &amp; Lime \r\n"
+      },
+      "expected_output": {
+        "0": {
+          "decoded": " \tMint & Lime \r\n"
+        },
+        "1": {
+          "trimmed": "Mint & Lime"
+        },
+        "2": {
+          "slug": "mint-lime"
+        },
+        "3": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "encoded": "  Cr&#232;me   Br&#251;l&#233;e "
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "  Cr?me   Br?l?e "
+        },
+        "1": {
+          "trimmed": "Cr?me   Br?l?e"
+        },
+        "2": {
+          "slug": "creme-brulee"
+        },
+        "3": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "encoded": "&#x20;&#9;&#10;"
+      },
+      "expected_output": {
+        "0": {
+          "decoded": " \t\n"
+        },
+        "1": {
+          "trimmed": ""
+        },
+        "2": {
+          "slug": ""
+        },
+        "3": {
+          "count": 0
+        }
+      }
+    },
+    {
+      "input": {
+        "encoded": "  Desk&#9;Lamp  "
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "  Desk\tLamp  "
+        },
+        "1": {
+          "trimmed": "Desk\tLamp"
+        },
+        "2": {
+          "slug": "desk-lamp"
+        },
+        "3": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "encoded": "  BOX&#45;42&#32;&#32;XL "
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "  BOX-42  XL "
+        },
+        "1": {
+          "trimmed": "BOX-42  XL"
+        },
+        "2": {
+          "slug": "box-42-xl"
+        },
+        "3": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "encoded": "&#x41;pple &quot;Juice&quot;"
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "Apple \"Juice\""
+        },
+        "1": {
+          "trimmed": "Apple \"Juice\""
+        },
+        "2": {
+          "slug": "apple-juice"
+        },
+        "3": {
+          "count": 2
+        }
+      }
+    }
+  ]
+}

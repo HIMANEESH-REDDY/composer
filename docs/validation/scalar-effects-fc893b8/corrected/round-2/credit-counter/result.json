@@ -1,0 +1,22 @@
+{
+  "app": "credit-counter",
+  "round": 2,
+  "family": "scalar-state",
+  "model": "gemma3:4b",
+  "binary_sha256": "5e1e9c5fb0fe3a055233f52836bb0a4a4b0bf47073a73a92dea81b98af0b55eb",
+  "input_sha256": {
+    "requirement.txt": "620e42d4d73d7d6c19ff2a94b498181dff52ad52d053252e60233858b1283ed0",
+    "initial.json": "6a73cf28650fedf0b76b0a09d49b9d8562c8a327ad66d54041618887468f534c",
+    "oracle.json": "2eab5d7381f6d64ddc55ec3efa3f0990ae31ce41d826fff3f15b214385169639"
+  },
+  "published": true,
+  "exit_code": 0,
+  "verification": {
+    "all_operations_exercised": true,
+    "database_verified": true,
+    "http_cases": 6,
+    "restart_verified": true
+  },
+  "bundle_exists": true,
+  "elapsed_seconds": 88.53
+}

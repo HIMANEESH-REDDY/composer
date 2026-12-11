@@ -1,0 +1,15 @@
+{
+  "case": "roman-parity",
+  "trial": "05",
+  "packet_sha256": "6b8337528c62d83b24e0577066f93be68aa52fd9b93ed9283eb83f0aec73e649",
+  "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "previous_packet_sha256": "ab38ca62a1948fae5b3ca39c14ed1dda18b6a4d7ae7672fd199b98e25343835f",
+  "reviews_sha256": "16c4d1c055f0cb32f71c28391b3634161d272127e5b5800bba7f763c7c8eebba",
+  "check_only_exit": 0,
+  "verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+  "output_exists": false,
+  "execution_authorized": false,
+  "construction_attempts": 0,
+  "component_contracts": 9,
+  "graph_cases": 5
+}

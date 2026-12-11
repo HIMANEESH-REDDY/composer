@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 5,
+  "baseline_trial": 4,
+  "baseline_evidence": "7cff53f78911e9a41ac72080a2c3de61cd8431ef",
+  "constructor_revision": "25f011002c099c671df98d7d8324d9344dc1ace9",
+  "executor_sha256": "3f92bea2239a4625ae15c5bab36ca66eed22fa2ab75aa8b158db157ad6ab8734",
+  "packet_sha256": "6e7ccda4f7632942214de79071d1cc55fe4a4cd46b4e3fc3e3fadc3fcc15f870",
+  "authorization_sha256": "52e82ee280609bc608895583e8df49ca00ea978344736340ba4103b933f266a3",
+  "authorization_consumed": true,
+  "exit_code": 0,
+  "elapsed_seconds": 227.187,
+  "baseline_elapsed_seconds": 245.109,
+  "raw_report_sha256": "04ec5444eb4135be661200dc8558cf3b2ead4e0e7987b0dfda96414bbb098085",
+  "receipt_sha256": "005f44ebe660cef32df078a61778a179ebc2e275be202f0cbeb58adedd6a7d7b",
+  "published_evidence_sha256": "9726b32c40df72323144114d2085e701cf840c57e34bb93d459a3315a5e4b0e9",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "retained_audit_sha256": "e157c8600bd0d0cae4160186db7bc09e7bc3ca9a697f79cf2651a94073596842",
+  "retained_bundle": "id6/bundles/identifier-utf8-ryrkznv8/published",
+  "retained_audit": "idq6/retained-audit.json",
+  "acceptance": {
+    "python": 3,
+    "javascript": 7,
+    "graph": 5,
+    "total": 15,
+    "required": 15,
+    "graph_node_outputs": 10
+  },
+  "read_only_reaudit": {
+    "passed": true,
+    "all_20_retained_inputs_and_outputs_match_baseline": true,
+    "capsule_files_verified": 9,
+    "runtime_images_present": 2
+  },
+  "manifest_comparison": [
+    {
+      "component": "Python",
+      "trial4_sha256": "5002ac37e953d96e56d49785f943d757e3387e3c46cd4e6f45cb0c22ff4b6e29",
+      "trial5_sha256": "40389bf4d94e4c21387293940ac91a799f536e40a86fd8b9055e6c4279941ebd",
+      "file_inventory_identical": true,
+      "byte_identical": false,
+      "changed_fields": [
+        "boundary_warnings",
+        "capsule_id",
+        "created_at_unix"
+      ],
+      "parent_manifest_trial4": "0caa79fdb1f6a4a7a2c49c4624857d36bfa85487e080682af539872389871506",
+      "parent_manifest_trial5": "fb5ed48c7598a3bebbd233386f995e222b4f167121899431c4034f5662e50da1"
+    },
+    {
+      "component": "JavaScript",
+      "trial4_sha256": "a6ff9adceb63cff365dcd95cf42dd1a5d44892d60373c345530112607974ee78",
+      "trial5_sha256": "5de91f407d5d84986278f11597dcef61fd03f1424f01fce1eb08243d4b0a5467",
+      "file_inventory_identical": true,
+      "byte_identical": false,
+      "changed_fields": [
+        "boundary_warnings",
+        "capsule_id",
+        "created_at_unix"
+      ],
+      "parent_manifest_trial4": "98a64e3642e15932ee4f3f0809a5c71b7e1e48b1cbc17793f87858c91e50ca45",
+      "parent_manifest_trial5": "a00c055dedb94d86b33d30c54cc8be9d813609c491fba185f04cc890c3deb9cf"
+    }
+  ],
+  "boundary_warning_comparison": "Only the generated scalar bridge parent manifest hash differs within boundary_warnings for either component; all other warnings match.",
+  "stage_timing_ms": {
+    "architecture_inference": 22881,
+    "graph_binding": 17583,
+    "discovery": 104964,
+    "source_acquisition": [
+      899,
+      979
+    ],
+    "materialization": [
+      29523,
+      16371
+    ],
+    "component_preflight": [
+      5103,
+      7718
+    ],
+    "graph_verification": 18687,
+    "atomic_publication": 1
+  },
+  "recovered_failure": {
+    "stage": "Python callable preflight",
+    "elapsed_ms": 8922,
+    "subsequent_preflight_passed": true
+  },
+  "repeatability": {
+    "successful_independent_constructions": 2,
+    "required": 3
+  },
+  "whole_architecture_verified": false,
+  "architecture_decisions": 136,
+  "architecture_decisions_verified": 0,
+  "additional_upstream_execution": false,
+  "additional_attempts": 0,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Read-only re-audit, not a new behavioral execution. Trial 5 itself was a separately authorized execution.",
+    "Two successful constructions on identical frozen inputs; newer main revisions and unfamiliar application generalization are not covered.",
+    "Both derived manifests differ in generated identity, timestamp and parent manifest digest, although the nine capsule file inventories and hashes match.",
+    "Third independent successful trial still required."
+  ]
+}

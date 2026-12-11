@@ -1,0 +1,149 @@
+{
+  "scope": "Additional positive JavaScript safe-integer boundary cases; no changes to original fixture",
+  "cases": [
+    {
+      "input": {
+        "0": {
+          "a": 4294967296,
+          "b": 4294967296
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 4294967296
+        },
+        "1": {
+          "binary": true
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 4294967297,
+          "b": 4294967297
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 4294967297
+        },
+        "1": {
+          "binary": false
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 4294967298,
+          "b": 4294967298
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 4294967298
+        },
+        "1": {
+          "binary": false
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 4503599627370496,
+          "b": 4503599627370496
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 4503599627370496
+        },
+        "1": {
+          "binary": true
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 4503599627370495,
+          "b": 4503599627370495
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 4503599627370495
+        },
+        "1": {
+          "binary": false
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 9007199254740991,
+          "b": 9007199254740991
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 9007199254740991
+        },
+        "1": {
+          "binary": false
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 4294967296,
+          "b": 8589934592
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 4294967296
+        },
+        "1": {
+          "binary": true
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 4294967297,
+          "b": 8589934594
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 4294967297
+        },
+        "1": {
+          "binary": false
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "a": 9007199254740991,
+          "b": 9007199254740990
+        }
+      },
+      "expected_output": {
+        "0": {
+          "tick": 1
+        },
+        "1": {
+          "binary": true
+        }
+      }
+    }
+  ]
+}

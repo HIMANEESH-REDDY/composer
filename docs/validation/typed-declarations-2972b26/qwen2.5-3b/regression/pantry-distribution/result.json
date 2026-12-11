@@ -1,0 +1,13 @@
+{
+  "app": "pantry-distribution",
+  "cohort": "regression",
+  "model": "qwen2.5:3b-instruct",
+  "requirement_sha256": "80cc7a4bf99a7494ac18eee3128de1051f4d3571e5b8354e27b1531968e8cc79",
+  "oracle_sha256": "ec90de11475a59dce3eb9cb997b0164ff1e17378e85138685136c1e3c398ae97",
+  "oracle_cases": 25,
+  "published": false,
+  "inference_exit": 1,
+  "error": "inference rejected: Error: Custom { kind: Other, error: \"semantic audit: model proposal rejected after three attempts: audit did not establish support for r0_51: unsupported\" }\n",
+  "stage": "inference",
+  "elapsed_seconds": 25.34
+}

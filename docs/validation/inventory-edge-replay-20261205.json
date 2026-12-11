@@ -1,0 +1,42 @@
+{
+  "scope": "fresh replay of retained authored two-runtime inventory fixture, not autonomous unfamiliar-source construction",
+  "published": true,
+  "cases_passed": 6,
+  "observed_node_outputs_verified": 12,
+  "runtime_family_count": 2,
+  "elapsed_seconds": 20.219,
+  "results": [
+    {
+      "quantity": -17,
+      "doubled": -34,
+      "total": -33
+    },
+    {
+      "quantity": 0,
+      "doubled": 0,
+      "total": 1
+    },
+    {
+      "quantity": 1,
+      "doubled": 2,
+      "total": 3
+    },
+    {
+      "quantity": 39,
+      "doubled": 78,
+      "total": 79
+    },
+    {
+      "quantity": 1000000,
+      "doubled": 2000000,
+      "total": 2000001
+    },
+    {
+      "quantity": 4503599627370495,
+      "doubled": 9007199254740990,
+      "total": 9007199254740991
+    }
+  ],
+  "published_evidence_sha256": "5bdf82442c90947717371fd80a5253ee650a759dc277868790a5177485ea698a",
+  "original_acceptance_credit": 0
+}

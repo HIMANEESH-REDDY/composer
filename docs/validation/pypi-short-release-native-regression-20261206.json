@@ -1,0 +1,43 @@
+{
+  "scope": "Native public PyPI/GitHub discovery regression; no upstream code execution",
+  "base_commit": "537af92e12920af6be6df1574e722b59d86804c9",
+  "source_sha256": "ec44cd65745973e0a85a888e396997d859eebb4e9c985950dd6b5793f3d28c7f",
+  "red": {
+    "exit": 101,
+    "candidates": 0,
+    "rejections": {
+      "release_version_invalid": 1
+    },
+    "seconds": 0.23
+  },
+  "green": {
+    "exit": 0,
+    "seconds": 4.65,
+    "candidate": {
+      "repository": "https://github.com/jcarbaugh/python-serpente.git",
+      "commit": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+      "entrypoint": "serpente.py",
+      "version": "2.0",
+      "license": "MIT"
+    }
+  },
+  "metadata_validation": {
+    "exit": 0,
+    "npm_version_policy_unchanged": true,
+    "legacy_http_metadata_upgraded_to_https": true
+  },
+  "integration_suite": {
+    "passed": 173,
+    "failed": 0,
+    "ignored": 26,
+    "exit": 0
+  },
+  "limitations": [
+    "Live direct registry probe supplies package name only in regression test, not production discovery. Requirement-based discovery is not yet verified.",
+    "Numeric releases are a bounded subset of Python version syntax, not full PEP 440.",
+    "No new authorization, installation, application publication or independent certification.",
+    "Incremental green rebuild used a lower available memory than the initial full native test precheck.",
+    "Manual diff review against AGENTS and requested scope; independent review subagents unavailable."
+  ],
+  "new_live_applications_verified": 0
+}

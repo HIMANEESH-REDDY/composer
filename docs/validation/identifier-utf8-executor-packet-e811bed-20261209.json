@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "constructor_source_revision": "e811bed2092621299789eb0756c20109c2c80761",
+  "build": {
+    "command": "cargo build -p composer-cli --bin composer-discovered-graph --locked --offline -j 1",
+    "isolated_target": true,
+    "profile": "dev, debug=0, incremental=0",
+    "exit_code": 0,
+    "seconds": 373.1813506,
+    "executor_sha256": "57ce1c927c273758e53881092f500b5d1842cb503127eb17db336024cc8aacc0",
+    "frozen_copy_hash_matches": true,
+    "usage_refusal_exit_code": 1
+  },
+  "regression": {
+    "passed": 20,
+    "exit_code": 0,
+    "scope": "First-party runner, authorization, retention and manifest tests, not upstream behavior"
+  },
+  "model": {
+    "name": "qwen2.5:3b-instruct",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "api_tags_match": true,
+    "first_endpoint_probe": "connection refused",
+    "first_temporary_server_probe": "timed out during device discovery",
+    "second_temporary_server_probe": "passed with cloud, pruning and GPU discovery disabled where supported",
+    "filesystem_hash_not_equivalent_to_api_identity": true,
+    "inference_performed": false,
+    "model_downloaded": false
+  },
+  "archives_reverified": 2,
+  "images_present": [
+    "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  ],
+  "packet": {
+    "case": "identifier-utf8",
+    "sha256": "4e312405340553265c7b2ca589cc875755195d65d71ce619a2b40f22dfd23633",
+    "reviews_sha256": "7aa481a99cd66ee47c4480d69bac79e39e7d2beac07ca50e230599132e2d02ec",
+    "fixture_sha256": "bdfd0058fa951649bdc021721decb851ef7c9bb8275e95bbd648930e700fa788",
+    "component_contract_sha256": "66e512f47667847c47eaba09a5304a79511bc4863b7c25edcdaa25fd0998fbb9",
+    "sources": [
+      {
+        "repository": "https://github.com/dmlls/python-casefy.git",
+        "commit": "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+        "entrypoint": "casefy/casefy.py"
+      },
+      {
+        "repository": "https://github.com/miktam/sizeof.git",
+        "commit": "eea97ce853db3820e55eb219d41510698b72fca3",
+        "entrypoint": "index.js"
+      }
+    ],
+    "empty_cache_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "requested_construction_attempts": 1,
+    "check_only_exit_code": 0,
+    "execution_authorized": false,
+    "local_packet_and_review_inputs_retained": true
+  },
+  "actual_construction_attempts": 0,
+  "behavior_verified": false,
+  "application_published": false,
+  "existing_authorizations_modified": false,
+  "production_code_changed": false,
+  "dependency_pins_changed": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Build is from the main revision observed at start, not a claim that concurrently advancing main is frozen.",
+    "Packet is a proposal, not an owner decision. Explicit authorization for this exact packet is still required.",
+    "No independent human security certification, full workspace qualification, live application behavior, retained application, or repeatability established."
+  ]
+}

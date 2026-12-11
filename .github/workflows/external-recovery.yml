@@ -1,0 +1,35 @@
+name: Verified external package recovery
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/external-recovery.yml
+      - tests/test_external_recovery_public.py
+      - crates/integration/**
+      - apps/cli/**
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/external-recovery.yml
+      - tests/test_external_recovery_public.py
+      - crates/integration/**
+      - apps/cli/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  external-recovery:
+    # Do not run arbitrary fork-supplied code within the Docker verifier.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned upstream
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # pinned upstream
+      - name: Pre-provision pinned Docker compiler image
+        run: bash scripts/prefetch-pinned-rust-verifier.sh
+      - name: Verify recovery across unrelated upstream Rust repositories
+        run: python3 -u tests/test_external_recovery_public.py

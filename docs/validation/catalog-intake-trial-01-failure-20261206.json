@@ -1,0 +1,399 @@
+{
+  "scope": "Actual authorized catalog construction trial 1; failed, no publication",
+  "status": "failed",
+  "trial": 1,
+  "authorized_trials": 3,
+  "review_commit": "6b82d9fab62fee4a050bf1a5150ad48093631d21",
+  "authorization_commit": "382eeb5069358eb2f1ddc4ab350aad468641aedd",
+  "executor_sha256": "08fc34a345d247ed6893ad2167ad9ab17b8c3ebf9474f4a598bc328ef58cb5c0",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "elapsed_seconds": 556.265,
+  "runner_report_sha256": "782346651f66d26639146dba5a1f50e811f812a9199386ac64e5640a18b67f86",
+  "stderr_sha256": "3c8e913d14be7de51a406b86761979ab5cadfc56c0e6d3ba83871235b77a22a1",
+  "interim_observations_sha256": "8862d720ec854c7073126c6e08f501bbed5a3d107a60bbe4b33e9eb95f68bee9",
+  "recovery_evidence": [
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/base64_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "outcome": "rejected",
+      "reason": "library callable output mismatch at independent case 1",
+      "slot": 0,
+      "stage": "materialization"
+    },
+    {
+      "attempt": 2,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/banners.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "outcome": "rejected",
+      "reason": "library callable execution failed at independent case 1",
+      "slot": 0,
+      "stage": "materialization"
+    },
+    {
+      "attempt": 3,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/html_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 0,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 3,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/html_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 0,
+      "stage": "independent_component_preflight"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "declared_license": "MIT",
+        "description": "Trims leading and trailing whitespace",
+        "entrypoint": "index.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/jridgewell/trimmest.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 1,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "declared_license": "MIT",
+        "description": "Trims leading and trailing whitespace",
+        "entrypoint": "index.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/jridgewell/trimmest.git"
+      },
+      "outcome": "rejected",
+      "reason": "library callable execution failed at independent case 1",
+      "slot": 1,
+      "stage": "materialization"
+    }
+  ],
+  "failed_slot_diagnostics": {
+    "approved_candidates": 1,
+    "attempted_queries": [
+      {
+        "description_search": false,
+        "query": "rust string manipulation"
+      },
+      {
+        "description_search": false,
+        "query": "trim leading"
+      }
+    ],
+    "distinct_repositories": 6,
+    "eligible_candidates": 6,
+    "github_rejections": {
+      "license_not_allowed_or_missing": 1,
+      "no_repository_results": 1
+    },
+    "graph_protocol_rejections": 0,
+    "inferred_purpose": "Removes leading and trailing whitespace from the decoded title, retaining internal spacing.",
+    "npm_rejections": {
+      "pinned_manifest_identity_mismatch": 1,
+      "release_tag_requires_independent_review": 1
+    },
+    "npm_release_tag_review_hints": [
+      {
+        "declared_license": "MIT",
+        "entrypoint": "index.js",
+        "execution_authorized": false,
+        "package": "trim-leading-lines",
+        "registry_commit": "b2f8593cbd4cd940a51c3e334deec48591655c95",
+        "repository": "https://github.com/jonschlinkert/trim-leading-lines.git",
+        "tag_commit": "3f6368afc40f79e17a47e85a888146ea450134e0",
+        "version": "0.1.1"
+      }
+    ],
+    "protocol_inspection_cache_hits": 6,
+    "pypi_rejections": {},
+    "queries_attempted": 2,
+    "ranking_evidence": [
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "cf74c2b84720a9d08d95ff417fe6a28ada8323d1",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/sindresorhus/trim-repeated.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "0ab84463b9bb0e81734ea2e5f1055de7d6dcac63",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 0,
+        "repository": "https://github.com/wooorm/trim-lines.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "b09e44ec21b0e6aba7d81568ed53ef0951c6d3db",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 228,
+        "repository": "https://github.com/sindresorhus/condense-whitespace.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "3f6368afc40f79e17a47e85a888146ea450134e0",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 153,
+        "repository": "https://github.com/jonschlinkert/trim-leading-lines.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "399c84bdca80c49411b2156944de0f203ed54ea5",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 150,
+        "repository": "https://github.com/dougmartin/gulp-trimlines.git"
+      },
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "declared_type_shortlist": false,
+        "entrypoint": "index.js",
+        "metadata_match_score": 225,
+        "repository": "https://github.com/jridgewell/trimmest.git"
+      }
+    ],
+    "ranking_method": "bounded_metadata_term_overlap",
+    "registry_recovered_candidates": 0,
+    "registry_recovery_attempts": 2,
+    "reviewed_description": "Trim leading and trailing whitespace, retain internal spacing",
+    "search_failures": 0,
+    "semantic_rejections": 0,
+    "slot": 1
+  },
+  "decoder_observations": [
+    {
+      "case": 1,
+      "expected": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "actual": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "match": true
+    },
+    {
+      "case": 2,
+      "expected": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "actual": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "match": true
+    },
+    {
+      "case": 3,
+      "expected": {
+        "decoded": "  Red Blue "
+      },
+      "actual": {
+        "decoded": "  Red Blue "
+      },
+      "match": true
+    },
+    {
+      "case": 4,
+      "expected": {
+        "decoded": " One "
+      },
+      "actual": {
+        "decoded": " One "
+      },
+      "match": true
+    },
+    {
+      "case": 5,
+      "expected": {
+        "decoded": "    "
+      },
+      "actual": {
+        "decoded": "    "
+      },
+      "match": true
+    },
+    {
+      "case": 6,
+      "expected": {
+        "decoded": "  A-B  Box  "
+      },
+      "actual": {
+        "decoded": "  A-B  Box  "
+      },
+      "match": true
+    }
+  ],
+  "rejected_output_observations": [
+    {
+      "attempt": "slot-0-attempt-0",
+      "preflight": "library-0.preflight-1",
+      "observations": [
+        {
+          "case": 1,
+          "expected": {
+            "decoded": "  Tea & Coffee  "
+          },
+          "actual": {
+            "decoded": "ICBUZWEgJmFtcDsgQ29mZmVlICA="
+          },
+          "match": false
+        }
+      ]
+    },
+    {
+      "attempt": "slot-0-attempt-2",
+      "preflight": "library-0.preflight-0",
+      "observations": [
+        {
+          "case": 1,
+          "expected": {
+            "decoded": "  Tea & Coffee  "
+          },
+          "actual": {
+            "decoded": "  Tea &amp;amp; Coffee  "
+          },
+          "match": false
+        }
+      ]
+    },
+    {
+      "attempt": "slot-0-attempt-2",
+      "preflight": "library-0.preflight-1",
+      "observations": [
+        {
+          "case": 1,
+          "expected": {
+            "decoded": "  Tea & Coffee  "
+          },
+          "actual": {
+            "decoded": "  Tea &amp;amp; Coffee  "
+          },
+          "match": false
+        }
+      ]
+    }
+  ],
+  "stage_timing_summary": {
+    "model_api": {
+      "count": 27,
+      "inclusive_ms": 185622,
+      "failed_spans": 0
+    },
+    "architecture_inference": {
+      "count": 1,
+      "inclusive_ms": 10011,
+      "failed_spans": 0
+    },
+    "graph_binding": {
+      "count": 1,
+      "inclusive_ms": 7979,
+      "failed_spans": 0
+    },
+    "pinned_source_inspection": {
+      "count": 46,
+      "inclusive_ms": 31586,
+      "failed_spans": 0
+    },
+    "discovery": {
+      "count": 1,
+      "inclusive_ms": 330639,
+      "failed_spans": 0
+    },
+    "candidate_selection": {
+      "count": 4,
+      "inclusive_ms": 70913,
+      "failed_spans": 0
+    },
+    "source_acquisition": {
+      "count": 4,
+      "inclusive_ms": 11741,
+      "failed_spans": 0
+    },
+    "source_analysis": {
+      "count": 4,
+      "inclusive_ms": 425,
+      "failed_spans": 0
+    },
+    "dependency_provisioning": {
+      "count": 4,
+      "inclusive_ms": 13627,
+      "failed_spans": 0
+    },
+    "callable_preflight": {
+      "count": 9,
+      "inclusive_ms": 24125,
+      "failed_spans": 8
+    },
+    "materialization": {
+      "count": 4,
+      "inclusive_ms": 127935,
+      "failed_spans": 3
+    },
+    "component_preflight": {
+      "count": 1,
+      "inclusive_ms": 7648,
+      "failed_spans": 0
+    }
+  },
+  "timing_note": "Inclusive spans overlap, not additive.",
+  "actual_component_preflight_passed": 6,
+  "required_component_contracts": 24,
+  "graph_cases_verified": 0,
+  "required_graph_cases": 6,
+  "published": false,
+  "retained_bundle": null,
+  "successful_trials": 0,
+  "remaining_authorized_trials": 2,
+  "independent_release_certified": false,
+  "limitations": [
+    "Final trimmer failure is a generic execution error; exact underlying exception and chosen export were not retained after trial scratch cleanup. Root cause unverified.",
+    "Decoder preflight passed but no final component/graph publication exists.",
+    "Discovery and selection latency are measured; stage times overlap.",
+    "No production code changes; manual evidence review, not independent certification."
+  ]
+}

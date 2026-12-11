@@ -1,0 +1,51 @@
+{
+    "base_commit":  "8990fc0f58ef26dca5289d6b98cb8772aef3f807",
+    "scope":  "Fail closed on unsupported static unary operation predicates; update serde_json to scanner-reported fixed release",
+    "workspace":  {
+                      "command":  "cargo test --workspace --locked --offline -j 2",
+                      "exit":  0,
+                      "passed":  499,
+                      "failed":  0,
+                      "ignored":  112,
+                      "groups":  52
+                  },
+    "clippy":  {
+                   "command":  "cargo clippy --workspace --all-targets --locked --offline -j 2 -- -D warnings",
+                   "exit":  0
+               },
+    "fmt_exit":  0,
+    "diff_check_exit":  0,
+    "native_replay":  {
+                          "original_passed":  1,
+                          "original_failed":  3,
+                          "corrected_passed":  4,
+                          "corrected_failed":  0,
+                          "scope":  "Recorded event-booking API selections and positive normalization control; extracted Rust predicate only"
+                      },
+    "osv":  {
+                "source":  "https://api.osv.dev/v1/querybatch",
+                "scope":  "exact crates.io package versions only; not cargo-audit or independent certification",
+                "lock_sha256":  "b7350f86ee710d93d8bc62a0ee544ebdaf094761339abfbadea52cf468f31b3d",
+                "utc":  "2026-12-08T01:20:42.544465+00:00",
+                "packages_queried":  160,
+                "non_registry_packages":  7,
+                "findings":  [
+
+                             ],
+                "serde_json":  [
+                                   {
+                                       "version":  "1.0.157",
+                                       "vulns":  [
+
+                                                 ]
+                                   }
+                               ]
+            },
+    "limitations":  [
+                        "No live rediscovery of correct event-booking dependencies",
+                        "Unsupported operations now abstain; recall not established",
+                        "112 ignored tests",
+                        "OSV batch query covers crates.io registry packages only; independent CI pending",
+                        "No external source execution or application construction authorized or performed"
+                    ]
+}

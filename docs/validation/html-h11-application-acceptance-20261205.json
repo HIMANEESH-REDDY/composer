@@ -1,0 +1,104 @@
+{
+  "trial": "H11",
+  "scope": "owner-authorized-development",
+  "independent_release_certified": false,
+  "status": "passed",
+  "elapsed_seconds": 386.125,
+  "published": true,
+  "retained_bundle": "bundles/entity-escape-qn2ghyj6/published",
+  "trial_directory": "hb-368927",
+  "report_sha256": "82c8877050306f6961c981a062430e600ff1d75a59279c260b4eeffe6f0fe2d8",
+  "published_evidence_sha256": "259800e30ee453bfd00c7c7312d76bf6a6217264dd0616d06e81b051959a7967",
+  "fixture_sha256": "16246dde4223b4bb5999a4616cdb6d1942426c43f6ac4fcf6195245602d322f5",
+  "component_contract_sha256": "bc06dd21f5edfbe60344069eba1756199fc7409290857cf7468c6ea41a83d346",
+  "component_cases_passed": [
+    3,
+    3
+  ],
+  "graph_cases_passed": 5,
+  "node_outputs_checked": 10,
+  "actual_outputs": [
+    {
+      "input": "&lt;b&gt;",
+      "observed": [
+        {
+          "decoded": "<b>"
+        },
+        {
+          "escaped": "&lt;b&gt;"
+        }
+      ]
+    },
+    {
+      "input": "A &amp; B",
+      "observed": [
+        {
+          "decoded": "A & B"
+        },
+        {
+          "escaped": "A &amp; B"
+        }
+      ]
+    },
+    {
+      "input": "&#65;",
+      "observed": [
+        {
+          "decoded": "A"
+        },
+        {
+          "escaped": "A"
+        }
+      ]
+    },
+    {
+      "input": "&#38;",
+      "observed": [
+        {
+          "decoded": "&"
+        },
+        {
+          "escaped": "&amp;"
+        }
+      ]
+    },
+    {
+      "input": "&lt;tag&gt; &amp; text",
+      "observed": [
+        {
+          "decoded": "<tag> & text"
+        },
+        {
+          "escaped": "&lt;tag&gt; &amp; text"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "repository": "PtechAmanja/codecrafter",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "callable": "decode",
+      "reviewed_source_files_verified": 10,
+      "capsule_manifest_sha256": "11ee70a13867313f59660c159947fffe07bcd65f34d3e12208f43f3fbeaadc20"
+    },
+    {
+      "repository": "jstransformers/jstransformer-escape-html",
+      "commit": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+      "callable": "render",
+      "reviewed_source_files_verified": 1,
+      "capsule_manifest_sha256": "5eaacba6f7557469365056686ca597648912ad76e68c06833f577d880313169c"
+    }
+  ],
+  "dependency_lock": {
+    "escape-html": "1.0.3",
+    "network_disabled_during_installation": true
+  },
+  "reviewed_source_file_hashes_verified": 11,
+  "capsule_files_verified": true,
+  "bundle_file_count": 106,
+  "bundle_bytes": 264218,
+  "matches_h10_actual_outputs": true,
+  "unfamiliar_applications_verified": 1,
+  "independent_construction_trials_passed": 2
+}

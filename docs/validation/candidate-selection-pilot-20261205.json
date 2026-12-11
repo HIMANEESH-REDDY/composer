@@ -1,0 +1,288 @@
+{
+  "scope": "advisory metadata selection; not execution, source approval or construction acceptance",
+  "dataset_sha256": "0c665faea350cd67c76812152420c12531a1dcb8808e9c9cf42d8e5de513d8b4",
+  "dataset": "candidate_selection_pilot.json",
+  "options": {
+    "num_ctx": 4096,
+    "num_predict": 1024,
+    "temperature": 0,
+    "seed": 42
+  },
+  "keep_alive": 0,
+  "model_digests": {
+    "qwen2.5:3b-instruct": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "qwen3.5:0.8b": "de63045f29755d4721c09d54c9b45c2dadb644f4fd7d604d4cac90d96049971c"
+  },
+  "runs": {
+    "singleton": {
+      "summary": {
+        "total": 12,
+        "counts": {
+          "correct": 3,
+          "correct_abstention": 3,
+          "incorrect": 0,
+          "abstained": 6,
+          "invalid": 0,
+          "error": 0
+        },
+        "accuracy": 0.5,
+        "p50_seconds": 2.4999972083605826e-06,
+        "p95_seconds": 1.0700001439545304e-05
+      },
+      "rows": [
+        {
+          "id": "text-trim",
+          "verdict": "abstained",
+          "seconds": 1.0700001439545304e-05,
+          "model_calls": 0
+        },
+        {
+          "id": "numeric-gcd",
+          "verdict": "abstained",
+          "seconds": 4.900000931229442e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "path-parent",
+          "verdict": "abstained",
+          "seconds": 2.6999987312592566e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "url-query",
+          "verdict": "abstained",
+          "seconds": 2.1000014385208488e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "date-weekday",
+          "verdict": "abstained",
+          "seconds": 2.1000014385208488e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "unicode-case",
+          "verdict": "abstained",
+          "seconds": 2.1000014385208488e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "binary-hex",
+          "verdict": "correct",
+          "seconds": 2.7999994927085936e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "number-ceil",
+          "verdict": "correct",
+          "seconds": 6.199996278155595e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "text-prefix",
+          "verdict": "correct",
+          "seconds": 2.6999987312592566e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "no-parser",
+          "verdict": "correct_abstention",
+          "seconds": 2.2999956854619086e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "no-compression",
+          "verdict": "correct_abstention",
+          "seconds": 1.5999976312741637e-06,
+          "model_calls": 0
+        },
+        {
+          "id": "empty-pool",
+          "verdict": "correct_abstention",
+          "seconds": 1.3999961083754897e-06,
+          "model_calls": 0
+        }
+      ]
+    },
+    "qwen2.5:3b-instruct": {
+      "summary": {
+        "total": 12,
+        "counts": {
+          "correct": 7,
+          "correct_abstention": 3,
+          "incorrect": 0,
+          "abstained": 2,
+          "invalid": 0,
+          "error": 0
+        },
+        "accuracy": 0.8333333333333334,
+        "p50_seconds": 4.469134900002246,
+        "p95_seconds": 6.784194399995613
+      },
+      "rows": [
+        {
+          "id": "text-trim",
+          "verdict": "correct",
+          "seconds": 6.784194399995613,
+          "model_calls": 1
+        },
+        {
+          "id": "numeric-gcd",
+          "verdict": "abstained",
+          "seconds": 4.5869000000020606,
+          "model_calls": 1
+        },
+        {
+          "id": "path-parent",
+          "verdict": "correct",
+          "seconds": 4.164547100001073,
+          "model_calls": 1
+        },
+        {
+          "id": "url-query",
+          "verdict": "abstained",
+          "seconds": 4.163847400006489,
+          "model_calls": 1
+        },
+        {
+          "id": "date-weekday",
+          "verdict": "correct",
+          "seconds": 4.45449809999991,
+          "model_calls": 1
+        },
+        {
+          "id": "unicode-case",
+          "verdict": "correct",
+          "seconds": 4.176120899996022,
+          "model_calls": 1
+        },
+        {
+          "id": "binary-hex",
+          "verdict": "correct",
+          "seconds": 4.173493399997824,
+          "model_calls": 1
+        },
+        {
+          "id": "number-ceil",
+          "verdict": "correct",
+          "seconds": 4.483771700004581,
+          "model_calls": 1
+        },
+        {
+          "id": "text-prefix",
+          "verdict": "correct",
+          "seconds": 4.662756300000183,
+          "model_calls": 1
+        },
+        {
+          "id": "no-parser",
+          "verdict": "correct_abstention",
+          "seconds": 4.906064100003277,
+          "model_calls": 1
+        },
+        {
+          "id": "no-compression",
+          "verdict": "correct_abstention",
+          "seconds": 5.400813699998253,
+          "model_calls": 1
+        },
+        {
+          "id": "empty-pool",
+          "verdict": "correct_abstention",
+          "seconds": 5.100002454128116e-06,
+          "model_calls": 0
+        }
+      ]
+    },
+    "qwen3.5:0.8b": {
+      "summary": {
+        "total": 12,
+        "counts": {
+          "correct": 1,
+          "correct_abstention": 3,
+          "incorrect": 0,
+          "abstained": 8,
+          "invalid": 0,
+          "error": 0
+        },
+        "accuracy": 0.3333333333333333,
+        "p50_seconds": 5.887999099999433,
+        "p95_seconds": 6.6539689999990514
+      },
+      "rows": [
+        {
+          "id": "text-trim",
+          "verdict": "abstained",
+          "seconds": 6.407335500000045,
+          "model_calls": 1
+        },
+        {
+          "id": "numeric-gcd",
+          "verdict": "correct",
+          "seconds": 6.010212900000624,
+          "model_calls": 1
+        },
+        {
+          "id": "path-parent",
+          "verdict": "abstained",
+          "seconds": 6.6539689999990514,
+          "model_calls": 1
+        },
+        {
+          "id": "url-query",
+          "verdict": "abstained",
+          "seconds": 5.8064623000027495,
+          "model_calls": 1
+        },
+        {
+          "id": "date-weekday",
+          "verdict": "abstained",
+          "seconds": 5.789017099996272,
+          "model_calls": 1
+        },
+        {
+          "id": "unicode-case",
+          "verdict": "abstained",
+          "seconds": 5.8200950999962515,
+          "model_calls": 1
+        },
+        {
+          "id": "binary-hex",
+          "verdict": "abstained",
+          "seconds": 5.985994700000447,
+          "model_calls": 1
+        },
+        {
+          "id": "number-ceil",
+          "verdict": "abstained",
+          "seconds": 5.613403100003779,
+          "model_calls": 1
+        },
+        {
+          "id": "text-prefix",
+          "verdict": "abstained",
+          "seconds": 5.955903100002615,
+          "model_calls": 1
+        },
+        {
+          "id": "no-parser",
+          "verdict": "correct_abstention",
+          "seconds": 6.040087900000799,
+          "model_calls": 1
+        },
+        {
+          "id": "no-compression",
+          "verdict": "correct_abstention",
+          "seconds": 5.747877999994671,
+          "model_calls": 1
+        },
+        {
+          "id": "empty-pool",
+          "verdict": "correct_abstention",
+          "seconds": 0.0001154000055976212,
+          "model_calls": 0
+        }
+      ]
+    }
+  }
+}

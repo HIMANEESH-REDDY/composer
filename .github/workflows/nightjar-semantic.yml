@@ -1,0 +1,162 @@
+name: NightJar full-precision semantic acceptance
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/nightjar-semantic.yml
+      - crates/integration/src/semantic_retrieval.rs
+      - crates/integration/src/semantic_encoder.py
+      - crates/integration/src/semantic_nightjar.py
+      - crates/integration/src/semantic_memory.py
+      - tests/test_semantic_memory.py
+      - crates/integration/src/contract_driven.rs
+      - tests/test_semantic_multidomain_public.py
+      - tests/test_semantic_nightjar_backend.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  nightjar-semantic:
+    if: github.repository == 'KUNDURUHIMANEESHREDDY/composer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out Composer
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+
+      - name: Install pinned Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+
+      - name: Prepare exact NightJar full-precision runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/nightjar-venv"
+          py="$RUNNER_TEMP/nightjar-venv/bin/python"
+          "$py" -m pip install --disable-pip-version-check --no-input --only-binary=:all:             --extra-index-url https://download.pytorch.org/whl/cpu             torch==2.15.0+cpu
+          "$py" -m pip install --disable-pip-version-check --no-input --only-binary=:all:             numpy==1.26.4 transformers==5.21.0 safetensors==0.8.0 tokenizers==0.23.3
+          "$py" - <<'PY'
+          import importlib.metadata as m
+          assert m.version("torch") == "2.15.0+cpu"
+          assert m.version("numpy") == "1.26.4"
+          assert m.version("transformers") == "5.21.0"
+          assert m.version("safetensors") == "0.8.0"
+          assert m.version("tokenizers") == "0.23.3"
+          print("PASS exact NightJar full-precision Python runtime")
+          PY
+          echo "$RUNNER_TEMP/nightjar-venv/bin" >> "$GITHUB_PATH"
+
+      - name: Download and verify pinned NightJar safetensors snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/nightjar-full"
+          mkdir -p "$root/1_Pooling"
+          base='https://huggingface.co/Shuu12121/NightJar-CodeSearch-Embedding/resolve/d53613dac376a7177fd7089664124200f1dfd5a3'
+          curl --fail --location --silent --show-error "$base/config.json?download=true" -o "$root/config.json"
+          curl --fail --location --silent --show-error "$base/model.safetensors?download=true" -o "$root/model.safetensors"
+          curl --fail --location --silent --show-error "$base/tokenizer.json?download=true" -o "$root/tokenizer.json"
+          curl --fail --location --silent --show-error "$base/tokenizer_config.json?download=true" -o "$root/tokenizer_config.json"
+          curl --fail --location --silent --show-error "$base/1_Pooling/config.json?download=true" -o "$root/1_Pooling/config.json"
+          cat > "$RUNNER_TEMP/nightjar-full.sha256" <<'EOF'
+          f2815aa1ac622fbe67fb7958ce5d7b3e05d0265ef30fe1e7c840fe116cc38974  PLACEHOLDER/config.json
+          9e4b5d2ce23636ca8ab75c1f4c66da70609a7238f291bf12314708526f61232c  PLACEHOLDER/model.safetensors
+          3c580a23b9549a9da1c5f2b6d9f5d923215cc5d6b6f93b46ffa149a3c39c0f6b  PLACEHOLDER/tokenizer.json
+          7b122e7cfbb9cacb94f6cef07809bf88e2cd3d188db684650cc963ac255a8f7c  PLACEHOLDER/tokenizer_config.json
+          2b1d283d4e7e9a64eef827933051d26478d271766eb234c76012f9012cd97907  PLACEHOLDER/1_Pooling/config.json
+          EOF
+          sed -i "s|PLACEHOLDER|$root|g" "$RUNNER_TEMP/nightjar-full.sha256"
+          sha256sum -c "$RUNNER_TEMP/nightjar-full.sha256"
+          python - "$root" <<'PY'
+          import json, sys
+          from pathlib import Path
+          root=Path(sys.argv[1])
+          cfg=json.loads((root/"config.json").read_text())
+          pool=json.loads((root/"1_Pooling/config.json").read_text())
+          assert cfg.get("model_type") == "modernbert"
+          assert pool.get("pooling_mode_cls_token") is True
+          assert not any(pool.get(k) for k in (
+              "pooling_mode_max_tokens",
+              "pooling_mode_mean_sqrt_len_tokens",
+              "pooling_mode_weightedmean_tokens",
+              "pooling_mode_lasttoken",
+              "pooling_mode_mean_tokens",
+          ))
+          print("PASS pinned NightJar ModernBERT/CLS interface")
+          PY
+          echo "COMPOSER_SEMANTIC_MODEL=$root" >> "$GITHUB_ENV"
+          echo "PASS pinned NightJar revision d53613dac376a7177fd7089664124200f1dfd5a3"
+
+      - name: Run INT8 backend fail-closed tests
+        run: |
+          python tests/test_semantic_memory.py
+          python tests/test_semantic_nightjar_backend.py
+
+      - name: Prepare digest-pinned offline Rust verifier image
+        run: bash scripts/prefetch-pinned-rust-verifier.sh
+
+      - name: Prefetch exact reviewed candidate and target dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          prep="$RUNNER_TEMP/nightjar-cargo-prep"
+          mkdir -p "$prep/src"
+          cat > "$prep/Cargo.toml" <<'EOF'
+          [package]
+          name = "nightjar-cache-prep"
+          version = "0.0.0"
+          edition = "2021"
+
+          [dependencies]
+          strsim = "=0.11.1"
+          adler2 = "=2.0.1"
+          crc32fast = "=1.5.5"
+          unicode-ident = "=1.0.27"
+          serde = { version = "1", features = ["derive"] }
+          serde_test = "1"
+          EOF
+          printf 'fn main() {}\n' > "$prep/src/main.rs"
+          cargo fetch --manifest-path "$prep/Cargo.toml" --target x86_64-unknown-linux-gnu
+
+          slab="$RUNNER_TEMP/slab-cache-prep"
+          git clone --quiet --filter=blob:none --no-checkout --config core.autocrlf=false             https://github.com/tokio-rs/slab.git "$slab"
+          git -C "$slab" fetch --quiet --depth 1 origin a1e4346070a48c936d808de75191dee5d01e433c
+          git -C "$slab" checkout --quiet --detach a1e4346070a48c936d808de75191dee5d01e433c
+          cargo fetch --manifest-path "$slab/Cargo.toml" --target x86_64-unknown-linux-gnu
+          echo "PASS registry cache prepared without compiling third-party code"
+
+      - name: Require safe full-precision memory headroom
+        shell: bash
+        run: |
+          set -euo pipefail
+          available_kib="$(awk '/MemAvailable:/ {print $2}' /proc/meminfo)"
+          echo "MemAvailable=${available_kib} KiB"
+          if [[ -z "$available_kib" || "$available_kib" -lt 4194304 ]]; then
+            echo "ERROR require at least 4 GiB MemAvailable before NightJar full precision + Docker acceptance" >&2
+            exit 1
+          fi
+
+      - name: Run six-case NightJar ranking and independent integration gate
+        shell: bash
+        env:
+          COMPOSER_SOURCE_CONTEXT: "0"
+          CARGO_BUILD_JOBS: "1"
+        run: |
+          set -o pipefail
+          python -u tests/test_semantic_multidomain_public.py 2>&1 | tee nightjar-semantic-evidence.log
+
+      - name: Retain NightJar evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nightjar-semantic-evidence
+          path: nightjar-semantic-evidence.log
+          if-no-files-found: warn

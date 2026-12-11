@@ -1,0 +1,43 @@
+{
+  "scope": "Requirement-derived bounded description search, actual public GitHub and PyPI source metadata; no source execution",
+  "base_commit": "fb16def4dc572e16779c7b82eb6f5265ec1142f2",
+  "source_sha256": "45b99dc33f2d0723492e274dbb79eebe366f30cff3188dd7ce656cca03d4bee7",
+  "query_red": {
+    "exit": 101,
+    "actual": "romans number integer",
+    "expected": "roman numeral encoder decoder"
+  },
+  "query_green": {
+    "exit": 0,
+    "passed": 6,
+    "failed": 0
+  },
+  "live_discovery": {
+    "exit": 0,
+    "seconds": 10.7,
+    "requirement": "Convert a valid Roman numeral to an integer",
+    "query": "roman numeral encoder decoder",
+    "candidates": 1,
+    "repository": "https://github.com/jcarbaugh/python-serpente.git",
+    "commit": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+    "entrypoint": "serpente.py",
+    "declared_license": "MIT"
+  },
+  "orchestration_suite": {
+    "exit": 0,
+    "passed": 213,
+    "failed": 0,
+    "ignored": 62
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "limitations": [
+    "Public search metadata can change; this is a live test of the reserved description-search route, not an end-to-end model-driven graph construction.",
+    "The existing eight-query budget is unchanged; no repository identities or expected application outputs are added to production query generation.",
+    "The fallback adds generic encoder/decoder terms only for a multiword conversion subject beginning with the input field.",
+    "Manual review against AGENTS and task scope; no independent review subagents.",
+    "Full workspace and fresh published application acceptance pending."
+  ],
+  "new_live_applications_verified": 0,
+  "independent_release_certified": false
+}

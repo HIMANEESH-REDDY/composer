@@ -1,0 +1,662 @@
+{
+  "scope": "advisory staged decomposition; not application construction acceptance",
+  "model": "qwen2.5:3b-instruct",
+  "binary_sha256": "1d2f8368c25227f803e59cae7a68dfebe940c4870e915bced8bac9fe529b63b2",
+  "groups": {
+    "replay": {
+      "passed": 0,
+      "total": 3,
+      "correct_atoms": 6,
+      "expected_atoms": 19
+    },
+    "holdout": {
+      "passed": 0,
+      "total": 3,
+      "correct_atoms": 6,
+      "expected_atoms": 21
+    }
+  },
+  "observations": [
+    {
+      "id": "ceramic-workshop",
+      "expected": [
+        [
+          "functional",
+          "register clay batches"
+        ],
+        [
+          "functional",
+          "schedule kiln firings"
+        ],
+        [
+          "dependency",
+          "depends on the batch registry"
+        ],
+        [
+          "constraint",
+          "90 days"
+        ],
+        [
+          "exclusion",
+          "Never publish customer addresses"
+        ],
+        [
+          "optional",
+          "SMS alerts are optional"
+        ]
+      ],
+      "source": "Potters register clay batches and schedule kiln firings. The firing scheduler depends on the batch registry. Keep firing logs for 90 days. Never publish customer addresses. SMS alerts are optional.",
+      "exit_code": 1,
+      "error": "Error: Custom { kind: Other, error: \"model proposal rejected after three attempts: atoms must partition the exact source in order, with no omitted or invented text\" }",
+      "passed": false,
+      "elapsed_seconds": 24.141,
+      "group": "replay"
+    },
+    {
+      "id": "seed-library",
+      "expected": [
+        [
+          "functional",
+          "search seed varieties"
+        ],
+        [
+          "functional",
+          "reserve packets"
+        ],
+        [
+          "functional",
+          "approve reservations"
+        ],
+        [
+          "functional",
+          "record returns"
+        ],
+        [
+          "constraint",
+          "12 months"
+        ],
+        [
+          "exclusion",
+          "Do not collect payment details"
+        ],
+        [
+          "optional",
+          "An email reminder is optional"
+        ]
+      ],
+      "source": "Members search seed varieties and reserve packets. Staff approve reservations and record returns. Retain records for 12 months. Do not collect payment details. An email reminder is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Members search seed varieties and reserve packets. Staff approve reservations and record returns. Retain records for 12 months. Do not collect payment details. An email reminder is optional.",
+        "source_sha256": "569a14384f6d988cd3a26dd1100f07da2fb9d8325aff5da16511dd36bb73a71b",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 50,
+            "text": "Members search seed varieties and reserve packets."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 51,
+            "end_byte": 97,
+            "text": "Staff approve reservations and record returns."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 98,
+            "end_byte": 127,
+            "text": "Retain records for 12 months."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 128,
+            "end_byte": 159,
+            "text": "Do not collect payment details."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 160,
+            "end_byte": 190,
+            "text": "An email reminder is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "search seed varieties",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "reserve packets",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "approve reservations",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "record returns",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "12 months",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Do not collect payment details",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "An email reminder is optional",
+          "indices": []
+        }
+      ],
+      "distinct_correct_atoms": 4,
+      "passed": false,
+      "elapsed_seconds": 14.656,
+      "group": "replay"
+    },
+    {
+      "id": "acoustic-survey",
+      "expected": [
+        [
+          "functional",
+          "import recordings"
+        ],
+        [
+          "functional",
+          "annotate intervals"
+        ],
+        [
+          "dependency",
+          "depends on the recording index"
+        ],
+        [
+          "constraint",
+          "20 MB"
+        ],
+        [
+          "exclusion",
+          "Never transmit raw recordings"
+        ],
+        [
+          "optional",
+          "A map preview is optional"
+        ]
+      ],
+      "source": "Researchers import recordings and annotate intervals. The annotation exporter depends on the recording index. Export files must be smaller than 20 MB. Never transmit raw recordings. A map preview is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Researchers import recordings and annotate intervals. The annotation exporter depends on the recording index. Export files must be smaller than 20 MB. Never transmit raw recordings. A map preview is optional.",
+        "source_sha256": "774eabaec0b6888503526ae3010ed5a656980797410349f49acd6e0c7c96724f",
+        "atoms": [
+          {
+            "kind": "dependency",
+            "start_byte": 0,
+            "end_byte": 53,
+            "text": "Researchers import recordings and annotate intervals."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 54,
+            "end_byte": 109,
+            "text": "The annotation exporter depends on the recording index."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 110,
+            "end_byte": 150,
+            "text": "Export files must be smaller than 20 MB."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 151,
+            "end_byte": 181,
+            "text": "Never transmit raw recordings."
+          },
+          {
+            "kind": "context",
+            "start_byte": 182,
+            "end_byte": 208,
+            "text": "A map preview is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "import recordings",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "annotate intervals",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the recording index",
+          "indices": []
+        },
+        {
+          "kind": "constraint",
+          "anchor": "20 MB",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never transmit raw recordings",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A map preview is optional",
+          "indices": []
+        }
+      ],
+      "distinct_correct_atoms": 2,
+      "passed": false,
+      "elapsed_seconds": 11.25,
+      "group": "replay"
+    },
+    {
+      "id": "museum-loan",
+      "expected": [
+        [
+          "functional",
+          "register artifacts"
+        ],
+        [
+          "functional",
+          "approve loans"
+        ],
+        [
+          "dependency",
+          "depends on the artifact registry"
+        ],
+        [
+          "constraint",
+          "within 24 hours"
+        ],
+        [
+          "exclusion",
+          "Never disclose lender addresses or share private notes"
+        ],
+        [
+          "optional",
+          "A gallery map is optional"
+        ]
+      ],
+      "source": "Curators register artifacts and approve loans. The loan tracker depends on the artifact registry. Return notifications must arrive within 24 hours. Never disclose lender addresses or share private notes. A gallery map is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Curators register artifacts and approve loans. The loan tracker depends on the artifact registry. Return notifications must arrive within 24 hours. Never disclose lender addresses or share private notes. A gallery map is optional.",
+        "source_sha256": "1006e347472548a96474da39f02461d8b9bc4bdfe64c2d8becf2c67c45f8239d",
+        "atoms": [
+          {
+            "kind": "dependency",
+            "start_byte": 0,
+            "end_byte": 46,
+            "text": "Curators register artifacts and approve loans."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 47,
+            "end_byte": 97,
+            "text": "The loan tracker depends on the artifact registry."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 98,
+            "end_byte": 147,
+            "text": "Return notifications must arrive within 24 hours."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 148,
+            "end_byte": 203,
+            "text": "Never disclose lender addresses or share private notes."
+          },
+          {
+            "kind": "context",
+            "start_byte": 204,
+            "end_byte": 230,
+            "text": "A gallery map is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "register artifacts",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "approve loans",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the artifact registry",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "within 24 hours",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never disclose lender addresses or share private notes",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A gallery map is optional",
+          "indices": []
+        }
+      ],
+      "distinct_correct_atoms": 3,
+      "passed": false,
+      "elapsed_seconds": 11.781,
+      "group": "holdout"
+    },
+    {
+      "id": "irrigation-cooperative",
+      "expected": [
+        [
+          "functional",
+          "submit readings"
+        ],
+        [
+          "functional",
+          "review schedules"
+        ],
+        [
+          "functional",
+          "When a sensor fails, operators record a fault"
+        ],
+        [
+          "dependency",
+          "depends on the reading archive"
+        ],
+        [
+          "constraint",
+          "180 days"
+        ],
+        [
+          "exclusion",
+          "Do not delete or overwrite approved readings"
+        ],
+        [
+          "optional",
+          "A weather dashboard is optional"
+        ]
+      ],
+      "source": "Farmers submit readings and review schedules. When a sensor fails, operators record a fault. The scheduler depends on the reading archive. Keep records for 180 days. Do not delete or overwrite approved readings. A weather dashboard is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Farmers submit readings and review schedules. When a sensor fails, operators record a fault. The scheduler depends on the reading archive. Keep records for 180 days. Do not delete or overwrite approved readings. A weather dashboard is optional.",
+        "source_sha256": "183b7559d5a8e102acdd3a3d29c0d9083998c08429d14de8f8cc9a448efd83a8",
+        "atoms": [
+          {
+            "kind": "dependency",
+            "start_byte": 0,
+            "end_byte": 45,
+            "text": "Farmers submit readings and review schedules."
+          },
+          {
+            "kind": "context",
+            "start_byte": 46,
+            "end_byte": 92,
+            "text": "When a sensor fails, operators record a fault."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 93,
+            "end_byte": 138,
+            "text": "The scheduler depends on the reading archive."
+          },
+          {
+            "kind": "context",
+            "start_byte": 139,
+            "end_byte": 165,
+            "text": "Keep records for 180 days."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 166,
+            "end_byte": 211,
+            "text": "Do not delete or overwrite approved readings."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 212,
+            "end_byte": 244,
+            "text": "A weather dashboard is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "submit readings",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "review schedules",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "When a sensor fails, operators record a fault",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the reading archive",
+          "indices": []
+        },
+        {
+          "kind": "constraint",
+          "anchor": "180 days",
+          "indices": []
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Do not delete or overwrite approved readings",
+          "indices": []
+        },
+        {
+          "kind": "optional",
+          "anchor": "A weather dashboard is optional",
+          "indices": []
+        }
+      ],
+      "distinct_correct_atoms": 0,
+      "passed": false,
+      "elapsed_seconds": 12.11,
+      "group": "holdout"
+    },
+    {
+      "id": "repair-workshop",
+      "expected": [
+        [
+          "functional",
+          "inspect equipment"
+        ],
+        [
+          "functional",
+          "record defects"
+        ],
+        [
+          "functional",
+          "request repairs"
+        ],
+        [
+          "functional",
+          "track progress"
+        ],
+        [
+          "dependency",
+          "depends on the parts catalog"
+        ],
+        [
+          "constraint",
+          "14 days"
+        ],
+        [
+          "exclusion",
+          "Never store card numbers"
+        ],
+        [
+          "optional",
+          "PDF invoices are optional"
+        ]
+      ],
+      "source": "Technicians inspect equipment and record defects. Customers request repairs and track progress. The quote generator depends on the parts catalog. Quotes expire after 14 days. Never store card numbers. PDF invoices are optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Technicians inspect equipment and record defects. Customers request repairs and track progress. The quote generator depends on the parts catalog. Quotes expire after 14 days. Never store card numbers. PDF invoices are optional.",
+        "source_sha256": "61e075fabf9123ed3fd9ded768075547b842a044b8cffd1951dc5b75f8c2f1eb",
+        "atoms": [
+          {
+            "kind": "constraint",
+            "start_byte": 0,
+            "end_byte": 49,
+            "text": "Technicians inspect equipment and record defects."
+          },
+          {
+            "kind": "context",
+            "start_byte": 50,
+            "end_byte": 95,
+            "text": "Customers request repairs and track progress."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 96,
+            "end_byte": 145,
+            "text": "The quote generator depends on the parts catalog."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 146,
+            "end_byte": 174,
+            "text": "Quotes expire after 14 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 175,
+            "end_byte": 200,
+            "text": "Never store card numbers."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 201,
+            "end_byte": 227,
+            "text": "PDF invoices are optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "inspect equipment",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "record defects",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "request repairs",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "track progress",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the parts catalog",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "14 days",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never store card numbers",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "PDF invoices are optional",
+          "indices": []
+        }
+      ],
+      "distinct_correct_atoms": 3,
+      "passed": false,
+      "elapsed_seconds": 14.531,
+      "group": "holdout"
+    }
+  ]
+}

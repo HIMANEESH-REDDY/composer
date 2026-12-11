@@ -1,0 +1,56 @@
+{
+  "scope": "Live static extraction of an existing catalog candidate using the installed native CLI. No upstream execution, new construction trial, or release certification.",
+  "local_main_at_inspection": "7ec92fa",
+  "cli_sha256": "6f78cb68957ab1daa99216305858e212099a20aae2aa7031ec1e6ccac2648c10",
+  "source": {
+    "repository": "https://github.com/PtechAmanja/codecrafter.git",
+    "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde"
+  },
+  "requirement": "HTML entity encoding and decoding of text. Exclude CLI, examples and tests.",
+  "default_checkout": {
+    "recommendation_count": 5,
+    "verified_files": 13,
+    "source_files": 10,
+    "bytes": 27322,
+    "manifest_sha256": "fb48e2ae84570628a327a41c15eba165a80a56d3d1b4ccca0225a485f01596aa",
+    "html_module_sha256": "42e6fd6ab8a23fe3dc53197c9b547247d143129b45c2647261b2fb779ffdf08d",
+    "finding": "Default Windows checkout changes reviewed source bytes; capsule integrity alone does not attest upstream authenticity."
+  },
+  "exact_checkout": {
+    "git_config": "core.autocrlf=false",
+    "old_seed_ids_rejected": true,
+    "reranked_seeds": [
+      "encode",
+      "decode"
+    ],
+    "verified_files": 13,
+    "source_files": 10,
+    "dependency_manifests": 2,
+    "license_evidence_files": 1,
+    "bytes": 26474,
+    "manifest_sha256": "718fd977b1b248c120914c8885ec641c9f85a1fc8aa4ffca7f667a5443b53a16",
+    "matched_prior_review_hashes": {
+      "codecrafter/modules/html_module.py": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502",
+      "requirements.txt": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a",
+      "setup.py": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8",
+      "LICENSE": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435"
+    },
+    "external_or_unresolved_imports": 8,
+    "unfollowed_references": 122,
+    "authenticity_attested": false,
+    "checkout_clean": true
+  },
+  "negative_test": {
+    "modified_copy_only": true,
+    "exit": 1,
+    "reason": "capsule file size mismatch for source/codecrafter/modules/html_module.py: expected 2005, found 2034"
+  },
+  "limitations": [
+    "CLI binary source revision not independently established in this run.",
+    "Package initializer transitively includes main.py and unrelated encoding modules, despite requested CLI exclusion. Removing it silently could change behavior.",
+    "Four selected file hashes compared with prior review; not an independent attestation of all upstream files.",
+    "No behavioral tests, new code changes, or application construction. Existing trial authorization untouched.",
+    "No workspace tests run."
+  ],
+  "next": "Investigate safe isolation of initializer-coupled components with preserved semantics and exact upstream source identity; verify behavior in the existing authorized isolated construction path."
+}

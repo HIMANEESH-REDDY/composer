@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "revision": "0419528e6c80afaa3a18513408ca921a383ba7e5",
+  "scope": "First-party regression, locked offline CLI build, real local architecture-only inference, and exact trial-2 packet preparation",
+  "regression": {
+    "passed": 327,
+    "failed": 0,
+    "ignored": 95
+  },
+  "build": {
+    "exit_code": 0,
+    "seconds": 39.46,
+    "constructor_sha256": "a8234cbb86e1c55f1396acf573d0c41315e0ae210dbb69bd52af8ab4252dfd80",
+    "architecture_cli_sha256": "9241929b69c9b99112788186a37e8df8190f2b387e19c6a01cc1ef4af2aefa3f"
+  },
+  "live_architecture": {
+    "requirement_sha256": "942567d2fbcdfb95406f5a973f83e56fdd612891f30d94996bbd00107d639843",
+    "model": "qwen2.5:3b-instruct",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "exit_code": 0,
+    "elapsed_seconds": 23.828,
+    "verified": true,
+    "root_count": 1,
+    "graph": [
+      {
+        "id": "inferred-producer",
+        "depends_on": []
+      },
+      {
+        "id": "inferred-consumer",
+        "depends_on": [
+          "inferred-producer"
+        ]
+      }
+    ],
+    "stdout_sha256": "55232d93eada9c54d4f0576f295418f390b7492c27ed77f456256e1a480ac802",
+    "stderr_sha256": "8745de2debcb380fef2076ef6eb5716b30a50ad19b7251f13ce467f407c10738"
+  },
+  "packet": {
+    "sha256": "81e978d27e8f123a82a7077e9ad5de7c52641eac964e47f1799cc51588640a95",
+    "reviews_sha256": "470e6cbfa3ef072a1cfd499eb1feacea6de34bd19129b75a523806e8fd877345",
+    "source_revisions": [
+      "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+      "eea97ce853db3820e55eb219d41510698b72fca3"
+    ],
+    "source_archives_reverified": 2,
+    "runtime_images_present": 2,
+    "requested_construction_attempts": 1,
+    "check_only_exit_code": 0,
+    "execution_authorized": false
+  },
+  "upstream_execution": false,
+  "construction_attempts": 0,
+  "component_contracts_verified": 0,
+  "graph_cases_verified": 0,
+  "application_published": false,
+  "previous_authorization_reused": false,
+  "ci": "skipped",
+  "deployment": false,
+  "limitations": [
+    "Single live architecture-only run, not independent behavioral acceptance or repeatability qualification.",
+    "The labeled inventory route recognizes a deliberately narrow explicit declaration form; unrestricted prose remains unqualified.",
+    "Trial 2 requires fresh exact-packet authorization."
+  ]
+}

@@ -1,0 +1,20 @@
+﻿{
+    "base_revision":  "127a772a8f1a95ca7d734058f23daa382587576b",
+    "observed_prior_npm_span_ms":  15505,
+    "prior_slot_allowance_ms":  20000,
+    "change":  "Reserve half of the remaining advisory slot allowance for subsequent discovery routes; expose route exhaustion and partial search evidence",
+    "route_tests_passed":  3,
+    "metadata_tests_passed":  16,
+    "failed":  0,
+    "route_test_elapsed_seconds":  111.2058319,
+    "route_log_sha256":  "dfa21e6ff69260689fe1910a6460a346fe513d89d6ad65d1883102aed9f364e3",
+    "metadata_log_sha256":  "a291062850450d449c5198954e453835944e6f381847e5de6a0449a84806d403",
+    "integration_source_sha256":  "5c53e4b3a34e18a1dd4132f671a5c41b9654255a132b125e58816c42b8bf5db2",
+    "orchestration_source_sha256":  "8b5564b0226c6e15e5380db2fdb171fc38e4798985a954c43e5d371d6dd2baee",
+    "construction_subdeadline_added":  false,
+    "live_retrieval_verified":  false,
+    "full_suite_verified":  false,
+    "upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

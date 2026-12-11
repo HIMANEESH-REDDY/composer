@@ -1,0 +1,3 @@
+# number-to-words trial 06: prepared, not executed
+
+The exact new constructor from becb09b is pinned at composer-h14-becb09b/trial-bin/composer-discovered-graph.exe. Previous trial consent was consumed; no fresh execution consent exists. The unchanged runner/fixture/review/cache bytes passed the exact guard in check-only mode. Review file is composer-sampling-generalization-20261207/number-to-words-same-version-preapproval/reviews.json. Output nw6 remains absent. No application construction or production deployment occurred in this preparation. New exact authorization and launch-time memory/runtime preflight are required. Do not run concurrent memory-intensive inference or construction on the same workstation.

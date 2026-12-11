@@ -1,0 +1,275 @@
+{
+  "status": "candidate-only; independent human approval required",
+  "execution_authorized": false,
+  "decoder": {
+    "repository": "PtechAmanja/codecrafter",
+    "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+    "tree": "beb014446bd60bc133a8d47272459d62cc32ec3f",
+    "files": [
+      {
+        "path": "LICENSE",
+        "git_blob": "06955dc40f3b178e670f96c327b4d888eab6bb9d",
+        "sha256": "9b7fa4ab27d4473402893c51ea6d058bbf72dd4f69a9046b0d0c7277f9222435"
+      },
+      {
+        "path": "codecrafter/__init__.py",
+        "git_blob": "8c0a7b77fd2480eb9a9a7a109c67a2650c7b4c0d",
+        "sha256": "d4b5cd45ce2dcbecd3f1d73b484c7a5444a186fd4aa3b9c0a05bc1f6da98d746",
+        "imports": [
+          "from . import modules",
+          "from .main import main"
+        ],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/__main__.py",
+        "git_blob": "b3c5ffb15128b27b94938bf530bb680995a8d782",
+        "sha256": "2de2aae5dc5cb54266ff10bc7b7cbef33371c2c3d512864bc44f81b950912f71",
+        "imports": [
+          "from .main import main"
+        ],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/banners.py",
+        "git_blob": "197a9b0133c91b8bfb35cd8a9fe72984c4cb3d6a",
+        "sha256": "9d10499f2d2b2aa2c6d5da261449c0ed1cac2946c232d5fc5c9c2171933a0597",
+        "imports": [
+          "import random"
+        ],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/main.py",
+        "git_blob": "eec9f4b0f3f633312164f4d56cd35019a2694c9c",
+        "sha256": "b68ecf124dfd3e077b5deae81cbdd1f664d52c226541b70c41a0f33abe8a69ed",
+        "imports": [
+          "import sys",
+          "import subprocess",
+          "import argparse",
+          "from pathlib import Path",
+          "from .banners import get_banner",
+          "from .modules import base64_module",
+          "from .modules import binary_module",
+          "from .modules import hex_module",
+          "from .modules import rot_module",
+          "from .modules import url_module",
+          "from .modules import html_module"
+        ],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": [
+          {
+            "line": 69,
+            "callee": "subprocess.run"
+          },
+          {
+            "line": 72,
+            "callee": "subprocess.run"
+          },
+          {
+            "line": 240,
+            "callee": "open"
+          },
+          {
+            "line": 273,
+            "callee": "open"
+          }
+        ]
+      },
+      {
+        "path": "codecrafter/modules/__init__.py",
+        "git_blob": "9b32436ef53b3547834afef81d416c92cb44c4c7",
+        "sha256": "db181c529620b6514c7942cf3cd8435e34fbf2d1b36ba0170a6338ef225def66",
+        "imports": [],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/modules/base64_module.py",
+        "git_blob": "d66e4c75939961559672537a7e78b606b5627ef3",
+        "sha256": "d368d12605194d4cd46ba11d78914183230889b3e8ab237c2faad2e70a249aaa",
+        "imports": [
+          "import base64"
+        ],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/modules/binary_module.py",
+        "git_blob": "8e59084742b16b5fceff134220f3c6218f3807e5",
+        "sha256": "f2fe155e4ce8f2f2fa80afae4a74e9edc95efe0c111e3d2da1697327206db22c",
+        "imports": [],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/modules/hex_module.py",
+        "git_blob": "04455afad5815cce11fd22c92fef0d8d628c1bc1",
+        "sha256": "93c79ae0bba273a9a91305bfc37f63f55fa4a1f0ca47343176131e7f21857abe",
+        "imports": [],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/modules/html_module.py",
+        "git_blob": "c38130e27d10440df376f5c93fb80c25654c38fd",
+        "sha256": "e76f54cfcf854da4ff47ab6b5b50f4a0d7e973650f56b2ba8cc3a7e6b4256502",
+        "imports": [
+          "import html"
+        ],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/modules/rot_module.py",
+        "git_blob": "9c8b9d0e2066b14e21168a8da22f332c21ede03c",
+        "sha256": "026ab768a9bda2c7e3c93c2b88c6abfad67bb2c66406ebb59b7c8aa9a6048594",
+        "imports": [],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": []
+      },
+      {
+        "path": "codecrafter/modules/url_module.py",
+        "git_blob": "704c2a303854382251ff276ff9e2921556837e80",
+        "sha256": "8c4477ec30ded3686c5484ad5a6df12c386b37868b44feb94b234a24d6c9ca2a",
+        "imports": [
+          "import urllib.parse"
+        ],
+        "top_level_call_lines": [],
+        "dynamic_or_system_call_sites": [
+          {
+            "line": 16,
+            "callee": "urllib.parse.quote"
+          },
+          {
+            "line": 29,
+            "callee": "urllib.parse.unquote"
+          },
+          {
+            "line": 42,
+            "callee": "urllib.parse.quote_plus"
+          },
+          {
+            "line": 55,
+            "callee": "urllib.parse.unquote_plus"
+          }
+        ]
+      },
+      {
+        "path": "requirements.txt",
+        "git_blob": "2f0934bc151cba950845d6ae6d0b650a1971d9f7",
+        "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a"
+      },
+      {
+        "path": "setup.py",
+        "git_blob": "628dffaa5ae54b441b46716dfb73516fb2060e8b",
+        "sha256": "0164db5d1aa7fcde0365cabd233a6caec9614b66153cf78081e27dddc1644de8",
+        "imports": [
+          "from setuptools import setup, find_packages",
+          "import os"
+        ],
+        "top_level_call_lines": [
+          29
+        ],
+        "dynamic_or_system_call_sites": [
+          {
+            "line": 8,
+            "callee": "open"
+          },
+          {
+            "line": 15,
+            "callee": "open"
+          }
+        ]
+      }
+    ],
+    "approved": false,
+    "executed": false
+  },
+  "npm_archives": [
+    {
+      "name": "jstransformer-escape-html",
+      "version": "1.1.0",
+      "pin": "0f03a5e07c889b5543442b22e214e0fb50174ae6",
+      "integrity": "sha512-G5wRIKQD9RoOsqvuK7yyIje/ZojoZlq3lt4IPnK2tcxYK4VKNZ1TNitrvCExkAGe/RO0sEU+bscyFUyvcYKiNg==",
+      "files": [
+        {
+          "path": "package.json",
+          "match": true,
+          "sha256": "8035a04db88ceec35a37fb2e7e0b3a85294cb1e1c55f16054227a98a2f373245"
+        },
+        {
+          "path": "README.md",
+          "match": true,
+          "sha256": "9c0adf79fe05e19907fd7546532853db0690241e23e4d1744ab6b064a02ff2d0"
+        },
+        {
+          "path": "index.js",
+          "match": true,
+          "sha256": "e899dd68836f9eee8429dcbd218adfb6220d7e2ce9ac19a283a1cc53d9110439"
+        },
+        {
+          "path": "LICENSE.md",
+          "match": true,
+          "sha256": "af2942630bc20dbe03701fcfe0186a88977ef1b4e7d7f02f5e1fd2c654d96b7b"
+        },
+        {
+          "path": "HISTORY.md",
+          "match": true,
+          "sha256": "19a4ba1426a0569b392242b9e06a759a74c56b9301f31d09d101e12854cb461a"
+        }
+      ],
+      "all_files_match": true,
+      "runtime_dependencies": {
+        "escape-html": "^1.0.3"
+      },
+      "lifecycle_hooks": {},
+      "nonstandard_dependency_fields": {},
+      "approved": false,
+      "executed": false
+    },
+    {
+      "name": "escape-html",
+      "version": "1.0.3",
+      "pin": "7ac2ea3977fcac3d4c5be8d2a037812820c65f28",
+      "integrity": "sha512-NiSupZ4OeuGwr68lGIeym/ksIZMJodUGOSCZ/FSnTxcrekbvqrgdUxlJOMpijaKZVjAJrWrGs/6Jy8OMuyj9ow==",
+      "files": [
+        {
+          "path": "package.json",
+          "match": true,
+          "sha256": "bd320a3e9d23249f5f7d3ce72f2fa426e28a6b2704bd2b281d0c92806a1f5223"
+        },
+        {
+          "path": "LICENSE",
+          "match": true,
+          "sha256": "255aa557a1f55224ce522f311629c0bf20854740a67955cefd798fbd1d3d1ded"
+        },
+        {
+          "path": "index.js",
+          "match": true,
+          "sha256": "42a7f91883d0c5ce9292dda4e017e1f8664d34b09276d89fb6f3859c29d1ca9b"
+        },
+        {
+          "path": "Readme.md",
+          "match": true,
+          "sha256": "86530565532ede3efb547e89694bd94cd384c6a4a6ce071afecb3381dfb2ef22"
+        }
+      ],
+      "all_files_match": true,
+      "runtime_dependencies": {},
+      "lifecycle_hooks": {},
+      "nonstandard_dependency_fields": {},
+      "approved": false,
+      "executed": false
+    }
+  ],
+  "notes": [
+    "Git-pinned decoder has no verified published registry release",
+    "Static inspection does not establish behavior or safety",
+    "Review initializer-imported CLI subprocess and file-I/O call sites; setup.py not executed",
+    "No runtime provisioning or publication"
+  ]
+}

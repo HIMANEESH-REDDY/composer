@@ -1,0 +1,157 @@
+{
+  "scope": "Standalone static Python setup.py provisioning and pinned upstream candidate review; not application construction",
+  "verified_base_commit": "2a75014e29245548e2ecbc709f9910dec0ab14e8",
+  "changes": {
+    "crates/integration/src/manifest_runtime.rs": "93f4a17bc713f1a3a78f35105b32d95f4df97c2b31bf3a626ec8b8d0349a07db",
+    "scripts/provision-discovered-manifest.py": "99984afd84bec8ebdef7bb885fbfe89148fd75a81c7715259f711fe710082fa3",
+    "tests/test_static_manifest_admission.py": "54f2e94728ad944d81bc4adb8a221c4ac3dcc60b70bafcf7233efedfe61de2ae"
+  },
+  "python_static_manifest_tests": {
+    "passed": 9,
+    "failed": 0,
+    "baseline_red": true,
+    "log_sha256": "9bb619a9024748a6d129dc3b3b617dc7723c3ecac08f68fb26ca6cd860fe7d33"
+  },
+  "integration_tests": {
+    "passed": 175,
+    "failed": 0,
+    "ignored": 28,
+    "log_sha256": "d38b039bf144e1794a337d2c6c88af692b1ac3acce89a46bc7336c1bb119c2b0"
+  },
+  "live_native_manifest_test": {
+    "passed": 1,
+    "failed": 0,
+    "checks": [
+      "exact upstream setup.py static provisioning with pinned Python image",
+      "dynamic dependency refusal",
+      "tampered manifest refusal before provisioning"
+    ],
+    "log_sha256": "7beead1d5b10a1f40098c767cf152e45e7291f8857a6b9fadebc831fb9fdc881"
+  },
+  "strict_integration_clippy": {
+    "exit": 0,
+    "log_sha256": "f3d3191bc4491c784a3de42df81b12c880d425b4807cd5117b230cc36ef3c37b"
+  },
+  "source_review": {
+    "reviews": [
+      {
+        "name": "gcd",
+        "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+        "files": [
+          {
+            "path": "src/gcd_calculator/gcd.py",
+            "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+            "bytes": 81
+          },
+          {
+            "path": "setup.py",
+            "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+            "bytes": 672
+          },
+          {
+            "path": "LICENSE",
+            "sha256": "a3cec166a8ba31e5cbb5f34fa5e5563c5af7f1a48f0be6a1376034d57f8c1a87",
+            "bytes": 1072
+          }
+        ],
+        "proof": {
+          "behavior_verified": false,
+          "dependency_requirements_inferred_from_static_manifest": true,
+          "ecosystem": "python",
+          "installation_exit_code": 0,
+          "manifest": {
+            "path": "setup.py",
+            "python_requires": ">=3.6",
+            "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+            "verified_python_runtime": "3.13.18"
+          },
+          "manifest_requirements": {},
+          "no_runtime_dependencies_declared": true,
+          "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+        },
+        "source_executed": false,
+        "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+      },
+      {
+        "name": "predicate",
+        "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+        "tree": "3e70a82e1655c0c2ef1659bde094f94cc55eaf4f",
+        "files": [
+          {
+            "path": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+            "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+            "bytes": 573
+          },
+          {
+            "path": "package.json",
+            "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308",
+            "bytes": 1408
+          },
+          {
+            "path": "LICENSE",
+            "sha256": "fa87ec64a7ecbf02d8c195e8fef346c09d234857abdf5b084955a1fb7f8c15ad",
+            "bytes": 1083
+          }
+        ],
+        "proof": {
+          "behavior_verified": false,
+          "dependency_requirements_inferred_from_static_manifest": true,
+          "ecosystem": "npm",
+          "installation_exit_code": 0,
+          "manifest": {
+            "path": "package.json",
+            "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308"
+          },
+          "manifest_requirements": {},
+          "no_runtime_dependencies_declared": true,
+          "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+        },
+        "source_executed": false,
+        "repository": "https://github.com/trekhleb/javascript-algorithms.git"
+      }
+    ],
+    "node_version": "v22.23.5",
+    "source_executed": false
+  },
+  "original_fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+  "additional_boundary_fixture_sha256": "372b198bd02ad1a55a1a1b56adad58c580ad8d80395dd05d91e05b0b22ec0cb9",
+  "additional_boundary_cases": 9,
+  "boundary_reference_checks": 9,
+  "candidate_discovery": {
+    "python": "recovered by native live discovery at 761a0c8",
+    "javascript": "operator-assisted public source discovery; not recovered by native planner"
+  },
+  "rejected_alternatives": [
+    {
+      "name": "@dwtechs/checkard",
+      "reason": "numerically promising TypeScript but executable dist/ch.cjs.js absent from pinned Git tree"
+    },
+    {
+      "name": "HunarTechie/gcd",
+      "reason": "merge conflict markers in pinned Python source"
+    },
+    {
+      "name": "@slnknrr/num-im",
+      "reason": "class-based generic number interface not established as direct predicate"
+    },
+    {
+      "name": "numbers-logic",
+      "reason": "custom license and third-party dependency closure not admitted"
+    }
+  ],
+  "gcd_release_crosscheck": {
+    "wheel_sha256": "ebc28d800741109f505f1bc4339366112c871ad931707644f474c3c817ca6991",
+    "matches_git_tracked_wheel_bytes": true,
+    "wheel_function_matches_git_source_after_line_ending_normalization": true,
+    "installed_or_executed": false
+  },
+  "limitations": [
+    "The parser supports a narrowly declarative standalone setup.py only; neither setup scripts nor build hooks executed.",
+    "Native integration test used a first-party sample capsule containing exact upstream manifest bytes, not upstream callable execution.",
+    "JavaScript candidate numerically suitable by inspection only; native discovery and runtime behavior remain unverified.",
+    "Supplementary reference fixture is not an executed acceptance result.",
+    "Full workspace/CLI rebuild after this patch has not yet run.",
+    "No independent production certification."
+  ]
+}

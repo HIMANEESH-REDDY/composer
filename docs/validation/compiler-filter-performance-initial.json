@@ -1,0 +1,149 @@
+{
+    "cases":  [
+                  {
+                      "target":  "cfg_if",
+                      "target_sha":  "14432a28e180ec717933714aed7828fc7ed2fd29",
+                      "filter":  false,
+                      "seconds":  32.895476099991356,
+                      "exit":  0,
+                      "admission":  [
+
+                                    ],
+                      "admission_seconds":  0,
+                      "ranking":  [
+                                      "assert_equal",
+                                      "equal"
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "assert_equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: compilation_failure_reported: error[E0308]: mismatched types"
+                                       },
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "verified":  true,
+                      "unchanged":  true,
+                      "stderr":  ""
+                  },
+                  {
+                      "target":  "cfg_if",
+                      "target_sha":  "14432a28e180ec717933714aed7828fc7ed2fd29",
+                      "filter":  true,
+                      "seconds":  37.61107239998819,
+                      "exit":  0,
+                      "admission":  [
+                                        {
+                                            "package":  "itertools",
+                                            "symbol":  "assert_equal",
+                                            "admitted":  false,
+                                            "elapsed_seconds":  6.6205511,
+                                            "explanation":  "docker_verification: compilation_failure_reported: error[E0308]: mismatched types"
+                                        },
+                                        {
+                                            "package":  "itertools",
+                                            "symbol":  "equal",
+                                            "admitted":  true,
+                                            "elapsed_seconds":  4.1073082,
+                                            "explanation":  "offline Cargo check and archive/lock provenance passed; behavior not tested"
+                                        }
+                                    ],
+                      "admission_seconds":  10.7278593,
+                      "ranking":  [
+                                      "equal"
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "verified",
+                                           "explanation":  "Independent target tests and Cargo lockfile verified in offline Docker"
+                                       }
+                                   ],
+                      "verified":  true,
+                      "unchanged":  true,
+                      "stderr":  ""
+                  },
+                  {
+                      "target":  "scopeguard",
+                      "target_sha":  "bb988222848d39b0b9037b29da3a3a1eb05ebf4b",
+                      "filter":  true,
+                      "seconds":  9.84695809999539,
+                      "exit":  1,
+                      "admission":  [
+                                        {
+                                            "package":  "itertools",
+                                            "symbol":  "assert_equal",
+                                            "admitted":  false,
+                                            "elapsed_seconds":  5.0707812,
+                                            "explanation":  "docker_verification: compilation_failure_reported: error[E0432]: unresolved import `itertools`"
+                                        },
+                                        {
+                                            "package":  "itertools",
+                                            "symbol":  "equal",
+                                            "admitted":  false,
+                                            "elapsed_seconds":  4.3544836,
+                                            "explanation":  "docker_verification: compilation_failure_reported: error[E0432]: unresolved import `itertools`"
+                                        }
+                                    ],
+                      "admission_seconds":  9.4252648,
+                      "ranking":  [
+
+                                  ],
+                      "attempts":  [
+
+                                   ],
+                      "verified":  false,
+                      "unchanged":  true,
+                      "stderr":  "Error: \"no discovered reviewed candidate passed the independent contract\"\n"
+                  },
+                  {
+                      "target":  "scopeguard",
+                      "target_sha":  "bb988222848d39b0b9037b29da3a3a1eb05ebf4b",
+                      "filter":  false,
+                      "seconds":  29.782558600010816,
+                      "exit":  1,
+                      "admission":  [
+
+                                    ],
+                      "admission_seconds":  0,
+                      "ranking":  [
+                                      "assert_equal",
+                                      "equal"
+                                  ],
+                      "attempts":  [
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "assert_equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: compilation_failure_reported: error[E0432]: unresolved import `itertools`"
+                                       },
+                                       {
+                                           "package":  "itertools",
+                                           "version":  "0.15.0",
+                                           "public_symbol":  "equal",
+                                           "isolated_dependency":  false,
+                                           "status":  "rejected",
+                                           "explanation":  "docker_verification: compilation_failure_reported: error[E0432]: unresolved import `itertools`"
+                                       }
+                                   ],
+                      "verified":  false,
+                      "unchanged":  true,
+                      "stderr":  "Error: \"no discovered reviewed candidate passed the independent contract\"\n"
+                  }
+              ]
+}

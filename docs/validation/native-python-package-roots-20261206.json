@@ -1,0 +1,74 @@
+{
+  "scope": "Native Rust scalar library bridge, conventional Python flat/src package roots derived from verified capsule inventory. First-party fixtures, not unfamiliar-source acceptance.",
+  "base_commit": "0154061bdb8778245e33d7f9f5f83c0d4af32871",
+  "source_sha256": "db86e476137ad49e54071905b19fcdefbfaa69e2520e892b9ecd41a9d79e8a2e",
+  "test_executable_sha256": "e65bc01b023ec4abcf79f6415c630da9c5feb5e9dbac4a6061c006ec04621d6a",
+  "python_runtime_image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+  "red": {
+    "test": "live_workspace_src_package_uses_manifest_root",
+    "exit": 101,
+    "reason": "verified nested package initializers required"
+  },
+  "live_native_tests": [
+    {
+      "test": "live_workspace_src_package_uses_manifest_root",
+      "seconds": 11.27,
+      "exit": 0
+    },
+    {
+      "test": "live_src_package_defaulted_callable_preserves_import_closure",
+      "seconds": 3.5,
+      "exit": 0
+    },
+    {
+      "test": "live_root_package_defaulted_callable_preserves_import_closure",
+      "seconds": 3.27,
+      "exit": 0
+    },
+    {
+      "test": "live_split_workspace_packages_use_multiple_manifest_roots",
+      "seconds": 4.14,
+      "exit": 0,
+      "detected_roots": [
+        "modules/billing/src",
+        "modules/rates"
+      ]
+    }
+  ],
+  "contract_per_fixture": [
+    {
+      "number": 4,
+      "text": "v14"
+    },
+    {
+      "number": 0,
+      "text": "v2"
+    },
+    {
+      "number": -3,
+      "text": "v-7"
+    }
+  ],
+  "contract_checks_passed": 12,
+  "shadowing_rejection": {
+    "exit": 0,
+    "reason": "ambiguous Python package shadowing"
+  },
+  "orchestration_suite": {
+    "passed": 212,
+    "failed": 0,
+    "ignored": 60,
+    "exit": 0
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "limitations": [
+    "Four independent authored capsule fixtures, not four different autonomous applications. Fixed selection test model only selects observed callable; no real model discovery in these tests.",
+    "Scalar bridge integrated; unary bridge remains separate and unchanged. Nested dependency-manifest provisioning and arbitrary build-backend layouts remain unsupported.",
+    "Selected entry still requires regular verified package initializers; namespace-only callable entry not admitted.",
+    "Tests use disposable directories; actual CLI construction and fresh distinct applications not yet verified by this report.",
+    "Full workspace suite and independent security certification not performed."
+  ],
+  "unfamiliar_source_acceptance_credit": 0,
+  "independent_release_certified": false
+}

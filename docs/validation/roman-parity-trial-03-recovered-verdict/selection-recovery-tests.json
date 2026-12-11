@@ -1,0 +1,34 @@
+{
+  "base_commit": "955814724ade6c127487a9357f45f1f2b143b11e",
+  "scope": "bounded read-only local model selection transport retry",
+  "assisted_tests": {
+    "passed": 38,
+    "failed": 0,
+    "ignored": 1
+  },
+  "transport_tests": {
+    "passed": 3,
+    "failed": 0,
+    "overlap_with_assisted": 1
+  },
+  "opt_in_live_test": {
+    "passed": 1,
+    "failed": 0,
+    "model": "gemma3:4b",
+    "injected_initial_transient": true,
+    "actual_second_model_call": true,
+    "expected_candidate_selected": true,
+    "elapsed_seconds": 9.72
+  },
+  "workspace_clippy": "passed",
+  "format_check": "passed",
+  "diff_check": "passed",
+  "upstream_execution_attempted": false,
+  "roman_parity_acceptance": "not rerun",
+  "log_sha256": {
+    "assisted": "e9fa1eb294c3d020c9358421a35dee3d5dbc2d6780fb3d69ad8b5de990e564ad",
+    "transport": "beb44439f00ec953ec4b6b13817ee3aacfa1b400e811ab58012b34848792ceb3",
+    "live_injected_transient": "4dc24b1c546b333c6959c7535e4935f27bc44cc711ed109cba7eebafce97ecb7",
+    "clippy": "31ce372e4746f925eeef51b3c88d09e828f065f3b3d8d814b0e9384d882264ba"
+  }
+}

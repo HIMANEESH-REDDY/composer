@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 6,
+  "scope": "Third independent repeatability trial using unchanged frozen constructor and fresh cache/output paths",
+  "baseline_success_evidence": [
+    "7cff53f78911e9a41ac72080a2c3de61cd8431ef",
+    "7948af5f2bf2d92410fdf1623b227776708b34db"
+  ],
+  "constructor_revision": "25f011002c099c671df98d7d8324d9344dc1ace9",
+  "executor_sha256": "3f92bea2239a4625ae15c5bab36ca66eed22fa2ab75aa8b158db157ad6ab8734",
+  "packet_sha256": "54ab3b7f24eb1586098412a03100d0d74505445acdf3a5225de8cf15d31f24c4",
+  "reviews_sha256": "4e26586dd71e2ba086ab3ad6447879a5d4c6c1406e8b9f5aa17be8df0a1c9f7b",
+  "prior_packet_sha256": "6e7ccda4f7632942214de79071d1cc55fe4a4cd46b4e3fc3e3fadc3fcc15f870",
+  "packet_comparison": "All fields except review digest and output match trial 5; only fresh path allocations in reviewed inputs.",
+  "prior_receipts_and_raw_report_hashes_verified": 2,
+  "runtime_images_verified": 2,
+  "offline_bundles_verified": 2,
+  "bound_files_verified": 6,
+  "check_only_exit_code": 0,
+  "requested_construction_attempts": 1,
+  "execution_authorized": false,
+  "repeatability": {
+    "successful": 2,
+    "required": 3
+  },
+  "new_construction_attempts": 0,
+  "new_upstream_execution": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Retains previously successful constructor at 25f0110 rather than newer main containing Git resource and Windows job containment changes, to isolate repeatability.",
+    "Manifest bytes differ even though prior nine-file inventories match; generalization and architecture verification remain outstanding.",
+    "Model identity and packet integrity require recheck at execution."
+  ]
+}

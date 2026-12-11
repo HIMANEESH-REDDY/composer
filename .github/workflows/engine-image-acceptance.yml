@@ -1,0 +1,52 @@
+name: Standalone engine image acceptance (bounded)
+on:
+  push:
+    branches: [p0-engine-acceptance, main]
+    paths:
+      - 'packaging/Dockerfile.engine*'
+      - 'scripts/smoke-composer-engine.sh'
+      - 'tests/test_engine_fullstack.py'
+      - 'tests/test_engine_real_model.py'
+      - 'tests/test_engine_discovery.py'
+      - 'tests/test_engine_assembly.py'
+      - 'tests/test_composer_verifier_broker.py'
+      - 'scripts/composer_verifier_broker.py'
+      - 'scripts/accept-composer-engine-assembly.sh'
+      - 'scripts/run_reviewed_rust_batch.py'
+      - 'scripts/accept-composer-engine-model.sh'
+      - '.github/workflows/engine-image-acceptance.yml'
+      - 'apps/**'
+      - 'crates/**'
+      - 'Cargo.lock'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  image-and-application:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Build and verify image
+        run: bash scripts/smoke-composer-engine.sh composer-engine:acceptance
+      - name: Independently verify a bounded constructed application inside image
+        run: |
+          id="$(docker image inspect --format '{{.Id}}' composer-engine:acceptance)"
+          docker run --rm --pull never --network none --cap-drop ALL \
+            --security-opt no-new-privileges --memory 1g --cpus 2 --pids-limit 128 \
+            --mount "type=bind,source=$PWD/tests/test_engine_fullstack.py,target=/tmp/acceptance.py,readonly" \
+            --entrypoint python "$id" /tmp/acceptance.py
+      - name: Real-model bounded construction and atomic publication
+        run: bash scripts/accept-composer-engine-model.sh composer-engine:acceptance
+      - name: Requirements-driven upstream discovery (metadata only)
+        run: |
+          set -o pipefail
+          bash scripts/accept-composer-engine-model.sh composer-engine:acceptance discovery | tee "$RUNNER_TEMP/composer-discovery.log"
+      - name: Provision pinned sandbox worker image (no host assembly)
+        run: bash scripts/prefetch-pinned-rust-verifier.sh
+      - name: Check restricted worker launcher policy
+        run: python3 tests/test_composer_verifier_broker.py -v
+      - name: Engine-owned assembly through restricted worker launcher
+        run: bash scripts/accept-composer-engine-assembly.sh "$RUNNER_TEMP/composer-discovery.log"

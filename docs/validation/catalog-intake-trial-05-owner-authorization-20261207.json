@@ -1,0 +1,14 @@
+{
+  "scope": "owner-authorized-development",
+  "decision": "authorize-isolated-development",
+  "owner": "Repository owner (current chat user)",
+  "date": "2026-12-07",
+  "reviews_sha256": "ef95afaf3a13e6dc474cff2003fde7ee1b15d9e7618cc5aa2057901c76d9fdad",
+  "evidence": "User response: \"yeah\" to the explicit request for one additional isolated catalog construction trial using the exact rebuilt executable SHA-256 a08f6e3e843cddd47997a23bbb69e743c395fabc4c782b23b9f211fdc8f27ac4 and unchanged reviewed sources, dependency caches, runtime images and acceptance fixture in commit 06c29f8adde8522b3495d5d9f10771cfcd2bb1ee. Exact review packet SHA-256 ba2c75afbeef0d2adfebb7a04643b18d329c83d04abb1b2b2cfa28d8dca89448. Trial 5 only; four previous trials consumed; no production deployment or independent release certification.",
+  "cache_sha256": {
+    "catalog-intake": {
+      "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "npm_cache": "73abf2f385e7f7926b4f49187fe92b357220e177da371ef754033bbab3bab61d"
+    }
+  }
+}

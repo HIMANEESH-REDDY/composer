@@ -1,0 +1,291 @@
+{
+  "scope": "fourth isolated development parity trial from newly automated exact capsule reassembly",
+  "upstream_commit": "1947e3b58703d9a1f62db6a29af3376c44ad0c25",
+  "runner_commit": "b076842",
+  "review_sha256": "133b452103f990cb1ef11fcfb9059773adfa34ff51b1e9b018a3f2214e9949e8",
+  "authorization_sha256": "8bc61348ba42f41dc66ed5c6081e18ef5871c003b0520b1463dbb568d2093076",
+  "result_sha256": "9746e405f36a5f26e21d235a3999aedae566309008e708378de7a885b9c8c50f",
+  "runtime_image": "sha256:dfa6ed15511f2d5b947748175f981cc9d05542d17be0069d5e38d4799178ee6c",
+  "dependency_count": 36,
+  "runtime_checks_passed": 12,
+  "runtime_checks_failed": 0,
+  "outer_process_seconds": 123.02,
+  "runner_exit": 0,
+  "observations": {
+    "upstream": {
+      "normal": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 75,
+            "approved": true,
+            "net": 75,
+            "path": "standard",
+            "shipping": 7,
+            "tax": 15,
+            "total": 97
+          }
+        }
+      },
+      "boundary": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 100,
+            "approved": true,
+            "net": 90,
+            "path": "discount",
+            "shipping": 7,
+            "tax": 18,
+            "total": 115
+          }
+        }
+      },
+      "pause": {
+        "exit": 73,
+        "output": {
+          "interrupts": [
+            "approve checkout"
+          ],
+          "next": [
+            "approve"
+          ],
+          "state": {
+            "amount": 120,
+            "net": 108,
+            "path": "discount",
+            "shipping": 7,
+            "tax": 21,
+            "total": 136
+          }
+        }
+      },
+      "resume": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 120,
+            "approved": true,
+            "net": 108,
+            "path": "discount",
+            "shipping": 7,
+            "tax": 21,
+            "total": 136
+          }
+        }
+      },
+      "crash": {
+        "exit": 74
+      },
+      "recover": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 99,
+            "approved": true,
+            "net": 99,
+            "path": "standard",
+            "shipping": 7,
+            "tax": 19,
+            "total": 125
+          }
+        }
+      }
+    },
+    "extracted": {
+      "normal": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 75,
+            "approved": true,
+            "net": 75,
+            "path": "standard",
+            "shipping": 7,
+            "tax": 15,
+            "total": 97
+          }
+        }
+      },
+      "boundary": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 100,
+            "approved": true,
+            "net": 90,
+            "path": "discount",
+            "shipping": 7,
+            "tax": 18,
+            "total": 115
+          }
+        }
+      },
+      "pause": {
+        "exit": 73,
+        "output": {
+          "interrupts": [
+            "approve checkout"
+          ],
+          "next": [
+            "approve"
+          ],
+          "state": {
+            "amount": 120,
+            "net": 108,
+            "path": "discount",
+            "shipping": 7,
+            "tax": 21,
+            "total": 136
+          }
+        }
+      },
+      "resume": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 120,
+            "approved": true,
+            "net": 108,
+            "path": "discount",
+            "shipping": 7,
+            "tax": 21,
+            "total": 136
+          }
+        }
+      },
+      "crash": {
+        "exit": 74
+      },
+      "recover": {
+        "exit": 0,
+        "output": {
+          "interrupts": [],
+          "next": [],
+          "state": {
+            "amount": 99,
+            "approved": true,
+            "net": 99,
+            "path": "standard",
+            "shipping": 7,
+            "tax": 19,
+            "total": 125
+          }
+        }
+      }
+    }
+  },
+  "database_checks": {
+    "upstream": {
+      "integrity": "ok",
+      "bytes": 77824,
+      "tables": {
+        "checkpoints": 24,
+        "writes": 55
+      },
+      "sha256": "3bc99dd3540539cfe4428d9019a32b244a20ba5b7e0b2475a98bb9a5de92de5f"
+    },
+    "extracted": {
+      "integrity": "ok",
+      "bytes": 77824,
+      "tables": {
+        "checkpoints": 24,
+        "writes": 55
+      },
+      "sha256": "d8b6c9804c7f4bdfe17075e796edd19354681bcedf52c4f34c5e5cb78c9b061e"
+    }
+  },
+  "node_execution_counts": {
+    "upstream": {
+      "approval": {
+        "discount": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 1,
+        "approve": 2
+      },
+      "boundary": {
+        "discount": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 1,
+        "approve": 1
+      },
+      "crash": {
+        "standard": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 2,
+        "approve": 1
+      },
+      "normal": {
+        "standard": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 1,
+        "approve": 1
+      }
+    },
+    "extracted": {
+      "approval": {
+        "discount": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 1,
+        "approve": 2
+      },
+      "boundary": {
+        "discount": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 1,
+        "approve": 1
+      },
+      "crash": {
+        "standard": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 2,
+        "approve": 1
+      },
+      "normal": {
+        "standard": 1,
+        "shipping": 1,
+        "tax": 1,
+        "join": 1,
+        "approve": 1
+      }
+    }
+  },
+  "independent_release_certified": false,
+  "unfamiliar_source_acceptance_credit": 0,
+  "repeat_trials_completed": 4,
+  "repeat_trials_target": 3,
+  "limitations": [
+    "Reassembles already reviewed capsules; no automatic repository discovery or fresh requirements-only selection.",
+    "Package roots supplied by unchanged authorized workload; not a universal installer.",
+    "Same bounded checkout workload, not full LangGraph API parity.",
+    "No independent human security certification or full workspace regression run."
+  ],
+  "runtime_comparison_seconds": 118.9324776,
+  "assembly_snapshot_digests": {
+    "wheelhouse": "207477a56b6058d70b341595e5c3a08a07a87ee69d22100b07eb4d25ff166d66",
+    "upstream": "ed76b354697a3e2b5fd4e2c8724a3ca832936ea678f3887bc5bb22f4c8ce8962",
+    "extracted": "723575659107b07d7f54aa54e1cb2196ad1ef3d0917edb021865c15cd6c58a2e"
+  },
+  "assembler_sha256": "46796d6e5b16b3645aeb6ca10554811f7d0eac55150092e4754013cc655bf1a6"
+}

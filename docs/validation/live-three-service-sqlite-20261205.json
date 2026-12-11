@@ -1,0 +1,31 @@
+{
+  "scope": "fresh live execution of existing first-party authored three-service stateful SQLite integration fixture; not autonomous unfamiliar-source construction",
+  "test": "scheduler::rust_repair_tests::live_application_three_service_dependency_waves",
+  "command": "cargo test -p composer-orchestration --lib --locked --offline -j 1 live_application_three_service_dependency_waves -- --ignored --nocapture",
+  "test_exit": 0,
+  "test_seconds": 49.31,
+  "shell_seconds": 120.11,
+  "passed": 1,
+  "failed": 0,
+  "runtime_images": {
+    "python": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "node": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "assertions_verified_by_passing_test": {
+    "persistent_sessions": 3,
+    "persistent_requests": 6,
+    "service_waves": 3,
+    "state_transitions": 5,
+    "state_traces": 1,
+    "database_checks": 1,
+    "published": true,
+    "ledger_matches_verification": true,
+    "invalid_execution_rejected": true,
+    "temporary_atomic_staging_removed": true
+  },
+  "scheduler_source_sha256": "5fb029a02fdf6a32be383397499427809844bb8c4d12732beb79ad869dee02b7",
+  "original_log_sha256": "cbfffa0cfbe96c00975bf19944335a264289590e9cea02420c8bb649e497512a",
+  "test_summary": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 267 filtered out; finished in 49.31s",
+  "artifact_retention": "test cleans up its own fixture; no standalone deliverable from this test",
+  "unfamiliar_source_acceptance_credit": 0
+}

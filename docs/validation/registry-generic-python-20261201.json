@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-01",
+  "targeted_tests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "live_registry_hint": {
+    "passed": true,
+    "seconds": 7.37,
+    "queries": [
+      {
+        "registry": "crates.io",
+        "query": "sha256",
+        "hints": [
+          [
+            "sha256",
+            "1.6.0",
+            "https://github.com/baoyachi/sha256-rs.git"
+          ],
+          [
+            "hmac-sha256",
+            "1.1.15",
+            "https://github.com/jedisct1/rust-hmac-sha256.git"
+          ],
+          [
+            "sqlite-hashes",
+            "0.11.1",
+            "https://github.com/nyurik/sqlite-hashes.git"
+          ]
+        ]
+      },
+      {
+        "registry": "PyPI",
+        "query": "idna",
+        "hints": [
+          [
+            "idna",
+            "3.20",
+            "https://github.com/kjd/idna.git"
+          ]
+        ]
+      }
+    ],
+    "release_source_equivalence_verified": false
+  },
+  "live_diagnostic": {
+    "passed": true,
+    "seconds": 43.62,
+    "component_contracts": 2,
+    "pipeline_contracts": 2,
+    "rust_input": "AsRef<[u8]>",
+    "python_wheel_packages": [
+      {
+        "name": "requests",
+        "requested": true,
+        "requires": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.21.1",
+          "certifi>=2017.4.17",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ],
+        "sha256": "2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6",
+        "version": "2.32.5",
+        "wheel": "requests-2.32.5-py3-none-any.whl"
+      },
+      {
+        "name": "charset-normalizer",
+        "requested": false,
+        "requires": [],
+        "sha256": "96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132",
+        "version": "3.5.3",
+        "wheel": "charset_normalizer-3.5.3-py3-none-any.whl"
+      },
+      {
+        "name": "idna",
+        "requested": false,
+        "requires": [
+          "ruff >= 0.16.0 ; extra == \"all\"",
+          "mypy >= 1.11.2 ; extra == \"all\"",
+          "ty >= 0.0.37 ; extra == \"all\"",
+          "pytest >= 8.3.2 ; extra == \"all\"",
+          "hypothesis >= 6.141.1 ; extra == \"all\"",
+          "coverage >= 7.10.0 ; extra == \"all\""
+        ],
+        "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+        "version": "3.20",
+        "wheel": "idna-3.20-py3-none-any.whl"
+      },
+      {
+        "name": "urllib3",
+        "requested": false,
+        "requires": [
+          "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+          "brotlicffi>=1.2.0.0; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+          "h2<5,>=4; extra == 'h2'",
+          "pysocks!=1.5.7,<2.0,>=1.5.6; extra == 'socks'",
+          "backports-zstd>=1.0.0; (python_version < '3.14') and extra == 'zstd'"
+        ],
+        "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+        "version": "2.8.0",
+        "wheel": "urllib3-2.8.0-py3-none-any.whl"
+      },
+      {
+        "name": "certifi",
+        "requested": false,
+        "requires": [],
+        "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+        "version": "2026.11.20",
+        "wheel": "certifi-2026.11.20-py3-none-any.whl"
+      }
+    ],
+    "runtime_images": {
+      "python": "sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90",
+      "rust": "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7"
+    },
+    "evidence_sha256": "48c1c1297c1445294759ff4c42e638ff966003ec735b1a017f0caf0d159d072b",
+    "root_manifest": {
+      "plan": {
+        "dependencies": {
+          "serde": {
+            "default-features": false,
+            "features": [
+              "alloc"
+            ],
+            "optional": true,
+            "version": "=1.0.229"
+          },
+          "serde_json": {
+            "version": "=1.0.154"
+          }
+        },
+        "features": {
+          "default": [
+            "use-serde"
+          ],
+          "use-serde": [
+            "dep:serde",
+            "serde?/alloc"
+          ]
+        },
+        "package": {
+          "edition": "2021",
+          "name": "composer-length-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "reviewed_graph_sha256": "c5032ee6ef69c636a9b079b7733f106140d487413e63c7654cef238e2d374e35",
+      "runtime_manifest_sha256": "003c8e9608b8fa6e97c45f90198e59da5cdd30dfd4e7c5f7692941d86fe07761",
+      "schema_version": 1
+    },
+    "fixture": "authored Python package wrapper, pinned upstream reverse_words source, authored Rust library"
+  },
+  "cli_builds": {
+    "discovery": true,
+    "construction": true
+  },
+  "holdout": {
+    "model": "qwen3.5:0.8b",
+    "planned": 10,
+    "attempted": 1,
+    "discovery_verified": 0,
+    "applications_verified": 0,
+    "results": [
+      {
+        "id": "normalized-digest",
+        "discovery_verified": false,
+        "application_verified": false,
+        "observed_languages": [
+          "Python",
+          "Rust"
+        ],
+        "selections": [
+          {
+            "api_inspection_attempts": [
+              {
+                "api_count": 0,
+                "commit": "9f82f8cd2b915bc1e4493490208236bdea08217f",
+                "repository": "https://github.com/vcokltfre/normalize.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "cff13b1d89f9760f12003c3134351acd48b8f85d",
+                "repository": "https://github.com/hearsaycorp/normalize.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "94ab845bc83330a4819a799831462d6f7a7b93ab",
+                "repository": "https://github.com/wenet-e2e/WeTextProcessing.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "5d81cefce281edad9b5e0d9f36aa8c44d2e73c4e",
+                "repository": "https://github.com/speechio/chinese_text_normalization.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 1,
+                "commit": "4cd863b86bad65d30d5feba978b6e5d265738209",
+                "repository": "https://github.com/open-speech/cn-text-normalizer.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 2,
+                "commit": "e2a0ff3342e4a9f25a65c486206a5a2ae1a4dbd4",
+                "repository": "https://github.com/davidmogar/cucco.git",
+                "semantic_eligible": 0
+              }
+            ],
+            "api_selection_scope": "bounded static unary signature and lexical operation evidence; no behavioral proof",
+            "candidate_count": 5,
+            "candidates": [
+              {
+                "declared_license": "Apache-2.0",
+                "description": "Text Normalization & Inverse Text Normalization",
+                "language": "Python",
+                "repository": "https://github.com/wenet-e2e/WeTextProcessing.git"
+              },
+              {
+                "declared_license": "MIT",
+                "description": "Chinese text normalization for speech processing",
+                "language": "Python",
+                "repository": "https://github.com/speechio/chinese_text_normalization.git"
+              },
+              {
+                "declared_license": "MIT",
+                "description": "A python module that convert chinese written string to read string. 一个python包：将中文书面字符串转换为口语字符串。",
+                "language": "Python",
+                "repository": "https://github.com/open-speech/cn-text-normalizer.git"
+              },
+              {
+                "declared_license": "MIT",
+                "description": "Text normalization library for Python",
+                "language": "Python",
+                "repository": "https://github.com/davidmogar/cucco.git"
+              },
+              {
+                "declared_license": "GPL-3.0",
+                "description": "Normalizes lexically ill-formed text to its most likely clean text, e.g. \"c u thr 2nite!\" -> \"see you there tonight!\".",
+                "language": "Python",
+                "repository": "https://github.com/gouwsmeister/TextCleanser.git"
+              }
+            ],
+            "capability_id": "text-normalize",
+            "language": "Python",
+            "prior_metadata_selection": {
+              "commit": "94ab845bc83330a4819a799831462d6f7a7b93ab",
+              "metadata": {
+                "declared_license": "Apache-2.0",
+                "description": "Text Normalization & Inverse Text Normalization",
+                "language": "Python",
+                "repository": "https://github.com/wenet-e2e/WeTextProcessing.git"
+              }
+            },
+            "query": "text normalize",
+            "registry_discovery_error": null,
+            "registry_hints": [
+              {
+                "candidate": {
+                  "declared_license": "MIT",
+                  "description": "A repository of letters and look-alikes to create text normalization capable filters",
+                  "language": "Python",
+                  "repository": "https://github.com/vcokltfre/normalize.git"
+                },
+                "package": "text-normalize",
+                "registry": "PyPI",
+                "release": "1.0.1"
+              },
+              {
+                "candidate": {
+                  "declared_license": "MIT",
+                  "description": "A toolkit for wrapping network data in Python objects",
+                  "language": "Python",
+                  "repository": "https://github.com/hearsaycorp/normalize.git"
+                },
+                "package": "normalize",
+                "registry": "PyPI",
+                "release": "3.1.0"
+              }
+            ],
+            "registry_queries": [
+              "text-normalize",
+              "normalize"
+            ],
+            "registry_release_source_equivalence_verified": false,
+            "search_attempts": [
+              {
+                "candidate_count": 0,
+                "query": "text normalize ascii lowercase",
+                "selected": false
+              },
+              {
+                "candidate_count": 5,
+                "query": "text normalize",
+                "selected": true
+              }
+            ],
+            "selected": null
+          },
+          {
+            "api_inspection_attempts": [
+              {
+                "api_count": 0,
+                "commit": "3aeea01ab752646bc17ee3fb0dff4781020adb1f",
+                "repository": "https://github.com/baoyachi/sha256-rs.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "9f22c67d5b4eb99df64b0755bd4554ba6fce14f0",
+                "repository": "https://github.com/jedisct1/rust-hmac-sha256.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "12fb6b803301ae398449b79cb08e42922a4d3e6d",
+                "repository": "https://github.com/nyurik/sqlite-hashes.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "c0dd555a0eeb71fd180620d0bdc464d4c3d0f39f",
+                "repository": "https://github.com/AminoCasino/digest.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "f40dc3c200c3fe86b97758ecad2f88cdd4358aed",
+                "repository": "https://github.com/TomiCheng/tc_digest.git",
+                "semantic_eligible": 0
+              },
+              {
+                "api_count": 0,
+                "commit": "01cd330e091b8681c2d4545be2b0270c88529b3e",
+                "repository": "https://github.com/goastler/sha_256.git",
+                "semantic_eligible": 0
+              }
+            ],
+            "api_selection_scope": "bounded static unary signature and lexical operation evidence; no behavioral proof",
+            "candidate_count": 5,
+            "candidates": [
+              {
+                "declared_license": "Apache-2.0",
+                "description": "sha256 crypto digest write by rust",
+                "language": "Rust",
+                "repository": "https://github.com/baoyachi/sha256-rs.git"
+              },
+              {
+                "declared_license": "GPL-3.0",
+                "description": "A toy CLI app in Rust for calculating SHA256 or SHA512 hashes of files.",
+                "language": "Rust",
+                "repository": "https://github.com/AminoCasino/digest.git"
+              },
+              {
+                "declared_license": "Apache-2.0",
+                "description": "A Rust workspace for message digests.",
+                "language": "Rust",
+                "repository": "https://github.com/TomiCheng/tc_digest.git"
+              },
+              {
+                "declared_license": "Apache-2.0",
+                "description": "optimised sha-256",
+                "language": "Rust",
+                "repository": "https://github.com/goastler/sha_256.git"
+              },
+              {
+                "declared_license": "Unlicense",
+                "description": "Calculates and verifies the checksums of files using various digest algorithms, including MD5, SHA256, and more.",
+                "language": "Rust",
+                "repository": "https://github.com/LikeLakers2/checksum_cli.git"
+              }
+            ],
+            "capability_id": "sha256-digest",
+            "language": "Rust",
+            "prior_metadata_selection": {
+              "commit": "3aeea01ab752646bc17ee3fb0dff4781020adb1f",
+              "metadata": {
+                "declared_license": "Apache-2.0",
+                "description": "sha256 crypto digest write by rust",
+                "language": "Rust",
+                "repository": "https://github.com/baoyachi/sha256-rs.git"
+              }
+            },
+            "query": "sha256 digest",
+            "registry_discovery_error": null,
+            "registry_hints": [
+              {
+                "candidate": {
+                  "declared_license": "Apache-2.0",
+                  "description": "sha256 crypto digest write by rust",
+                  "language": "Rust",
+                  "repository": "https://github.com/baoyachi/sha256-rs.git"
+                },
+                "package": "sha256",
+                "registry": "crates.io",
+                "release": "1.6.0"
+              },
+              {
+                "candidate": {
+                  "declared_license": "ISC",
+                  "description": "A small, self-contained SHA256 and HMAC-SHA256 implementation.",
+                  "language": "Rust",
+                  "repository": "https://github.com/jedisct1/rust-hmac-sha256.git"
+                },
+                "package": "hmac-sha256",
+                "registry": "crates.io",
+                "release": "1.1.15"
+              },
+              {
+                "candidate": {
+                  "declared_license": "Apache-2.0",
+                  "description": "SQLite Extension adding various hashing functions like MD5, SHA1, SHA256, SHA512, etc.",
+                  "language": "Rust",
+                  "repository": "https://github.com/nyurik/sqlite-hashes.git"
+                },
+                "package": "sqlite-hashes",
+                "registry": "crates.io",
+                "release": "0.11.1"
+              }
+            ],
+            "registry_queries": [
+              "sha256",
+              "digest"
+            ],
+            "registry_release_source_equivalence_verified": false,
+            "search_attempts": [
+              {
+                "candidate_count": 0,
+                "query": "sha256 hex digest text normalize",
+                "selected": false
+              },
+              {
+                "candidate_count": 5,
+                "query": "sha256 digest",
+                "selected": true
+              }
+            ],
+            "selected": null
+          }
+        ],
+        "error": "AssertionError",
+        "seconds": 100.91
+      }
+    ],
+    "scope": "static API-aware discovery only; no application execution"
+  },
+  "holdout_status": "completed",
+  "requirements_only_applications_verified": 0,
+  "limitations": [
+    "registry metadata hints do not prove release/source equivalence",
+    "generic support limited to unary AsRef<str> and AsRef<[u8]>",
+    "static PEP 621 requirements only, reviewed wheel cache required",
+    "manual fixture is not autonomous construction",
+    "main reconciliation pending"
+  ]
+}

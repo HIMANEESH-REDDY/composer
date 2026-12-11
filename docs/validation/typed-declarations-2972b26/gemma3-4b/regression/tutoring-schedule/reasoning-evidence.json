@@ -1,0 +1,64 @@
+{
+  "source_sha256": "085cbf2977f79dc6fcfddf732eee6b26d3986ca6e950e2a06fbec1c151321322",
+  "fields": [
+    {
+      "table": "tutors",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 57,
+      "end_byte": 59,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "tutors",
+      "column": "name",
+      "kind": "text",
+      "start_byte": 66,
+      "end_byte": 70,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "sessions",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 94,
+      "end_byte": 96,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "sessions",
+      "column": "tutor_id",
+      "kind": "integer",
+      "start_byte": 106,
+      "end_byte": 114,
+      "reference": "tutors",
+      "reference_start": 115,
+      "reference_end": 155
+    },
+    {
+      "table": "sessions",
+      "column": "completed",
+      "kind": "boolean",
+      "start_byte": 165,
+      "end_byte": 174,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "audit": {
+    "r0_33": "supported",
+    "r177_244": "supported",
+    "r245_344": "supported",
+    "r345_421": "supported",
+    "r34_176": "supported",
+    "r422_461": "supported",
+    "r462_493": "supported"
+  }
+}

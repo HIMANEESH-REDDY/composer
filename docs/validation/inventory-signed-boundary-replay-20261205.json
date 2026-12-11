@@ -1,0 +1,30 @@
+{
+    "scope":  "fresh replay of retained authored two-runtime inventory fixture; not autonomous unfamiliar-source construction",
+    "exit_code":  0,
+    "cases_passed":  3,
+    "observed_node_outputs_verified":  6,
+    "elapsed_seconds":  8.375,
+    "published":  true,
+    "results":  [
+                    {
+                        "quantity":  -4503599627370495,
+                        "doubled":  -9007199254740990,
+                        "total":  -9007199254740989
+                    },
+                    {
+                        "quantity":  73,
+                        "doubled":  146,
+                        "total":  147
+                    },
+                    {
+                        "quantity":  123456789,
+                        "doubled":  246913578,
+                        "total":  246913579
+                    }
+                ],
+    "published_evidence_sha256":  "f4f4c2e39f9a00f2df6302d5d7e09144b50b18f3fb17b566f01d105c8cbc2373",
+    "original_acceptance_credit":  0,
+    "independent_release_certified":  false,
+    "repository_commit_at_recording":  "69b1d0e94d5883152544ba71af9292685fb089de",
+    "retained_executor_sha256":  "6ee2880edd3a75538ceca499cb3538adb142ba6ddd817cf43afd728eb2f488fb"
+}

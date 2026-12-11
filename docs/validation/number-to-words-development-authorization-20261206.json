@@ -1,0 +1,25 @@
+{
+  "case": "number-to-words",
+  "scope": "owner-authorized-development",
+  "decision": "authorize-isolated-development",
+  "date": "2026-12-06",
+  "owner_decision": "yeah (affirmative answer to exact authorization request for commit 782b01a and three isolated construction trials)",
+  "authorization_request_commit": "782b01af12fbb2999500708a2e066f2e16c770e7",
+  "authorization_request_sha256": "3e0c392d6770ef377c9d57d43c8a624dfb23cfa553e4a3fe020918d2e2bc11a2",
+  "owner_attestation_sha256": "a8b46ef609ed98d2a16eec4a43296d8198cb27eb707e03c666382bd45f94ee44",
+  "reviews_sha256": "68579e2c3174b23c11250fe849899ef61a96cead207ffacf092c25d2542c298e",
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "2dca91d487e3dc1c7947bb098dcae121a2fbb6f75ad42d1e5584d43b9440f84d"
+  },
+  "independent_release_certified": false,
+  "construction_status": "not_started",
+  "authorized_trials": 3,
+  "limitations": [
+    "Scoped nonnegative decimal integer conversion only; parser uses JS Number, generated bridge must reject non-safe-integer output; runtime boundary behavior not yet tested.",
+    "spelledout language loader dynamically enumerates package modules; all 15 package files reviewed, require actual capsule and callable verification; no guarantee that extractor includes complete closure.",
+    "is-integer dual WTFPL OR ISC; use ISC option and preserve both distributed notices.",
+    "No upstream code executed or installed. OSV no known advisories for exact versions at query time, not security clearance.",
+    "Separate independent production certification mandatory."
+  ]
+}

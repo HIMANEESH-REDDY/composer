@@ -1,0 +1,322 @@
+{
+  "scope": "One owner-authorized isolated requirements-driven construction attempt; failure retained, no additional attempt authorized",
+  "verified_base_commit": "e2c1a6abeeaccd4a3a4077f6c3a788a99e57b096",
+  "authorization_packet_sha256": "5306697f6ce61d3c160c4fa8715c4dea7c5289439433f94cc3427e6869c94c0d",
+  "authorization_receipt_sha256": "69c753ecec13e3e26bcadbf61f07bc08845e4b4c34d62fc0a350bd905ab9018c",
+  "consumed_marker_sha256": "025dad4a05f0419778dd452ec5327795e465a5363a085a5cf6dc14e1b46659c8",
+  "raw_report_sha256": "53ef7fddb8f241d3abcc70db1d9d1c696dd7c6cba7b522d595acd397f2df5a90",
+  "raw_stderr_sha256": "8b13aadfb3563faee669d57862a9f4d10f0164c1ecdc71e2adb1c0685f67d5f3",
+  "raw_report": {
+    "status": "failed",
+    "authorization_scope": "owner-authorized-development",
+    "packet_sha256": "5306697f6ce61d3c160c4fa8715c4dea7c5289439433f94cc3427e6869c94c0d",
+    "owner_authorization_sha256": "69c753ecec13e3e26bcadbf61f07bc08845e4b4c34d62fc0a350bd905ab9018c",
+    "construction_attempts": 1,
+    "independent_release_certified": false,
+    "exit": 1,
+    "stage_timing": [
+      {
+        "stage": "model_api",
+        "elapsed_ms": 10256,
+        "ok": true
+      },
+      {
+        "stage": "architecture_inference",
+        "elapsed_ms": 10268,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4886,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4972,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 4978,
+        "ok": true
+      },
+      {
+        "stage": "graph_binding",
+        "elapsed_ms": 14840,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5619,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2172,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 681,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 5959,
+        "ok": true
+      },
+      {
+        "stage": "model_api",
+        "elapsed_ms": 2283,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 663,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 621,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 603,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 694,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 601,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 603,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 1098,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 662,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 723,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 667,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 602,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 611,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 703,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 601,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 660,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 606,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 707,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 659,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 681,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 664,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 705,
+        "ok": true
+      },
+      {
+        "stage": "pinned_source_inspection",
+        "elapsed_ms": 646,
+        "ok": true
+      },
+      {
+        "stage": "discovery",
+        "elapsed_ms": 183216,
+        "ok": true
+      },
+      {
+        "stage": "candidate_selection",
+        "elapsed_ms": 0,
+        "ok": true
+      },
+      {
+        "stage": "source_acquisition",
+        "elapsed_ms": 298,
+        "ok": false
+      },
+      {
+        "stage": "materialization",
+        "elapsed_ms": 298,
+        "ok": false
+      }
+    ],
+    "reason": "native construction failed",
+    "native_publication_exists": false,
+    "elapsed_seconds": 209.39
+  },
+  "discovery_diagnostic": {
+    "approved_candidates": 1,
+    "attempted_queries": [
+      {
+        "description_search": false,
+        "query": "greatest common divisor"
+      }
+    ],
+    "capability_gap": {
+      "bounded_search_complete": false,
+      "component_preflight_verified": false,
+      "decision": "evaluate_reviewed_candidate",
+      "dependency_blocked": false,
+      "eligible_remaining": 1,
+      "execution_uncertain": false,
+      "generation_authorized": false,
+      "global_absence_proven": false,
+      "search_uncertain": true,
+      "source_review_blocked": true
+    },
+    "distinct_repositories": 1,
+    "eligible_candidates": 1,
+    "github_rejections": {
+      "license_not_allowed_or_missing": 8,
+      "missing_package_initializer": 1,
+      "non_python_path": 12,
+      "nonregular_blob": 9,
+      "nonruntime_path": 2,
+      "repository_policy": 1,
+      "unsafe_entry_path": 2
+    },
+    "graph_protocol_rejections": 0,
+    "inferred_purpose": "Computes the greatest common divisor (GCD) of two positive integer sampling periods in seconds.",
+    "npm_rejections": {},
+    "npm_release_tag_review_hints": [],
+    "protocol_inspection_cache_hits": 1,
+    "pypi_rejections": {
+      "registry_metadata_unavailable": 2
+    },
+    "queries_attempted": 1,
+    "ranking_evidence": [
+      {
+        "behavior_verified": false,
+        "callable_observations": null,
+        "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "declared_type_shortlist": false,
+        "entrypoint": "src/gcd_calculator/gcd.py",
+        "metadata_match_score": 368,
+        "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+      }
+    ],
+    "ranking_method": "bounded_metadata_term_overlap",
+    "registry_recovered_candidates": 0,
+    "registry_recovery_attempts": 0,
+    "reviewed_description": "Compute the greatest common divisor of two positive integers",
+    "search_failures": 0,
+    "semantic_rejections": 0,
+    "slot": 0
+  },
+  "recovery_evidence": [
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "declared_license": "MIT",
+        "description": "Greatest Common Divisor Calculator ",
+        "entrypoint": "src/gcd_calculator/gcd.py",
+        "language": "Python",
+        "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 0,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+        "declared_license": "MIT",
+        "description": "Greatest Common Divisor Calculator ",
+        "entrypoint": "src/gcd_calculator/gcd.py",
+        "language": "Python",
+        "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+      },
+      "failure_kind": "unresolved_materialization",
+      "outcome": "rejected",
+      "reason": "Git clone failed: Cloning into '%USERPROFILE%\\composer-sampling-generalization-20261207\\sampling-sync-construction-trial-01\\sampling-b7zchh91\\.composer-construction-4016-1796656555244826700\\discovery-work\\slot-0-attempt-0\\checkouts\\gcd-calculator-2a9e9948-0e40-48c9-9fa9-7daac598d2ce'...\nwarning: unable to access '%USERPROFILE%/composer-sampling-generalization-20261207/sampling-sync-construction-trial-01/sampling-b7zchh91/.composer-construction-4016-1796656555244826700/discovery-work/slot-0-attempt-0/check",
+      "slot": 0,
+      "stage": "materialization"
+    }
+  ],
+  "observed": {
+    "architecture_inference_passed": true,
+    "discovery_passed": true,
+    "first_approved_candidate_selected": true,
+    "source_acquisition_passed": false,
+    "component_contracts_executed": 0,
+    "graph_cases_executed": 0,
+    "graph_node_outputs_executed": 0,
+    "published": false,
+    "retained_application": false
+  },
+  "diagnosis": {
+    "clone_destination_characters": 252,
+    "git_config_path_characters": 264,
+    "git_config_lock_path_characters": 269,
+    "windows_long_paths_enabled": false,
+    "constructor_git_longpaths_opt_in_present": true,
+    "hypothesis": "Deep Windows checkout path is a plausible cause; original acquisition diagnostic is truncated, so exact cause is not established. No retry or upstream execution performed."
+  },
+  "remaining_authorized_trials": 0,
+  "independent_release_certified": false,
+  "next_gate": "Reproduce source acquisition failure using a first-party fixture, correct path handling and retain full bounded diagnostics; rebuild, verify and obtain separate authorization before any new construction trial."
+}

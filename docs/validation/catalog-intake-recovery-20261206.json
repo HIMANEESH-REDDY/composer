@@ -1,0 +1,134 @@
+{
+  "scope": "Verified bounded discovery and semantic context repairs, not upstream application acceptance",
+  "base_commit": "de096b8d5b556d218e1e1d6e3f0e5e9272bc3ac5",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "sources": {
+    "crates\\orchestration\\src\\discovered_polyglot_graph.rs": "29e9358ffea14e105134773e379e3f79281af211ca88bd3a64533767200d7be8",
+    "crates\\orchestration\\src\\inferred_polyglot_graph.rs": "a99f82270d93db485d1ec34d2bbed21ca0d8a58b2520c031b6e35ea5c1355618"
+  },
+  "targeted_red": {
+    "discovery_exit": 101,
+    "mapping_exit": 101
+  },
+  "targeted_green": {
+    "discovery_exit": 0,
+    "mapping_exit": 0
+  },
+  "live_binding": {
+    "model": "qwen2.5:3b-instruct",
+    "exit": 0,
+    "seconds": 16.948,
+    "graph": [
+      {
+        "component": 0,
+        "depends_on": [],
+        "fields": []
+      },
+      {
+        "component": 1,
+        "depends_on": [
+          0
+        ],
+        "fields": [
+          {
+            "predecessor": 0,
+            "field": "decoded",
+            "target": "decoded"
+          }
+        ]
+      },
+      {
+        "component": 2,
+        "depends_on": [
+          1
+        ],
+        "fields": [
+          {
+            "predecessor": 1,
+            "field": "trimmed",
+            "target": "trimmed"
+          }
+        ]
+      },
+      {
+        "component": 3,
+        "depends_on": [
+          1
+        ],
+        "fields": [
+          {
+            "predecessor": 1,
+            "field": "trimmed",
+            "target": "trimmed"
+          }
+        ]
+      }
+    ],
+    "component_contract_shapes": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "missing_expected_branch_rejected": true,
+    "log_sha256": "513c6292bca02e95d9ab8ef74fdd85aaca236f9ebd38d9baf0e0b3d83d6fdb29"
+  },
+  "workspace": {
+    "exit": 0,
+    "passed": 469,
+    "failed": 0,
+    "ignored": 96,
+    "groups": 50,
+    "log_sha256": "f213d34a07f2be3d46f064aa630982b7accc40cb8b164a00ef91b102571dd00f"
+  },
+  "cli": {
+    "exit": 0,
+    "sha256": "656361bd0b117733a22c2f02e9cce503fff9656852d1d0ab20710f8a20d385cd"
+  },
+  "prior_live_discovery": {
+    "model": "qwen2.5:3b-instruct",
+    "seconds": 572.731,
+    "rows": [
+      {
+        "slot": 0,
+        "entries": 21,
+        "distinct_repositories": 8
+      },
+      {
+        "slot": 1,
+        "entries": 22,
+        "distinct_repositories": 20
+      },
+      {
+        "slot": 2,
+        "entries": 19,
+        "distinct_repositories": 10
+      },
+      {
+        "slot": 3,
+        "entries": 24,
+        "distinct_repositories": 23
+      }
+    ],
+    "report_sha256": "2f698de8c00f8a46f6bab5d00bc6619ea8bb0db7d4dc2c7b64ad2d54808adb9f",
+    "behavior_verified": false
+  },
+  "native_unapproved_construction_refusal": {
+    "exit": 1,
+    "reason": "Error: Custom { kind: Other, error: \"exact approved sources, pinned runtimes and independent component/graph contracts required\" }",
+    "published": false,
+    "source_approvals": 0,
+    "request_sha256": "a0565ab7a2aa21f91dffd50d62cdffdabc3117a777bb880ac1bc10386f0de145",
+    "exe_sha256": "656361bd0b117733a22c2f02e9cce503fff9656852d1d0ab20710f8a20d385cd"
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "limitations": [
+    "Prior discovery used previous executable, not repaired binary.",
+    "No upstream application executed; source authorization and closure review pending.",
+    "Interface contracts independently supplied, not inferred.",
+    "Manual standards/spec review only; independent reviewer unavailable.",
+    "Fallback covers required-language slots; errors from advisory exact-name inference are discarded, not independently diagnosed."
+  ],
+  "new_live_applications_verified": 0
+}

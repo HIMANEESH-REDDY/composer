@@ -1,0 +1,148 @@
+{
+  "public_registry_rows": [
+    {
+      "name": "serde",
+      "version": "1.0.229",
+      "checksum": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+      "yanked": true,
+      "index_response_sha256": "0d491ce5ac38df82be386af8abe00c8ae6a60664ad086eb62ede019ee5a109af",
+      "archive_matches": true,
+      "local_index_rows": [
+        {
+          "version": "1.0.229",
+          "yanked": false,
+          "checksum_matches_review": true
+        }
+      ],
+      "latest_non_yanked": [
+        {
+          "version": "1.0.227",
+          "checksum": "80ece43fc6fbed4eb5392ab50c07334d3e577cbf40997ee896fe7af40bba4245"
+        },
+        {
+          "version": "1.0.228",
+          "checksum": "9a8e94ea7f378bd32cbbd37198a4a91436180c5bb472411e48b5ec2e2124ae9e"
+        },
+        {
+          "version": "1.0.230",
+          "checksum": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
+        }
+      ],
+      "serde_dependencies": [
+        {
+          "name": "serde_core",
+          "req": "=1.0.229",
+          "features": [
+            "result"
+          ],
+          "optional": false,
+          "default_features": false,
+          "target": null,
+          "kind": "normal"
+        },
+        {
+          "name": "serde_derive",
+          "req": "^1",
+          "features": [],
+          "optional": true,
+          "default_features": true,
+          "target": null,
+          "kind": "normal"
+        }
+      ]
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.229",
+      "checksum": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+      "yanked": true,
+      "index_response_sha256": "3daa57b07f5c71b8c9609264e89e4761b2ea7408441ce02fb6693f68b7db8b8d",
+      "archive_matches": true,
+      "local_index_rows": [
+        {
+          "version": "1.0.229",
+          "yanked": false,
+          "checksum_matches_review": true
+        }
+      ],
+      "latest_non_yanked": [
+        {
+          "version": "1.0.227",
+          "checksum": "7a576275b607a2c86ea29e410193df32bc680303c82f31e275bbfcafe8b33be5"
+        },
+        {
+          "version": "1.0.228",
+          "checksum": "41d385c7d4ca58e59fc732af25c3983b67ac852c1a25000afe1175de458b67ad"
+        },
+        {
+          "version": "1.0.230",
+          "checksum": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
+        }
+      ],
+      "serde_dependencies": [
+        {
+          "name": "serde_derive",
+          "req": "=1.0.229",
+          "features": [],
+          "optional": false,
+          "default_features": true,
+          "target": "cfg(any())",
+          "kind": "normal"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.229",
+      "checksum": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+      "yanked": true,
+      "index_response_sha256": "fdc987a4a6b2116e9424d5cb8f65fee9e6123a0b9cdc1180146d2af90ae64eac",
+      "archive_matches": true,
+      "local_index_rows": [
+        {
+          "version": "1.0.229",
+          "yanked": false,
+          "checksum_matches_review": true
+        }
+      ],
+      "latest_non_yanked": [
+        {
+          "version": "1.0.227",
+          "checksum": "51e694923b8824cf0e9b382adf0f60d4e05f348f357b38833a3fa5ed7c2ede04"
+        },
+        {
+          "version": "1.0.228",
+          "checksum": "d540f220d3187173da220f885ab66608367b6574e925011a9353e4badda91d79"
+        },
+        {
+          "version": "1.0.230",
+          "checksum": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
+        }
+      ],
+      "serde_dependencies": []
+    }
+  ],
+  "resolver_only": {
+    "command": "cargo generate-lockfile --offline (first-party minimal manifest, serde_core =1.0.229)",
+    "exit": 1,
+    "stderr": "error: rustup could not choose a version of cargo to run, because one wasn't specified explicitly, and no default is configured.\nhelp: run 'rustup default stable' to download the latest stable release of Rust and set it as your default toolchain.\n",
+    "lock_created": false,
+    "upstream_executed": false
+  },
+  "resolver_comparison": [
+    {
+      "mode": "cached_offline",
+      "exit": 0,
+      "stderr": "     Locking 6 packages to highest compatible versions\n",
+      "lock_created": true,
+      "upstream_executed": false
+    },
+    {
+      "mode": "fresh_public_index",
+      "exit": 101,
+      "stderr": "    Updating crates.io index\nerror: failed to select a version for the requirement `serde_core = \"=1.0.229\"`\n  version 1.0.229 is yanked\nlocation searched: crates.io index\nrequired by package `composer-lock-only-probe v0.0.0 (<temp>)`\n",
+      "lock_created": false,
+      "upstream_executed": false
+    }
+  ]
+}

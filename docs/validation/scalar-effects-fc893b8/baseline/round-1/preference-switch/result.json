@@ -1,0 +1,17 @@
+{
+  "app": "preference-switch",
+  "round": 1,
+  "family": "scalar-state",
+  "model": "gemma3:4b",
+  "binary_sha256": "51eeb55f4f186d9b553228e7d6365083b12732eacc7fff16e9b7867f69f58572",
+  "input_sha256": {
+    "requirement.txt": "cc0e4a76b20bea27f8c4a7690e37ad7bbf6c227cc4de638ddedba03f461c6a01",
+    "initial.json": "5acf3ff77b4420677b5923071f303facaba7a9273a346284a667a275df325146",
+    "oracle.json": "0d87ee6edf408b0a9bca695ab4df69ceeedb65654613963c8acb6f28787b7abe"
+  },
+  "published": false,
+  "exit_code": 1,
+  "error": "Error: Custom { kind: Other, error: \"independent scalar application acceptance failed: Traceback (most recent call last):\\r\\n  File \\\"<string>\\\", line 57, in <module>\\r\\n  File \\\"<string>\\\", line 54, in run\\r\\n  File \\\"<string>\\\", line 37, in check\\r\\nValueError: independent HTTP case 2 failed\\r\\n\" }\n",
+  "bundle_exists": false,
+  "elapsed_seconds": 29.72
+}

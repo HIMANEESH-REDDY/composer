@@ -1,0 +1,115 @@
+{
+  "scope": "Bounded temporary Git acquisition for discovered graph materialization; static source inspection only, no construction retry",
+  "verified_base_commit": "0f9f1869bd23355c9310919d962608a49031e70a",
+  "modified_source_sha256": {
+    "crates/repository/src/lib.rs": "efa4c8c13da31f65faf9f90b100eb4fecac219a326ff46fce9a91a212391b6df",
+    "crates/orchestration/src/discovered_polyglot_graph.rs": "29e773e56f75d7dc9b8ba9d6716d934864affee56faf75235244ad5c262c2065"
+  },
+  "previous_local_reproduction_sha256": "3918adbe1a00c98991dac4c4896ec202c26e1a3f1e5f2adba2689e5fec0fba5d",
+  "native_https_baseline": {
+    "test_exit": 101,
+    "destination_utf16_units": 252,
+    "error": "Git clone failed: .git/config Filename too long; HTTPS remote helper aborted session",
+    "original_log_sha256": "418e5f7d6c05ac9ecaca8a97947df105bcb31112293533295359eee4b047cdfc"
+  },
+  "verified_fix": {
+    "temporary_root": "unique child of canonical OS temp directory",
+    "windows_checkout_budget_utf16_units": 194,
+    "observed_checkout_utf16_units": 104,
+    "concurrent_python_acquisitions": 2,
+    "javascript_acquisitions": 1,
+    "distinct_concurrent_paths": true,
+    "explicit_cleanup_verified": true,
+    "drop_cleanup_verified": true,
+    "deep_persistent_path_refused_before_git": true,
+    "https_only_policy_preserved": true,
+    "pin_and_tree_checks_preserved": true,
+    "cleanup_before_dependency_provisioning": true,
+    "global_windows_or_git_settings_changed": false
+  },
+  "observations": [
+    {
+      "repository": "https://github.com/NitroBrain/gcd-calculator.git",
+      "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+      "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+      "entrypoint": "src/gcd_calculator/gcd.py",
+      "source_sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+      "verified_blob": "cf80ba3658ddd4ddb14eeacf508f68d81fdda712",
+      "acquisitions": 2,
+      "checkout_utf16_units": 104,
+      "source_executed": false
+    },
+    {
+      "repository": "https://github.com/trekhleb/javascript-algorithms.git",
+      "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+      "tree": "3e70a82e1655c0c2ef1659bde094f94cc55eaf4f",
+      "entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+      "source_sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+      "verified_blob": "6f7590dd875666c045ca7be6ada0734919ac6671",
+      "acquisitions": 1,
+      "checkout_utf16_units": 104,
+      "source_executed": false
+    }
+  ],
+  "tests": {
+    "repository": {
+      "passed": 12,
+      "failed": 0,
+      "ignored": 2
+    },
+    "live_pinned_acquisition": {
+      "passed": 1,
+      "failed": 0,
+      "actual_acquisitions": 3,
+      "elapsed_seconds": 8.7
+    },
+    "orchestration": {
+      "passed": 234,
+      "failed": 0,
+      "ignored": 70
+    },
+    "format_exit": 0,
+    "strict_workspace_clippy_exit": 0,
+    "constructor_build_exit": 0,
+    "combined_gate_exit": 0,
+    "combined_gate_elapsed_seconds": 240.55,
+    "logs": {
+      "https_red": {
+        "sha256": "418e5f7d6c05ac9ecaca8a97947df105bcb31112293533295359eee4b047cdfc",
+        "observed_marker": "Filename too long"
+      },
+      "repository": {
+        "sha256": "9df03879ebe1f2e2abf9342d6378951acdbe0b3e331d6903ced3790de8b94b7b",
+        "observed_marker": "12 passed; 0 failed; 2 ignored"
+      },
+      "live_https": {
+        "sha256": "a450228b9bb82eba8171d8519fb1c7982b9f9f58056478fef15f1d50675c9ec4",
+        "observed_marker": "THREE_SCOPED_ACQUISITIONS_AND_CLEANUP_VERIFIED"
+      },
+      "orchestration": {
+        "sha256": "923f6338a21b4cedafa94ed945010844a5707d66b08443007ac496c1402e2385",
+        "observed_marker": "234 passed; 0 failed; 70 ignored"
+      },
+      "constructor_build": {
+        "sha256": "98ad985069513544284014032c598233f5cbe8877a33d31192fbdf2c3383bb66",
+        "observed_marker": "Finished `dev` profile"
+      },
+      "strict_workspace_clippy": {
+        "sha256": "5774c9943020504059e957d390d5291ba283c0bb2e542cbd25d62dbd822b05b8",
+        "observed_marker": "Finished `dev` profile"
+      }
+    }
+  },
+  "executor_sha256": "dba04ec2d57697f5c7f8b73ed500c843de516c349975f0c4621360eddd47c479",
+  "previous_construction_authorization_consumed": true,
+  "new_construction_attempts": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Full workspace test suite not rerun; scoped repository/orchestration tests and workspace-wide Clippy passed.",
+    "Static acquisition verifies actual pinned source blobs, not autonomous application construction or generated adapters.",
+    "Live tests verify success cleanup and concurrent isolation; partial failed-fetch cleanup and abnormal process termination were not separately exercised.",
+    "Persistent acquisition callers with overlong paths now fail explicitly; discovered graph materialization opts into scoped acquisition.",
+    "Initial patch script stopped on an assertion because a production call pattern also appeared in a test; corrected the scoped edit before compilation.",
+    "Fresh constructor hash requires separate owner authorization before another construction attempt."
+  ]
+}

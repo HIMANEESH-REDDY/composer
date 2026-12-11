@@ -1,0 +1,29 @@
+{
+  "case": "roman-parity",
+  "scope": "owner-authorized-development",
+  "decision": "authorize-isolated-development",
+  "date": "2026-12-06",
+  "owner_decision": "Yes, authorize (explicit response to exact restricted development request)",
+  "authorization_request_commit": "1c9fcedce807165f5280e2b89d558d65420d8cc2",
+  "authorization_request_sha256": "dd681d74bdb90d8330920c1e082787f8a9e3332a47b85db101ff32d029e4319c",
+  "reviews_sha256": "74576740894a3c6ac99405b4961be45f1a692e23b7398de1c415528406be234b",
+  "owner_attestation_sha256": "1c0572b28b709fb0a05096fbfb9940807ba98369860b9f9c736c879c6ebec47f",
+  "cache_sha256": {
+    "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "npm_cache": "cb72e2d1f742c9650a4c802dadccc4a411beaa1477d587456c27cfee930cfde8"
+  },
+  "authorized_trials": 3,
+  "execution_authorized": true,
+  "independent_release_certified": false,
+  "construction_status": "not_started",
+  "restrictions": [
+    "kind-of prepublish hook must never run; existing resolver and installer use --ignore-scripts and offline installation.",
+    "Roman parser is scoped to valid canonical numerals; invalid strings are not rejected reliably.",
+    "Parity is scoped to safe integers; old is-odd uses 32-bit bitwise parity.",
+    "No upstream code executed, no independent certification.",
+    "Registry is-even gitHead differs from the selected tag pin; entry and manifest bytes and license verified identical. Transitive package identities are pinned registry archives, not claims of complete Git source correspondence.",
+    "Offline lock-only resolution is not installation or behavioral verification; fresh native discovery must surface these exact reviewed pins.",
+    "The scoped valid Roman input contract and safe-integer parity contract remain unchanged.",
+    "No production certification; explicit owner consent required before creating attestation or executing upstream source."
+  ]
+}

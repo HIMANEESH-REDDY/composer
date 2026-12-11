@@ -1,0 +1,78 @@
+{
+    "date":  "2026-12-07",
+    "scope":  "Bounded architecture classifier and exact contradictory standalone directives; no application construction",
+    "tested_base":  "db3419a98c4d19689b0b8a6ae119b1feb5726de3",
+    "concurrent_main":  "b6ec3c25185973921563e91086da9c941fee92c4",
+    "concurrent_changes":  [
+                               "docs/validation/number-to-words-same-version-trial-04-owner-authorization-20261207.json.consumed",
+                               "docs/validation/number-to-words-same-version-trial-04-success-20261207.json",
+                               "docs/validation/roman-parity-same-version-trial-03-authorization-request-20261207.json",
+                               "docs/validation/roman-parity-same-version-trial-03-preflight-20261207.json"
+                           ],
+    "source_sha256":  "53125e11433989c51e4dac80744eda7cb91cd4088664f869426321d24a715950",
+    "before":  {
+                   "original_brief":  "Incorrect desktop/mobile/payments archetypes",
+                   "initial_regression_cases":  17,
+                   "additional_challenge_cases":  14,
+                   "additional_challenge_passed_before_second_fix":  6,
+                   "additional_challenge_failed_before_second_fix":  8
+               },
+    "after":  {
+                  "brief_cases_passed":  31,
+                  "brief_cases_total":  31,
+                  "exact_contradiction_cases":  2,
+                  "scoped_exception_control":  1,
+                  "core_tests_passed":  19,
+                  "workspace_tests_passed":  498,
+                  "workspace_tests_failed":  0,
+                  "workspace_tests_ignored":  112,
+                  "workspace_test_groups":  52,
+                  "fmt_exit":  0,
+                  "strict_core_clippy_exit":  0,
+                  "workspace_exit":  0,
+                  "live_build_exit":  0,
+                  "live_exit":  0
+              },
+    "live":  {
+                 "model":  "qwen2.5:3b-instruct",
+                 "requirement_unchanged":  true,
+                 "archetypes":  [
+                                    "general_application",
+                                    "web_frontend"
+                                ],
+                 "subsystem_count":  23,
+                 "decision_count":  184,
+                 "security_acceptance_preserved":  true,
+                 "domain_subsystems":  [
+                                           {
+                                               "id":  "inferred-browse-events",
+                                               "purpose":  "Provides a web interface for browsing upcoming events with descriptions and images."
+                                           },
+                                           {
+                                               "id":  "inferred-reserve-seats",
+                                               "purpose":  "Handles the logic for reserving seats without overbooking and persisting reservations across restarts."
+                                           },
+                                           {
+                                               "id":  "inferred-send-emails",
+                                               "purpose":  "Sends booking confirmation emails to users who reserve seats."
+                                           }
+                                       ],
+                 "executable_sha256":  "5d48dbca314f67451cbe663b64df7d25fe06ce16df6c990558c2d1636cfb57cf",
+                 "output_sha256":  "05fdc0f0c191a9949aa55152be850b6314f8d2d97c54df6f6af40d90b55190da"
+             },
+    "commands":  [
+                     "cargo test -p composer-core --locked --offline",
+                     "cargo fmt --all -- --check",
+                     "cargo clippy -p composer-core --all-targets --locked --offline -- -D warnings",
+                     "cargo test --workspace --locked --offline",
+                     "cargo build -p composer-cli --bin composer-infer-architecture --locked --offline",
+                     "composer-infer-architecture.exe qwen2.5:3b-instruct \u003cunchanged-event-booking-requirement-file\u003e"
+                 ],
+    "limits":  [
+                   "Bounded English rules, not general natural-language semantic inference.",
+                   "Exact unqualified standalone contradictions are refused; paraphrased or cross-clause conflicts and arbitrary revisions remain unverified.",
+                   "The challenge set is authored and now regression coverage, not an independent held-out benchmark of the final revision.",
+                   "112 workspace tests ignored; live upstream construction, source qualification, and deployment not executed.",
+                   "No new construction authorization consumed."
+               ]
+}

@@ -1,0 +1,44 @@
+{
+  "source_sha256": "62d4514f76549b489aee3115db52b5cfa387e0f8e40a4c25c9fe895e73175b61",
+  "fields": [
+    {
+      "table": "tools",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 62,
+      "end_byte": 64,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "tools",
+      "column": "label",
+      "kind": "text",
+      "start_byte": 71,
+      "end_byte": 76,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "tools",
+      "column": "quantity",
+      "kind": "integer",
+      "start_byte": 89,
+      "end_byte": 97,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "audit": {
+    "r0_26": "supported",
+    "r158_187": "supported",
+    "r188_229": "supported",
+    "r230_254": "supported",
+    "r255_286": "supported",
+    "r27_98": "supported",
+    "r99_157": "supported"
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "base_commit": "f800eae869005a1bfe5b558112f88b9ae032feaa",
+  "constructor_source_commit": "becb09be0951f07b4aa5a5da85c0dd6d9c389eb2",
+  "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+  "html_h14_evidence_sha256": "48ed508bd9602bac9609170440341fe364f859b8bc2c7589988569cf7f316257",
+  "trials": [
+    {
+      "case": "roman-parity",
+      "trial": "05",
+      "status": "passed",
+      "packet_sha256": "6b8337528c62d83b24e0577066f93be68aa52fd9b93ed9283eb83f0aec73e649",
+      "authorization_sha256": "9e2e823ce6121a1b772785866434754a4312a49f8584fd79e39d0bc874f3531f",
+      "authorization_consumed": true,
+      "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+      "review_sha256": "16c4d1c055f0cb32f71c28391b3634161d272127e5b5800bba7f763c7c8eebba",
+      "fixture_sha256": "1a7dbec8f699e5b1fcedb9550b834e6dbaa6d83006ac9fbfb2fc8b65eb8973f2",
+      "component_contract_sha256": "8be5ba862ceb4f1b27c14205723f234cdab1f9ec46e45f1285172d6515530b7e",
+      "raw_report_sha256": "79be1e07800a5bc23c3dd7db450e64e80a5d9b1b9266bb14eec8217cd6efd887",
+      "guard_report_sha256": "305dc1e65a51836add546904dadd0e1f0818a29990955383124fed5259907222",
+      "summary_sha256": "6fa7ab74dddc7d004480a19e91c8527e9cc5af42515e1f773b783b87ba684637",
+      "construction_attempts": 1,
+      "guard_exit": 0,
+      "runner_exit": 0,
+      "elapsed_seconds": 332.172,
+      "launch_free_kib": 6179736,
+      "stage_timing": {
+        "scope": "completed native spans; inclusive, nested durations are not additive",
+        "events": [
+          {
+            "stage": "model_api",
+            "elapsed_ms": 10147,
+            "ok": true
+          },
+          {
+            "stage": "architecture_inference",
+            "elapsed_ms": 10175,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 4763,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 4702,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 4536,
+            "ok": true
+          },
+          {
+            "stage": "graph_binding",
+            "elapsed_ms": 14007,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 4562,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 1973,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 621,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 677,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 601,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 626,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 610,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 679,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 792,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 663,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 622,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 691,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 627,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 696,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 850,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 629,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 603,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 6335,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 3189,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 625,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 661,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 661,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 778,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 630,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 791,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 633,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 684,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 626,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 902,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 597,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 1019,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 638,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 641,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 641,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 673,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 622,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 581,
+            "ok": true
+          },
+          {
+            "stage": "discovery",
+            "elapsed_ms": 233618,
+            "ok": true
+          },
+          {
+            "stage": "candidate_selection",
+            "elapsed_ms": 0,
+            "ok": true
+          },
+          {
+            "stage": "source_acquisition",
+            "elapsed_ms": 2654,
+            "ok": true
+          },
+          {
+            "stage": "source_analysis",
+            "elapsed_ms": 24,
+            "ok": true
+          },
+          {
+            "stage": "dependency_provisioning",
+            "elapsed_ms": 8511,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 4857,
+            "ok": true
+          },
+          {
+            "stage": "callable_preflight",
+            "elapsed_ms": 4419,
+            "ok": true
+          },
+          {
+            "stage": "materialization",
+            "elapsed_ms": 20731,
+            "ok": true
+          },
+          {
+            "stage": "component_preflight",
+            "elapsed_ms": 4247,
+            "ok": true
+          },
+          {
+            "stage": "candidate_selection",
+            "elapsed_ms": 0,
+            "ok": true
+          },
+          {
+            "stage": "source_acquisition",
+            "elapsed_ms": 2833,
+            "ok": true
+          },
+          {
+            "stage": "source_analysis",
+            "elapsed_ms": 23,
+            "ok": true
+          },
+          {
+            "stage": "dependency_provisioning",
+            "elapsed_ms": 11646,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 6217,
+            "ok": true
+          },
+          {
+            "stage": "callable_preflight",
+            "elapsed_ms": 6435,
+            "ok": true
+          },
+          {
+            "stage": "materialization",
+            "elapsed_ms": 27447,
+            "ok": true
+          },
+          {
+            "stage": "component_preflight",
+            "elapsed_ms": 6144,
+            "ok": true
+          },
+          {
+            "stage": "graph_verification",
+            "elapsed_ms": 15508,
+            "ok": true
+          },
+          {
+            "stage": "atomic_publication",
+            "elapsed_ms": 1,
+            "ok": true
+          }
+        ]
+      },
+      "independent_release_certified": false,
+      "component_contracts_passed": [
+        3,
+        6
+      ],
+      "graph_cases_passed": 5,
+      "graph_node_outputs_verified": 10,
+      "retained_bundle": "bundles/roman-parity-sj_v7jxe/published",
+      "retained_file_count": 98,
+      "retained_bytes": 213550,
+      "post_trial_file_hash_audit": "98/98",
+      "published": true,
+      "sources": [
+        {
+          "repository": "https://github.com/jcarbaugh/python-serpente.git",
+          "commit": "33f19c7a26a1a71698238278b7d2e3e22f6bb782",
+          "entrypoint": "serpente.py"
+        },
+        {
+          "repository": "https://github.com/i-voted-for-trump/is-even.git",
+          "commit": "a94a9be2783fdd77fa37195e4fabb22fc51e573e",
+          "entrypoint": "index.js"
+        }
+      ]
+    },
+    {
+      "case": "number-to-words",
+      "trial": "06",
+      "status": "passed",
+      "packet_sha256": "ad38f680b684f4e304c289a44e464132c94c5447f3dbc65bb5025eebb1b47ae5",
+      "authorization_sha256": "aadee0cb4662e701620477353d61d3d4462d15822ffb3e8a80f2d64e6f5e7eea",
+      "authorization_consumed": true,
+      "executor_sha256": "13aadd48f7796bc7ffd339b373763efb48a5b7946c09a3a4d6f837fc0fa671e4",
+      "review_sha256": "e390a97d4328b9df8e62ca5a044b31346313f6c82f9f6b6eda1b22ef9c41c2af",
+      "fixture_sha256": "305885f81b9e012bbc5196a1d34b7407f976861cd9a7939083f557b32063a33d",
+      "component_contract_sha256": "06c28740422ff6e4da66c80160c4b0721f1ba87f419fd4b4f93d1cc59a2d96cb",
+      "raw_report_sha256": "c1538ac0deef27d3314b8af94c2c00dca8b3fa7fe0b860ad3e1307527c1438a7",
+      "guard_report_sha256": "7f4deb9fefa8d9650e79face645d10ee5f321e174ad53ae000c25eabcb7c3de2",
+      "summary_sha256": "6fa7ab74dddc7d004480a19e91c8527e9cc5af42515e1f773b783b87ba684637",
+      "construction_attempts": 1,
+      "guard_exit": 0,
+      "runner_exit": 0,
+      "elapsed_seconds": 313.187,
+      "launch_free_kib": 4405620,
+      "stage_timing": {
+        "scope": "completed native spans; inclusive, nested durations are not additive",
+        "events": [
+          {
+            "stage": "model_api",
+            "elapsed_ms": 8299,
+            "ok": true
+          },
+          {
+            "stage": "architecture_inference",
+            "elapsed_ms": 8319,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 5197,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 4301,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 5018,
+            "ok": true
+          },
+          {
+            "stage": "graph_binding",
+            "elapsed_ms": 14522,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 5802,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 1409,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 642,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 803,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 779,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 1130,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 632,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 638,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 666,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 598,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 580,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 641,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 648,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 617,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 677,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 613,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 741,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 656,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 685,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 5338,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 1574,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 685,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 641,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 797,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 804,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 639,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 581,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 600,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 598,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 663,
+            "ok": true
+          },
+          {
+            "stage": "pinned_source_inspection",
+            "elapsed_ms": 618,
+            "ok": true
+          },
+          {
+            "stage": "discovery",
+            "elapsed_ms": 194833,
+            "ok": true
+          },
+          {
+            "stage": "candidate_selection",
+            "elapsed_ms": 0,
+            "ok": true
+          },
+          {
+            "stage": "source_acquisition",
+            "elapsed_ms": 2466,
+            "ok": true
+          },
+          {
+            "stage": "source_analysis",
+            "elapsed_ms": 34,
+            "ok": true
+          },
+          {
+            "stage": "dependency_provisioning",
+            "elapsed_ms": 28482,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 8506,
+            "ok": true
+          },
+          {
+            "stage": "callable_preflight",
+            "elapsed_ms": 4076,
+            "ok": true
+          },
+          {
+            "stage": "materialization",
+            "elapsed_ms": 43849,
+            "ok": true
+          },
+          {
+            "stage": "component_preflight",
+            "elapsed_ms": 3895,
+            "ok": true
+          },
+          {
+            "stage": "candidate_selection",
+            "elapsed_ms": 0,
+            "ok": true
+          },
+          {
+            "stage": "source_acquisition",
+            "elapsed_ms": 3116,
+            "ok": true
+          },
+          {
+            "stage": "source_analysis",
+            "elapsed_ms": 669,
+            "ok": true
+          },
+          {
+            "stage": "dependency_provisioning",
+            "elapsed_ms": 556,
+            "ok": true
+          },
+          {
+            "stage": "model_api",
+            "elapsed_ms": 7817,
+            "ok": true
+          },
+          {
+            "stage": "callable_preflight",
+            "elapsed_ms": 7812,
+            "ok": true
+          },
+          {
+            "stage": "materialization",
+            "elapsed_ms": 20477,
+            "ok": true
+          },
+          {
+            "stage": "component_preflight",
+            "elapsed_ms": 8418,
+            "ok": true
+          },
+          {
+            "stage": "graph_verification",
+            "elapsed_ms": 18652,
+            "ok": true
+          },
+          {
+            "stage": "atomic_publication",
+            "elapsed_ms": 1,
+            "ok": true
+          }
+        ]
+      },
+      "independent_release_certified": false,
+      "component_contracts_passed": [
+        3,
+        3
+      ],
+      "graph_cases_passed": 5,
+      "graph_node_outputs_verified": 10,
+      "retained_bundle": "bundles/number-to-words-zi83drts/published",
+      "retained_file_count": 110,
+      "retained_bytes": 414145,
+      "post_trial_file_hash_audit": "110/110",
+      "published": true,
+      "sources": [
+        {
+          "repository": "https://github.com/bendrucker/parse-int.git",
+          "commit": "65aa75418551570a249817ab1b6fe103441ad6da",
+          "entrypoint": "index.js"
+        },
+        {
+          "repository": "https://github.com/RealAoss/spelledout.git",
+          "commit": "f3353e0eb89c4ff48dca89fda8641050c93ce88c",
+          "entrypoint": "src/spelledout/api.py"
+        }
+      ]
+    }
+  ],
+  "initial_second_trial_memory_block": {
+    "case": "number-to-words",
+    "status": "blocked_memory",
+    "free_kib": 3869284,
+    "authorization_consumed": false
+  },
+  "resume_record": {
+    "case": "number-to-words",
+    "trial": "06",
+    "output": "nw6",
+    "packet_sha256": "ad38f680b684f4e304c289a44e464132c94c5447f3dbc65bb5025eebb1b47ae5",
+    "authorization_sha256": "aadee0cb4662e701620477353d61d3d4462d15822ffb3e8a80f2d64e6f5e7eea",
+    "authorization_consumed": true,
+    "guard_exit": 0,
+    "elapsed_seconds": 313.875,
+    "free_kib": 4405620
+  },
+  "same_constructor_verified_workloads": [
+    "entity-escape",
+    "roman-parity",
+    "number-to-words"
+  ],
+  "same_constructor_three_application_gate_passed": true,
+  "aggregate_component_contracts": 21,
+  "aggregate_graph_cases": 15,
+  "aggregate_graph_node_outputs": 30,
+  "independent_release_certified": false,
+  "production_deployment_authorized": false,
+  "external_selection_ci": {
+    "run": 48212324544,
+    "job": 147991396852,
+    "conclusion": "failure",
+    "diagnostic": "serde_core =1.0.229 selection failure; fresh registry reproduces yanked rejection, stale local metadata accepts lock generation",
+    "pin_inventory": {
+      "total": 34,
+      "available": 31,
+      "yanked": 3,
+      "checksum_mismatches": 0
+    },
+    "reviewed_pins_changed": false
+  },
+  "ci": {
+    "main": 48212324922,
+    "windows_nsis": 48212324596,
+    "portable_windows": 48212324653,
+    "codeql": 48212324548,
+    "rustsec": 48212326926,
+    "linux_gvisor": 48212324611,
+    "all_listed_conclusions": "success",
+    "release_gate_35": "open",
+    "independent_review_40": "open",
+    "windows_runsc_last_observed_registered": false
+  },
+  "candidate_dependency_repair": {
+    "serde_family_version": "1.0.230",
+    "resolver_only_exit": 0,
+    "matching_registry_checksums": 7,
+    "new_reviews_required": 3,
+    "fixture_updated": false,
+    "full_workspace_verified": false,
+    "source_execution_authorized": false
+  },
+  "packaging_scope": {
+    "workflow_run": 48212324596,
+    "build_job": 147991398035,
+    "clean_install_job": 147995147663,
+    "packaged_binary": "composer.exe",
+    "graph_constructor_in_installer": false,
+    "installer_authenticode_signed": false,
+    "clean_install_uninstall_passed": true,
+    "installed_graph_construction_verified": false,
+    "release_cli_sha256": "cb5794c6388143a8f43993f35c806f33916f246f413914ba8e0d778421286077",
+    "release_cli_exe_mib": 21.131,
+    "performance": [
+      {
+        "probe": "--version",
+        "median_ms": 31.269,
+        "p95_ms": 47.263,
+        "peak_mib": 5.359
+      },
+      {
+        "probe": "analyze crates/core",
+        "median_ms": 62.113,
+        "p95_ms": 66.755,
+        "peak_mib": 9.984
+      }
+    ]
+  }
+}

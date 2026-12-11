@@ -1,0 +1,38 @@
+﻿{
+    "tested_revision":  "a62ed2c7fc133965bd535fbd147e577190bf4025",
+    "test_binary_sha256":  "c8740c5b77df37975f3199eb88e58b02db9fa02247dcc441a8b29072764e005d",
+    "suites":  [
+                   {
+                       "ignored":  1,
+                       "log_sha256":  "cf2cb4800d77ec0d4a533f6f07024abada872d69c24e13ca193105272ec8daee",
+                       "name":  "verified",
+                       "failed":  0,
+                       "passed":  14
+                   },
+                   {
+                       "ignored":  2,
+                       "log_sha256":  "6a1a652b9cc1c452c912d51629737be3686a2ea3c6fd5e6ab898c8c335d56119",
+                       "name":  "registry_provenance",
+                       "failed":  0,
+                       "passed":  5
+                   },
+                   {
+                       "ignored":  2,
+                       "log_sha256":  "bbd858478a70aa00ba1744dfd13729198f964e65c150a83ab4d113832154036c",
+                       "name":  "strict_workspace",
+                       "failed":  0,
+                       "passed":  5
+                   }
+               ],
+    "passed":  24,
+    "failed":  0,
+    "ignored":  5,
+    "distinct_passed_including_prior_targeted_tests":  38,
+    "scope":  "Audited verifier, registry provenance and strict workspace local regression tests; ignored opt-in tests not executed.",
+    "cli_build_started":  false,
+    "cli_build_blocker":  "Concurrent Rust compilation detected by preflight guard",
+    "full_workspace_suite_verified":  false,
+    "new_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

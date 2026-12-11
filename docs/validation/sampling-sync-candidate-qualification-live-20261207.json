@@ -1,0 +1,874 @@
+{
+  "scope": "One owner-authorized direct behavioral qualification run of pinned upstream callables; no autonomous construction, installation, publication or production deployment",
+  "status": "passed",
+  "packet_sha256": "fa049d058f1079a472c48b44766f05ec0576fa8439abf8ca33131012d2473bec",
+  "authorization_sha256": "9124e308d4913bd324f483720783ea6288d78fa03f3e8495471b5fc4781c3ab0",
+  "original_fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+  "additional_boundary_fixture_sha256": "372b198bd02ad1a55a1a1b56adad58c580ad8d80395dd05d91e05b0b22ec0cb9",
+  "source_reviews": [
+    {
+      "name": "gcd",
+      "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+      "tree": "45e87d592f6b5fffee64d62042b67aa8ef423047",
+      "files": [
+        {
+          "path": "src/gcd_calculator/gcd.py",
+          "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+          "bytes": 81
+        },
+        {
+          "path": "setup.py",
+          "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+          "bytes": 672
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a3cec166a8ba31e5cbb5f34fa5e5563c5af7f1a48f0be6a1376034d57f8c1a87",
+          "bytes": 1072
+        }
+      ],
+      "proof": {
+        "behavior_verified": false,
+        "dependency_requirements_inferred_from_static_manifest": true,
+        "ecosystem": "python",
+        "installation_exit_code": 0,
+        "manifest": {
+          "path": "setup.py",
+          "python_requires": ">=3.6",
+          "sha256": "1f871e40dc02674a54b6a6fa9f501aab4106169e138fb03ed5d3aafd613ac1ef",
+          "verified_python_runtime": "3.13.18"
+        },
+        "manifest_requirements": {},
+        "no_runtime_dependencies_declared": true,
+        "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+      },
+      "source_executed": false,
+      "repository": "https://github.com/NitroBrain/gcd-calculator.git"
+    },
+    {
+      "name": "predicate",
+      "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+      "tree": "3e70a82e1655c0c2ef1659bde094f94cc55eaf4f",
+      "files": [
+        {
+          "path": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+          "sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+          "bytes": 573
+        },
+        {
+          "path": "package.json",
+          "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308",
+          "bytes": 1408
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "fa87ec64a7ecbf02d8c195e8fef346c09d234857abdf5b084955a1fb7f8c15ad",
+          "bytes": 1083
+        }
+      ],
+      "proof": {
+        "behavior_verified": false,
+        "dependency_requirements_inferred_from_static_manifest": true,
+        "ecosystem": "npm",
+        "installation_exit_code": 0,
+        "manifest": {
+          "path": "package.json",
+          "sha256": "c71b126b4d27f2dabf4d8708fa2f0f97cdc619ee2d4cf4beff10d1bae71e8308"
+        },
+        "manifest_requirements": {},
+        "no_runtime_dependencies_declared": true,
+        "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+      },
+      "source_executed": false,
+      "repository": "https://github.com/trekhleb/javascript-algorithms.git"
+    }
+  ],
+  "qualification_wrappers": [
+    {
+      "entrypoint": "composer_library_process.py",
+      "staged_source": "gcd.py",
+      "sha256": "5b4110a3fcf333334ace4e58eb3bda7677e296b59fb872d79091d37a8d5608c8"
+    },
+    {
+      "entrypoint": "composer_library_process.cjs",
+      "staged_source": "isPowerOfTwo.js",
+      "sha256": "a0c835b04ac9efab4ca480b6bb73b118a735a6509d2f31905874502a1f04123e"
+    }
+  ],
+  "restricted_replay_helper_sha256": "4c311dde47bea03cdce93a2ca94f64fb8c4485eb11c0b4441b312dd7854bcfba",
+  "started": {
+    "packet_sha256": "fa049d058f1079a472c48b44766f05ec0576fa8439abf8ca33131012d2473bec",
+    "authorization_sha256": "9124e308d4913bd324f483720783ea6288d78fa03f3e8495471b5fc4781c3ab0",
+    "started_utc": "2026-12-07T14:47:38.544955+00:00",
+    "qualification_runs_consumed": 1,
+    "additional_runs_remaining": 0,
+    "construction_attempts": 0
+  },
+  "observations": [
+    {
+      "case": 1,
+      "fixture": "original",
+      "input": {
+        "0": {
+          "a": 48,
+          "b": 80
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 16
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.8683,
+          "stdout_sha256": "d91e3929306a094c686e04a672137f1cb09c70b29785336d885b727ccfa90e6f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 16
+          },
+          "component": 0,
+          "input": {
+            "a": 48,
+            "b": 80
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7031,
+          "stdout_sha256": "ee7331defcd60113b229fe86fbdda615250baf8178d52aa7d477d37197d84695",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": true
+          },
+          "component": 1,
+          "input": {
+            "tick": 16
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "fixture": "original",
+      "input": {
+        "0": {
+          "a": 45,
+          "b": 75
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 15
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7687,
+          "stdout_sha256": "ad137e86b6729050916472faaab3d81d3dc5a8b23ecaff263edce2e67313cc84",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 15
+          },
+          "component": 0,
+          "input": {
+            "a": 45,
+            "b": 75
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6997,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 15
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "fixture": "original",
+      "input": {
+        "0": {
+          "a": 7,
+          "b": 11
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 1
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7606,
+          "stdout_sha256": "4fc8475b20267a801d70b666ad1d09ba93f726e04f6d784ae2a1cb6d34956728",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 1
+          },
+          "component": 0,
+          "input": {
+            "a": 7,
+            "b": 11
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6613,
+          "stdout_sha256": "ee7331defcd60113b229fe86fbdda615250baf8178d52aa7d477d37197d84695",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": true
+          },
+          "component": 1,
+          "input": {
+            "tick": 1
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "fixture": "original",
+      "input": {
+        "0": {
+          "a": 81,
+          "b": 27
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 27
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7048,
+          "stdout_sha256": "13a4f442a00c1c3805f15247fe228b05bc8aa25f2f4ac40bd48f59bcea0deec8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 27
+          },
+          "component": 0,
+          "input": {
+            "a": 81,
+            "b": 27
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.685,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 27
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "fixture": "original",
+      "input": {
+        "0": {
+          "a": 120,
+          "b": 168
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 24
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.6911,
+          "stdout_sha256": "7907e7eb571eaa21271ee0c3568d4a5f90cb27bca268642359123ee7b91423bf",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 24
+          },
+          "component": 0,
+          "input": {
+            "a": 120,
+            "b": 168
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6518,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 24
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 6,
+      "fixture": "original",
+      "input": {
+        "0": {
+          "a": 256,
+          "b": 1024
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 256
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7161,
+          "stdout_sha256": "5da0b13399a35dcc799e58c58eaf293eaf6e4d6d83b3fbee8dd94b05b452cf8b",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 256
+          },
+          "component": 0,
+          "input": {
+            "a": 256,
+            "b": 1024
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6342,
+          "stdout_sha256": "ee7331defcd60113b229fe86fbdda615250baf8178d52aa7d477d37197d84695",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": true
+          },
+          "component": 1,
+          "input": {
+            "tick": 256
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 7,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 4294967296,
+          "b": 4294967296
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 4294967296
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7269,
+          "stdout_sha256": "76acf918c72540f626bf8a2cdaadd51f41c01ce9e6e1ab016022b120bf9d806f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 4294967296
+          },
+          "component": 0,
+          "input": {
+            "a": 4294967296,
+            "b": 4294967296
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7123,
+          "stdout_sha256": "ee7331defcd60113b229fe86fbdda615250baf8178d52aa7d477d37197d84695",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": true
+          },
+          "component": 1,
+          "input": {
+            "tick": 4294967296
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 8,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 4294967297,
+          "b": 4294967297
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 4294967297
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7881,
+          "stdout_sha256": "177fc35023b4cb443d7fd9fbc984a1978e45b02e2b46303dbd8cb7a1a77208e4",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 4294967297
+          },
+          "component": 0,
+          "input": {
+            "a": 4294967297,
+            "b": 4294967297
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.7361,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 4294967297
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 9,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 4294967298,
+          "b": 4294967298
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 4294967298
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7752,
+          "stdout_sha256": "1c0a44c4dfde591992846e565908644b42227dde97161b27a5ea9a21101ae249",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 4294967298
+          },
+          "component": 0,
+          "input": {
+            "a": 4294967298,
+            "b": 4294967298
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6961,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 4294967298
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 10,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 4503599627370496,
+          "b": 4503599627370496
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 4503599627370496
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7009,
+          "stdout_sha256": "5e54d5167d0b16976858d1546698c7ca69fe87d8b633f2be7d99708a88c0996d",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 4503599627370496
+          },
+          "component": 0,
+          "input": {
+            "a": 4503599627370496,
+            "b": 4503599627370496
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6776,
+          "stdout_sha256": "ee7331defcd60113b229fe86fbdda615250baf8178d52aa7d477d37197d84695",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": true
+          },
+          "component": 1,
+          "input": {
+            "tick": 4503599627370496
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 11,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 4503599627370495,
+          "b": 4503599627370495
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 4503599627370495
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7683,
+          "stdout_sha256": "e6a112e4890d8259cac90ce4c94d29513b165650eb0463cc26ae2a55e68dbdcf",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 4503599627370495
+          },
+          "component": 0,
+          "input": {
+            "a": 4503599627370495,
+            "b": 4503599627370495
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6675,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 4503599627370495
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 12,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 9007199254740991,
+          "b": 9007199254740991
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 9007199254740991
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.77,
+          "stdout_sha256": "94cbc49e328c8c1cee3425e8843e9a6a4b432ec9d88473f772e7773854461b34",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 9007199254740991
+          },
+          "component": 0,
+          "input": {
+            "a": 9007199254740991,
+            "b": 9007199254740991
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6942,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 9007199254740991
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 13,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 4294967296,
+          "b": 8589934592
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 4294967296
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7773,
+          "stdout_sha256": "76acf918c72540f626bf8a2cdaadd51f41c01ce9e6e1ab016022b120bf9d806f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 4294967296
+          },
+          "component": 0,
+          "input": {
+            "a": 4294967296,
+            "b": 8589934592
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6593,
+          "stdout_sha256": "ee7331defcd60113b229fe86fbdda615250baf8178d52aa7d477d37197d84695",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": true
+          },
+          "component": 1,
+          "input": {
+            "tick": 4294967296
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 14,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 4294967297,
+          "b": 8589934594
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 4294967297
+        },
+        "1": {
+          "binary": false
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7296,
+          "stdout_sha256": "177fc35023b4cb443d7fd9fbc984a1978e45b02e2b46303dbd8cb7a1a77208e4",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 4294967297
+          },
+          "component": 0,
+          "input": {
+            "a": 4294967297,
+            "b": 8589934594
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6818,
+          "stdout_sha256": "f743a6220b31acaed7b0eb4830b7a6828afd5ca0249bfcaf0660763999a05292",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": false
+          },
+          "component": 1,
+          "input": {
+            "tick": 4294967297
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": 15,
+      "fixture": "boundary",
+      "input": {
+        "0": {
+          "a": 9007199254740991,
+          "b": 9007199254740990
+        }
+      },
+      "expected": {
+        "0": {
+          "tick": 1
+        },
+        "1": {
+          "binary": true
+        }
+      },
+      "nodes": [
+        {
+          "exit": 0,
+          "seconds": 0.7616,
+          "stdout_sha256": "4fc8475b20267a801d70b666ad1d09ba93f726e04f6d784ae2a1cb6d34956728",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "tick": 1
+          },
+          "component": 0,
+          "input": {
+            "a": 9007199254740991,
+            "b": 9007199254740990
+          },
+          "passed": true
+        },
+        {
+          "exit": 0,
+          "seconds": 0.6418,
+          "stdout_sha256": "ee7331defcd60113b229fe86fbdda615250baf8178d52aa7d477d37197d84695",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output": {
+            "binary": true
+          },
+          "component": 1,
+          "input": {
+            "tick": 1
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "independent_release_certified": false,
+  "summary": {
+    "cases_expected": 15,
+    "cases_observed": 15,
+    "cases_passed": 15,
+    "node_executions": 30,
+    "node_outputs_passed": 30
+  },
+  "elapsed_seconds": 21.719,
+  "limitations": [
+    "Direct candidate qualification only; wrappers supplied by operator, not generated by Composer.",
+    "JavaScript source was found through operator-assisted discovery.",
+    "No autonomous construction or installation performed.",
+    "No additional run authorized."
+  ]
+}

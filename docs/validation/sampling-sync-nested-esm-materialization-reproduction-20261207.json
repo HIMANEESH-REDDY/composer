@@ -1,0 +1,46 @@
+{
+  "scope": "First-party nested ESM callable failure reproduction using actual source analysis, seed selection, capsule extraction, static manifest provisioning, generated adapter and pinned Docker preflight; no new upstream execution or construction",
+  "verified_base_commit": "2ba54247a1755be4b04194fc1fb7c31f32cef635",
+  "prior_trial02_report_sha256": "686cc322c7a732a703aa2b12cc6d8df0fbfa93c3178de5d616b6a4976232ca13",
+  "test_source_path": "crates/orchestration/src/discovered_polyglot_graph.rs",
+  "test_source_sha256": "e7bfd7bf66343ff4ebfbb5de461b1edbaa95b4b506cf6660961d9fdf6710f886",
+  "test_executable_sha256": "b03840aa841eafa60ef5b03774ad174019f58e34a0d454e856e0dcfd6b92ef12",
+  "live_test": {
+    "command": "cargo test -p composer-orchestration --lib --locked --offline -j 1 live_nested_default_export_materialization_reproduction -- --ignored --nocapture --test-threads=1",
+    "exit": 0,
+    "passed": 1,
+    "failed": 0,
+    "elapsed_seconds": 21.49,
+    "log_sha256": "d10e079cb59f1d413a7b4b9f8b5dab73f7f7092e19413ba00aec437e750ee477",
+    "observed_default_export_failure_case": 1,
+    "observed_default_export_failure": "library callable execution failed at independent case 1",
+    "explicit_default_control_passed": 6,
+    "named_export_control_passed": 6,
+    "node_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "wider_regression": {
+    "exit": 0,
+    "summary": "test result: ok. 13 passed; 0 failed; 12 ignored; 0 measured; 281 filtered out; finished in 0.29s",
+    "log_sha256": "efdfb8d9952b20d332cae91dcf2e758b35bb28d57d3fddfddc79da4b43a22d1b"
+  },
+  "diagnosis": {
+    "fixture_declared_name": "isEvenNumber",
+    "fixture_runtime_export": "default",
+    "verified_pinned_upstream_entrypoint": "src/algorithms/math/is-power-of-two/isPowerOfTwo.js",
+    "verified_pinned_upstream_sha256": "3d3ed3495d4fd10b4dba7b0148cbf99f6830dff73926e349589a0ed866e2bd1a",
+    "same_named_default_export_shape": true,
+    "conclusion": "Current materialization uses the declared function name; prepare_library_process does not normalize an ESM named default declaration. The live fixture reproduces the trial error and the explicit default binding passes the same capsule and contracts. The original trial adapter and underlying exception were not retained, so its precise runtime failure is not independently established."
+  },
+  "production_code_changed": false,
+  "construction_attempts": 0,
+  "upstream_code_executed": false,
+  "remaining_authorized_trials": 0,
+  "limitations": [
+    "First-party fixture reproduces the callable materialization seam downstream of acquisition, not full autonomous construction.",
+    "The test uses a deterministic selection provider to select the sole enumerated candidate, not a live model.",
+    "The explicit default control is a diagnostic, not a production correction.",
+    "No full workspace test or strict Clippy rerun in this test-only change.",
+    "Initial evidence script failed an overly strict trailing whitespace comparison; corrected to byte-prefix comparison after normalizing line endings."
+  ],
+  "next_gate": "Normalize source-evidenced ESM default binding without conflating named exports; retain safe bounded diagnostic categories and verify the corrected native adapter through live first-party materialization and regressions before requesting a fresh trial."
+}

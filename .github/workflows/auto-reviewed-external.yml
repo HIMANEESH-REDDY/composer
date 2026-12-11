@@ -1,0 +1,71 @@
+name: Automatic reviewed external capability selection acceptance
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/auto-reviewed-external.yml
+      - apps/cli/src/auto_external.rs
+      - apps/cli/src/main.rs
+      - examples/approved-external-capabilities.json
+      - tests/test_auto_external_composition_public.py
+      - tests/test_contract_driven_public.py
+      - tests/test_contract_driven_cross_repo_public.py
+      - tests/test_reviewed_registry_source_provenance.py
+      - tests/test_contract_driven_multicapability_public.py
+      - tests/test_contract_batch_public.py
+      - tests/test_contract_batch_workspace_public.py
+      - tests/test_contract_batch_mixed_git_public.py
+      - tests/fixtures/thiserror-workspace-registry-pins.json
+      - crates/integration/src/strict_workspace.rs
+      - crates/integration/src/strict_git.rs
+      - tests/test_atomic_transitive_source_correspondence.py
+      - crates/integration/src/contract_batch.rs
+      - crates/integration/src/verified.rs
+      - crates/integration/src/registry_provenance.rs
+      - crates/integration/Cargo.toml
+      - Cargo.lock
+      - crates/integration/src/contract_driven.rs
+      - crates/integration/src/upstream_recovery.rs
+      - crates/integration/src/external_discovery.rs
+      - crates/integration/src/upstream_crate.rs
+
+permissions:
+  contents: read
+
+jobs:
+  approved-external:
+    if: github.repository == 'KUNDURUHIMANEESHREDDY/composer' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Check out Composer
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Set up stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+      - name: Pull isolated Docker verifier
+        run: bash scripts/prefetch-pinned-rust-verifier.sh
+      - name: Automatic selection and verified import from independent third-party projects
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -u tests/test_auto_external_composition_public.py 2>&1 | tee auto-external-evidence.log
+          python3 -u tests/test_contract_driven_public.py 2>&1 | tee -a auto-external-evidence.log
+          python3 -u tests/test_contract_driven_cross_repo_public.py --scenario cross-repo 2>&1 | tee -a auto-external-evidence.log
+          docker pull --platform=linux/amd64 docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab
+          python3 -u tests/test_contract_driven_cross_repo_public.py --scenario generic 2>&1 | tee -a auto-external-evidence.log
+          python3 -u tests/test_reviewed_registry_source_provenance.py 2>&1 | tee -a auto-external-evidence.log
+          python3 -u tests/test_contract_driven_multicapability_public.py 2>&1 | tee -a auto-external-evidence.log
+          python3 -u tests/test_contract_batch_public.py 2>&1 | tee -a auto-external-evidence.log
+          python3 -u tests/test_contract_batch_workspace_public.py --trials 3 2>&1 | tee -a auto-external-evidence.log
+          python3 -u tests/test_contract_batch_mixed_git_public.py 2>&1 | tee -a auto-external-evidence.log
+          python3 -u tests/test_atomic_transitive_source_correspondence.py 2>&1 | tee -a auto-external-evidence.log
+      - name: Retain evidence even if verification fails
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: auto-reviewed-external-evidence
+          path: auto-external-evidence.log
+          if-no-files-found: warn

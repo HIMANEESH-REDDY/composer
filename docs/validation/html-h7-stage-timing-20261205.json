@@ -1,0 +1,900 @@
+{
+  "trial": "H7",
+  "scope": "pre-cache native HTML construction, concurrent host workloads observed; not controlled latency comparison",
+  "cli_sha256": "E20F4D2917AEA34E2131B3BC68EE1274320C3605D97AB14B8E32A6C8798595DA",
+  "status": "failed",
+  "elapsed_seconds": 330.453,
+  "fixture_sha256": "16246dde4223b4bb5999a4616cdb6d1942426c43f6ac4fcf6195245602d322f5",
+  "component_contract_sha256": "bc06dd21f5edfbe60344069eba1756199fc7409290857cf7468c6ea41a83d346",
+  "stage_totals_inclusive": {
+    "model_api": {
+      "calls": 10,
+      "elapsed_ms": 30759,
+      "failed": 0
+    },
+    "architecture_inference": {
+      "calls": 1,
+      "elapsed_ms": 5738,
+      "failed": 0
+    },
+    "graph_binding": {
+      "calls": 1,
+      "elapsed_ms": 6153,
+      "failed": 0
+    },
+    "pinned_source_inspection": {
+      "calls": 139,
+      "elapsed_ms": 89103,
+      "failed": 0
+    },
+    "discovery": {
+      "calls": 1,
+      "elapsed_ms": 290794,
+      "failed": 0
+    },
+    "candidate_selection": {
+      "calls": 3,
+      "elapsed_ms": 9499,
+      "failed": 0
+    },
+    "source_acquisition": {
+      "calls": 3,
+      "elapsed_ms": 8199,
+      "failed": 0
+    },
+    "source_analysis": {
+      "calls": 3,
+      "elapsed_ms": 531,
+      "failed": 0
+    },
+    "dependency_provisioning": {
+      "calls": 3,
+      "elapsed_ms": 1275,
+      "failed": 3
+    },
+    "materialization": {
+      "calls": 3,
+      "elapsed_ms": 11037,
+      "failed": 3
+    }
+  },
+  "stage_events": [
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5721,
+      "ok": true
+    },
+    {
+      "stage": "architecture_inference",
+      "elapsed_ms": 5738,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 2033,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 2015,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 2098,
+      "ok": true
+    },
+    {
+      "stage": "graph_binding",
+      "elapsed_ms": 6153,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 1833,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 3328,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 1049,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 592,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 606,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 564,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 577,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 619,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 580,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 574,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 656,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 640,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 563,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 903,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 666,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 608,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 686,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 3547,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 785,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 581,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 742,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 632,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 581,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 585,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 623,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 722,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 597,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 715,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 618,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 580,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 596,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 619,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 561,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 581,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 562,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 574,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 975,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 638,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 605,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 619,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 599,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 610,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 557,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 584,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 651,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 597,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 643,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 618,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 668,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 768,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 768,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 1268,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 564,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 618,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 764,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 597,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 643,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 598,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 603,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 577,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 596,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 630,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 624,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 663,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 642,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 665,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 648,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 1095,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 544,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 620,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 631,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 606,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 577,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 637,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 580,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 624,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 582,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 580,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 602,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 1144,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 982,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 697,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 629,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 624,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 576,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 680,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 577,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 723,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 638,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 829,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 740,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 556,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 619,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 600,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 741,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 607,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 555,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 577,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 619,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 581,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 628,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 621,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 596,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 678,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 638,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 545,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 581,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 577,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 558,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 585,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 558,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 598,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 617,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 577,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 619,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 578,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 620,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 559,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 658,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 598,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 579,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 611,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 606,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 574,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 584,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 679,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 553,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 575,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 818,
+      "ok": true
+    },
+    {
+      "stage": "discovery",
+      "elapsed_ms": 290794,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5532,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 5533,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2921,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 325,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 498,
+      "ok": false
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 4166,
+      "ok": false
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 3966,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 3966,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2708,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 96,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 431,
+      "ok": false
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 3549,
+      "ok": false
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 0,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2570,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 110,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 346,
+      "ok": false
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 3322,
+      "ok": false
+    }
+  ],
+  "failure_class": "Docker Desktop Linux engine named pipe unavailable during all three dependency provisioning attempts",
+  "published": false
+}

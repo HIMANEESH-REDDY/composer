@@ -1,0 +1,246 @@
+{
+  "scope": "Actual first-party explicit graph control, not requirements-driven upstream discovery",
+  "status": "passed",
+  "executor_sha256": "393f66009edb429ea4e03257b3377de4c375b28d8b40892de97a9df322c2ce39",
+  "fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+  "graph_sha256": "f718a0c6da1c22cbadf46a0e38caac2492a6aa2c7fde69bf796725e3d8b48ce4",
+  "spec_sha256": "1ae99c5b61b4aff576ac7dfc171955c8b5c32d5278658e98bd993d682f9e8912",
+  "runtime_images": {
+    "python": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "java_script": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+  },
+  "components": 2,
+  "component_contracts_passed": 12,
+  "graph_cases_passed": 6,
+  "graph_node_outputs_verified": 12,
+  "component_outputs": [
+    {
+      "component": 0,
+      "case": 1,
+      "input": {
+        "a": 48,
+        "b": 80
+      },
+      "output": {
+        "tick": 16
+      }
+    },
+    {
+      "component": 0,
+      "case": 2,
+      "input": {
+        "a": 45,
+        "b": 75
+      },
+      "output": {
+        "tick": 15
+      }
+    },
+    {
+      "component": 0,
+      "case": 3,
+      "input": {
+        "a": 7,
+        "b": 11
+      },
+      "output": {
+        "tick": 1
+      }
+    },
+    {
+      "component": 0,
+      "case": 4,
+      "input": {
+        "a": 81,
+        "b": 27
+      },
+      "output": {
+        "tick": 27
+      }
+    },
+    {
+      "component": 0,
+      "case": 5,
+      "input": {
+        "a": 120,
+        "b": 168
+      },
+      "output": {
+        "tick": 24
+      }
+    },
+    {
+      "component": 0,
+      "case": 6,
+      "input": {
+        "a": 256,
+        "b": 1024
+      },
+      "output": {
+        "tick": 256
+      }
+    },
+    {
+      "component": 1,
+      "case": 1,
+      "input": {
+        "tick": 16
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 2,
+      "input": {
+        "tick": 15
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 3,
+      "input": {
+        "tick": 1
+      },
+      "output": {
+        "binary": true
+      }
+    },
+    {
+      "component": 1,
+      "case": 4,
+      "input": {
+        "tick": 27
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 5,
+      "input": {
+        "tick": 24
+      },
+      "output": {
+        "binary": false
+      }
+    },
+    {
+      "component": 1,
+      "case": 6,
+      "input": {
+        "tick": 256
+      },
+      "output": {
+        "binary": true
+      }
+    }
+  ],
+  "graph_outputs": [
+    {
+      "0": {
+        "tick": 16
+      },
+      "1": {
+        "binary": true
+      }
+    },
+    {
+      "0": {
+        "tick": 15
+      },
+      "1": {
+        "binary": false
+      }
+    },
+    {
+      "0": {
+        "tick": 1
+      },
+      "1": {
+        "binary": true
+      }
+    },
+    {
+      "0": {
+        "tick": 27
+      },
+      "1": {
+        "binary": false
+      }
+    },
+    {
+      "0": {
+        "tick": 24
+      },
+      "1": {
+        "binary": false
+      }
+    },
+    {
+      "0": {
+        "tick": 256
+      },
+      "1": {
+        "binary": true
+      }
+    }
+  ],
+  "positive_exit": 0,
+  "positive_seconds": 27.594,
+  "negative_exit": 1,
+  "negative_seconds": 11.5,
+  "negative_publication_refused": true,
+  "evidence_sha256": "4a3215afe5df01cd661d56b28e7ce9104bd4707cf9084877be78bb20650f9cbf",
+  "source_sha256": {
+    "sampling-gcd": "506d2af44e0db2b6585e6a48547de47f51b1ec1cebde3590b2306477f4ad8ca7",
+    "binary-clock": "c6b400daea12045076cce0d5293912b26ee5438016739b86919188a40be9de22"
+  },
+  "unfamiliar_upstream_credit": 0,
+  "independent_release_certified": false,
+  "raw_report_sha256": "5f05ff8609cfd327694ca42a9a0c19037daec6f557ef4bd1710d9d066492cc11",
+  "retained_artifact": "sampling-sync-control-20261207/published",
+  "retained_manifest_files_verified": [
+    {
+      "component": "sampling-gcd",
+      "file": "source/main.py",
+      "sha256": "506d2af44e0db2b6585e6a48547de47f51b1ec1cebde3590b2306477f4ad8ca7"
+    },
+    {
+      "component": "sampling-gcd",
+      "file": "licenses/LICENSE-MIT",
+      "sha256": "6ddb5f6a2646ec2812bad16b151fb2bd124d051f5a217822274a7ae6afa15a46"
+    },
+    {
+      "component": "binary-clock",
+      "file": "source/main.js",
+      "sha256": "c6b400daea12045076cce0d5293912b26ee5438016739b86919188a40be9de22"
+    },
+    {
+      "component": "binary-clock",
+      "file": "licenses/LICENSE-MIT",
+      "sha256": "6ddb5f6a2646ec2812bad16b151fb2bd124d051f5a217822274a7ae6afa15a46"
+    }
+  ],
+  "reference_checks": {
+    "cases": 6,
+    "node_outputs": 12,
+    "passed": 12,
+    "method": "Python math.gcd and positive integer bit identity, separately from authored Euclidean and repeated-division implementations"
+  },
+  "negative_failure": "independent node 1 output mismatch",
+  "runner_sha256_normalized_lf": "6dd830246547edc69d90bbae248d6c04a6d396d8f711b079de149c066bca2c42",
+  "limitations": [
+    "First-party control with explicit graph, not autonomous architecture or upstream discovery.",
+    "Used existing explicit polyglot executor matching previous verified fulfillment report; not rebuilt from current HEAD.",
+    "One control run only; no unfamiliar-source construction credit.",
+    "No independent human release certification."
+  ],
+  "executed_runner_sha256_normalized_lf": "91d25b88b7307fc8e4275577f3cb74f119826198c6a32baef2efb62d212c235e",
+  "runner_format_note": "Removed trailing blank line after execution; parsed AST unchanged."
+}

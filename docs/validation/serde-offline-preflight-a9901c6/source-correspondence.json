@@ -1,0 +1,563 @@
+{
+  "scope": "archive Rust files and original manifests compared with exact claimed public Git tree; generated Cargo manifests not claimed identical; advisory only",
+  "commit": "0233d417233589e5429d6235cacdb93d738d543a",
+  "commit_response_sha256": "7829437e536f55d0ca756a2e42796343e91f46df8109e5c1e7ce606309c62f09",
+  "tree_sha": "c240bcfdd0ca23b14f49052214a70385ab6392c2",
+  "tree_response_sha256": "6f4645998ac38e8c401f473f371819843130161ef9447ee818bc557bbc3e1d90",
+  "packages": [
+    {
+      "package": "serde",
+      "checked_files": 26,
+      "matched": 26,
+      "files": [
+        {
+          "archive_path": "Cargo.toml.orig",
+          "blob_sha1": "d4de885acc746c76dca7e197717389de29acb6ec",
+          "matching_upstream_paths": [
+            "serde/Cargo.toml"
+          ]
+        },
+        {
+          "archive_path": "build.rs",
+          "blob_sha1": "ab2d2c6d8f16c0314ca4656d5873ef7b955607a1",
+          "matching_upstream_paths": [
+            "serde/build.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/crate_root.rs",
+          "blob_sha1": "839e6d0aacdbdb961899f8ddefcb6544a1a3e2e5",
+          "matching_upstream_paths": [
+            "serde_core/src/crate_root.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/de/ignored_any.rs",
+          "blob_sha1": "2360a1742362b1e0b31e0fd1f00e5246161851eb",
+          "matching_upstream_paths": [
+            "serde_core/src/de/ignored_any.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/de/impls.rs",
+          "blob_sha1": "d7ea678032ec81fff8a40506860b2f17f806874e",
+          "matching_upstream_paths": [
+            "serde_core/src/de/impls.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/de/mod.rs",
+          "blob_sha1": "1a37858404ff0d1520307c71585b9356e990803e",
+          "matching_upstream_paths": [
+            "serde_core/src/de/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/de/value.rs",
+          "blob_sha1": "3d5475def127eb1daaeb0a4e991b07a4ee33867d",
+          "matching_upstream_paths": [
+            "serde_core/src/de/value.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/format.rs",
+          "blob_sha1": "9053cc0704fc94bf09e68dbbd625f5e4bb7ffd30",
+          "matching_upstream_paths": [
+            "serde_core/src/format.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/lib.rs",
+          "blob_sha1": "47c4618f5d76f0f4e17f3478d3a50f901afb1d20",
+          "matching_upstream_paths": [
+            "serde_core/src/lib.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/macros.rs",
+          "blob_sha1": "b956730500554bfc0c487937433baeecd937e6ce",
+          "matching_upstream_paths": [
+            "serde_core/src/macros.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/private/content.rs",
+          "blob_sha1": "f29a9b527d65a7e7db298327eb5031f5aec5eb5b",
+          "matching_upstream_paths": [
+            "serde_core/src/private/content.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/private/doc.rs",
+          "blob_sha1": "2cc07f0d931ec977ad0812c828187eb73505cfe2",
+          "matching_upstream_paths": [
+            "serde_core/src/private/doc.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/private/mod.rs",
+          "blob_sha1": "1e597dc0ac55a83f556e3df8f2959a4b03c221fe",
+          "matching_upstream_paths": [
+            "serde_core/src/private/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/private/seed.rs",
+          "blob_sha1": "bcf267cb09b59bba9133630c3bb3be26709b0e5c",
+          "matching_upstream_paths": [
+            "serde_core/src/private/seed.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/private/size_hint.rs",
+          "blob_sha1": "783281b46c4e0a84b4cb562971b42ab921508d51",
+          "matching_upstream_paths": [
+            "serde_core/src/private/size_hint.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/private/string.rs",
+          "blob_sha1": "c8121a0da718908f5ce1011926a7c363ad77c7cc",
+          "matching_upstream_paths": [
+            "serde_core/src/private/string.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/ser/fmt.rs",
+          "blob_sha1": "4b1549f0897cffe4e15347f6c8a359ce97ff68bb",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/fmt.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/ser/impls.rs",
+          "blob_sha1": "5d30731200186bb73f30045412ca3f68d67b3158",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/impls.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/ser/impossible.rs",
+          "blob_sha1": "fe69ae24e14bacddbd47362ce7ab75f04667cb87",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/impossible.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/ser/mod.rs",
+          "blob_sha1": "62e59d981d4ae7096876293f13245c0c80d007fb",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/core/std_error.rs",
+          "blob_sha1": "e026ace100f29f98ff3ddf6e163248430c0c9b3c",
+          "matching_upstream_paths": [
+            "serde_core/src/std_error.rs"
+          ]
+        },
+        {
+          "archive_path": "src/integer128.rs",
+          "blob_sha1": "62445e80ad6dc03fa9adcc773b2a875ca22e9711",
+          "matching_upstream_paths": [
+            "serde/src/integer128.rs"
+          ]
+        },
+        {
+          "archive_path": "src/lib.rs",
+          "blob_sha1": "eb5ac75c717363fb458967064f004b2bf3f71ebe",
+          "matching_upstream_paths": [
+            "serde/src/lib.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/de.rs",
+          "blob_sha1": "f7ba582b6dbd369db0930b25a24fc40265326462",
+          "matching_upstream_paths": [
+            "serde/src/private/de.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/mod.rs",
+          "blob_sha1": "2444ae0e4c76d1e8fc6e9005f91030c83ece24d2",
+          "matching_upstream_paths": [
+            "serde/src/private/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/ser.rs",
+          "blob_sha1": "00c0d8135a844cdf3d50566c1637e6ff52a4d1ad",
+          "matching_upstream_paths": [
+            "serde/src/private/ser.rs"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "serde_core",
+      "checked_files": 21,
+      "matched": 21,
+      "files": [
+        {
+          "archive_path": "Cargo.toml.orig",
+          "blob_sha1": "fe91c3683ef0a4afcde0c89d71a96f5cae70335f",
+          "matching_upstream_paths": [
+            "serde_core/Cargo.toml"
+          ]
+        },
+        {
+          "archive_path": "build.rs",
+          "blob_sha1": "610020a8ca9577fb2f1c39577f70a092005c0b63",
+          "matching_upstream_paths": [
+            "serde_core/build.rs"
+          ]
+        },
+        {
+          "archive_path": "src/crate_root.rs",
+          "blob_sha1": "839e6d0aacdbdb961899f8ddefcb6544a1a3e2e5",
+          "matching_upstream_paths": [
+            "serde_core/src/crate_root.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/ignored_any.rs",
+          "blob_sha1": "2360a1742362b1e0b31e0fd1f00e5246161851eb",
+          "matching_upstream_paths": [
+            "serde_core/src/de/ignored_any.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/impls.rs",
+          "blob_sha1": "d7ea678032ec81fff8a40506860b2f17f806874e",
+          "matching_upstream_paths": [
+            "serde_core/src/de/impls.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/mod.rs",
+          "blob_sha1": "1a37858404ff0d1520307c71585b9356e990803e",
+          "matching_upstream_paths": [
+            "serde_core/src/de/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/value.rs",
+          "blob_sha1": "3d5475def127eb1daaeb0a4e991b07a4ee33867d",
+          "matching_upstream_paths": [
+            "serde_core/src/de/value.rs"
+          ]
+        },
+        {
+          "archive_path": "src/format.rs",
+          "blob_sha1": "9053cc0704fc94bf09e68dbbd625f5e4bb7ffd30",
+          "matching_upstream_paths": [
+            "serde_core/src/format.rs"
+          ]
+        },
+        {
+          "archive_path": "src/lib.rs",
+          "blob_sha1": "47c4618f5d76f0f4e17f3478d3a50f901afb1d20",
+          "matching_upstream_paths": [
+            "serde_core/src/lib.rs"
+          ]
+        },
+        {
+          "archive_path": "src/macros.rs",
+          "blob_sha1": "b956730500554bfc0c487937433baeecd937e6ce",
+          "matching_upstream_paths": [
+            "serde_core/src/macros.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/content.rs",
+          "blob_sha1": "f29a9b527d65a7e7db298327eb5031f5aec5eb5b",
+          "matching_upstream_paths": [
+            "serde_core/src/private/content.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/doc.rs",
+          "blob_sha1": "2cc07f0d931ec977ad0812c828187eb73505cfe2",
+          "matching_upstream_paths": [
+            "serde_core/src/private/doc.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/mod.rs",
+          "blob_sha1": "1e597dc0ac55a83f556e3df8f2959a4b03c221fe",
+          "matching_upstream_paths": [
+            "serde_core/src/private/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/seed.rs",
+          "blob_sha1": "bcf267cb09b59bba9133630c3bb3be26709b0e5c",
+          "matching_upstream_paths": [
+            "serde_core/src/private/seed.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/size_hint.rs",
+          "blob_sha1": "783281b46c4e0a84b4cb562971b42ab921508d51",
+          "matching_upstream_paths": [
+            "serde_core/src/private/size_hint.rs"
+          ]
+        },
+        {
+          "archive_path": "src/private/string.rs",
+          "blob_sha1": "c8121a0da718908f5ce1011926a7c363ad77c7cc",
+          "matching_upstream_paths": [
+            "serde_core/src/private/string.rs"
+          ]
+        },
+        {
+          "archive_path": "src/ser/fmt.rs",
+          "blob_sha1": "4b1549f0897cffe4e15347f6c8a359ce97ff68bb",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/fmt.rs"
+          ]
+        },
+        {
+          "archive_path": "src/ser/impls.rs",
+          "blob_sha1": "5d30731200186bb73f30045412ca3f68d67b3158",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/impls.rs"
+          ]
+        },
+        {
+          "archive_path": "src/ser/impossible.rs",
+          "blob_sha1": "fe69ae24e14bacddbd47362ce7ab75f04667cb87",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/impossible.rs"
+          ]
+        },
+        {
+          "archive_path": "src/ser/mod.rs",
+          "blob_sha1": "62e59d981d4ae7096876293f13245c0c80d007fb",
+          "matching_upstream_paths": [
+            "serde_core/src/ser/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/std_error.rs",
+          "blob_sha1": "e026ace100f29f98ff3ddf6e163248430c0c9b3c",
+          "matching_upstream_paths": [
+            "serde_core/src/std_error.rs"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "serde_derive",
+      "checked_files": 29,
+      "matched": 29,
+      "files": [
+        {
+          "archive_path": "Cargo.toml.orig",
+          "blob_sha1": "2cfb1ba7230a5f6d22005144d989c46814bbe7a1",
+          "matching_upstream_paths": [
+            "serde_derive/Cargo.toml"
+          ]
+        },
+        {
+          "archive_path": "src/bound.rs",
+          "blob_sha1": "ea49e9f714c6863ac9d4341d3084b56c5443cc4b",
+          "matching_upstream_paths": [
+            "serde_derive/src/bound.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de.rs",
+          "blob_sha1": "da4debaacca213aed99be72aeb47a462f71d9a05",
+          "matching_upstream_paths": [
+            "serde_derive/src/de.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/enum_.rs",
+          "blob_sha1": "6f5094ff4f7d7c01478a4ea97974dfefffbb0181",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/enum_.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/enum_adjacently.rs",
+          "blob_sha1": "ead66acbdc2c974852ebc13ee4508ebc79bad632",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/enum_adjacently.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/enum_externally.rs",
+          "blob_sha1": "1a4c36b4f3d8d454df5e29e6ed59deb2cfef04ee",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/enum_externally.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/enum_internally.rs",
+          "blob_sha1": "b669eef7e813c597588db348979e82b00ebbbf88",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/enum_internally.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/enum_untagged.rs",
+          "blob_sha1": "f66d98de1f867e40d07ff1051785ca4edc1924fa",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/enum_untagged.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/identifier.rs",
+          "blob_sha1": "8e67b96310ce6c60ffe34f6764b6c704d62cbdef",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/identifier.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/struct_.rs",
+          "blob_sha1": "6a5da232acda9c961c380fe78f675d94970ce1ce",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/struct_.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/tuple.rs",
+          "blob_sha1": "a76089fe658ecdaf8388a88a2586a3f8dea7fec9",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/tuple.rs"
+          ]
+        },
+        {
+          "archive_path": "src/de/unit.rs",
+          "blob_sha1": "0d15ef4db5cf95337f96d633882602773ad18aaf",
+          "matching_upstream_paths": [
+            "serde_derive/src/de/unit.rs"
+          ]
+        },
+        {
+          "archive_path": "src/deprecated.rs",
+          "blob_sha1": "3abdc1b25e258c5a503a74d6e52b19ef764c5ee0",
+          "matching_upstream_paths": [
+            "serde_derive/src/deprecated.rs"
+          ]
+        },
+        {
+          "archive_path": "src/dummy.rs",
+          "blob_sha1": "e0bca647aca0a9879a0356d13e46ce4202a10e19",
+          "matching_upstream_paths": [
+            "serde_derive/src/dummy.rs"
+          ]
+        },
+        {
+          "archive_path": "src/fragment.rs",
+          "blob_sha1": "6627c2669952e6eaa5b1d18145a0d2f35612ca76",
+          "matching_upstream_paths": [
+            "serde_derive/src/fragment.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/ast.rs",
+          "blob_sha1": "1b89c6ad1a4d7d8ea5aa5606ea366faa0a62c73a",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/ast.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/attr.rs",
+          "blob_sha1": "c0f08f450676df98419a247827ca7ed3a180d3a2",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/attr.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/case.rs",
+          "blob_sha1": "8c8c02e75780eadfb8944578ddd2196239ca8d44",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/case.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/check.rs",
+          "blob_sha1": "da2a0fbdc8c01f88b9cc2890b771f45102a3c3c3",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/check.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/ctxt.rs",
+          "blob_sha1": "30e1a7236053a51709bd59459e99ef6fb7595317",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/ctxt.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/mod.rs",
+          "blob_sha1": "cd1e8105283a32b7baa529c37037c4b32518f5d7",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/mod.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/name.rs",
+          "blob_sha1": "4c59f9636d32ed090e71e5a7a7358e0417a15069",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/name.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/receiver.rs",
+          "blob_sha1": "ca0d54f635a3d49f3f7725cb3daca52b222c1322",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/receiver.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/respan.rs",
+          "blob_sha1": "dcec7017b3155b6a8314b342b82010d3c005d914",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/respan.rs"
+          ]
+        },
+        {
+          "archive_path": "src/internals/symbol.rs",
+          "blob_sha1": "59ef8de7c48133f14c737839a257ee505f6d9fa7",
+          "matching_upstream_paths": [
+            "serde_derive/src/internals/symbol.rs"
+          ]
+        },
+        {
+          "archive_path": "src/lib.rs",
+          "blob_sha1": "b6cf323946c202674bb235c339da560cb0fb2bc0",
+          "matching_upstream_paths": [
+            "serde_derive/src/lib.rs"
+          ]
+        },
+        {
+          "archive_path": "src/pretend.rs",
+          "blob_sha1": "b6173bb1925443d5e356174fdce314655af2aed6",
+          "matching_upstream_paths": [
+            "serde_derive/src/pretend.rs"
+          ]
+        },
+        {
+          "archive_path": "src/ser.rs",
+          "blob_sha1": "da583f60b5c114452ff0c93d73ec2264435137e8",
+          "matching_upstream_paths": [
+            "serde_derive/src/ser.rs"
+          ]
+        },
+        {
+          "archive_path": "src/this.rs",
+          "blob_sha1": "941cea40c1e3f1f22d6a08ff4ce4d93fc10e5bb3",
+          "matching_upstream_paths": [
+            "serde_derive/src/this.rs"
+          ]
+        }
+      ]
+    }
+  ],
+  "execution_authorized": false
+}

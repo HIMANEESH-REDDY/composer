@@ -1,0 +1,55 @@
+{
+  "source_sha256": "7c4eb82bed2a2fcd094d38355602a67dc6da59780c23ed6303bcc1add9331f7b",
+  "fields": [
+    {
+      "table": "panels",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 60,
+      "end_byte": 62,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "panels",
+      "column": "width",
+      "kind": "integer",
+      "start_byte": 72,
+      "end_byte": 77,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "panels",
+      "column": "height",
+      "kind": "integer",
+      "start_byte": 87,
+      "end_byte": 93,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "computed_evidence": [
+    {
+      "start_byte": 147,
+      "end_byte": 193,
+      "field": {
+        "table": "panels",
+        "name": "area",
+        "left": "width",
+        "operation": "multiply",
+        "right": "height"
+      }
+    }
+  ],
+  "audit": {
+    "r0_36": "supported",
+    "r147_193": "supported",
+    "r194_219": "supported",
+    "r37_95": "supported",
+    "r96_146": "supported"
+  }
+}

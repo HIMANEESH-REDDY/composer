@@ -1,0 +1,1145 @@
+{
+  "base_commit": "6e2cfd3ba5cc1e0b6a9afc77a6d119dad0617c41",
+  "production_routing_changed": false,
+  "upstream_execution_attempted": false,
+  "roman_trial_attempted": false,
+  "fixture_provenance": "unchanged assistant-authored frozen capability cohort, not independently sourced applications",
+  "baseline_full_cohort_verified": 9,
+  "replay_target_pool_hits": 4,
+  "replay_exact_metadata_hits": 3,
+  "targeted_live_verified": 6,
+  "targeted_live_total": 6,
+  "targeted_recovered": [
+    "js-html",
+    "rust-gzip",
+    "go-markdown",
+    "js-camel"
+  ],
+  "targeted_preserved_controls": [
+    "py-yaml",
+    "rust-regex"
+  ],
+  "targeted_initial_pool_hits": [
+    "py-yaml",
+    "js-html",
+    "rust-gzip",
+    "go-markdown",
+    "rust-regex",
+    "js-camel"
+  ],
+  "native_pkg_config": {
+    "libpng": false,
+    "libjpeg": false,
+    "sqlite3": false,
+    "liblzma": false
+  },
+  "docker_backend_available": false,
+  "regression_tests": {
+    "passed": 36,
+    "failed": 0,
+    "ignored": 14
+  },
+  "mocked_health_tests": {
+    "passed": 2,
+    "failed": 0
+  },
+  "orchestration_clippy": "passed",
+  "fmt": "passed",
+  "diff_check": "passed",
+  "prior_ci": {
+    "main_run": 48101609384,
+    "main_conclusion": "success",
+    "bridge_run": 48101609124,
+    "bridge_conclusion": "in_progress_at_check"
+  },
+  "replay": {
+    "base": "6e2cfd3ba5cc1e0b6a9afc77a6d119dad0617c41",
+    "fixture_sha256": "942d3c804ea39a3704917a134fcc55e8f30fb3a7173a68a9a417c3758eec7c24",
+    "baseline_sha256": "f21fe2a587d8491d8396ffb3a64ec74d3606202fb17c2f92dd1be878f1e46714",
+    "elapsed_seconds": 31.84,
+    "cases": [
+      {
+        "id": "rust-sha",
+        "language": "rust",
+        "probes": [],
+        "candidate_identities": [],
+        "target_in_pool": false,
+        "exact_metadata_confirmed": false,
+        "expected": "sha2"
+      },
+      {
+        "id": "js-html",
+        "language": "javascript",
+        "probes": [
+          {
+            "name": "escape-html",
+            "status": "confirmed",
+            "response_sha256": "6aa2d681bd9cedc687533933af22c1204a903d96de414c81a1b346983677e7a8",
+            "actual": "escape-html",
+            "version": "1.0.3",
+            "description": "Escape string for use in HTML"
+          },
+          {
+            "name": "htmlescape",
+            "status": "confirmed",
+            "response_sha256": "335febc05b2fcae50116c0846ca95621b7777f9b7defc065ef21e820d6acfd14",
+            "actual": "htmlescape",
+            "version": "1.1.1",
+            "description": "Properly escape JSON for usage as an object literal inside of a `<script>` tag"
+          },
+          {
+            "name": "sanitization-text",
+            "status": "http_404"
+          },
+          {
+            "name": "textsanitization",
+            "status": "http_404"
+          },
+          {
+            "name": "characters-escape",
+            "status": "http_404"
+          },
+          {
+            "name": "escapecharacters",
+            "status": "http_404"
+          },
+          {
+            "name": "escapehtml",
+            "status": "http_404"
+          }
+        ],
+        "candidate_identities": [
+          "escape-html",
+          "htmlescape"
+        ],
+        "target_in_pool": true,
+        "exact_metadata_confirmed": true,
+        "expected": "escape-html"
+      },
+      {
+        "id": "rust-gzip",
+        "language": "rust",
+        "probes": [
+          {
+            "name": "flate2",
+            "status": "confirmed",
+            "response_sha256": "19aabeca43087f840f5768e0f6bc11299fcf23fa0732ec69c132b42a9373bba3",
+            "actual": "flate2",
+            "version": "1.1.11",
+            "description": "DEFLATE compression and decompression exposed as Read/BufRead/Write streams.\nSupports miniz_oxide and multiple zlib implementations. Supports zlib, gzip,\nand raw deflate streams.\n"
+          },
+          {
+            "name": "decompress-gzip",
+            "status": "http_404"
+          },
+          {
+            "name": "gzipdecompress",
+            "status": "http_404"
+          },
+          {
+            "name": "decode-deflate",
+            "status": "confirmed",
+            "response_sha256": "233f68b41cc551c075cbe8e6ec73c1127873ae4d21efccf34e181459db7b44ee",
+            "actual": "decode-deflate",
+            "version": "0.0.4",
+            "description": "A clean-room, public-domain Deflate decoder, in safe Rust."
+          },
+          {
+            "name": "deflatedecode",
+            "status": "http_404"
+          }
+        ],
+        "candidate_identities": [
+          "flate2",
+          "decode-deflate"
+        ],
+        "target_in_pool": true,
+        "exact_metadata_confirmed": true,
+        "expected": "flate2"
+      },
+      {
+        "id": "go-markdown",
+        "language": "go",
+        "probes": [
+          {
+            "query": "markdown to html",
+            "status": "ok",
+            "response_sha256": "4a251c2ffc2cba9936bb5cd80ffb3bb2a6780be82311d582269cd32bba42ee34",
+            "names": [
+              "github.com/JohannesKaufmann/html-to-markdown",
+              "github.com/thedevsaddam/docgen",
+              "github.com/vdjagilev/nmap-formatter",
+              "github.com/gaowei-space/markdown-blog",
+              "github.com/suntong/html2md",
+              "github.com/calganaygun/MDcat",
+              "github.com/unitedrhino/docling",
+              "github.com/TruthHun/html2md"
+            ]
+          },
+          {
+            "query": "html renderer",
+            "status": "ok",
+            "response_sha256": "dbceb83e070e97ac3f71f9ee6dd2407fbc479b1f9d0ae88356f9b08d17d25a4b",
+            "names": [
+              "github.com/gomarkdown/markdown",
+              "github.com/buildkite/terminal-to-html",
+              "github.com/gaowei-space/markdown-blog",
+              "github.com/gin-contrib/multitemplate",
+              "github.com/thedevsaddam/renderer",
+              "github.com/benoitkugler/webrender",
+              "github.com/donseba/go-form",
+              "github.com/dchenk/go-render-quill"
+            ]
+          },
+          {
+            "query": "go markdown",
+            "status": "ok",
+            "response_sha256": "d94ae4d359bb8d19767b66b3a70ec733cf9dd5617b41dc7bb226dc6e67e2b608",
+            "names": [
+              "github.com/russross/blackfriday",
+              "github.com/yuin/goldmark",
+              "github.com/gomarkdown/markdown",
+              "github.com/88250/lute",
+              "github.com/perber/leafwiki",
+              "github.com/robertkrimen/godocdown",
+              "github.com/ekalinin/github-markdown-toc.go",
+              "github.com/mmarkdown/mmark"
+            ]
+          }
+        ],
+        "candidate_identities": [
+          "github.com/JohannesKaufmann/html-to-markdown",
+          "github.com/thedevsaddam/docgen",
+          "github.com/vdjagilev/nmap-formatter",
+          "github.com/gaowei-space/markdown-blog",
+          "github.com/suntong/html2md",
+          "github.com/calganaygun/MDcat",
+          "github.com/unitedrhino/docling",
+          "github.com/TruthHun/html2md",
+          "github.com/gomarkdown/markdown",
+          "github.com/buildkite/terminal-to-html",
+          "github.com/gaowei-space/markdown-blog",
+          "github.com/gin-contrib/multitemplate",
+          "github.com/thedevsaddam/renderer",
+          "github.com/benoitkugler/webrender",
+          "github.com/donseba/go-form",
+          "github.com/dchenk/go-render-quill",
+          "github.com/russross/blackfriday",
+          "github.com/yuin/goldmark",
+          "github.com/gomarkdown/markdown",
+          "github.com/88250/lute",
+          "github.com/perber/leafwiki",
+          "github.com/robertkrimen/godocdown",
+          "github.com/ekalinin/github-markdown-toc.go",
+          "github.com/mmarkdown/mmark"
+        ],
+        "target_in_pool": true,
+        "exact_metadata_confirmed": false,
+        "expected": "github.com/yuin/goldmark"
+      },
+      {
+        "id": "go-cli",
+        "language": "go",
+        "probes": [
+          {
+            "query": "command line parser",
+            "status": "ok",
+            "response_sha256": "c7950a87de2c8e9c1dc486f9935d69e47bcca1a4095480f555832a69547d889c",
+            "names": [
+              "github.com/alecthomas/kingpin",
+              "github.com/alecthomas/kong",
+              "github.com/jessevdk/go-flags",
+              "github.com/docopt/docopt.go",
+              "github.com/tdewolff/argp",
+              "github.com/mrichman/hargo",
+              "github.com/voxelbrain/goptions",
+              "github.com/hedzr/cmdr"
+            ]
+          },
+          {
+            "query": "subcommand parser",
+            "status": "ok",
+            "response_sha256": "54fd704c298a5b1a8fd579f91fdcc6f7ce01be6ed8dbb1024dedbbaeff605f6f",
+            "names": [
+              "github.com/integrii/flaggy",
+              "github.com/cosiner/flag",
+              "github.com/cattlecloud/babycli",
+              "github.com/shayne/yargs",
+              "github.com/goombaio/cli",
+              "github.com/MJKWoolnough/subcommands",
+              "github.com/youta-t/flarc",
+              "github.com/hautenessa/glarg"
+            ]
+          },
+          {
+            "query": "flag parser",
+            "status": "ok",
+            "response_sha256": "6be19c50b9b11ae1ee70df9f44e8c40de3dc532a1be71e8e281cea3fb93663fe",
+            "names": [
+              "github.com/alecthomas/kingpin",
+              "github.com/jessevdk/go-flags",
+              "github.com/integrii/flaggy",
+              "github.com/gookit/config",
+              "github.com/urfave/sflags",
+              "github.com/cosiner/flag",
+              "github.com/borakasmer/netflix",
+              "github.com/rsc/getopt"
+            ]
+          }
+        ],
+        "candidate_identities": [
+          "github.com/alecthomas/kingpin",
+          "github.com/alecthomas/kong",
+          "github.com/jessevdk/go-flags",
+          "github.com/docopt/docopt.go",
+          "github.com/tdewolff/argp",
+          "github.com/mrichman/hargo",
+          "github.com/voxelbrain/goptions",
+          "github.com/hedzr/cmdr",
+          "github.com/integrii/flaggy",
+          "github.com/cosiner/flag",
+          "github.com/cattlecloud/babycli",
+          "github.com/shayne/yargs",
+          "github.com/goombaio/cli",
+          "github.com/MJKWoolnough/subcommands",
+          "github.com/youta-t/flarc",
+          "github.com/hautenessa/glarg",
+          "github.com/alecthomas/kingpin",
+          "github.com/jessevdk/go-flags",
+          "github.com/integrii/flaggy",
+          "github.com/gookit/config",
+          "github.com/urfave/sflags",
+          "github.com/cosiner/flag",
+          "github.com/borakasmer/netflix",
+          "github.com/rsc/getopt"
+        ],
+        "target_in_pool": false,
+        "exact_metadata_confirmed": false,
+        "expected": "github.com/spf13/cobra"
+      },
+      {
+        "id": "js-camel",
+        "language": "javascript",
+        "probes": [
+          {
+            "name": "conversion-case",
+            "status": "http_404"
+          },
+          {
+            "name": "caseconversion",
+            "status": "http_404"
+          },
+          {
+            "name": "camelcase",
+            "status": "confirmed",
+            "response_sha256": "bdbeedf378353aa5e093735c2279fafadae8d93339649ab33983d68ee0f46fd0",
+            "actual": "camelcase",
+            "version": "10.0.0",
+            "description": "Convert a dash/dot/underscore/space separated string to camelCase or PascalCase: `foo-bar` \u2192 `fooBar`"
+          },
+          {
+            "name": "case-camel",
+            "status": "http_404"
+          }
+        ],
+        "candidate_identities": [
+          "camelcase"
+        ],
+        "target_in_pool": true,
+        "exact_metadata_confirmed": true,
+        "expected": "camelcase"
+      },
+      {
+        "id": "go-validate",
+        "language": "go",
+        "probes": [
+          {
+            "query": "email validator",
+            "status": "ok",
+            "response_sha256": "f9482155a6ddc70f6c1375b6200a7bb08cdad1cd3016ee5923110cd25eef50a5",
+            "names": [
+              "github.com/badoux/checkmail",
+              "github.com/truemail-rb/truemail-go",
+              "github.com/soulteary/owlmail",
+              "github.com/stefanpejcic/EmailFilter",
+              "github.com/smancke/mailck",
+              "github.com/goware/emailx",
+              "github.com/mcnijman/go-emailaddress",
+              "github.com/PHD59fr/Netflix-HouseHold-AutoValidator"
+            ]
+          },
+          {
+            "query": "syntax check",
+            "status": "ok",
+            "response_sha256": "1f5b8a62f41972fd805e0db1e60819fa39cbe9467112af3aa40b5f27a4abd6de",
+            "names": [
+              "github.com/zeeshanahmad0201/email_verification_tool",
+              "github.com/Swif7ify/Obelisk-CLI",
+              "github.com/tehsphinx/astrav",
+              "github.com/Hrid-a/mailgo",
+              "github.com/Veri5ied/mailnull",
+              "github.com/mikogs/octo-linter",
+              "github.com/clintjedwards/avail",
+              "github.com/pschlump/check-json-syntax"
+            ]
+          },
+          {
+            "query": "regex validation",
+            "status": "ok",
+            "response_sha256": "ff29887022ea32bc87617efd7bafe5056f96d5e61aea4c756e5bcfbee3be9b10",
+            "names": [
+              "github.com/truemail-rb/truemail-go",
+              "github.com/fwhezfwhez/SuperChecker",
+              "github.com/fzerorubigd/emailvalidator",
+              "github.com/lukaszraczylo/filepuff-mcp",
+              "github.com/paha/github-action-go",
+              "github.com/ItsWanheda/Bitcoin-Clipper",
+              "github.com/ArtARTs36/regexlint",
+              "github.com/sodri126/go-validation-password"
+            ]
+          }
+        ],
+        "candidate_identities": [
+          "github.com/badoux/checkmail",
+          "github.com/truemail-rb/truemail-go",
+          "github.com/soulteary/owlmail",
+          "github.com/stefanpejcic/EmailFilter",
+          "github.com/smancke/mailck",
+          "github.com/goware/emailx",
+          "github.com/mcnijman/go-emailaddress",
+          "github.com/PHD59fr/Netflix-HouseHold-AutoValidator",
+          "github.com/zeeshanahmad0201/email_verification_tool",
+          "github.com/Swif7ify/Obelisk-CLI",
+          "github.com/tehsphinx/astrav",
+          "github.com/Hrid-a/mailgo",
+          "github.com/Veri5ied/mailnull",
+          "github.com/mikogs/octo-linter",
+          "github.com/clintjedwards/avail",
+          "github.com/pschlump/check-json-syntax",
+          "github.com/truemail-rb/truemail-go",
+          "github.com/fwhezfwhez/SuperChecker",
+          "github.com/fzerorubigd/emailvalidator",
+          "github.com/lukaszraczylo/filepuff-mcp",
+          "github.com/paha/github-action-go",
+          "github.com/ItsWanheda/Bitcoin-Clipper",
+          "github.com/ArtARTs36/regexlint",
+          "github.com/sodri126/go-validation-password"
+        ],
+        "target_in_pool": false,
+        "exact_metadata_confirmed": false,
+        "expected": "github.com/asaskevich/govalidator"
+      }
+    ]
+  },
+  "targeted_live_round": {
+    "fixture_sha256": "942d3c804ea39a3704917a134fcc55e8f30fb3a7173a68a9a417c3758eec7c24",
+    "executable_sha256": "eae53d9339c7b2f91fbb191397699dbee3475e831fdd013f2a2e9f07d535c83b",
+    "model": "gemma3:4b",
+    "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "method": "variants",
+    "round": 1,
+    "total": 6,
+    "case_timeout_seconds": 60,
+    "budget_seconds": 360,
+    "cases": [
+      {
+        "id": "py-yaml",
+        "language": "python",
+        "expected": "pyyaml",
+        "status": "passed",
+        "exit_code": 0,
+        "elapsed_seconds": 25.16,
+        "events": [
+          {
+            "event": "BENCH_TRACE",
+            "id": "py-yaml",
+            "method": "context",
+            "operation": "complete_stage_context",
+            "terms": [
+              "yaml-parser",
+              "nested-data",
+              "config-loader"
+            ]
+          },
+          {
+            "event": "BENCH_HYPOTHESES",
+            "id": "py-yaml",
+            "metadata": [
+              {
+                "name": "pyyaml",
+                "status": "confirmed",
+                "version": "6.0.4"
+              }
+            ],
+            "names": [
+              "pyyaml"
+            ]
+          },
+          {
+            "event": "BENCH_VARIANTS",
+            "id": "py-yaml",
+            "metadata": [
+              {
+                "name": "parser-yaml",
+                "status": "not_found"
+              },
+              {
+                "name": "yamlparser",
+                "status": "confirmed",
+                "version": "0.2.3"
+              },
+              {
+                "name": "data-nested",
+                "status": "not_found"
+              },
+              {
+                "name": "nesteddata",
+                "status": "not_found"
+              },
+              {
+                "name": "loader-config",
+                "status": "not_found"
+              },
+              {
+                "name": "configloader",
+                "status": "confirmed",
+                "version": "1.0.1"
+              }
+            ],
+            "probes": [
+              "parser-yaml",
+              "yamlparser",
+              "data-nested",
+              "nesteddata",
+              "loader-config",
+              "configloader"
+            ]
+          },
+          {
+            "event": "BENCH_POOL",
+            "id": "py-yaml",
+            "names": [
+              "pyyaml",
+              "yamlparser",
+              "configloader",
+              "config-loader",
+              "parser",
+              "nested",
+              "data",
+              "config",
+              "loader",
+              "stage"
+            ]
+          },
+          {
+            "event": "BENCH_BATCH",
+            "id": "py-yaml",
+            "names": [
+              "pyyaml",
+              "yamlparser",
+              "nested"
+            ]
+          },
+          {
+            "event": "BENCH_RESULT",
+            "error": null,
+            "expected": "pyyaml",
+            "id": "py-yaml",
+            "language": "python",
+            "metadata_confirmed": true,
+            "native_advisory_only": false,
+            "passed": true,
+            "selected": true
+          }
+        ],
+        "log_sha256": "45c2bee4f1ee00f1fde4d2cecbd2ab1137c7588488df02b19912196270b9387e"
+      },
+      {
+        "id": "js-html",
+        "language": "javascript",
+        "expected": "escape-html",
+        "status": "passed",
+        "exit_code": 0,
+        "elapsed_seconds": 19.17,
+        "events": [
+          {
+            "event": "BENCH_TRACE",
+            "id": "js-html",
+            "method": "context",
+            "operation": "complete_stage_context",
+            "terms": [
+              "html-escape",
+              "text-sanitization",
+              "escape-characters"
+            ]
+          },
+          {
+            "event": "BENCH_HYPOTHESES",
+            "id": "js-html",
+            "metadata": [
+              {
+                "name": "dompurify",
+                "status": "confirmed",
+                "version": "3.5.1"
+              }
+            ],
+            "names": [
+              "dompurify"
+            ]
+          },
+          {
+            "event": "BENCH_VARIANTS",
+            "id": "js-html",
+            "metadata": [
+              {
+                "name": "escape-html",
+                "status": "confirmed",
+                "version": "1.0.3"
+              },
+              {
+                "name": "htmlescape",
+                "status": "confirmed",
+                "version": "1.1.1"
+              },
+              {
+                "name": "sanitization-text",
+                "status": "not_found"
+              },
+              {
+                "name": "textsanitization",
+                "status": "not_found"
+              },
+              {
+                "name": "characters-escape",
+                "status": "not_found"
+              },
+              {
+                "name": "escapecharacters",
+                "status": "not_found"
+              },
+              {
+                "name": "escapehtml",
+                "status": "not_found"
+              }
+            ],
+            "probes": [
+              "escape-html",
+              "htmlescape",
+              "sanitization-text",
+              "textsanitization",
+              "characters-escape",
+              "escapecharacters",
+              "escapehtml"
+            ]
+          },
+          {
+            "event": "BENCH_POOL",
+            "id": "js-html",
+            "names": [
+              "dompurify",
+              "escape-html",
+              "htmlescape",
+              "html-escape",
+              "html",
+              "is-html",
+              "escape",
+              "text",
+              "sanitization",
+              "characters",
+              "escape-html-template-tag",
+              "fast-escape-html",
+              "special-html",
+              "vue-html-secure",
+              "standard-html-escaper",
+              "ultrahtml"
+            ]
+          },
+          {
+            "event": "BENCH_BATCH",
+            "id": "js-html",
+            "names": [
+              "dompurify",
+              "escape-html",
+              "standard-html-escaper"
+            ]
+          },
+          {
+            "event": "BENCH_RESULT",
+            "error": null,
+            "expected": "escape-html",
+            "id": "js-html",
+            "language": "javascript",
+            "metadata_confirmed": true,
+            "native_advisory_only": false,
+            "passed": true,
+            "selected": true
+          }
+        ],
+        "log_sha256": "b368007a369a7d0238cdffa4b7038b0925d9f05ff1930ac7d613d80f753af991"
+      },
+      {
+        "id": "rust-gzip",
+        "language": "rust",
+        "expected": "flate2",
+        "status": "passed",
+        "exit_code": 0,
+        "elapsed_seconds": 23.62,
+        "events": [
+          {
+            "event": "BENCH_TRACE",
+            "id": "rust-gzip",
+            "method": "context",
+            "operation": "complete_stage_context",
+            "terms": [
+              "gzip-decompress",
+              "gziptool",
+              "deflate-decode"
+            ]
+          },
+          {
+            "event": "BENCH_HYPOTHESES",
+            "id": "rust-gzip",
+            "metadata": [
+              {
+                "name": "rust-flate2",
+                "status": "not_found"
+              }
+            ],
+            "names": [
+              "rust-flate2"
+            ]
+          },
+          {
+            "event": "BENCH_VARIANTS",
+            "id": "rust-gzip",
+            "metadata": [
+              {
+                "name": "flate2",
+                "status": "confirmed",
+                "version": "1.1.11"
+              },
+              {
+                "name": "decompress-gzip",
+                "status": "not_found"
+              },
+              {
+                "name": "gzipdecompress",
+                "status": "not_found"
+              },
+              {
+                "name": "decode-deflate",
+                "status": "confirmed",
+                "version": "0.0.4"
+              },
+              {
+                "name": "deflatedecode",
+                "status": "not_found"
+              }
+            ],
+            "probes": [
+              "flate2",
+              "decompress-gzip",
+              "gzipdecompress",
+              "decode-deflate",
+              "deflatedecode"
+            ]
+          },
+          {
+            "event": "BENCH_POOL",
+            "id": "rust-gzip",
+            "names": [
+              "flate2",
+              "decode-deflate",
+              "gzip",
+              "decompress",
+              "deflate",
+              "decode",
+              "stage",
+              "faucet-source-rest",
+              "faucet-source-xml",
+              "ytsaurus-client",
+              "ams-jobb-mcp",
+              "seqlint"
+            ]
+          },
+          {
+            "event": "BENCH_BATCH",
+            "id": "rust-gzip",
+            "names": [
+              "flate2",
+              "gzip",
+              "deflate"
+            ]
+          },
+          {
+            "event": "BENCH_RESULT",
+            "error": null,
+            "expected": "flate2",
+            "id": "rust-gzip",
+            "language": "rust",
+            "metadata_confirmed": true,
+            "native_advisory_only": false,
+            "passed": true,
+            "selected": true
+          }
+        ],
+        "log_sha256": "e2b7363345adcc895827a7af8f50fc6387fca2f4eb89d8e45e709aba44a163b1"
+      },
+      {
+        "id": "go-markdown",
+        "language": "go",
+        "expected": "github.com/yuin/goldmark",
+        "status": "passed",
+        "exit_code": 0,
+        "elapsed_seconds": 16.66,
+        "events": [
+          {
+            "event": "BENCH_TRACE",
+            "id": "go-markdown",
+            "method": "context",
+            "operation": "complete_stage_context",
+            "terms": [
+              "markdown-to-html",
+              "html-renderer",
+              "go-markdown"
+            ]
+          },
+          {
+            "event": "BENCH_HYPOTHESES",
+            "id": "go-markdown",
+            "metadata": [
+              {
+                "name": "github.com/gophr/markdown",
+                "status": "not_found"
+              }
+            ],
+            "names": [
+              "github.com/gophr/markdown"
+            ]
+          },
+          {
+            "event": "BENCH_DESCRIPTIVE_GO",
+            "id": "go-markdown",
+            "queries": [
+              {
+                "names": [
+                  "github.com/thedevsaddam/docgen",
+                  "github.com/vdjagilev/nmap-formatter",
+                  "github.com/gaowei-space/markdown-blog",
+                  "github.com/suntong/html2md",
+                  "github.com/unitedrhino/docling"
+                ],
+                "query": "markdown to html",
+                "status": "ok"
+              },
+              {
+                "names": [
+                  "github.com/gomarkdown/markdown",
+                  "github.com/buildkite/terminal-to-html",
+                  "github.com/gaowei-space/markdown-blog",
+                  "github.com/gin-contrib/multitemplate",
+                  "github.com/thedevsaddam/renderer",
+                  "github.com/benoitkugler/webrender",
+                  "github.com/donseba/go-form",
+                  "github.com/dchenk/go-render-quill"
+                ],
+                "query": "html renderer",
+                "status": "ok"
+              },
+              {
+                "names": [
+                  "github.com/russross/blackfriday",
+                  "github.com/yuin/goldmark",
+                  "github.com/gomarkdown/markdown",
+                  "github.com/88250/lute",
+                  "github.com/perber/leafwiki",
+                  "github.com/robertkrimen/godocdown",
+                  "github.com/mmarkdown/mmark"
+                ],
+                "query": "go markdown",
+                "status": "ok"
+              }
+            ]
+          },
+          {
+            "event": "BENCH_POOL",
+            "id": "go-markdown",
+            "names": [
+              "github.com/thedevsaddam/docgen",
+              "github.com/gomarkdown/markdown",
+              "github.com/russross/blackfriday",
+              "github.com/vdjagilev/nmap-formatter",
+              "github.com/buildkite/terminal-to-html",
+              "github.com/yuin/goldmark",
+              "github.com/gaowei-space/markdown-blog",
+              "github.com/gin-contrib/multitemplate",
+              "github.com/yusukebe/gh-markdown-preview",
+              "github.com/antchfx/htmlquery",
+              "github.com/jaytaylor/html2text",
+              "github.com/grafana/grafana-image-renderer",
+              "github.com/thedevsaddam/renderer",
+              "github.com/reka-ai/cs2-dem-renderer"
+            ]
+          },
+          {
+            "event": "BENCH_BATCH",
+            "id": "go-markdown",
+            "names": [
+              "github.com/gomarkdown/markdown",
+              "github.com/russross/blackfriday",
+              "github.com/buildkite/terminal-to-html"
+            ]
+          },
+          {
+            "event": "BENCH_BATCH",
+            "id": "go-markdown",
+            "names": [
+              "github.com/thedevsaddam/docgen",
+              "github.com/yuin/goldmark",
+              "github.com/grafana/grafana-image-renderer"
+            ]
+          },
+          {
+            "event": "BENCH_RESULT",
+            "error": null,
+            "expected": "github.com/yuin/goldmark",
+            "id": "go-markdown",
+            "language": "go",
+            "metadata_confirmed": true,
+            "native_advisory_only": false,
+            "passed": true,
+            "selected": true
+          }
+        ],
+        "log_sha256": "90f4eb1bc59aaaa225a96a36874bb2f889a2595bef802026062e70d51d471a5a"
+      },
+      {
+        "id": "rust-regex",
+        "language": "rust",
+        "expected": "regex",
+        "status": "passed",
+        "exit_code": 0,
+        "elapsed_seconds": 23.5,
+        "events": [
+          {
+            "event": "BENCH_TRACE",
+            "id": "rust-regex",
+            "method": "context",
+            "operation": "complete_stage_context",
+            "terms": [
+              "regex-matching",
+              "substring-search",
+              "pattern-matching"
+            ]
+          },
+          {
+            "event": "BENCH_HYPOTHESES",
+            "id": "rust-regex",
+            "metadata": [
+              {
+                "name": "regex",
+                "status": "confirmed",
+                "version": "1.13.2"
+              }
+            ],
+            "names": [
+              "regex"
+            ]
+          },
+          {
+            "event": "BENCH_VARIANTS",
+            "id": "rust-regex",
+            "metadata": [
+              {
+                "name": "matching-regex",
+                "status": "not_found"
+              },
+              {
+                "name": "regexmatching",
+                "status": "not_found"
+              },
+              {
+                "name": "search-substring",
+                "status": "not_found"
+              },
+              {
+                "name": "substringsearch",
+                "status": "not_found"
+              },
+              {
+                "name": "matching-pattern",
+                "status": "not_found"
+              },
+              {
+                "name": "patternmatching",
+                "status": "not_found"
+              }
+            ],
+            "probes": [
+              "matching-regex",
+              "regexmatching",
+              "search-substring",
+              "substringsearch",
+              "matching-pattern",
+              "patternmatching"
+            ]
+          },
+          {
+            "event": "BENCH_POOL",
+            "id": "rust-regex",
+            "names": [
+              "regex",
+              "pattern-matching",
+              "substring",
+              "pattern",
+              "stage",
+              "limiteron",
+              "twoway",
+              "globcmp-lib",
+              "dtool",
+              "subslice",
+              "globcmp",
+              "easy-install",
+              "tix-tracker",
+              "pyglobcmp",
+              "mdquiz",
+              "rustdocs-mcp"
+            ]
+          },
+          {
+            "event": "BENCH_BATCH",
+            "id": "rust-regex",
+            "names": [
+              "regex",
+              "twoway",
+              "pattern-matching"
+            ]
+          },
+          {
+            "event": "BENCH_RESULT",
+            "error": null,
+            "expected": "regex",
+            "id": "rust-regex",
+            "language": "rust",
+            "metadata_confirmed": true,
+            "native_advisory_only": false,
+            "passed": true,
+            "selected": true
+          }
+        ],
+        "log_sha256": "0e084f6e6ecde59f55e55db3ac4b6557a546325b0d7e0bef11ac8e6e3a12c372"
+      },
+      {
+        "id": "js-camel",
+        "language": "javascript",
+        "expected": "camelcase",
+        "status": "passed",
+        "exit_code": 0,
+        "elapsed_seconds": 16.76,
+        "events": [
+          {
+            "event": "BENCH_TRACE",
+            "id": "js-camel",
+            "method": "context",
+            "operation": "complete_stage_context",
+            "terms": [
+              "phrase-to-camel",
+              "case-conversion",
+              "separator-to-camel"
+            ]
+          },
+          {
+            "event": "BENCH_HYPOTHESES",
+            "id": "js-camel",
+            "metadata": [
+              {
+                "name": "stringcase",
+                "status": "confirmed",
+                "version": "4.3.1"
+              }
+            ],
+            "names": [
+              "stringcase"
+            ]
+          },
+          {
+            "event": "BENCH_VARIANTS",
+            "id": "js-camel",
+            "metadata": [
+              {
+                "name": "conversion-case",
+                "status": "not_found"
+              },
+              {
+                "name": "caseconversion",
+                "status": "not_found"
+              },
+              {
+                "name": "camelcase",
+                "status": "confirmed",
+                "version": "10.0.0"
+              },
+              {
+                "name": "case-camel",
+                "status": "not_found"
+              }
+            ],
+            "probes": [
+              "conversion-case",
+              "caseconversion",
+              "camelcase",
+              "case-camel"
+            ]
+          },
+          {
+            "event": "BENCH_POOL",
+            "id": "js-camel",
+            "names": [
+              "stringcase",
+              "camelcase",
+              "phrase",
+              "camel",
+              "case",
+              "conversion",
+              "separator",
+              "jss-plugin-camel-case",
+              "to-camel-case",
+              "just-camel-case",
+              "dom-css",
+              "text-camel-case",
+              "change-case-all",
+              "prefix-style",
+              "camelize-ts",
+              "to-case"
+            ]
+          },
+          {
+            "event": "BENCH_BATCH",
+            "id": "js-camel",
+            "names": [
+              "camelcase",
+              "to-camel-case",
+              "text-camel-case"
+            ]
+          },
+          {
+            "event": "BENCH_RESULT",
+            "error": null,
+            "expected": "camelcase",
+            "id": "js-camel",
+            "language": "javascript",
+            "metadata_confirmed": true,
+            "native_advisory_only": false,
+            "passed": true,
+            "selected": true
+          }
+        ],
+        "log_sha256": "875151bdafc9fac262428c09b686a84b87b373f613ea6c2ba29603a0a4522089"
+      }
+    ],
+    "upstream_execution_attempted": false,
+    "elapsed_seconds": 125.34,
+    "completed": 6,
+    "verified": 6
+  }
+}

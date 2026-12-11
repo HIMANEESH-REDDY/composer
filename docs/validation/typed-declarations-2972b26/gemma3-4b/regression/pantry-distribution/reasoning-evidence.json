@@ -1,0 +1,95 @@
+{
+  "source_sha256": "80cc7a4bf99a7494ac18eee3128de1051f4d3571e5b8354e27b1531968e8cc79",
+  "fields": [
+    {
+      "table": "households",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 90,
+      "end_byte": 92,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "households",
+      "column": "name",
+      "kind": "text",
+      "start_byte": 99,
+      "end_byte": 103,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "parcels",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 123,
+      "end_byte": 125,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "parcels",
+      "column": "description",
+      "kind": "text",
+      "start_byte": 132,
+      "end_byte": 143,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "distributions",
+      "column": "id",
+      "kind": "integer",
+      "start_byte": 173,
+      "end_byte": 175,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    },
+    {
+      "table": "distributions",
+      "column": "household_id",
+      "kind": "integer",
+      "start_byte": 177,
+      "end_byte": 189,
+      "reference": "households",
+      "reference_start": 204,
+      "reference_end": 253
+    },
+    {
+      "table": "distributions",
+      "column": "parcel_id",
+      "kind": "integer",
+      "start_byte": 194,
+      "end_byte": 203,
+      "reference": "parcels",
+      "reference_start": 204,
+      "reference_end": 253
+    },
+    {
+      "table": "distributions",
+      "column": "status",
+      "kind": "text",
+      "start_byte": 260,
+      "end_byte": 266,
+      "reference": null,
+      "reference_start": null,
+      "reference_end": null
+    }
+  ],
+  "audit": {
+    "r0_51": "supported",
+    "r269_358": "supported",
+    "r359_422": "supported",
+    "r423_509": "supported",
+    "r510_645": "supported",
+    "r52_268": "supported",
+    "r646_703": "supported",
+    "r704_740": "supported"
+  }
+}

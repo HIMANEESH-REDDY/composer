@@ -1,0 +1,13 @@
+{
+  "scope": "owner-authorized isolated candidate qualification only",
+  "decision": "authorize-one-qualification-run",
+  "owner": "Repository owner (current chat user)",
+  "date": "2026-12-07",
+  "commit": "fe6644a2a2471f6b9860b49f38e35f85c95bb6a6",
+  "packet_sha256": "fa049d058f1079a472c48b44766f05ec0576fa8439abf8ca33131012d2473bec",
+  "evidence": "I authorize one isolated behavioral qualification run of the exact reviewed sources, wrappers, fixtures and pinned Docker images specified in Composer commit fe6644a and authorization packet SHA256 fa049d058f1079a472c48b44766f05ec0576fa8439abf8ca33131012d2473bec. No autonomous construction, additional attempts or production deployment authorized.",
+  "qualification_runs": 1,
+  "construction_attempts": 0,
+  "production_deployment": false,
+  "independent_release_certified": false
+}

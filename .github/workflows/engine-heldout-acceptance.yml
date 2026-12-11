@@ -1,0 +1,29 @@
+name: Held-out requirements-driven upstream construction
+on:
+  push:
+    branches: [p0-engine-acceptance]
+    paths:
+      - 'tests/engine_heldout_cases.py'
+      - 'tests/test_engine_heldout.py'
+      - '.github/workflows/engine-heldout-acceptance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  heldout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Build engine and provision pinned workers
+        run: |
+          bash scripts/smoke-composer-engine.sh composer-engine:acceptance
+          bash scripts/prefetch-pinned-rust-verifier.sh
+      - name: Discover three previously untested application specifications
+        run: |
+          set -o pipefail
+          bash scripts/accept-composer-engine-model.sh composer-engine:acceptance heldout | tee "$RUNNER_TEMP/heldout.log"
+      - name: Assemble and independently execute every case inside engine
+        run: bash scripts/accept-composer-engine-assembly.sh "$RUNNER_TEMP/heldout.log" heldout

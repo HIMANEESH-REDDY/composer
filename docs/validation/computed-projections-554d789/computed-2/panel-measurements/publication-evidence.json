@@ -1,0 +1,17 @@
+{
+  "http_cases_passed": 20,
+  "all_crud_routes_exercised": true,
+  "independent_database_rows_checked": true,
+  "scope": "bounded loopback relational HTTP acceptance, not production readiness",
+  "source_sha256": {
+    "client.mts": "755c3defccaf4848b37b58cb53b5bb2f2f158db28ee67d6feb3dd9daefd868e4",
+    "index.html": "483119d37b0830a7d736ca32e9b481aa078cbb18793a9261014a34dadc0f8472",
+    "openapi.json": "8c0a6b006afed2e5808bd1f9e0e1ec15dcdeebf95240378b6d1651d4cbf45c88",
+    "schema.json": "ee5918bbaa8ee75b1325f732be606188790259d3190a88c004bd37e5cd2da843",
+    "schema.sql": "700b0419bd1a3e587a6062d488e89bdb619eacd0e8430fb0770ee87e8387346d",
+    "server.py": "33c6d6a8fc46458c9b4dd9e963e4bec938e58d64de39f80030c818657024b679",
+    "ui.js": "55bde651eca078d5791b38094ba2dd0ba19bdb473fc89598f75daebe86ec5af9"
+  },
+  "model_sha256": "ee5918bbaa8ee75b1325f732be606188790259d3190a88c004bd37e5cd2da843",
+  "acceptance_sha256": "cae60af29ba58e9db66509c97341d2b045fce0bdf0e605559d785dc0b117e635"
+}

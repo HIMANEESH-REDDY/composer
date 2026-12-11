@@ -1,0 +1,72 @@
+{
+  "atoms": {
+    "source": "Build a tool stock ledger. Manage tools, each with an integer id, text label and integer quantity. Staff can create, retrieve by id, update and remove tools. Quantity must be nonnegative. Staff can filter tools by exact quantity. Call the resource tools. No other features are required.",
+    "source_sha256": "62d4514f76549b489aee3115db52b5cfa387e0f8e40a4c25c9fe895e73175b61",
+    "atoms": [
+      {
+        "kind": "functional",
+        "start_byte": 0,
+        "end_byte": 26,
+        "text": "Build a tool stock ledger."
+      },
+      {
+        "kind": "dependency",
+        "start_byte": 27,
+        "end_byte": 98,
+        "text": "Manage tools, each with an integer id, text label and integer quantity."
+      },
+      {
+        "kind": "dependency",
+        "start_byte": 99,
+        "end_byte": 157,
+        "text": "Staff can create, retrieve by id, update and remove tools."
+      },
+      {
+        "kind": "constraint",
+        "start_byte": 158,
+        "end_byte": 187,
+        "text": "Quantity must be nonnegative."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 188,
+        "end_byte": 229,
+        "text": "Staff can filter tools by exact quantity."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 230,
+        "end_byte": 254,
+        "text": "Call the resource tools."
+      },
+      {
+        "kind": "optional",
+        "start_byte": 255,
+        "end_byte": 286,
+        "text": "No other features are required."
+      }
+    ],
+    "independently_verified": false,
+    "execution_authorized": false
+  },
+  "capability_matches": {
+    "r0_26": "built_in",
+    "r158_187": "built_in",
+    "r188_229": "built_in",
+    "r230_254": "built_in",
+    "r255_286": "optional",
+    "r27_98": "built_in",
+    "r99_157": "built_in"
+  },
+  "coverage": {
+    "r0_26": "covered",
+    "r158_187": "covered",
+    "r188_229": "covered",
+    "r230_254": "covered",
+    "r255_286": "not_required",
+    "r27_98": "covered",
+    "r99_157": "covered"
+  },
+  "relationship_candidates": [],
+  "relationship_decisions": {}
+}

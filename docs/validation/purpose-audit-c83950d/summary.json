@@ -1,0 +1,8 @@
+{
+  "model": "gemma3:4b",
+  "published": 7,
+  "trials": 7,
+  "verified_http_cases": 106,
+  "sum_application_seconds": 74.51,
+  "negative_control_rejected": true
+}

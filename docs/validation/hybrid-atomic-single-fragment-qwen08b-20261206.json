@@ -1,0 +1,1253 @@
+{
+  "scope": "advisory hybrid decomposition; not application construction acceptance",
+  "model": "qwen3.5:0.8b",
+  "binary_sha256": "d682e5c053492083c18eb7aa1243a4071ae80e06d083ed72495d8b1d2bfebd85",
+  "groups": {
+    "baseline": {
+      "passed": 1,
+      "total": 3,
+      "correct_atoms": 16,
+      "expected_atoms": 19
+    },
+    "prior_holdout": {
+      "passed": 1,
+      "total": 3,
+      "correct_atoms": 16,
+      "expected_atoms": 21
+    },
+    "fresh": {
+      "passed": 0,
+      "total": 3,
+      "correct_atoms": 17,
+      "expected_atoms": 22
+    }
+  },
+  "observations": [
+    {
+      "id": "ceramic-workshop",
+      "expected": [
+        [
+          "functional",
+          "register clay batches"
+        ],
+        [
+          "functional",
+          "schedule kiln firings"
+        ],
+        [
+          "dependency",
+          "depends on the batch registry"
+        ],
+        [
+          "constraint",
+          "90 days"
+        ],
+        [
+          "exclusion",
+          "Never publish customer addresses"
+        ],
+        [
+          "optional",
+          "SMS alerts are optional"
+        ]
+      ],
+      "source": "Potters register clay batches and schedule kiln firings. The firing scheduler depends on the batch registry. Keep firing logs for 90 days. Never publish customer addresses. SMS alerts are optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Potters register clay batches and schedule kiln firings. The firing scheduler depends on the batch registry. Keep firing logs for 90 days. Never publish customer addresses. SMS alerts are optional.",
+        "source_sha256": "25b8237768bc27615f11fcdb6d619949db048d4cd5638d16119c3b488ec97f33",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 29,
+            "text": "Potters register clay batches"
+          },
+          {
+            "kind": "context",
+            "start_byte": 30,
+            "end_byte": 56,
+            "text": "and schedule kiln firings."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 57,
+            "end_byte": 108,
+            "text": "The firing scheduler depends on the batch registry."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 109,
+            "end_byte": 138,
+            "text": "Keep firing logs for 90 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 139,
+            "end_byte": 172,
+            "text": "Never publish customer addresses."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 173,
+            "end_byte": 197,
+            "text": "SMS alerts are optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "register clay batches",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "schedule kiln firings",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the batch registry",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "90 days",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never publish customer addresses",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "SMS alerts are optional",
+          "indices": [
+            5
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 5,
+      "passed": false,
+      "elapsed_seconds": 27.672,
+      "group": "baseline"
+    },
+    {
+      "id": "seed-library",
+      "expected": [
+        [
+          "functional",
+          "search seed varieties"
+        ],
+        [
+          "functional",
+          "reserve packets"
+        ],
+        [
+          "functional",
+          "approve reservations"
+        ],
+        [
+          "functional",
+          "record returns"
+        ],
+        [
+          "constraint",
+          "12 months"
+        ],
+        [
+          "exclusion",
+          "Do not collect payment details"
+        ],
+        [
+          "optional",
+          "An email reminder is optional"
+        ]
+      ],
+      "source": "Members search seed varieties and reserve packets. Staff approve reservations and record returns. Retain records for 12 months. Do not collect payment details. An email reminder is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Members search seed varieties and reserve packets. Staff approve reservations and record returns. Retain records for 12 months. Do not collect payment details. An email reminder is optional.",
+        "source_sha256": "569a14384f6d988cd3a26dd1100f07da2fb9d8325aff5da16511dd36bb73a71b",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 29,
+            "text": "Members search seed varieties"
+          },
+          {
+            "kind": "context",
+            "start_byte": 30,
+            "end_byte": 50,
+            "text": "and reserve packets."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 51,
+            "end_byte": 77,
+            "text": "Staff approve reservations"
+          },
+          {
+            "kind": "context",
+            "start_byte": 78,
+            "end_byte": 97,
+            "text": "and record returns."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 98,
+            "end_byte": 127,
+            "text": "Retain records for 12 months."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 128,
+            "end_byte": 159,
+            "text": "Do not collect payment details."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 160,
+            "end_byte": 190,
+            "text": "An email reminder is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "search seed varieties",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "reserve packets",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "approve reservations",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "record returns",
+          "indices": []
+        },
+        {
+          "kind": "constraint",
+          "anchor": "12 months",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Do not collect payment details",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "An email reminder is optional",
+          "indices": [
+            6
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 5,
+      "passed": false,
+      "elapsed_seconds": 34.625,
+      "group": "baseline"
+    },
+    {
+      "id": "acoustic-survey",
+      "expected": [
+        [
+          "functional",
+          "import recordings"
+        ],
+        [
+          "functional",
+          "annotate intervals"
+        ],
+        [
+          "dependency",
+          "depends on the recording index"
+        ],
+        [
+          "constraint",
+          "20 MB"
+        ],
+        [
+          "exclusion",
+          "Never transmit raw recordings"
+        ],
+        [
+          "optional",
+          "A map preview is optional"
+        ]
+      ],
+      "source": "Researchers import recordings and annotate intervals. The annotation exporter depends on the recording index. Export files must be smaller than 20 MB. Never transmit raw recordings. A map preview is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Researchers import recordings and annotate intervals. The annotation exporter depends on the recording index. Export files must be smaller than 20 MB. Never transmit raw recordings. A map preview is optional.",
+        "source_sha256": "774eabaec0b6888503526ae3010ed5a656980797410349f49acd6e0c7c96724f",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 29,
+            "text": "Researchers import recordings"
+          },
+          {
+            "kind": "functional",
+            "start_byte": 30,
+            "end_byte": 53,
+            "text": "and annotate intervals."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 54,
+            "end_byte": 109,
+            "text": "The annotation exporter depends on the recording index."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 110,
+            "end_byte": 150,
+            "text": "Export files must be smaller than 20 MB."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 151,
+            "end_byte": 181,
+            "text": "Never transmit raw recordings."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 182,
+            "end_byte": 208,
+            "text": "A map preview is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "import recordings",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "annotate intervals",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the recording index",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "20 MB",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never transmit raw recordings",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A map preview is optional",
+          "indices": [
+            5
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 6,
+      "passed": true,
+      "elapsed_seconds": 16.86,
+      "group": "baseline"
+    },
+    {
+      "id": "museum-loan",
+      "expected": [
+        [
+          "functional",
+          "register artifacts"
+        ],
+        [
+          "functional",
+          "approve loans"
+        ],
+        [
+          "dependency",
+          "depends on the artifact registry"
+        ],
+        [
+          "constraint",
+          "within 24 hours"
+        ],
+        [
+          "exclusion",
+          "Never disclose lender addresses or share private notes"
+        ],
+        [
+          "optional",
+          "A gallery map is optional"
+        ]
+      ],
+      "source": "Curators register artifacts and approve loans. The loan tracker depends on the artifact registry. Return notifications must arrive within 24 hours. Never disclose lender addresses or share private notes. A gallery map is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Curators register artifacts and approve loans. The loan tracker depends on the artifact registry. Return notifications must arrive within 24 hours. Never disclose lender addresses or share private notes. A gallery map is optional.",
+        "source_sha256": "1006e347472548a96474da39f02461d8b9bc4bdfe64c2d8becf2c67c45f8239d",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 27,
+            "text": "Curators register artifacts"
+          },
+          {
+            "kind": "functional",
+            "start_byte": 28,
+            "end_byte": 46,
+            "text": "and approve loans."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 47,
+            "end_byte": 97,
+            "text": "The loan tracker depends on the artifact registry."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 98,
+            "end_byte": 147,
+            "text": "Return notifications must arrive within 24 hours."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 148,
+            "end_byte": 203,
+            "text": "Never disclose lender addresses or share private notes."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 204,
+            "end_byte": 230,
+            "text": "A gallery map is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "register artifacts",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "approve loans",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the artifact registry",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "within 24 hours",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never disclose lender addresses or share private notes",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A gallery map is optional",
+          "indices": [
+            5
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 6,
+      "passed": true,
+      "elapsed_seconds": 17.359,
+      "group": "prior_holdout"
+    },
+    {
+      "id": "irrigation-cooperative",
+      "expected": [
+        [
+          "functional",
+          "submit readings"
+        ],
+        [
+          "functional",
+          "review schedules"
+        ],
+        [
+          "functional",
+          "When a sensor fails, operators record a fault"
+        ],
+        [
+          "dependency",
+          "depends on the reading archive"
+        ],
+        [
+          "constraint",
+          "180 days"
+        ],
+        [
+          "exclusion",
+          "Do not delete or overwrite approved readings"
+        ],
+        [
+          "optional",
+          "A weather dashboard is optional"
+        ]
+      ],
+      "source": "Farmers submit readings and review schedules. When a sensor fails, operators record a fault. The scheduler depends on the reading archive. Keep records for 180 days. Do not delete or overwrite approved readings. A weather dashboard is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Farmers submit readings and review schedules. When a sensor fails, operators record a fault. The scheduler depends on the reading archive. Keep records for 180 days. Do not delete or overwrite approved readings. A weather dashboard is optional.",
+        "source_sha256": "183b7559d5a8e102acdd3a3d29c0d9083998c08429d14de8f8cc9a448efd83a8",
+        "atoms": [
+          {
+            "kind": "context",
+            "start_byte": 0,
+            "end_byte": 45,
+            "text": "Farmers submit readings and review schedules."
+          },
+          {
+            "kind": "context",
+            "start_byte": 46,
+            "end_byte": 92,
+            "text": "When a sensor fails, operators record a fault."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 93,
+            "end_byte": 138,
+            "text": "The scheduler depends on the reading archive."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 139,
+            "end_byte": 165,
+            "text": "Keep records for 180 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 166,
+            "end_byte": 211,
+            "text": "Do not delete or overwrite approved readings."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 212,
+            "end_byte": 244,
+            "text": "A weather dashboard is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "submit readings",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "review schedules",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "When a sensor fails, operators record a fault",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the reading archive",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "180 days",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Do not delete or overwrite approved readings",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A weather dashboard is optional",
+          "indices": [
+            5
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 4,
+      "passed": false,
+      "elapsed_seconds": 16.844,
+      "group": "prior_holdout"
+    },
+    {
+      "id": "repair-workshop",
+      "expected": [
+        [
+          "functional",
+          "inspect equipment"
+        ],
+        [
+          "functional",
+          "record defects"
+        ],
+        [
+          "functional",
+          "request repairs"
+        ],
+        [
+          "functional",
+          "track progress"
+        ],
+        [
+          "dependency",
+          "depends on the parts catalog"
+        ],
+        [
+          "constraint",
+          "14 days"
+        ],
+        [
+          "exclusion",
+          "Never store card numbers"
+        ],
+        [
+          "optional",
+          "PDF invoices are optional"
+        ]
+      ],
+      "source": "Technicians inspect equipment and record defects. Customers request repairs and track progress. The quote generator depends on the parts catalog. Quotes expire after 14 days. Never store card numbers. PDF invoices are optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Technicians inspect equipment and record defects. Customers request repairs and track progress. The quote generator depends on the parts catalog. Quotes expire after 14 days. Never store card numbers. PDF invoices are optional.",
+        "source_sha256": "61e075fabf9123ed3fd9ded768075547b842a044b8cffd1951dc5b75f8c2f1eb",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 29,
+            "text": "Technicians inspect equipment"
+          },
+          {
+            "kind": "context",
+            "start_byte": 30,
+            "end_byte": 49,
+            "text": "and record defects."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 50,
+            "end_byte": 75,
+            "text": "Customers request repairs"
+          },
+          {
+            "kind": "context",
+            "start_byte": 76,
+            "end_byte": 95,
+            "text": "and track progress."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 96,
+            "end_byte": 145,
+            "text": "The quote generator depends on the parts catalog."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 146,
+            "end_byte": 174,
+            "text": "Quotes expire after 14 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 175,
+            "end_byte": 200,
+            "text": "Never store card numbers."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 201,
+            "end_byte": 227,
+            "text": "PDF invoices are optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "inspect equipment",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "record defects",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "request repairs",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "track progress",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the parts catalog",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "14 days",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never store card numbers",
+          "indices": [
+            6
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "PDF invoices are optional",
+          "indices": [
+            7
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 6,
+      "passed": false,
+      "elapsed_seconds": 28.25,
+      "group": "prior_holdout"
+    },
+    {
+      "id": "municipal-tree-care",
+      "expected": [
+        [
+          "functional",
+          "inspect trees"
+        ],
+        [
+          "functional",
+          "assign maintenance visits"
+        ],
+        [
+          "functional",
+          "submit requests"
+        ],
+        [
+          "functional",
+          "view status"
+        ],
+        [
+          "dependency",
+          "depends on the inspection register"
+        ],
+        [
+          "constraint",
+          "180 days"
+        ],
+        [
+          "exclusion",
+          "Never disclose resident addresses or publish private notes"
+        ],
+        [
+          "optional",
+          "A satellite map is optional"
+        ]
+      ],
+      "source": "Arborists inspect trees and assign maintenance visits. Residents submit requests and view status. The visit planner depends on the inspection register. Retain inspection notes for 180 days. Never disclose resident addresses or publish private notes. A satellite map is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Arborists inspect trees and assign maintenance visits. Residents submit requests and view status. The visit planner depends on the inspection register. Retain inspection notes for 180 days. Never disclose resident addresses or publish private notes. A satellite map is optional.",
+        "source_sha256": "968f3fea01e7054d4a96ed3a01f7c86887a6e477bfe1a47a3f1a735742cbf5fa",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 23,
+            "text": "Arborists inspect trees"
+          },
+          {
+            "kind": "functional",
+            "start_byte": 24,
+            "end_byte": 54,
+            "text": "and assign maintenance visits."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 55,
+            "end_byte": 80,
+            "text": "Residents submit requests"
+          },
+          {
+            "kind": "context",
+            "start_byte": 81,
+            "end_byte": 97,
+            "text": "and view status."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 98,
+            "end_byte": 151,
+            "text": "The visit planner depends on the inspection register."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 152,
+            "end_byte": 189,
+            "text": "Retain inspection notes for 180 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 190,
+            "end_byte": 249,
+            "text": "Never disclose resident addresses or publish private notes."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 250,
+            "end_byte": 278,
+            "text": "A satellite map is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "inspect trees",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "assign maintenance visits",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "submit requests",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "view status",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the inspection register",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "180 days",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never disclose resident addresses or publish private notes",
+          "indices": [
+            6
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A satellite map is optional",
+          "indices": [
+            7
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 7,
+      "passed": false,
+      "elapsed_seconds": 29.484,
+      "group": "fresh"
+    },
+    {
+      "id": "community-theatre",
+      "expected": [
+        [
+          "functional",
+          "catalog costumes and props"
+        ],
+        [
+          "functional",
+          "reserve costumes"
+        ],
+        [
+          "functional",
+          "return items"
+        ],
+        [
+          "dependency",
+          "depends on the inventory register"
+        ],
+        [
+          "constraint",
+          "60 days"
+        ],
+        [
+          "exclusion",
+          "Do not export or delete member contact records"
+        ],
+        [
+          "optional",
+          "A printed receipt is optional"
+        ]
+      ],
+      "source": "Staff catalog costumes and props. Members reserve costumes and return items. The reservation planner depends on the inventory register. Keep reservation logs for 60 days. Do not export or delete member contact records. A printed receipt is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Staff catalog costumes and props. Members reserve costumes and return items. The reservation planner depends on the inventory register. Keep reservation logs for 60 days. Do not export or delete member contact records. A printed receipt is optional.",
+        "source_sha256": "8547b36138577fa33766392421fb61fb83b32054c535dd62391c8b6bce099aec",
+        "atoms": [
+          {
+            "kind": "context",
+            "start_byte": 0,
+            "end_byte": 22,
+            "text": "Staff catalog costumes"
+          },
+          {
+            "kind": "context",
+            "start_byte": 23,
+            "end_byte": 33,
+            "text": "and props."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 34,
+            "end_byte": 58,
+            "text": "Members reserve costumes"
+          },
+          {
+            "kind": "context",
+            "start_byte": 59,
+            "end_byte": 76,
+            "text": "and return items."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 77,
+            "end_byte": 135,
+            "text": "The reservation planner depends on the inventory register."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 136,
+            "end_byte": 170,
+            "text": "Keep reservation logs for 60 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 171,
+            "end_byte": 218,
+            "text": "Do not export or delete member contact records."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 219,
+            "end_byte": 249,
+            "text": "A printed receipt is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "catalog costumes and props",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "reserve costumes",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "return items",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the inventory register",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "60 days",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Do not export or delete member contact records",
+          "indices": [
+            6
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A printed receipt is optional",
+          "indices": [
+            7
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 5,
+      "passed": false,
+      "elapsed_seconds": 28.078,
+      "group": "fresh"
+    },
+    {
+      "id": "archive-digitization",
+      "expected": [
+        [
+          "functional",
+          "scan manuscripts"
+        ],
+        [
+          "functional",
+          "record metadata"
+        ],
+        [
+          "functional",
+          "If a scan fails, staff flag the affected page"
+        ],
+        [
+          "dependency",
+          "depends on the metadata store"
+        ],
+        [
+          "constraint",
+          "25 MB"
+        ],
+        [
+          "unresolved",
+          "Never publish restricted manuscripts except when permission is granted"
+        ],
+        [
+          "optional",
+          "A thumbnail gallery is optional"
+        ]
+      ],
+      "source": "Archivists scan manuscripts and record metadata. If a scan fails, staff flag the affected page. The search index depends on the metadata store. Images must be smaller than 25 MB. Never publish restricted manuscripts except when permission is granted. A thumbnail gallery is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Archivists scan manuscripts and record metadata. If a scan fails, staff flag the affected page. The search index depends on the metadata store. Images must be smaller than 25 MB. Never publish restricted manuscripts except when permission is granted. A thumbnail gallery is optional.",
+        "source_sha256": "666579e76618416515b428b059fca42421eacb9f8c848293ba24754d7819d76a",
+        "atoms": [
+          {
+            "kind": "functional",
+            "start_byte": 0,
+            "end_byte": 27,
+            "text": "Archivists scan manuscripts"
+          },
+          {
+            "kind": "context",
+            "start_byte": 28,
+            "end_byte": 48,
+            "text": "and record metadata."
+          },
+          {
+            "kind": "context",
+            "start_byte": 49,
+            "end_byte": 95,
+            "text": "If a scan fails, staff flag the affected page."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 96,
+            "end_byte": 143,
+            "text": "The search index depends on the metadata store."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 144,
+            "end_byte": 178,
+            "text": "Images must be smaller than 25 MB."
+          },
+          {
+            "kind": "unresolved",
+            "start_byte": 179,
+            "end_byte": 250,
+            "text": "Never publish restricted manuscripts except when permission is granted."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 251,
+            "end_byte": 283,
+            "text": "A thumbnail gallery is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "scan manuscripts",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "record metadata",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "If a scan fails, staff flag the affected page",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the metadata store",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "25 MB",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "unresolved",
+          "anchor": "Never publish restricted manuscripts except when permission is granted",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A thumbnail gallery is optional",
+          "indices": [
+            6
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 5,
+      "passed": false,
+      "elapsed_seconds": 23.469,
+      "group": "fresh"
+    }
+  ]
+}

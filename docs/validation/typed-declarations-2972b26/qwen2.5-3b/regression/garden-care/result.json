@@ -1,0 +1,13 @@
+{
+  "app": "garden-care",
+  "cohort": "regression",
+  "model": "qwen2.5:3b-instruct",
+  "requirement_sha256": "a93ad5bcb22bf8e68c542e51905c12fb706af2ca657453f26a7bb38d275338bf",
+  "oracle_sha256": "fd19c8cc3b72c716ba23794100769c5692f02c44b34d0abdf38d3b0618a0f566",
+  "oracle_cases": 6,
+  "published": false,
+  "inference_exit": 1,
+  "error": "inference rejected: Error: Custom { kind: Other, error: \"semantic audit: model proposal rejected after three attempts: audit did not establish support for r0_34: unsupported\" }\n",
+  "stage": "inference",
+  "elapsed_seconds": 27.39
+}

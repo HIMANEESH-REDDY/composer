@@ -1,0 +1,57 @@
+﻿{
+    "trial":  7,
+    "authorized_trials":  1,
+    "runner_invocations":  1,
+    "source_revision":  "42225af756f14b787ac98ca4bcc590f2a250d2cd",
+    "execution_revision":  "ecd9f3f34109e756e37573709e79d945011d93c1",
+    "activated_verifier_revision":  "a62ed2c7fc133965bd535fbd147e577190bf4025",
+    "cli_sha256":  "c597976ca2fc4c7055ea68e0d16f8fdb669779c91ff1c2e9a51df7a61f742db2",
+    "patch_sha256":  "0670d9965514ad13d8918388baf9863e8051e96db7cd32a5418311d7ea016610",
+    "candidate_inventory_sha256":  "185d5ee5cd43c51b077e2bafb6919a0d50d8f8482382f96455910fd13318daca",
+    "active_inventory_sha256":  "6ee2acdaac10f042d90ce3b6810146119fe480c52d5ea9c077933d4d50ea0cd0",
+    "runner_sha256":  "85843faf9430d0137bd34871a236357d7dc6f94fdde525286c858323297e7480",
+    "image_id":  "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7",
+    "qualification_receipt_sha256":  "5fab6d80b6f2ae2bf12b6e6ca6972d15a6d70786f24bcaf44b376c2fb5190e42",
+    "trial06_receipt_sha256":  "334535938b581a25fb8b93709856b9c620c715a9ee4f2fba34325735b17aa561",
+    "log_sha256":  "f79cba17cb263568c737a6185803fb0b75d4a3644c4c3ae73e2b31a9e066b473",
+    "exit_code":  0,
+    "runner_seconds":  171.766,
+    "total_seconds":  186.3722948,
+    "frozen_build_seconds":  2.547,
+    "behavioral_acceptance":  true,
+    "offline_container_inspected":  true,
+    "read_only_rootfs_inspected":  true,
+    "evidence":  {
+                     "trials":  [
+                                    {
+                                        "trial":  1,
+                                        "target":  "https://github.com/dtolnay/thiserror.git",
+                                        "target_sha":  "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+                                        "selected":  [
+                                                         "jaro",
+                                                         "hex"
+                                                     ],
+                                        "workspace_all_targets":  true,
+                                        "local_packages":  [
+                                                               "thiserror",
+                                                               "thiserror-impl",
+                                                               "thiserror_no_std_test"
+                                                           ],
+                                        "lock_packages":  37,
+                                        "registry_packages":  34,
+                                        "archive_files":  1365,
+                                        "seconds":  [
+                                                        58.2799972,
+                                                        57.0271635
+                                                    ],
+                                        "original_preserved":  true,
+                                        "both_contracts_preserved":  true
+                                    }
+                                ],
+                     "passed":  1
+                 },
+    "additional_trials":  0,
+    "permanent_dependency_changes":  false,
+    "deployment":  false,
+    "scope":  "One reviewed workspace trial on activated verifier; temporary runner output not retained; newer main revision not qualified; same-workspace success does not establish unfamiliar-source generalization."
+}

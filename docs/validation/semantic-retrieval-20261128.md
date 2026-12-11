@@ -1,0 +1,8 @@
+# Semantic retrieval acceptance — 2026-11-28
+
+Opt-in `compose-discovered-rust --semantic-model <absolute local safetensors directory>` uses the cached all-MiniLM-L6-v2 snapshot 1110a243fdf4706b3f48f1d95db1a4f5529b4d41. It extracts bounded reviewed root scalar API docs and exact signatures, verifies archive pins, ranks with local embeddings, and calls existing isolated Cargo/behavior verification. The model is a ranking aid, not an authority. Legacy discovery and batch defaults are unchanged. Requires trusted local Python, Torch, Transformers and model files. Offline library flags are not an OS network sandbox.
+
+- Full integration unit suite: 87 passed, 0 failed, 1 ignored (includes concurrent workspace edits).
+- First live trial: encoder exceeded the 45-second metadata timeout; no completion. Added a separate bounded 120-second encoder deadline.
+- Second live trial: pinned cfg-if 14432a28e180ec717933714aed7828fc7ed2fd29; query `Compare two strings by shared adjacent character pairs`. Candidate archive strsim 0.11.1, four reviewed APIs. Exact signature filtering left three. Scores: jaro 0.3746235371, jaro_winkler 0.3292856514, sorensen_dice 0.3263294995. CLI completed and selected sorensen_dice; independent tests passed and target snapshot remained unchanged, as asserted before the subsequent top-1 assertion. Strict ranking test failed (exit 1); do not count as a passed end-to-end benchmark. Test now prints evidence before the unchanged top-1 assertion.
+- No general natural language understanding claim; no new source discovery or unreviewed source execution in this mode. Cross-encoder reranking, repeated held-out tasks, nested/generic APIs and release performance remain unverified.

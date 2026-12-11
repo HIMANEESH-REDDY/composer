@@ -1,0 +1,9 @@
+/target
+.env
+.env.*
+!.env.example
+.composer/
+.workspaces/
+*.log
+__pycache__/
+*.py[cod]

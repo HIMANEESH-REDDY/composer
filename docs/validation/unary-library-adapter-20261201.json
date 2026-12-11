@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-01",
+  "ollama_inference_observed": true,
+  "requirements_discovery": {
+    "model": "qwen3.5:0.8b",
+    "planned": 10,
+    "attempted": 1,
+    "discovery_verified": 1,
+    "applications_verified": 0,
+    "results": [
+      {
+        "id": "normalized-digest",
+        "discovery_verified": true,
+        "application_verified": false,
+        "observed_languages": [
+          "Python",
+          "Rust"
+        ],
+        "selections": [
+          {
+            "candidate_count": 5,
+            "candidates": [
+              {
+                "declared_license": "Apache-2.0",
+                "description": "Text Normalization & Inverse Text Normalization",
+                "language": "Python",
+                "repository": "https://github.com/wenet-e2e/WeTextProcessing.git"
+              },
+              {
+                "declared_license": "MIT",
+                "description": "Chinese text normalization for speech processing",
+                "language": "Python",
+                "repository": "https://github.com/speechio/chinese_text_normalization.git"
+              },
+              {
+                "declared_license": "MIT",
+                "description": "A python module that convert chinese written string to read string. 一个python包：将中文书面字符串转换为口语字符串。",
+                "language": "Python",
+                "repository": "https://github.com/open-speech/cn-text-normalizer.git"
+              },
+              {
+                "declared_license": "MIT",
+                "description": "Text normalization library for Python",
+                "language": "Python",
+                "repository": "https://github.com/davidmogar/cucco.git"
+              },
+              {
+                "declared_license": "GPL-3.0",
+                "description": "Normalizes lexically ill-formed text to its most likely clean text, e.g. \"c u thr 2nite!\" -> \"see you there tonight!\".",
+                "language": "Python",
+                "repository": "https://github.com/gouwsmeister/TextCleanser.git"
+              }
+            ],
+            "capability_id": "text-normalize",
+            "language": "Python",
+            "query": "text normalize",
+            "search_attempts": [
+              {
+                "candidate_count": 0,
+                "query": "text normalize ascii lowercase",
+                "selected": false
+              },
+              {
+                "candidate_count": 5,
+                "query": "text normalize",
+                "selected": true
+              }
+            ],
+            "selected": {
+              "commit": "94ab845bc83330a4819a799831462d6f7a7b93ab",
+              "metadata": {
+                "declared_license": "Apache-2.0",
+                "description": "Text Normalization & Inverse Text Normalization",
+                "language": "Python",
+                "repository": "https://github.com/wenet-e2e/WeTextProcessing.git"
+              }
+            }
+          },
+          {
+            "candidate_count": 5,
+            "candidates": [
+              {
+                "declared_license": "Apache-2.0",
+                "description": "sha256 crypto digest write by rust",
+                "language": "Rust",
+                "repository": "https://github.com/baoyachi/sha256-rs.git"
+              },
+              {
+                "declared_license": "GPL-3.0",
+                "description": "A toy CLI app in Rust for calculating SHA256 or SHA512 hashes of files.",
+                "language": "Rust",
+                "repository": "https://github.com/AminoCasino/digest.git"
+              },
+              {
+                "declared_license": "Apache-2.0",
+                "description": "A Rust workspace for message digests.",
+                "language": "Rust",
+                "repository": "https://github.com/TomiCheng/tc_digest.git"
+              },
+              {
+                "declared_license": "Apache-2.0",
+                "description": "optimised sha-256",
+                "language": "Rust",
+                "repository": "https://github.com/goastler/sha_256.git"
+              },
+              {
+                "declared_license": "Unlicense",
+                "description": "Calculates and verifies the checksums of files using various digest algorithms, including MD5, SHA256, and more.",
+                "language": "Rust",
+                "repository": "https://github.com/LikeLakers2/checksum_cli.git"
+              }
+            ],
+            "capability_id": "sha256-digest",
+            "language": "Rust",
+            "query": "sha256 digest",
+            "search_attempts": [
+              {
+                "candidate_count": 0,
+                "query": "sha256 hex digest text normalize",
+                "selected": false
+              },
+              {
+                "candidate_count": 5,
+                "query": "sha256 digest",
+                "selected": true
+              }
+            ],
+            "selected": {
+              "commit": "3aeea01ab752646bc17ee3fb0dff4781020adb1f",
+              "metadata": {
+                "declared_license": "Apache-2.0",
+                "description": "sha256 crypto digest write by rust",
+                "language": "Rust",
+                "repository": "https://github.com/baoyachi/sha256-rs.git"
+              }
+            }
+          }
+        ],
+        "seconds": 37.78
+      }
+    ],
+    "scope": "public metadata discovery only; no executable constructor bound to this gate"
+  },
+  "typed_adapter_regression": {
+    "passed": 1,
+    "failed": 0
+  },
+  "orchestration_regression": {
+    "passed": 132,
+    "failed": 0,
+    "ignored": 37
+  },
+  "live_adapter_diagnostic": {
+    "passed": true,
+    "seconds": 88.78,
+    "component_cases_passed": 2,
+    "pipeline_cases_passed": 2,
+    "upstream_python": {
+      "repository": "TheAlgorithms/Python",
+      "commit": "a6831c898a12e568c2e611d457dd71bd89488ce2",
+      "source_blob": "504c1c2089dd5cfbeac5e561061fa07e83c847f5",
+      "license_blob": "3b7951527ab346eaae8bc8498a4741a8b9792c55"
+    },
+    "rust_source": "authored diagnostic library",
+    "selector": "deterministic first candidate",
+    "evidence_sha256": "1effc74d773685fe88273c99636b0d424412007ad95f98b80211f9ee813cd48e",
+    "runtime_images": {
+      "python": "sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90",
+      "rust": "sha256:f6c4a35d21dbb3c89d7a8d056c193e94fc09037f2b58dd858b09c39a47dd02d7"
+    }
+  },
+  "limitations": [
+    "no verified requirements-only application",
+    "selected Python speech normalizer not established as compatible",
+    "selected Rust sha256-rs uses unsupported Cargo feature settings",
+    "scalar adapters require exact independent operator review and contracts",
+    "no push to diverged main"
+  ]
+}

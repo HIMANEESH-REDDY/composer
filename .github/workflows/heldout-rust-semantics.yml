@@ -1,0 +1,44 @@
+name: Held-out Rust semantic integration benchmark
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/heldout-rust-semantics.yml
+      - tests/test_unseen_semantics_public.py
+      - crates/integration/src/**
+      - crates/intelligence/src/**
+
+permissions:
+  contents: read
+
+jobs:
+  heldout-semantic-integration:
+    if: github.repository == 'KUNDURUHIMANEESHREDDY/composer' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out candidate implementation
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+      - name: Prepare restricted verifier
+        run: bash scripts/prefetch-pinned-rust-verifier.sh
+      - name: Prepare pinned nightly verifier for reverse transfer
+        run: docker pull --platform=linux/amd64 docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab
+      - name: Attempt three forward and three reverse transfers with independent negative controls
+        env:
+          COMPOSER_UNSEEN_REPEATS: "3"
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 tests/test_unseen_semantics_public.py 2>&1 | tee heldout-semantic-benchmark.log
+      - name: Retain evidence on success or failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: heldout-semantic-benchmark-evidence
+          path: heldout-semantic-benchmark.log
+          if-no-files-found: warn

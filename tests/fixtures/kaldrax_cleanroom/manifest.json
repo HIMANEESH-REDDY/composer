@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "source": "memory.py",
+      "destination": "kaldrax_core/memory.py",
+      "sha256": "489b1e4af9725efb62e5b059ff7344f0ac24acdb5244f40fbae5582e23f1bc4d",
+      "origin": "Independent manually authored local benchmark adapter over Python sqlite3",
+      "license": "Local benchmark only; redistribution unreviewed"
+    },
+    {
+      "source": "engine.py",
+      "destination": "kaldrax_core/engine.py",
+      "sha256": "30c9a8a0c7b2887a15a64f6b3569fd3c1794de00b8ecf6bb8fef18ac76e931e8",
+      "origin": "Independent manually authored local benchmark glue over Python standard library",
+      "license": "Local benchmark only; redistribution unreviewed"
+    }
+  ]
+}

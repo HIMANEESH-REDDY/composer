@@ -1,0 +1,10 @@
+{
+  "mode": "graph",
+  "authorization_scope": "owner-authorized-development",
+  "independent_release_certified": false,
+  "completed": 1,
+  "totals": {
+    "passed": 1
+  },
+  "live_applications_verified": 1
+}

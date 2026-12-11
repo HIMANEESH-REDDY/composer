@@ -1,0 +1,313 @@
+{
+  "scope": "fresh authored action-vs-context tests; advisory CLI only",
+  "model": "qwen3.5:0.8b",
+  "binary_sha256": "3422eb3af55093e98719e61472c15f1979dae113ffdd8c9959e98a7b07a293c9",
+  "passed": 0,
+  "total": 2,
+  "correct_atoms": 12,
+  "expected_atoms": 16,
+  "observations": [
+    {
+      "id": "textile-repair",
+      "expected": [
+        [
+          "context",
+          "The workshop opened in 1985"
+        ],
+        [
+          "functional",
+          "register garments"
+        ],
+        [
+          "functional",
+          "issue collection tickets"
+        ],
+        [
+          "functional",
+          "choose colours and fabrics"
+        ],
+        [
+          "functional",
+          "When a machine fails, technicians record the fault"
+        ],
+        [
+          "constraint",
+          "90 days"
+        ],
+        [
+          "exclusion",
+          "Never disclose customer addresses"
+        ],
+        [
+          "optional",
+          "A printed receipt is optional"
+        ]
+      ],
+      "source": "The workshop opened in 1985. Technicians register garments and issue collection tickets. Customers choose colours and fabrics. When a machine fails, technicians record the fault. Keep repair logs for 90 days. Never disclose customer addresses. A printed receipt is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "The workshop opened in 1985. Technicians register garments and issue collection tickets. Customers choose colours and fabrics. When a machine fails, technicians record the fault. Keep repair logs for 90 days. Never disclose customer addresses. A printed receipt is optional.",
+        "source_sha256": "a50d215bdf8ac37302ef5dd8d31cc06639ea4b1031dfb7222a293ce40ae944f0",
+        "atoms": [
+          {
+            "kind": "context",
+            "start_byte": 0,
+            "end_byte": 28,
+            "text": "The workshop opened in 1985."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 29,
+            "end_byte": 88,
+            "text": "Technicians register garments and issue collection tickets."
+          },
+          {
+            "kind": "context",
+            "start_byte": 89,
+            "end_byte": 126,
+            "text": "Customers choose colours and fabrics."
+          },
+          {
+            "kind": "context",
+            "start_byte": 127,
+            "end_byte": 178,
+            "text": "When a machine fails, technicians record the fault."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 179,
+            "end_byte": 208,
+            "text": "Keep repair logs for 90 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 209,
+            "end_byte": 243,
+            "text": "Never disclose customer addresses."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 244,
+            "end_byte": 274,
+            "text": "A printed receipt is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "context",
+          "anchor": "The workshop opened in 1985",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "register garments",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "issue collection tickets",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "choose colours and fabrics",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "When a machine fails, technicians record the fault",
+          "indices": []
+        },
+        {
+          "kind": "constraint",
+          "anchor": "90 days",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never disclose customer addresses",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A printed receipt is optional",
+          "indices": [
+            6
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 5,
+      "passed": false,
+      "elapsed_seconds": 83.797
+    },
+    {
+      "id": "astronomy-club",
+      "expected": [
+        [
+          "context",
+          "The observatory is located on a hill"
+        ],
+        [
+          "functional",
+          "reserve telescopes"
+        ],
+        [
+          "functional",
+          "submit observation notes"
+        ],
+        [
+          "functional",
+          "catalog lenses and filters"
+        ],
+        [
+          "functional",
+          "If clouds obstruct the sky, staff record a cancellation"
+        ],
+        [
+          "dependency",
+          "depends on the equipment register"
+        ],
+        [
+          "unresolved",
+          "Never publish member addresses unless permission is granted"
+        ],
+        [
+          "optional",
+          "A sky map is optional"
+        ]
+      ],
+      "source": "The observatory is located on a hill. Members reserve telescopes and submit observation notes. Coordinators catalog lenses and filters. If clouds obstruct the sky, staff record a cancellation. The booking planner depends on the equipment register. Never publish member addresses unless permission is granted. A sky map is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "The observatory is located on a hill. Members reserve telescopes and submit observation notes. Coordinators catalog lenses and filters. If clouds obstruct the sky, staff record a cancellation. The booking planner depends on the equipment register. Never publish member addresses unless permission is granted. A sky map is optional.",
+        "source_sha256": "d9f5085394f54975d596bf7852153e62acf07d92860231d8ee0b6b27fb45aacc",
+        "atoms": [
+          {
+            "kind": "context",
+            "start_byte": 0,
+            "end_byte": 37,
+            "text": "The observatory is located on a hill."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 38,
+            "end_byte": 64,
+            "text": "Members reserve telescopes"
+          },
+          {
+            "kind": "functional",
+            "start_byte": 65,
+            "end_byte": 94,
+            "text": "and submit observation notes."
+          },
+          {
+            "kind": "context",
+            "start_byte": 95,
+            "end_byte": 135,
+            "text": "Coordinators catalog lenses and filters."
+          },
+          {
+            "kind": "functional",
+            "start_byte": 136,
+            "end_byte": 192,
+            "text": "If clouds obstruct the sky, staff record a cancellation."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 193,
+            "end_byte": 247,
+            "text": "The booking planner depends on the equipment register."
+          },
+          {
+            "kind": "unresolved",
+            "start_byte": 248,
+            "end_byte": 308,
+            "text": "Never publish member addresses unless permission is granted."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 309,
+            "end_byte": 331,
+            "text": "A sky map is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "context",
+          "anchor": "The observatory is located on a hill",
+          "indices": [
+            0
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "reserve telescopes",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "submit observation notes",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "functional",
+          "anchor": "catalog lenses and filters",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "If clouds obstruct the sky, staff record a cancellation",
+          "indices": [
+            4
+          ]
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the equipment register",
+          "indices": [
+            5
+          ]
+        },
+        {
+          "kind": "unresolved",
+          "anchor": "Never publish member addresses unless permission is granted",
+          "indices": [
+            6
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A sky map is optional",
+          "indices": [
+            7
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 7,
+      "passed": false,
+      "elapsed_seconds": 100.063
+    }
+  ]
+}

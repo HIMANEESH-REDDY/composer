@@ -1,0 +1,23 @@
+# Opt-in typed declaration inference: two local audit models
+
+Base commit: 2972b2606d2c73ffa2e32c2f45b5a95e7171dc98. Windows offline locked CLI build; same trusted compiler executable as previous experiments. Six previously attempted relational briefs were replayed byte-for-byte. A seventh assistant-authored workshop-register brief and its independent 17-case oracle were frozen before either model run. The inference invocation received only the model tag and requirement file. No manual typed model, upstream code, acceptance oracle or expected outputs entered inference. The fixed publication verifier received model and oracle only after inference.
+
+The new opt-in composer-infer-relational-typed CLI extracts explicit named resource declarations and scalar fields, with source byte spans, using bounded grammar. A foreign key needs an explicit reference clause in a field declaration; co-occurrence alone cannot create a link. A simple standalone nonnegative/positive integer rule is generated from the source, not model output. The existing compiler validates the schema. A local model audits every source span against the immutable candidate; unsupported or unresolved decisions reject the draft. It cannot modify the schema. Existing planner entry points and publication verifier are unchanged.
+
+Binary SHA256: inference d681629cafd3ca64fd15f92257d6a7d4a306cab0bd1ceab2cff6d229f3f476cc; compiler 408de72f070a90b55ce239e518896d51be315c3cd640d68d2a560315eb9b7a37. Local model tags and inspected ID prefixes: qwen2.5:3b-instruct 357c53fb659c; gemma3:4b 68ceab7e468a. Both on the same binary and inputs. Relational tests: 25 passed, zero failed, four ignored; six new typed-parser tests included. Initial build identified a Rust lifetime annotation error, corrected before tests and final build. Offline Windows CLI built in 50.42 s; formatting and diff checks passed.
+
+| App | Qwen | Gemma |
+|---|---|---|
+| Pantry distribution | audit rejection | 25/25 |
+| Garden care | audit rejection | 6/6 |
+| Museum catalog | audit rejection | 16/16 |
+| Tool stock | audit rejection | audit rejection |
+| Weather notebook | 14/14 | audit rejection |
+| Tutoring schedule | audit rejection | 17/17 |
+| Workshop register (new brief) | audit rejection | 17/17 |
+
+Qwen 1/7 (14/106 planned checks verified); Gemma 5/7 (81/106 planned checks verified). Original three regression applications: Gemma 3/3 (47/47). Every successful publication passed all planned HTTP cases and final SQLite row checks. Both models refused a separate computed-field negative control. Six distinct applications succeeded across the two configurations, not six on a single model or a qualified routing policy. No failed attempt was counted as a partial behavioral pass. New workshop brief is a bounded, assistant-authored holdout, not independently sourced application acceptance.
+
+Reproduce from repository root: cargo build -p composer-cli --bin composer-infer-relational-typed --bin composer-relational --locked --offline. Run the typed CLI with a local model tag and absolute requirement.txt path; retain JSON stdout, write its model field to a separate JSON file, and invoke python scripts/publish_relational.py COMPILER MODEL ORACLE NEW_ABSOLUTE_DESTINATION. Original inputs in docs/validation/stable-requirement-relational-12b3057 and docs/validation/relationship-role-experiments-20261208/holdout-inputs; new inputs here. Check hashes in result records. Runnable bundles remain in local worktree composer-typed-declarations-2972b26 under typed-acceptance and typed-acceptance-gemma. Publication source hashes and model/oracle hashes were verified against actual local bundles before committing. Only sanitized models, evidence, input contracts and source are versioned.
+
+Limitations: explicit named resources and a narrow English declaration grammar are required; unsupported phrasing/irregular aliases, mixed/conditional declarations and arbitrary computed fields are not implemented. Lexical rejection of computed requests is conservative. Model semantic audit is advisory, not an independent correctness or security proof; it can falsely reject introductory titles or fail to identify unsupported/contradictory requirements. The six original workloads are regression cases, not fresh holdouts. The new workload is only one authored relational holdout. Repeat trials on the same version, broader architecture, full workspace/remote CI, production certification and browser-level acceptance are not established. Keep this entry point opt-in. Next: isolate false audit rejections, explicitly test contradictory/excluded declarations and mixed-role semantics, preserve exact source evidence, then qualify repeated and independently sourced workloads.

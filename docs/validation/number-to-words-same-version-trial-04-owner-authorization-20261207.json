@@ -1,0 +1,14 @@
+{
+  "scope": "owner-authorized-development",
+  "decision": "authorize-isolated-development",
+  "owner": "Repository owner (current chat user)",
+  "date": "2026-12-07",
+  "reviews_sha256": "e390a97d4328b9df8e62ca5a044b31346313f6c82f9f6b6eda1b22ef9c41c2af",
+  "evidence": "I authorize one isolated number-to-words construction trial 04 using the exact reviewed sources, dependency caches, fixtures, unchanged native constructor, packet-bound runner and short output directory specified in Composer commit 631dc48 and authorization packet SHA256 b7a5cd6228e9e66bbd2239469affb6183b4e455d443ec17fe68a6649646d1c54. No additional construction attempts or production deployment authorized.",
+  "cache_sha256": {
+    "number-to-words": {
+      "python_cache": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "npm_cache": "2dca91d487e3dc1c7947bb098dcae121a2fbb6f75ad42d1e5584d43b9440f84d"
+    }
+  }
+}

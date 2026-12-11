@@ -1,0 +1,7 @@
+# Reviewed offline bundle construction integration
+
+Repository acquisition verifies the SHA-256 of the same bounded in-memory snapshot it imports, then verifies exact commit/tree and Git objects. Discovered graph requests can include a bounded inventory of explicit reviewed bundles. Each bundle must match a path-scoped source approval (canonical repository, exact commit, entrypoint), an exact tree, lowercase SHA-256 and absolute path. Matching selected candidates use the bundle without a network fallback on integrity failure. Discovery remains independent; bundles are not a candidate catalog. Published discovery evidence records reviewed identities and hashes, not local bundle paths.
+
+Windows locked offline tests: composer-repository 17 passed, 0 failed, 3 ignored; composer-orchestration 330 passed, 0 failed, 95 ignored. Digest mismatch and corrupt-object rejection used real first-party Git bundles. Approval mismatch, duplicate, commit/path/digest and broad approval rejection were tested. The existing sha2 workspace dependency was reused (no new package or version), with the repository dependency edge recorded in Cargo.lock.
+
+No application trial or upstream code execution. The packet runner must still explicitly bind bundle bytes to a fresh owner authorization. Discovery still depends on network metadata. Git decompression/process budgets remain outstanding. CI skipped; application acceptance 0/15.

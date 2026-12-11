@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "case": "jaro-attempt-1",
+      "seconds": 102.11,
+      "status": "verified"
+    },
+    {
+      "case": "jaro-attempt-2",
+      "seconds": 79.97,
+      "status": "verified"
+    },
+    {
+      "case": "jaro-attempt-3",
+      "seconds": 82.3,
+      "status": "verified"
+    },
+    {
+      "case": "wrong-semantic-target",
+      "reason_tail": "n---- detects_semantic_mismatch stdout ----\\n\\nthread 'detects_semantic_mismatch' (1286) panicked at tests/reviewed_contract.rs:3:3:\\nassertion `left == right` failed\\n  left: 0.9166666666666666\\n right: 0.5\\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\\n\\n\\nfailures:\\n    detects_semantic_mismatch\\n\\ntest result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\\n\\n\\n     Running tests/reviewed_contract.rs (target/debug/deps/reviewed_contract-3c721af2313624e9)\\nerror: test failed, to rerun pass `--test reviewed_contract`\\n\")\n",
+      "seconds": 73.63,
+      "status": "behavior_rejected"
+    },
+    {
+      "case": "reverse-dependencies",
+      "reason_tail": "Error: Wiring(Unsupported(\"capsule has unresolved imports or unfollowed symbol references\"))\n",
+      "status": "rejected"
+    }
+  ],
+  "heldout_source_sha": "dacc84c0dc61eff0ee0ff66962bcf2e17018ad26",
+  "heldout_target_sha": "45af254dcd7b5c8aac4feb336192204791cd1e2f",
+  "limitations": "Reviewed, manually specified APIs and independent contracts; no autonomous adaptation proof. A rejected dependency transfer is not semantic success. Docker is not hostile-code isolation.",
+  "required_heldout_attempts": 3,
+  "schema_version": 1,
+  "successful_heldout_attempts": 3
+}

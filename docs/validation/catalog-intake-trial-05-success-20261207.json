@@ -1,0 +1,1304 @@
+{
+  "scope": "Owner-authorized isolated catalog-intake development acceptance; not production certification",
+  "trial": 5,
+  "status": "passed",
+  "source_commit": "d24aca625c1a13943abc7dd7136e455e81e730b3",
+  "authorization_commit": "a18b4d449b91f35088a5d5a921e2b200f30bd637",
+  "review_packet_sha256": "ba2c75afbeef0d2adfebb7a04643b18d329c83d04abb1b2b2cfa28d8dca89448",
+  "executor_sha256": "a08f6e3e843cddd47997a23bbb69e743c395fabc4c782b23b9f211fdc8f27ac4",
+  "owner_authorization_sha256": "9fe2a86f8e254d78c1e66f469dd1b4a4cb0817c3581dcefd25323f88e4c20c4a",
+  "raw_report_sha256": "07205817cfb8a476dee0e531e1826bcc30909131a639df7ff6e51dccdc167c78",
+  "fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "published_evidence_sha256": "0ac60665b128ab50aea36028bcf9926cf083d4e564bd269e63b7ad94a9b4d315",
+  "retained_bundle": "bundles/catalog-intake-hulcakzf/published",
+  "elapsed_seconds": 586.328,
+  "component_contracts_passed": 24,
+  "end_to_end_cases_passed": 6,
+  "graph_node_outputs_verified": 24,
+  "runtime_family_count": 2,
+  "selected_sources": [
+    {
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "declared_license": "MIT",
+      "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+      "entrypoint": "codecrafter/modules/html_module.py",
+      "language": "Python",
+      "repository": "https://github.com/PtechAmanja/codecrafter.git"
+    },
+    {
+      "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "declared_license": "MIT",
+      "description": "Trims leading and trailing whitespace",
+      "entrypoint": "index.js",
+      "language": "JavaScript",
+      "repository": "https://github.com/jridgewell/trimmest.git"
+    },
+    {
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "declared_license": "MIT",
+      "description": "Turn text into a clean URL slug: accented Latin transliterated to ASCII, lowercased, separators collapsed, with unique-slug generation. Pure Python, zero dependencies.",
+      "entrypoint": "larzslugify/core.py",
+      "language": "Python",
+      "repository": "https://github.com/larz-scripter/larzslugify.git"
+    },
+    {
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "declared_license": "MIT",
+      "description": "An eleventy plugin to count and output the number of words in a string",
+      "entrypoint": "src/wordcount.js",
+      "language": "JavaScript",
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git"
+    }
+  ],
+  "manual_component_catalog_supplied": false,
+  "capsules": [
+    {
+      "component": 0,
+      "repository": "https://github.com/PtechAmanja/codecrafter.git",
+      "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+      "tree": "beb014446bd60bc133a8d47272459d62cc32ec3f",
+      "manifest_sha256": "fb910b984f0ca5d388ae18f160854d483bfa268959fb37e7ebbd549a4dfef177",
+      "reviewed_upstream_files_verified": 13,
+      "generated_adapters_verified_against_runtime": [
+        {
+          "path": "composer_library_process.py",
+          "sha256": "7853aed3e28968fce613fd39e1809d60bc179eaf53dc6fee85b95579f41d2da9"
+        }
+      ],
+      "runtime_files_verified": 13,
+      "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    {
+      "component": 1,
+      "repository": "https://github.com/jridgewell/trimmest.git",
+      "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+      "tree": "3a2d7ee597ebb7663f6c203c4943227d3ea60b45",
+      "manifest_sha256": "fa3a3ff33189fc0097e5681ae237a2e9755b0aa5c87ef5217114d184c7b3d992",
+      "reviewed_upstream_files_verified": 3,
+      "generated_adapters_verified_against_runtime": [
+        {
+          "path": "composer_library_process.cjs",
+          "sha256": "97b3fed457d0d0319d6f714bf9ea8943300a36eff275c8793f4b837d7d80be13"
+        }
+      ],
+      "runtime_files_verified": 3,
+      "runtime_image_id": "sha256:751e5f0d9465869414780ead53f2dc06dbb752dd7ec57a66eed9837cf525a882"
+    },
+    {
+      "component": 2,
+      "repository": "https://github.com/larz-scripter/larzslugify.git",
+      "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+      "tree": "51c2921b23c687b6f4b8e131212900144c93d007",
+      "manifest_sha256": "c4f41f47695298af2c68bf5a226fc5c252f28d5266e5a9f90af430b394d36691",
+      "reviewed_upstream_files_verified": 4,
+      "generated_adapters_verified_against_runtime": [
+        {
+          "path": "composer_library_process.py",
+          "sha256": "d383d431e37e187e950dbfa895f701c3526db4c972f495ce9e9b8cb2cbfd0935"
+        }
+      ],
+      "runtime_files_verified": 4,
+      "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    {
+      "component": 3,
+      "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+      "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+      "tree": "f5ce7d2eabb55e2da9182e910f511e16a2ca64a4",
+      "manifest_sha256": "0a0a01c5709ce981bd1a3819ac68a407b6023d0e81a8f6a50f2756d4781766d7",
+      "reviewed_upstream_files_verified": 3,
+      "generated_adapters_verified_against_runtime": [
+        {
+          "path": "composer_library_process.cjs",
+          "sha256": "5e394799f4bc42e2058380b8c7c9dbdc46fe5c16cef7345cd74c7ea04aaa8472"
+        }
+      ],
+      "runtime_files_verified": 3,
+      "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+    }
+  ],
+  "component_outputs": [
+    {
+      "component": 0,
+      "case": 1,
+      "input": {
+        "encoded": "  Tea &amp; Coffee  "
+      },
+      "output": {
+        "decoded": "  Tea & Coffee  "
+      }
+    },
+    {
+      "component": 0,
+      "case": 2,
+      "input": {
+        "encoded": "&#67;af&#233;  Beans "
+      },
+      "output": {
+        "decoded": "Caf\u00e9  Beans "
+      }
+    },
+    {
+      "component": 0,
+      "case": 3,
+      "input": {
+        "encoded": "  Red&#32;Blue "
+      },
+      "output": {
+        "decoded": "  Red Blue "
+      }
+    },
+    {
+      "component": 0,
+      "case": 4,
+      "input": {
+        "encoded": " One "
+      },
+      "output": {
+        "decoded": " One "
+      }
+    },
+    {
+      "component": 0,
+      "case": 5,
+      "input": {
+        "encoded": "  &#32; "
+      },
+      "output": {
+        "decoded": "    "
+      }
+    },
+    {
+      "component": 0,
+      "case": 6,
+      "input": {
+        "encoded": "  A&#45;B  Box  "
+      },
+      "output": {
+        "decoded": "  A-B  Box  "
+      }
+    },
+    {
+      "component": 1,
+      "case": 1,
+      "input": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "output": {
+        "trimmed": "Tea & Coffee"
+      }
+    },
+    {
+      "component": 1,
+      "case": 2,
+      "input": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "output": {
+        "trimmed": "Caf\u00e9  Beans"
+      }
+    },
+    {
+      "component": 1,
+      "case": 3,
+      "input": {
+        "decoded": "  Red Blue "
+      },
+      "output": {
+        "trimmed": "Red Blue"
+      }
+    },
+    {
+      "component": 1,
+      "case": 4,
+      "input": {
+        "decoded": " One "
+      },
+      "output": {
+        "trimmed": "One"
+      }
+    },
+    {
+      "component": 1,
+      "case": 5,
+      "input": {
+        "decoded": "    "
+      },
+      "output": {
+        "trimmed": ""
+      }
+    },
+    {
+      "component": 1,
+      "case": 6,
+      "input": {
+        "decoded": "  A-B  Box  "
+      },
+      "output": {
+        "trimmed": "A-B  Box"
+      }
+    },
+    {
+      "component": 2,
+      "case": 1,
+      "input": {
+        "trimmed": "Tea & Coffee"
+      },
+      "output": {
+        "slug": "tea-coffee"
+      }
+    },
+    {
+      "component": 2,
+      "case": 2,
+      "input": {
+        "trimmed": "Caf\u00e9  Beans"
+      },
+      "output": {
+        "slug": "cafe-beans"
+      }
+    },
+    {
+      "component": 2,
+      "case": 3,
+      "input": {
+        "trimmed": "Red Blue"
+      },
+      "output": {
+        "slug": "red-blue"
+      }
+    },
+    {
+      "component": 2,
+      "case": 4,
+      "input": {
+        "trimmed": "One"
+      },
+      "output": {
+        "slug": "one"
+      }
+    },
+    {
+      "component": 2,
+      "case": 5,
+      "input": {
+        "trimmed": ""
+      },
+      "output": {
+        "slug": ""
+      }
+    },
+    {
+      "component": 2,
+      "case": 6,
+      "input": {
+        "trimmed": "A-B  Box"
+      },
+      "output": {
+        "slug": "a-b-box"
+      }
+    },
+    {
+      "component": 3,
+      "case": 1,
+      "input": {
+        "trimmed": "Tea & Coffee"
+      },
+      "output": {
+        "count": 3
+      }
+    },
+    {
+      "component": 3,
+      "case": 2,
+      "input": {
+        "trimmed": "Caf\u00e9  Beans"
+      },
+      "output": {
+        "count": 2
+      }
+    },
+    {
+      "component": 3,
+      "case": 3,
+      "input": {
+        "trimmed": "Red Blue"
+      },
+      "output": {
+        "count": 2
+      }
+    },
+    {
+      "component": 3,
+      "case": 4,
+      "input": {
+        "trimmed": "One"
+      },
+      "output": {
+        "count": 1
+      }
+    },
+    {
+      "component": 3,
+      "case": 5,
+      "input": {
+        "trimmed": ""
+      },
+      "output": {
+        "count": 0
+      }
+    },
+    {
+      "component": 3,
+      "case": 6,
+      "input": {
+        "trimmed": "A-B  Box"
+      },
+      "output": {
+        "count": 2
+      }
+    }
+  ],
+  "graph_outputs": [
+    {
+      "0": {
+        "decoded": "  Tea & Coffee  "
+      },
+      "1": {
+        "trimmed": "Tea & Coffee"
+      },
+      "2": {
+        "slug": "tea-coffee"
+      },
+      "3": {
+        "count": 3
+      }
+    },
+    {
+      "0": {
+        "decoded": "Caf\u00e9  Beans "
+      },
+      "1": {
+        "trimmed": "Caf\u00e9  Beans"
+      },
+      "2": {
+        "slug": "cafe-beans"
+      },
+      "3": {
+        "count": 2
+      }
+    },
+    {
+      "0": {
+        "decoded": "  Red Blue "
+      },
+      "1": {
+        "trimmed": "Red Blue"
+      },
+      "2": {
+        "slug": "red-blue"
+      },
+      "3": {
+        "count": 2
+      }
+    },
+    {
+      "0": {
+        "decoded": " One "
+      },
+      "1": {
+        "trimmed": "One"
+      },
+      "2": {
+        "slug": "one"
+      },
+      "3": {
+        "count": 1
+      }
+    },
+    {
+      "0": {
+        "decoded": "    "
+      },
+      "1": {
+        "trimmed": ""
+      },
+      "2": {
+        "slug": ""
+      },
+      "3": {
+        "count": 0
+      }
+    },
+    {
+      "0": {
+        "decoded": "  A-B  Box  "
+      },
+      "1": {
+        "trimmed": "A-B  Box"
+      },
+      "2": {
+        "slug": "a-b-box"
+      },
+      "3": {
+        "count": 2
+      }
+    }
+  ],
+  "candidate_recovery": [
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/base64_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "failure_kind": "unresolved_materialization",
+      "outcome": "rejected",
+      "reason": "library callable output mismatch at independent case 1",
+      "slot": 0,
+      "stage": "materialization"
+    },
+    {
+      "attempt": 2,
+      "candidate": {
+        "commit": "57b1c094aa77749e8daeaad918c88b6335e96dde",
+        "declared_license": "MIT",
+        "description": "A lightweight, dependency-free Python toolkit for encoding/decoding - Base64, ROT13/ROT47, hex, binary, URL, and HTML entities - with interactive and command-line  modes.",
+        "entrypoint": "codecrafter/modules/html_module.py",
+        "language": "Python",
+        "repository": "https://github.com/PtechAmanja/codecrafter.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 3,
+        "execution_uncertain": true,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 0,
+      "stage": "independent_component_preflight"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "declared_license": "MIT",
+        "description": "Trims leading and trailing whitespace",
+        "entrypoint": "index.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/jridgewell/trimmest.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 1,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "a35935307cfda710d1350cef6e4e48be87d4224d",
+        "declared_license": "MIT",
+        "description": "Trims leading and trailing whitespace",
+        "entrypoint": "index.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/jridgewell/trimmest.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 1,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 1,
+      "stage": "independent_component_preflight"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+        "declared_license": "MIT",
+        "description": "Turn text into a clean URL slug: accented Latin transliterated to ASCII, lowercased, separators collapsed, with unique-slug generation. Pure Python, zero dependencies.",
+        "entrypoint": "larzslugify/core.py",
+        "language": "Python",
+        "repository": "https://github.com/larz-scripter/larzslugify.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 2,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "dbf0fb7519ced6776385575a3d83844c756843f2",
+        "declared_license": "MIT",
+        "description": "Turn text into a clean URL slug: accented Latin transliterated to ASCII, lowercased, separators collapsed, with unique-slug generation. Pure Python, zero dependencies.",
+        "entrypoint": "larzslugify/core.py",
+        "language": "Python",
+        "repository": "https://github.com/larz-scripter/larzslugify.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 1,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 2,
+      "stage": "independent_component_preflight"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+        "declared_license": "MIT",
+        "description": "An eleventy plugin to count and output the number of words in a string",
+        "entrypoint": "src/wordcount.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git"
+      },
+      "eligible_count": 1,
+      "outcome": "deterministic_singleton",
+      "slot": 3,
+      "stage": "advisory_candidate_selection"
+    },
+    {
+      "attempt": 1,
+      "candidate": {
+        "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+        "declared_license": "MIT",
+        "description": "An eleventy plugin to count and output the number of words in a string",
+        "entrypoint": "src/wordcount.js",
+        "language": "JavaScript",
+        "repository": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git"
+      },
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": true,
+        "decision": "reuse_component_preflight_verified",
+        "dependency_blocked": false,
+        "eligible_remaining": 1,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      },
+      "contract_cases_required": 6,
+      "outcome": "passed",
+      "slot": 3,
+      "stage": "independent_component_preflight"
+    }
+  ],
+  "manifest_provisioning": [
+    {
+      "behavior_verified": false,
+      "dependency_requirements_inferred_from_static_manifest": true,
+      "ecosystem": "python",
+      "installation_exit_code": 0,
+      "manifest": {
+        "path": "requirements.txt",
+        "sha256": "ef69f9e78cbb2e0744e78d8ef9de88d8d869f1c9c2216576b635c82f782aa84a"
+      },
+      "manifest_requirements": {},
+      "no_runtime_dependencies_declared": true,
+      "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    {
+      "adapter_runtime_field": "node_image_id",
+      "base_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+      "behavior_verified": false,
+      "dependency_requirements_inferred_from_static_manifest": true,
+      "ecosystem": "npm",
+      "installation_exit_code": 0,
+      "manifest": {
+        "path": "package.json",
+        "sha256": "1988f35df03834361ef9f3c5efb4803b7535b95098b426e1c1206f4578aa96d5"
+      },
+      "manifest_requirements": {
+        "is-whitespace-code-point": "1.0.1"
+      },
+      "network_disabled_during_installation": true,
+      "resolution": {
+        "behavior_verified": false,
+        "container_network_disabled_requested": false,
+        "ecosystem": "npm",
+        "evidence": {
+          "archive_bytes_verified": false,
+          "lifecycle_scripts_disabled": true,
+          "lock": {
+            "lockfileVersion": 3,
+            "name": "composer-resolution",
+            "packages": {
+              "": {
+                "dependencies": {
+                  "is-whitespace-code-point": "1.0.1"
+                },
+                "name": "composer-resolution",
+                "version": "0.0.0"
+              },
+              "node_modules/is-whitespace-code-point": {
+                "integrity": "sha512-ihS3HNaIgs9+CKr3V4evVu+ALdcQGc71+u9MnPS1pss29WgEeHZcEkxBf0allfjdSft0nqhR2IAUsMsk74MTQQ==",
+                "license": "MIT",
+                "resolved": "https://registry.npmjs.org/is-whitespace-code-point/-/is-whitespace-code-point-1.0.1.tgz",
+                "version": "1.0.1"
+              }
+            },
+            "requires": true,
+            "version": "0.0.0"
+          },
+          "lock_sha256": "7caf490e690da0f223061166b619f46c6f8f53d12f84cc991e6fdd54386e00f7",
+          "manifest": {
+            "dependencies": {
+              "is-whitespace-code-point": "1.0.1"
+            },
+            "name": "composer-resolution",
+            "private": true,
+            "version": "0.0.0"
+          }
+        },
+        "os_network_isolation_verified": false,
+        "package_count": 1,
+        "packages": [
+          {
+            "archive_sha512": "8a14b71cd68882cf7e08aaf75787af56ef802dd71019cef5faef4c9cf4b5a6cb36f5680478765c124c417f46a595f8dd49fb749ea851d88014b0cb24ef831341",
+            "integrity": "sha512-ihS3HNaIgs9+CKr3V4evVu+ALdcQGc71+u9MnPS1pss29WgEeHZcEkxBf0allfjdSft0nqhR2IAUsMsk74MTQQ==",
+            "optional": false,
+            "path": "node_modules/is-whitespace-code-point",
+            "requires": {},
+            "version": "1.0.1"
+          }
+        ],
+        "production_ready": false,
+        "requirements": {
+          "is-whitespace-code-point": "1.0.1"
+        },
+        "resolution_only": true,
+        "schema_version": 1
+      },
+      "runtime_image_id": "sha256:751e5f0d9465869414780ead53f2dc06dbb752dd7ec57a66eed9837cf525a882",
+      "schema_version": 1,
+      "scope": "reviewed offline wheel/hash or npm lock installation; npm CommonJS NODE_PATH only",
+      "source_license_review_required": true
+    },
+    {
+      "behavior_verified": false,
+      "dependency_requirements_inferred_from_static_manifest": true,
+      "ecosystem": "python",
+      "installation_exit_code": 0,
+      "manifest": {
+        "path": "pyproject.toml",
+        "sha256": "e13757367059e1922171c8029b4e4b5c3c5bc2e19de49ae35e846fcdf8f0851c"
+      },
+      "manifest_requirements": {},
+      "no_runtime_dependencies_declared": true,
+      "runtime_image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    {
+      "behavior_verified": false,
+      "dependency_requirements_inferred_from_static_manifest": true,
+      "ecosystem": "npm",
+      "installation_exit_code": 0,
+      "manifest": {
+        "path": "package.json",
+        "sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f"
+      },
+      "manifest_requirements": {},
+      "no_runtime_dependencies_declared": true,
+      "runtime_image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694"
+    }
+  ],
+  "stage_timing": [
+    {
+      "stage": "model_api",
+      "elapsed_ms": 13569,
+      "ok": true
+    },
+    {
+      "stage": "architecture_inference",
+      "elapsed_ms": 13597,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5335,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5509,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6127,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6804,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 7115,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6492,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6881,
+      "ok": true
+    },
+    {
+      "stage": "graph_binding",
+      "elapsed_ms": 44292,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5473,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 2124,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 640,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 642,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 725,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6715,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 2226,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 768,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 696,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 626,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 809,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 639,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 694,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6354,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 2332,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 625,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 622,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 693,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 690,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 646,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 649,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5867,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 2054,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 805,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 661,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 585,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 628,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 567,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 589,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 609,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 839,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 964,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 752,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 626,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 673,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 777,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 707,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 659,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 890,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 730,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 781,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 681,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 681,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 795,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 639,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 605,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 610,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 769,
+      "ok": true
+    },
+    {
+      "stage": "pinned_source_inspection",
+      "elapsed_ms": 773,
+      "ok": true
+    },
+    {
+      "stage": "discovery",
+      "elapsed_ms": 325118,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 7479,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 7480,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2824,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 148,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 517,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6241,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 8377,
+      "ok": false
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6742,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 1505,
+      "ok": false
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 26922,
+      "ok": false
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5966,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 5966,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2958,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 91,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 471,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5551,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 1608,
+      "ok": false
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5177,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 1460,
+      "ok": false
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 5796,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 7984,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 31699,
+      "ok": true
+    },
+    {
+      "stage": "component_preflight",
+      "elapsed_ms": 7809,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 0,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2882,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 74,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 12545,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6565,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 931,
+      "ok": false
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 4680,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 28006,
+      "ok": true
+    },
+    {
+      "stage": "component_preflight",
+      "elapsed_ms": 4647,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 0,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2840,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 46,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 475,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6725,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 5874,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 16321,
+      "ok": true
+    },
+    {
+      "stage": "component_preflight",
+      "elapsed_ms": 6045,
+      "ok": true
+    },
+    {
+      "stage": "candidate_selection",
+      "elapsed_ms": 0,
+      "ok": true
+    },
+    {
+      "stage": "source_acquisition",
+      "elapsed_ms": 2689,
+      "ok": true
+    },
+    {
+      "stage": "source_analysis",
+      "elapsed_ms": 45,
+      "ok": true
+    },
+    {
+      "stage": "dependency_provisioning",
+      "elapsed_ms": 402,
+      "ok": true
+    },
+    {
+      "stage": "model_api",
+      "elapsed_ms": 6787,
+      "ok": true
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 1055,
+      "ok": false
+    },
+    {
+      "stage": "callable_preflight",
+      "elapsed_ms": 5026,
+      "ok": true
+    },
+    {
+      "stage": "materialization",
+      "elapsed_ms": 16320,
+      "ok": true
+    },
+    {
+      "stage": "component_preflight",
+      "elapsed_ms": 4978,
+      "ok": true
+    },
+    {
+      "stage": "graph_verification",
+      "elapsed_ms": 46606,
+      "ok": true
+    },
+    {
+      "stage": "atomic_publication",
+      "elapsed_ms": 1,
+      "ok": true
+    }
+  ],
+  "prior_failed_trials": 4,
+  "successful_trials": 1,
+  "remaining_authorized_trials": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "One fresh catalog construction passed; repeatability across additional authorized trials not established.",
+    "Post-publication audit is read-only, not a new execution.",
+    "Initial supplementary audits incorrectly expected generated adapters to be upstream files and the dependency-derived image to equal its base image; corrected checks distinguish reviewed upstream bytes from generated adapter/runtime copies and verify derived image layer ancestry plus provisioning evidence.",
+    "Independent human review and production deployment not performed."
+  ]
+}

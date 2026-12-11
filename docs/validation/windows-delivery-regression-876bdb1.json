@@ -1,0 +1,27 @@
+﻿{
+    "source_revision":  "876bdb1d2d5cdfa40580af5fe7c3887372b409da",
+    "scope":  "First-party Windows delivery policy and timeout regression tests; no new release build",
+    "suites_passed":  4,
+    "failed":  0,
+    "immutable_action_pins_verified":  true,
+    "exact_digest_prefetches":  28,
+    "synthetic_attestation_rejections":  9,
+    "timeout_seconds":  {
+                            "direct":  5.04,
+                            "root_stalls":  5.025,
+                            "root_exits":  5.011
+                        },
+    "logs_sha256":  {
+                        "action-pins":  "0a80d2af0f615c9bd5d2738d003dd31b4daef509a59b80e78826ba01aa2b2c5d",
+                        "verifier-pins":  "e5b5ec0c04f410a1172860a183896ea9c76a725f935ef10df50f6bad78dcecd7",
+                        "attestation-policy":  "07e50c945da5bdbe37ba919f48326189083dc1479892dbb52c5273015f91b448",
+                        "performance-timeout":  "572511ec07c3584d9ff79725eb2fbe5ffcdb48c3442ce27bb0f93f0dd2196db1"
+                    },
+    "actual_release_attestation_verified":  false,
+    "clean_machine_installer_verified":  false,
+    "full_workspace_verified":  false,
+    "new_upstream_execution":  false,
+    "production_code_changed":  false,
+    "dependency_changes":  false,
+    "deployment":  false
+}

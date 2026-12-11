@@ -1,0 +1,78 @@
+﻿{
+    "base_revision":  "07e4ddd161d25e549ba87f036649d55bced8b11f",
+    "defect":  "No per-probe deadline; process exit and redirected streams could wait indefinitely",
+    "default_probe_timeout_seconds":  30,
+    "validated_range_seconds":  [
+                                    1,
+                                    120
+                                ],
+    "regression_passed":  true,
+    "stall_timeout_seconds":  5,
+    "observed_timeout_seconds":  5.086,
+    "direct_process_cleanup_verified":  true,
+    "success_evidence_absent_on_stall":  true,
+    "inherited_pipe_timeout_implemented":  true,
+    "descendant_process_tree_cleanup_not_qualified":  true,
+    "regression_log_sha256":  "55ad0fc34ad406652fec1cfa5fa430caef757b02d2401644c331ab23b106fcc7",
+    "debug_startup":  {
+                          "schema_version":  1,
+                          "commit_sha":  "42225af756f14b787ac98ca4bcc590f2a250d2cd",
+                          "runner_os":  "Windows",
+                          "runner_arch":  "X64",
+                          "os_version":  "Microsoft Windows NT 10.0.26340.0",
+                          "processor_count":  16,
+                          "executable":  "composer.exe",
+                          "executable_sha256":  "c597976ca2fc4c7055ea68e0d16f8fdb669779c91ff1c2e9a51df7a61f742db2",
+                          "executable_size_bytes":  30119936,
+                          "executable_size_mib":  28.725,
+                          "probe_arguments":  "--version",
+                          "probe_timeout_seconds":  30,
+                          "warmup_runs":  1,
+                          "measured_runs":  5,
+                          "median_elapsed_ms":  43.565,
+                          "p95_elapsed_ms":  49.357,
+                          "peak_working_set_mib":  8.148,
+                          "thresholds":  {
+                                             "max_median_elapsed_ms":  250,
+                                             "max_p95_elapsed_ms":  750,
+                                             "max_peak_working_set_mib":  256,
+                                             "max_executable_size_mib":  32
+                                         },
+                          "checks":  {
+                                         "median_elapsed_ms":  true,
+                                         "p95_elapsed_ms":  true,
+                                         "peak_working_set_mib":  true,
+                                         "executable_size_mib":  true
+                                     },
+                          "passed":  true,
+                          "samples":  [
+                                          {
+                                              "elapsed_ms":  49.357,
+                                              "peak_working_set_mib":  5.176
+                                          },
+                                          {
+                                              "elapsed_ms":  43.565,
+                                              "peak_working_set_mib":  4.215
+                                          },
+                                          {
+                                              "elapsed_ms":  41.375,
+                                              "peak_working_set_mib":  3.164
+                                          },
+                                          {
+                                              "elapsed_ms":  46.326,
+                                              "peak_working_set_mib":  8.148
+                                          },
+                                          {
+                                              "elapsed_ms":  37.579,
+                                              "peak_working_set_mib":  3.805
+                                          }
+                                      ]
+                      },
+    "debug_only":  true,
+    "workflow_pin_check_passed":  true,
+    "new_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "production_deployment":  false,
+    "installer_qualified":  false,
+    "full_suite_verified":  false
+}

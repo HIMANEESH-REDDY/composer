@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "case": "identifier-utf8",
+  "trial": 5,
+  "scope": "Controlled independent repeatability; same successful frozen constructor, fresh output and scratch/cache paths",
+  "baseline_trial": 4,
+  "baseline_success_evidence": "7cff53f78911e9a41ac72080a2c3de61cd8431ef",
+  "baseline_packet_sha256": "dd1e3bd241caa1209a3b3a4bc545cde2de812890cba542f8ef2195b03c5ef831",
+  "constructor_revision": "25f011002c099c671df98d7d8324d9344dc1ace9",
+  "executor_sha256": "3f92bea2239a4625ae15c5bab36ca66eed22fa2ab75aa8b158db157ad6ab8734",
+  "packet_sha256": "6e7ccda4f7632942214de79071d1cc55fe4a4cd46b4e3fc3e3fadc3fcc15f870",
+  "reviews_sha256": "80611b4a647170bacc4804c060db914a785a4d0c39ac0ac80ef8932cfb16fe91",
+  "fixture_sha256": "bdfd0058fa951649bdc021721decb851ef7c9bb8275e95bbd648930e700fa788",
+  "component_contract_sha256": "66e512f47667847c47eba09a5304a79511bc4863b7c25edcdaa25fd0998fbb9",
+  "bundle_sha256": [
+    "c62d9fb7f8e0482ffbac2ac394ad0ffa675506d356a697ee3364aeedc4baf6e3",
+    "23552aa771ca0f0b09fa4336a4c55ff713c0dd35d204e610878c8619c8c2d77d"
+  ],
+  "packet_comparison": "All fields except reviews_sha256 and output exactly match trial 4; reviews changed only for fresh bundle and cache paths.",
+  "baseline_retained_audit_verified": true,
+  "prior_authorization_consumed": true,
+  "runtime_images_verified": 2,
+  "check_only_exit_code": 0,
+  "requested_construction_attempts": 1,
+  "execution_authorized": false,
+  "new_attempts": 0,
+  "repeatability": {
+    "successful_independent_constructions": 1,
+    "required": 3
+  },
+  "new_upstream_execution": false,
+  "deployment": false,
+  "ci": "skipped",
+  "limitations": [
+    "Frozen constructor deliberately retained at 25f0110; newer main changes including Git direct-child deadline guards are not covered by this repeatability packet.",
+    "Same reviewed source pins, model and cases; this does not test broader generalization.",
+    "Manifest UUID/timestamp reproducibility and whole architecture verification remain outstanding.",
+    "Model identity and packet must be rechecked immediately before any newly authorized execution."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "atoms": {
+    "source": "Build a weather notebook. Keep two independent lists: stations with integer id and text name, and observations with integer id, integer temperature and text note. Each list supports adding, retrieving by id, updating and removing records. Temperatures are signed integers and may be negative. Filter observations by exact temperature. Call the resources stations and observations. The two lists have no foreign-key relationship.",
+    "source_sha256": "86636f24714e42ac7a528c6adc58697f604e5dfc60f6b0dbe5d23d8db7f40391",
+    "atoms": [
+      {
+        "kind": "functional",
+        "start_byte": 0,
+        "end_byte": 25,
+        "text": "Build a weather notebook."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 26,
+        "end_byte": 162,
+        "text": "Keep two independent lists: stations with integer id and text name, and observations with integer id, integer temperature and text note."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 163,
+        "end_byte": 238,
+        "text": "Each list supports adding, retrieving by id, updating and removing records."
+      },
+      {
+        "kind": "constraint",
+        "start_byte": 239,
+        "end_byte": 292,
+        "text": "Temperatures are signed integers and may be negative."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 293,
+        "end_byte": 334,
+        "text": "Filter observations by exact temperature."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 335,
+        "end_byte": 380,
+        "text": "Call the resources stations and observations."
+      },
+      {
+        "kind": "functional",
+        "start_byte": 381,
+        "end_byte": 428,
+        "text": "The two lists have no foreign-key relationship."
+      }
+    ],
+    "independently_verified": false,
+    "execution_authorized": false
+  },
+  "capability_matches": {
+    "r0_25": "built_in",
+    "r163_238": "built_in",
+    "r239_292": "built_in",
+    "r26_162": "built_in",
+    "r293_334": "built_in",
+    "r335_380": "built_in",
+    "r381_428": "built_in"
+  },
+  "coverage": {
+    "r0_25": "covered",
+    "r163_238": "covered",
+    "r239_292": "covered",
+    "r26_162": "covered",
+    "r293_334": "covered",
+    "r335_380": "covered",
+    "r381_428": "covered"
+  },
+  "relationship_candidates": [
+    {
+      "id": "link_0",
+      "key": {
+        "table": "observations",
+        "column": "temperature",
+        "references": "stations"
+      },
+      "evidence_ids": [
+        "r26_162"
+      ]
+    }
+  ],
+  "relationship_decisions": {
+    "link_0": "linked"
+  }
+}

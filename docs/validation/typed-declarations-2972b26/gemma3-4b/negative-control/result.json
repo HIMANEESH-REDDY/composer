@@ -1,0 +1,6 @@
+{
+  "control": "unsupported_computed_field",
+  "rejected": true,
+  "exit_code": 1,
+  "requirement_sha256": "db625bea5ca919c59ddb49e27efca3b3ac553fa4c7e6f24277cb695f71a3079a"
+}

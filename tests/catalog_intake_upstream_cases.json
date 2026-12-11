@@ -1,0 +1,414 @@
+{
+  "requirement": "Build a stateless catalog title intake application with four capabilities: HTML entity decoder, surrounding whitespace trimmer, URL slug generator, and word counter. Decode named and numeric HTML character references in the imported title. Remove leading and trailing whitespace from the decoded title, retaining internal spacing. Using the trimmed title, independently generate an ASCII lowercase hyphen-separated URL slug with accent transliteration and count whitespace-separated words. The whitespace trimmer depends on the HTML entity decoder. The URL slug generator depends on the whitespace trimmer. The word counter depends on the whitespace trimmer. Use Python for decoding and slug generation, JavaScript for trimming and word counting.",
+  "slots": [
+    {
+      "interface": {
+        "description": "Decode HTML named and numeric character references",
+        "input": [
+          {
+            "name": "encoded",
+            "kind": "text",
+            "description": "Input: encoded"
+          }
+        ],
+        "output": [
+          {
+            "name": "decoded",
+            "kind": "text",
+            "description": "Result: decoded"
+          }
+        ]
+      },
+      "required_language": "Python",
+      "contract_cases": [
+        {
+          "input": {
+            "encoded": "  Tea &amp; Coffee  "
+          },
+          "expected_output": {
+            "decoded": "  Tea & Coffee  "
+          }
+        },
+        {
+          "input": {
+            "encoded": "&#67;af&#233;  Beans "
+          },
+          "expected_output": {
+            "decoded": "Caf\u00e9  Beans "
+          }
+        },
+        {
+          "input": {
+            "encoded": "  Red&#32;Blue "
+          },
+          "expected_output": {
+            "decoded": "  Red Blue "
+          }
+        },
+        {
+          "input": {
+            "encoded": " One "
+          },
+          "expected_output": {
+            "decoded": " One "
+          }
+        },
+        {
+          "input": {
+            "encoded": "  &#32; "
+          },
+          "expected_output": {
+            "decoded": "    "
+          }
+        },
+        {
+          "input": {
+            "encoded": "  A&#45;B  Box  "
+          },
+          "expected_output": {
+            "decoded": "  A-B  Box  "
+          }
+        }
+      ]
+    },
+    {
+      "interface": {
+        "description": "Trim leading and trailing whitespace, retain internal spacing",
+        "input": [
+          {
+            "name": "decoded",
+            "kind": "text",
+            "description": "Input: decoded"
+          }
+        ],
+        "output": [
+          {
+            "name": "trimmed",
+            "kind": "text",
+            "description": "Result: trimmed"
+          }
+        ]
+      },
+      "required_language": "JavaScript",
+      "contract_cases": [
+        {
+          "input": {
+            "decoded": "  Tea & Coffee  "
+          },
+          "expected_output": {
+            "trimmed": "Tea & Coffee"
+          }
+        },
+        {
+          "input": {
+            "decoded": "Caf\u00e9  Beans "
+          },
+          "expected_output": {
+            "trimmed": "Caf\u00e9  Beans"
+          }
+        },
+        {
+          "input": {
+            "decoded": "  Red Blue "
+          },
+          "expected_output": {
+            "trimmed": "Red Blue"
+          }
+        },
+        {
+          "input": {
+            "decoded": " One "
+          },
+          "expected_output": {
+            "trimmed": "One"
+          }
+        },
+        {
+          "input": {
+            "decoded": "    "
+          },
+          "expected_output": {
+            "trimmed": ""
+          }
+        },
+        {
+          "input": {
+            "decoded": "  A-B  Box  "
+          },
+          "expected_output": {
+            "trimmed": "A-B  Box"
+          }
+        }
+      ]
+    },
+    {
+      "interface": {
+        "description": "Generate an ASCII lowercase hyphen separated URL slug with accent transliteration",
+        "input": [
+          {
+            "name": "trimmed",
+            "kind": "text",
+            "description": "Input: trimmed"
+          }
+        ],
+        "output": [
+          {
+            "name": "slug",
+            "kind": "text",
+            "description": "Result: slug"
+          }
+        ]
+      },
+      "required_language": "Python",
+      "contract_cases": [
+        {
+          "input": {
+            "trimmed": "Tea & Coffee"
+          },
+          "expected_output": {
+            "slug": "tea-coffee"
+          }
+        },
+        {
+          "input": {
+            "trimmed": "Caf\u00e9  Beans"
+          },
+          "expected_output": {
+            "slug": "cafe-beans"
+          }
+        },
+        {
+          "input": {
+            "trimmed": "Red Blue"
+          },
+          "expected_output": {
+            "slug": "red-blue"
+          }
+        },
+        {
+          "input": {
+            "trimmed": "One"
+          },
+          "expected_output": {
+            "slug": "one"
+          }
+        },
+        {
+          "input": {
+            "trimmed": ""
+          },
+          "expected_output": {
+            "slug": ""
+          }
+        },
+        {
+          "input": {
+            "trimmed": "A-B  Box"
+          },
+          "expected_output": {
+            "slug": "a-b-box"
+          }
+        }
+      ]
+    },
+    {
+      "interface": {
+        "description": "Count whitespace separated words in text",
+        "input": [
+          {
+            "name": "trimmed",
+            "kind": "text",
+            "description": "Input: trimmed"
+          }
+        ],
+        "output": [
+          {
+            "name": "count",
+            "kind": "integer",
+            "description": "Result: count"
+          }
+        ]
+      },
+      "required_language": "JavaScript",
+      "contract_cases": [
+        {
+          "input": {
+            "trimmed": "Tea & Coffee"
+          },
+          "expected_output": {
+            "count": 3
+          }
+        },
+        {
+          "input": {
+            "trimmed": "Caf\u00e9  Beans"
+          },
+          "expected_output": {
+            "count": 2
+          }
+        },
+        {
+          "input": {
+            "trimmed": "Red Blue"
+          },
+          "expected_output": {
+            "count": 2
+          }
+        },
+        {
+          "input": {
+            "trimmed": "One"
+          },
+          "expected_output": {
+            "count": 1
+          }
+        },
+        {
+          "input": {
+            "trimmed": ""
+          },
+          "expected_output": {
+            "count": 0
+          }
+        },
+        {
+          "input": {
+            "trimmed": "A-B  Box"
+          },
+          "expected_output": {
+            "count": 2
+          }
+        }
+      ]
+    }
+  ],
+  "graph_cases": [
+    {
+      "input": {
+        "0": {
+          "encoded": "  Tea &amp; Coffee  "
+        }
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "  Tea & Coffee  "
+        },
+        "1": {
+          "trimmed": "Tea & Coffee"
+        },
+        "2": {
+          "slug": "tea-coffee"
+        },
+        "3": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "encoded": "&#67;af&#233;  Beans "
+        }
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "Caf\u00e9  Beans "
+        },
+        "1": {
+          "trimmed": "Caf\u00e9  Beans"
+        },
+        "2": {
+          "slug": "cafe-beans"
+        },
+        "3": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "encoded": "  Red&#32;Blue "
+        }
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "  Red Blue "
+        },
+        "1": {
+          "trimmed": "Red Blue"
+        },
+        "2": {
+          "slug": "red-blue"
+        },
+        "3": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "encoded": " One "
+        }
+      },
+      "expected_output": {
+        "0": {
+          "decoded": " One "
+        },
+        "1": {
+          "trimmed": "One"
+        },
+        "2": {
+          "slug": "one"
+        },
+        "3": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "encoded": "  &#32; "
+        }
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "    "
+        },
+        "1": {
+          "trimmed": ""
+        },
+        "2": {
+          "slug": ""
+        },
+        "3": {
+          "count": 0
+        }
+      }
+    },
+    {
+      "input": {
+        "0": {
+          "encoded": "  A&#45;B  Box  "
+        }
+      },
+      "expected_output": {
+        "0": {
+          "decoded": "  A-B  Box  "
+        },
+        "1": {
+          "trimmed": "A-B  Box"
+        },
+        "2": {
+          "slug": "a-b-box"
+        },
+        "3": {
+          "count": 2
+        }
+      }
+    }
+  ],
+  "allow_single_runtime": false
+}

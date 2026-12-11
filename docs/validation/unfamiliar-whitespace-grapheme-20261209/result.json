@@ -1,0 +1,167 @@
+﻿{
+    "run":  {
+                "source_revision":  "ef4c4f63c6aa86d28f49228a021fd7c287e1cccb",
+                "executable_sha256":  "92f05ebc63f0712945fc952204c7b92898f0dc5eba1bd954ebc9824336d4fe72",
+                "model":  "qwen2.5:3b-instruct",
+                "model_digest":  "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+                "request_sha256":  "ba24f872626b8bfbf4d0a1573a6dd429a2bb4bd4787eeb1444fcda21f3790312",
+                "independent_oracle_sha256":  "66eb1e39b7980decd6687db30a01bfd18216b00f42cab8bacd182d3553e3686e",
+                "elapsed_seconds":  59.61000000000058,
+                "exit_code":  0,
+                "metadata_budget_ms":  20000,
+                "deadline_seconds":  120,
+                "target_unchanged":  true,
+                "publication_absent":  true,
+                "execution_authorized":  false,
+                "behavior_verified":  false,
+                "report_sha256":  "d661a9772074b385f2c017c55c55f430fdcc83d90128d5ec62ccbe5cff5105ff",
+                "trace_sha256":  "23621ba246a30891d8276ed7e2672fdf3f16e150d5ff54b22a7745dda2f688da"
+            },
+    "requirement":  "Normalize a text string in Python by trimming leading and trailing Unicode whitespace and replacing every internal whitespace run with one ASCII space, preserving all other characters. Then count Unicode extended grapheme clusters (user-perceived characters, not code points or bytes) of the normalized string in JavaScript.",
+    "direct_contract_slots_matched":  0,
+    "adapter_potential_slots":  1,
+    "total_slots":  2,
+    "candidate_entries":  5,
+    "static_reviews":  {
+                           "value":  [
+                                         {
+                                             "candidate":  1,
+                                             "repository":  "mnansary/bnUnicodeNormalizer",
+                                             "commit":  "a451f7cf46baf1ab3242dcf5fe8a469d75156138",
+                                             "path":  "bnunicodenormalizer/base.py",
+                                             "sha256":  "3d56a7114347b034c01ebc8bde752b91681aaf665f86058f77a540f5273fb257",
+                                             "bytes":  13947,
+                                             "file":  "candidate-1.txt",
+                                             "verdict":  "reject: BaseNormalizer rejects multiword input and changes characters; returns a record"
+                                         },
+                                         {
+                                             "candidate":  2,
+                                             "repository":  "mnansary/bnUnicodeNormalizer",
+                                             "commit":  "a451f7cf46baf1ab3242dcf5fe8a469d75156138",
+                                             "path":  "bnunicodenormalizer/indic.py",
+                                             "sha256":  "21bffdcc7f0a80cf5cb2c261af240d66e283d3753b7942267de699f57bc956d6",
+                                             "bytes":  1923,
+                                             "file":  "candidate-2.txt",
+                                             "verdict":  "reject: IndicNormalizer inherits single-word BaseNormalizer and performs language-specific normalization"
+                                         },
+                                         {
+                                             "candidate":  3,
+                                             "repository":  "playfulsparkle/pylatinize",
+                                             "commit":  "967a8c640f507240c24597083848e09f67396c0f",
+                                             "path":  "src/pylatinize/core.py",
+                                             "sha256":  "325fa398c12109fe60676b28a70bb117adb487a985429b9c66e37be23bb9ca86",
+                                             "bytes":  9900,
+                                             "file":  "candidate-3.txt",
+                                             "verdict":  "reject: PyLatinize transliterates and normalizes non-whitespace characters"
+                                         },
+                                         {
+                                             "candidate":  4,
+                                             "repository":  "orisano/graphemesplit",
+                                             "commit":  "8a7bee8a5cb762e11d0b174744f227998f046e25",
+                                             "path":  "index.js",
+                                             "sha256":  "1425ee1e14365190f343aa254196a4a73facfc5a2f06da6c4d4a936aa96a3890",
+                                             "bytes":  4706,
+                                             "file":  "candidate-4.txt",
+                                             "verdict":  "adapter_candidate_only: exported split returns grapheme array; count projection and dependency closure unverified"
+                                         },
+                                         {
+                                             "candidate":  5,
+                                             "repository":  "chalk/slice-ansi",
+                                             "commit":  "9043bde48c295833b60385d28cfc3fea769b621a",
+                                             "path":  "index.js",
+                                             "sha256":  "e74bbbdf3da407eff0dfc21373d4fc68286b9c9b27126ede487bdf2474f8eb71",
+                                             "bytes":  5456,
+                                             "file":  "candidate-5.txt",
+                                             "verdict":  "reject: sliceAnsi requires start/end and returns a substring"
+                                         }
+                                     ],
+                           "Count":  5
+                       },
+    "oracle":  {
+                   "cases_held_out_of_discovery":  true,
+                   "node_crosschecked_cases":  11,
+                   "graph_cases":  5,
+                   "python_component_cases":  5,
+                   "oracle_log_sha256":  "4d8611dbb5edcd42aa10dc9e4068aa14d4df44788256ef9248a8732c05b8b76d",
+                   "js_component_cases":  6,
+                   "node_version":  "v22.23.5",
+                   "icu_version":  "78.3"
+               },
+    "diagnostics":  [
+                        {
+                            "slot":  0,
+                            "search_failures":  1,
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "normalize unicode whitespace"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "collapse whitespace runs"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "normalize unicode"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "other characters"
+                                                      }
+                                                  ],
+                            "eligible_candidates":  3,
+                            "search_incomplete":  true,
+                            "metadata_budget_exhausted":  true,
+                            "metadata_elapsed_ms":  20014
+                        },
+                        {
+                            "slot":  1,
+                            "search_failures":  2,
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count unicode extended grapheme clusters"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count unicode grapheme clusters"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count unicode"
+                                                      }
+                                                  ],
+                            "eligible_candidates":  2,
+                            "search_incomplete":  true,
+                            "metadata_budget_exhausted":  true,
+                            "metadata_elapsed_ms":  20033
+                        }
+                    ],
+    "metadata":  [
+                     {
+                         "elapsed_ms":  3919,
+                         "stage":  "pypi_metadata",
+                         "calls":  8
+                     },
+                     {
+                         "elapsed_ms":  28502,
+                         "stage":  "github_metadata",
+                         "calls":  38
+                     },
+                     {
+                         "elapsed_ms":  7413,
+                         "stage":  "npm_metadata",
+                         "calls":  12
+                     }
+                 ],
+    "limitations":  [
+                        "One newly authored workload, not statistically representative or independently human adjudicated",
+                        "Static review rejects direct scalar matches; split-to-count adapter not qualified",
+                        "No upstream code executed; no application constructed",
+                        "Both budgets exhausted; full suite and current main qualification outstanding"
+                    ],
+    "next_p0":  "Preserve compound operation semantics in grounded whitespace queries and separately qualify output-shape-aware adapter recovery without granting authority",
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

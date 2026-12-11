@@ -1,0 +1,145 @@
+﻿{
+    "run":  {
+                "source_revision":  "d8c1226afe6c77abfc50862c0956acacc0458391",
+                "executable_sha256":  "309c3ad44f7727cbb38c3635990dfcf85ed7452459cc56345e7e81ad736f7615",
+                "model":  "qwen2.5:3b-instruct",
+                "model_digest":  "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+                "request_sha256":  "0c4f28f448e54922faae9026e59571b02e36666bc101103115ef41dad0338044",
+                "baseline_request_sha256":  "476837d1348d43c95e9ed9bf21e1b9154ec799be0dcb3e0238b68ccc997bd226",
+                "elapsed_seconds":  60.82800000000134,
+                "exit_code":  0,
+                "metadata_budget_ms":  20000,
+                "deadline_seconds":  120,
+                "target_unchanged":  true,
+                "publication_absent":  true,
+                "execution_authorized":  false,
+                "behavior_verified":  false,
+                "report_sha256":  "9c1eed8e627990d46e6d44c2c13c9c5b877df7d773fb958b4ddc18d388423d0f",
+                "trace_sha256":  "6e4c7dc3ae7f57d5a8faa32e316cda8985f960fc434ccd0dcf3faa01f30a77c1"
+            },
+    "baseline_seconds":  76.172,
+    "ranking_only_seconds":  74.703,
+    "baseline_statically_relevant_slots":  1,
+    "current_statically_relevant_slots":  2,
+    "total_slots":  2,
+    "candidate_entries":  8,
+    "metadata_cache":  {
+                           "bytes":  134532,
+                           "hits":  12,
+                           "misses":  60,
+                           "not_found_hits":  0,
+                           "stored":  54
+                       },
+    "diagnostics":  [
+                        {
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "convert camelcase"
+                                                      },
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "snake case"
+                                                      }
+                                                  ],
+                            "metadata_elapsed_ms":  20074,
+                            "eligible_candidates":  5,
+                            "metadata_budget_exhausted":  true,
+                            "slot":  0
+                        },
+                        {
+                            "attempted_queries":  [
+                                                      {
+                                                          "description_search":  false,
+                                                          "query":  "count utf 8 bytes"
+                                                      }
+                                                  ],
+                            "metadata_elapsed_ms":  20037,
+                            "eligible_candidates":  3,
+                            "metadata_budget_exhausted":  true,
+                            "slot":  1
+                        }
+                    ],
+    "slots":  [
+                  {
+                      "candidates":  [
+                                         {
+                                             "entrypoint":  "casefy/casefy.py",
+                                             "commit":  "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+                                             "repository":  "https://github.com/dmlls/python-casefy.git"
+                                         },
+                                         {
+                                             "entrypoint":  "src/caseutil/cases.py",
+                                             "commit":  "79b91361862dc1af6a9bb6643dcb4b07fce9684f",
+                                             "repository":  "https://github.com/makukha/caseutil.git"
+                                         },
+                                         {
+                                             "entrypoint":  "camel_and_snake/converter.py",
+                                             "commit":  "d688bf280f9c4b206d6036ba9b1174462167fba8",
+                                             "repository":  "https://github.com/Cphayim/camel-and-snake.git"
+                                         },
+                                         {
+                                             "entrypoint":  "case_conversion.py",
+                                             "commit":  "457da2617c4d6dff060c0e31b124d6699cbcac50",
+                                             "repository":  "https://github.com/jdavisclark/CaseConversion.git"
+                                         },
+                                         {
+                                             "entrypoint":  "docsubfile.py",
+                                             "commit":  "79b91361862dc1af6a9bb6643dcb4b07fce9684f",
+                                             "repository":  "https://github.com/makukha/caseutil.git"
+                                         }
+                                     ],
+                      "description":  "Convert camelCase identifier to snake_case"
+                  },
+                  {
+                      "candidates":  [
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "b80d7bc94e79b4744d92a2dc6328c91d9afe9775",
+                                             "repository":  "https://github.com/sindresorhus/strip-bom.git"
+                                         },
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "caa6c6253d48d593e46347ca68e3530f87173670",
+                                             "repository":  "https://github.com/RReverser/buffer-utf8-length.git"
+                                         },
+                                         {
+                                             "entrypoint":  "index.js",
+                                             "commit":  "eea97ce853db3820e55eb219d41510698b72fca3",
+                                             "repository":  "https://github.com/miktam/sizeof.git"
+                                         }
+                                     ],
+                      "description":  "Count UTF-8 bytes in a string"
+                  }
+              ],
+    "static_review":  [
+                          {
+                              "verdict":  "plausibly relevant; exact previously reviewed candidate",
+                              "entrypoint":  "casefy/casefy.py",
+                              "commit":  "7498ff5c98c0eaa68fbd5b0c7796c84fc2071b30",
+                              "repository":  "dmlls/python-casefy"
+                          },
+                          {
+                              "verdict":  "mismatch: buffer sequence count, not string byte length",
+                              "sha256":  "6b9bac7031eda3b87c30670600382d40be46206911fb015a95f77a346e76ec93",
+                              "commit":  "caa6c6253d48d593e46347ca68e3530f87173670",
+                              "repository":  "RReverser/buffer-utf8-length"
+                          },
+                          {
+                              "verdict":  "plausibly relevant: exported sizeof delegates primitive strings to utf8ByteLength; not behaviorally verified",
+                              "sha256":  "7018db61d4bc81f02db2b8025395a06760e03815fd83e5677325edd86ea9aee6",
+                              "commit":  "eea97ce853db3820e55eb219d41510698b72fca3",
+                              "repository":  "miktam/sizeof"
+                          }
+                      ],
+    "limitations":  [
+                        "Single replay of a retained workload, not independent unfamiliar construction",
+                        "Both metadata budgets exhausted; partial report",
+                        "Candidate-level precision not established",
+                        "No upstream code executed, license approval, construction or deployment",
+                        "Full suite not verified"
+                    ],
+    "additional_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

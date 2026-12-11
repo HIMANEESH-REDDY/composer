@@ -1,0 +1,76 @@
+{
+  "observed_date": "2026-12-01",
+  "desktop_reconnected": true,
+  "explicit_language_tests": {
+    "passed": 2,
+    "failed": 0
+  },
+  "source_selection_recovery_tests": {
+    "passed": 2,
+    "failed": 0
+  },
+  "reviewed_handoff_tests": {
+    "passed": 1,
+    "failed": 0
+  },
+  "orchestration_regression": {
+    "passed": 131,
+    "failed": 0,
+    "ignored": 35,
+    "note": "before addition of one ignored live search test"
+  },
+  "discovery_cli_build": true,
+  "construction_cli_build": true,
+  "live_public_search": {
+    "passed": true,
+    "seconds": 4.5,
+    "selector": "deterministic first candidate, not LLM",
+    "attempts": [
+      {
+        "query": "zzcomposerholdoutnonexistentv7f13e8910",
+        "candidate_count": 0
+      },
+      {
+        "query": "sha256",
+        "candidate_count": 5
+      }
+    ],
+    "language": "Rust",
+    "repository": "https://github.com/jedisct1/rust-hmac-sha256.git",
+    "commit": "9f22c67d5b4eb99df64b0755bd4554ba6fce14f0",
+    "declared_license": "ISC",
+    "execution_authorized": false
+  },
+  "requirements_only_retry": {
+    "model": "qwen3.5:0.8b",
+    "planned": 10,
+    "attempted": 1,
+    "discovery_verified": 0,
+    "applications_verified": 0,
+    "results": [
+      {
+        "id": "normalized-digest",
+        "discovery_verified": false,
+        "application_verified": false,
+        "error": "Error: Custom { kind: Other, error: \"provider request failed\" }\n",
+        "seconds": 0.52
+      }
+    ],
+    "scope": "public metadata discovery only; no executable constructor bound to this gate"
+  },
+  "provider_health": {
+    "local_ollama_available": false,
+    "free_physical_memory_kib": 1866736,
+    "model_restart_attempted": false
+  },
+  "application_verified": false,
+  "applications_verified": 0,
+  "benchmark_target": 10,
+  "limitations": [
+    "live model retry failed before inference",
+    "reviewed handoff not independently executed against a discovered application",
+    "arbitrary library adapter synthesis not implemented",
+    "nine other benchmark cases not attempted",
+    "main diverged; no push"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "app": "workshop-register",
+  "cohort": "regression-1",
+  "model": "gemma3:4b",
+  "requirement_sha256": "9acad84ddd0acebe56d39af14054b32d782474b85ea704634935b70624b358a1",
+  "oracle_sha256": "adbff2eeaea63c3dbfbf61c8d997adc3a4cdb005f3c9c964b02f118dfaac6563",
+  "oracle_cases": 17,
+  "published": true,
+  "infer_sha256": "4b47371a298523eba84c1afaabc68b9f1c632af4a42078ad19b86b2788176bdf",
+  "compiler_sha256": "a9d0f7f1c32bed963500340803b7e80aef73daf3a0191adcc47c0725a33daa4d",
+  "inference_exit": 0,
+  "stage": "publication_verification",
+  "verification": {
+    "http_cases_passed": 17,
+    "all_crud_routes_exercised": true,
+    "independent_database_rows_checked": true
+  },
+  "elapsed_seconds": 10.53
+}

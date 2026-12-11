@@ -1,0 +1,298 @@
+{
+  "cross_repo": {
+    "required": 3,
+    "verified": 3,
+    "suite_exit_0": true,
+    "trials": [
+      {
+        "trial": 1,
+        "scenario": "cross-repo",
+        "target": "https://github.com/ijt/trigram.git",
+        "target_sha": "45af254dcd7b5c8aac4feb336192204791cd1e2f",
+        "selected": "textdistance",
+        "selected_symbol": "str::jaro",
+        "attempts": [
+          {
+            "package": "strsim",
+            "version": "0.11.1",
+            "public_symbol": "jaro_winkler",
+            "isolated_dependency": false,
+            "status": "rejected",
+            "explanation": "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion failed: (ported_jaro(\"MARTHA\", \"MARHTA\") - 17.0 / 18.0).abs() < 1e-12"
+          },
+          {
+            "package": "textdistance",
+            "version": "1.1.1",
+            "public_symbol": "str::jaro",
+            "isolated_dependency": false,
+            "status": "verified",
+            "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+          }
+        ],
+        "live_count": 5,
+        "cached_candidates": [
+          {
+            "package": "strsim",
+            "version_requirement": "0.11.1",
+            "public_symbol": "jaro_winkler",
+            "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+            "upstream_commit": "76c5a900e6e12cfc605eee5ab6e36300384c8682"
+          },
+          {
+            "package": "textdistance",
+            "version_requirement": "1.1.1",
+            "public_symbol": "str::jaro",
+            "upstream_repository": "https://github.com/life4/textdistance.rs",
+            "upstream_commit": "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6"
+          }
+        ],
+        "elapsed_verifier_seconds": 75.5635477,
+        "original_preserved": true
+      },
+      {
+        "trial": 2,
+        "scenario": "cross-repo",
+        "target": "https://github.com/ijt/trigram.git",
+        "target_sha": "45af254dcd7b5c8aac4feb336192204791cd1e2f",
+        "selected": "textdistance",
+        "selected_symbol": "str::jaro",
+        "attempts": [
+          {
+            "package": "strsim",
+            "version": "0.11.1",
+            "public_symbol": "jaro_winkler",
+            "isolated_dependency": false,
+            "status": "rejected",
+            "explanation": "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion failed: (ported_jaro(\"MARTHA\", \"MARHTA\") - 17.0 / 18.0).abs() < 1e-12"
+          },
+          {
+            "package": "textdistance",
+            "version": "1.1.1",
+            "public_symbol": "str::jaro",
+            "isolated_dependency": false,
+            "status": "verified",
+            "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+          }
+        ],
+        "live_count": 5,
+        "cached_candidates": [
+          {
+            "package": "strsim",
+            "version_requirement": "0.11.1",
+            "public_symbol": "jaro_winkler",
+            "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+            "upstream_commit": "76c5a900e6e12cfc605eee5ab6e36300384c8682"
+          },
+          {
+            "package": "textdistance",
+            "version_requirement": "1.1.1",
+            "public_symbol": "str::jaro",
+            "upstream_repository": "https://github.com/life4/textdistance.rs",
+            "upstream_commit": "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6"
+          }
+        ],
+        "elapsed_verifier_seconds": 80.760222,
+        "original_preserved": true
+      },
+      {
+        "trial": 3,
+        "scenario": "cross-repo",
+        "target": "https://github.com/ijt/trigram.git",
+        "target_sha": "45af254dcd7b5c8aac4feb336192204791cd1e2f",
+        "selected": "textdistance",
+        "selected_symbol": "str::jaro",
+        "attempts": [
+          {
+            "package": "strsim",
+            "version": "0.11.1",
+            "public_symbol": "jaro_winkler",
+            "isolated_dependency": false,
+            "status": "rejected",
+            "explanation": "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion failed: (ported_jaro(\"MARTHA\", \"MARHTA\") - 17.0 / 18.0).abs() < 1e-12"
+          },
+          {
+            "package": "textdistance",
+            "version": "1.1.1",
+            "public_symbol": "str::jaro",
+            "isolated_dependency": false,
+            "status": "verified",
+            "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+          }
+        ],
+        "live_count": 5,
+        "cached_candidates": [
+          {
+            "package": "strsim",
+            "version_requirement": "0.11.1",
+            "public_symbol": "jaro_winkler",
+            "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+            "upstream_commit": "76c5a900e6e12cfc605eee5ab6e36300384c8682"
+          },
+          {
+            "package": "textdistance",
+            "version_requirement": "1.1.1",
+            "public_symbol": "str::jaro",
+            "upstream_repository": "https://github.com/life4/textdistance.rs",
+            "upstream_commit": "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6"
+          }
+        ],
+        "elapsed_verifier_seconds": 73.2182613,
+        "original_preserved": true
+      }
+    ]
+  },
+  "generic": {
+    "required": 3,
+    "verified": 3,
+    "suite_exit_0": true,
+    "trials": [
+      {
+        "trial": 1,
+        "scenario": "generic",
+        "target": "https://github.com/BurntSushi/byteorder.git",
+        "target_sha": "ec068eefa042d494475db125c4b034bd8e9e34dd",
+        "selected": "itertools",
+        "selected_symbol": "equal",
+        "attempts": [
+          {
+            "package": "itertools",
+            "version": "0.15.0",
+            "public_symbol": "equal",
+            "isolated_dependency": false,
+            "status": "verified",
+            "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+          }
+        ],
+        "live_count": 1,
+        "cached_candidates": [
+          {
+            "package": "itertools",
+            "version_requirement": "0.15.0",
+            "public_symbol": "equal",
+            "upstream_repository": "https://github.com/rust-itertools/itertools",
+            "upstream_commit": "37bd72aa6d58e594711d127b52418ca5e58b6091"
+          }
+        ],
+        "elapsed_verifier_seconds": 28.9236994,
+        "original_preserved": true
+      },
+      {
+        "trial": 2,
+        "scenario": "generic",
+        "target": "https://github.com/BurntSushi/byteorder.git",
+        "target_sha": "ec068eefa042d494475db125c4b034bd8e9e34dd",
+        "selected": "itertools",
+        "selected_symbol": "equal",
+        "attempts": [
+          {
+            "package": "itertools",
+            "version": "0.15.0",
+            "public_symbol": "equal",
+            "isolated_dependency": false,
+            "status": "verified",
+            "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+          }
+        ],
+        "live_count": 1,
+        "cached_candidates": [
+          {
+            "package": "itertools",
+            "version_requirement": "0.15.0",
+            "public_symbol": "equal",
+            "upstream_repository": "https://github.com/rust-itertools/itertools",
+            "upstream_commit": "37bd72aa6d58e594711d127b52418ca5e58b6091"
+          }
+        ],
+        "elapsed_verifier_seconds": 28.9402871,
+        "original_preserved": true
+      },
+      {
+        "trial": 3,
+        "scenario": "generic",
+        "target": "https://github.com/BurntSushi/byteorder.git",
+        "target_sha": "ec068eefa042d494475db125c4b034bd8e9e34dd",
+        "selected": "itertools",
+        "selected_symbol": "equal",
+        "attempts": [
+          {
+            "package": "itertools",
+            "version": "0.15.0",
+            "public_symbol": "equal",
+            "isolated_dependency": false,
+            "status": "verified",
+            "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+          }
+        ],
+        "live_count": 1,
+        "cached_candidates": [
+          {
+            "package": "itertools",
+            "version_requirement": "0.15.0",
+            "public_symbol": "equal",
+            "upstream_repository": "https://github.com/rust-itertools/itertools",
+            "upstream_commit": "37bd72aa6d58e594711d127b52418ca5e58b6091"
+          }
+        ],
+        "elapsed_verifier_seconds": 29.1462887,
+        "original_preserved": true
+      }
+    ]
+  },
+  "initial_generic_stable_failure": "E0554: target original nightly-only benches; no publication; corrected by pinned nightly, no test scope reduction",
+  "integration_unit_tests": 75,
+  "source_claim_note": "strsim release VCS metadata claims 76c5a900e6e12cfc605eee5ab6e36300384c8682 rather than the previously reviewed separate Git checkout dacc84c0dc61eff0ee0ff66962bcf2e17018ad26; claims are not authenticated archive-to-Git equivalence.",
+  "limitations": [
+    "Live discovery plus lexical matching against an explicit reviewed exact-release inventory; not open-world semantic reasoning.",
+    "Cross-repo stress test intentionally conflicts query ranking with the independent Jaro oracle; not general natural-language intent inference.",
+    "Two pinned public target projects; no bare-metal validation, arbitrary workspace integration, or production-ready claim.",
+    "A trial elapsed time includes successful verifier only, not discovery or rejected attempts."
+  ],
+  "registry_source_byte_correspondence": {
+    "sources": [
+      {
+        "package": "strsim",
+        "version": "0.11.1",
+        "claimed_commit": "76c5a900e6e12cfc605eee5ab6e36300384c8682",
+        "archive_sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+        "byte_matching_files": 11,
+        "rust_files_matching": 3,
+        "generated_or_normalized_files": [
+          ".cargo_vcs_info.json",
+          "Cargo.toml"
+        ],
+        "source_match": true,
+        "scope": "All regular archive entries except listed Cargo-generated files; not cryptographic publisher identity or complete Git tree equality."
+      },
+      {
+        "package": "textdistance",
+        "version": "1.1.1",
+        "claimed_commit": "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6",
+        "archive_sha256": "aa672c55ab69f787dbc9126cc387dbe57fdd595f585e4524cf89018fa44ab819",
+        "byte_matching_files": 43,
+        "rust_files_matching": 34,
+        "generated_or_normalized_files": [
+          ".cargo_vcs_info.json",
+          "Cargo.toml"
+        ],
+        "source_match": true,
+        "scope": "All regular archive entries except listed Cargo-generated files; not cryptographic publisher identity or complete Git tree equality."
+      },
+      {
+        "package": "itertools",
+        "version": "0.15.0",
+        "claimed_commit": "37bd72aa6d58e594711d127b52418ca5e58b6091",
+        "archive_sha256": "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc",
+        "byte_matching_files": 88,
+        "rust_files_matching": 76,
+        "generated_or_normalized_files": [
+          ".cargo_vcs_info.json",
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "source_match": true,
+        "scope": "All regular archive entries except listed Cargo-generated files; not cryptographic publisher identity or complete Git tree equality."
+      }
+    ],
+    "scope": "Archive regular files matched to pinned Git blobs except explicitly identified generated files. Separate read-only audit, not integrated publication gate."
+  }
+}

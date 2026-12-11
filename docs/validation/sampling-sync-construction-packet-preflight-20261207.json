@@ -1,0 +1,20 @@
+{
+  "scope": "read-only construction packet preflight; no consent consumed, no construction",
+  "packet_sha256": "5306697f6ce61d3c160c4fa8715c4dea7c5289439433f94cc3427e6869c94c0d",
+  "valid_packet_preflight_exit": 0,
+  "negative_controls_passed": 4,
+  "frozen_graph_cases": 15,
+  "frozen_component_contracts": 30,
+  "output_directory_created": false,
+  "execution_authorized": false,
+  "superseded_worktree_packet_sha256": "c6135ab61e9e80bb755273889e4d0acbee54f5e7f67b5e096b806dd5f82f0f85",
+  "checkout_helper_hash_correction": [
+    {
+      "path": "tests/run_cross_registry_remaining.py",
+      "worktree_sha256": "b3d5c5d4a5f81bc5878093afac9ad36628f2d38e6610b2856f3b3a8f1f757fb5",
+      "main_checkout_sha256": "71ab54556e72f0ba1645b669d519a06fbe0c44a9ff0ea5509068cbdc2ce4c10f",
+      "line_endings_only": true
+    }
+  ],
+  "main_checkout_preflight_exit": 0
+}

@@ -1,0 +1,353 @@
+{
+  "scope": "live advisory decomposition pilot, not application acceptance",
+  "model": "qwen3.5:0.8b",
+  "binary_sha256": "a15c45a83d8355189ac0f54289ac5f721c51b930f613a23859c909bc408a22b0",
+  "passed": 0,
+  "total": 3,
+  "observations": [
+    {
+      "id": "ceramic-workshop",
+      "expected": [
+        [
+          "functional",
+          "register clay batches"
+        ],
+        [
+          "functional",
+          "schedule kiln firings"
+        ],
+        [
+          "dependency",
+          "depends on the batch registry"
+        ],
+        [
+          "constraint",
+          "90 days"
+        ],
+        [
+          "exclusion",
+          "Never publish customer addresses"
+        ],
+        [
+          "optional",
+          "SMS alerts are optional"
+        ]
+      ],
+      "source": "Potters register clay batches and schedule kiln firings. The firing scheduler depends on the batch registry. Keep firing logs for 90 days. Never publish customer addresses. SMS alerts are optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Potters register clay batches and schedule kiln firings. The firing scheduler depends on the batch registry. Keep firing logs for 90 days. Never publish customer addresses. SMS alerts are optional.",
+        "source_sha256": "25b8237768bc27615f11fcdb6d619949db048d4cd5638d16119c3b488ec97f33",
+        "atoms": [
+          {
+            "kind": "context",
+            "start_byte": 0,
+            "end_byte": 56,
+            "text": "Potters register clay batches and schedule kiln firings."
+          },
+          {
+            "kind": "dependency",
+            "start_byte": 57,
+            "end_byte": 108,
+            "text": "The firing scheduler depends on the batch registry."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 109,
+            "end_byte": 138,
+            "text": "Keep firing logs for 90 days."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 139,
+            "end_byte": 172,
+            "text": "Never publish customer addresses."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 173,
+            "end_byte": 197,
+            "text": "SMS alerts are optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "register clay batches",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "schedule kiln firings",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the batch registry",
+          "indices": [
+            1
+          ]
+        },
+        {
+          "kind": "constraint",
+          "anchor": "90 days",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never publish customer addresses",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "SMS alerts are optional",
+          "indices": [
+            4
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 4,
+      "passed": false,
+      "elapsed_seconds": 22.078
+    },
+    {
+      "id": "seed-library",
+      "expected": [
+        [
+          "functional",
+          "search seed varieties"
+        ],
+        [
+          "functional",
+          "reserve packets"
+        ],
+        [
+          "functional",
+          "approve reservations"
+        ],
+        [
+          "functional",
+          "record returns"
+        ],
+        [
+          "constraint",
+          "12 months"
+        ],
+        [
+          "exclusion",
+          "Do not collect payment details"
+        ],
+        [
+          "optional",
+          "An email reminder is optional"
+        ]
+      ],
+      "source": "Members search seed varieties and reserve packets. Staff approve reservations and record returns. Retain records for 12 months. Do not collect payment details. An email reminder is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Members search seed varieties and reserve packets. Staff approve reservations and record returns. Retain records for 12 months. Do not collect payment details. An email reminder is optional.",
+        "source_sha256": "569a14384f6d988cd3a26dd1100f07da2fb9d8325aff5da16511dd36bb73a71b",
+        "atoms": [
+          {
+            "kind": "context",
+            "start_byte": 0,
+            "end_byte": 50,
+            "text": "Members search seed varieties and reserve packets."
+          },
+          {
+            "kind": "context",
+            "start_byte": 51,
+            "end_byte": 97,
+            "text": "Staff approve reservations and record returns."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 98,
+            "end_byte": 127,
+            "text": "Retain records for 12 months."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 128,
+            "end_byte": 159,
+            "text": "Do not collect payment details."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 160,
+            "end_byte": 190,
+            "text": "An email reminder is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "search seed varieties",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "reserve packets",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "approve reservations",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "record returns",
+          "indices": []
+        },
+        {
+          "kind": "constraint",
+          "anchor": "12 months",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Do not collect payment details",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "An email reminder is optional",
+          "indices": [
+            4
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 3,
+      "passed": false,
+      "elapsed_seconds": 13.297
+    },
+    {
+      "id": "acoustic-survey",
+      "expected": [
+        [
+          "functional",
+          "import recordings"
+        ],
+        [
+          "functional",
+          "annotate intervals"
+        ],
+        [
+          "dependency",
+          "depends on the recording index"
+        ],
+        [
+          "constraint",
+          "20 MB"
+        ],
+        [
+          "exclusion",
+          "Never transmit raw recordings"
+        ],
+        [
+          "optional",
+          "A map preview is optional"
+        ]
+      ],
+      "source": "Researchers import recordings and annotate intervals. The annotation exporter depends on the recording index. Export files must be smaller than 20 MB. Never transmit raw recordings. A map preview is optional.",
+      "exit_code": 0,
+      "draft": {
+        "source": "Researchers import recordings and annotate intervals. The annotation exporter depends on the recording index. Export files must be smaller than 20 MB. Never transmit raw recordings. A map preview is optional.",
+        "source_sha256": "774eabaec0b6888503526ae3010ed5a656980797410349f49acd6e0c7c96724f",
+        "atoms": [
+          {
+            "kind": "context",
+            "start_byte": 0,
+            "end_byte": 53,
+            "text": "Researchers import recordings and annotate intervals."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 54,
+            "end_byte": 109,
+            "text": "The annotation exporter depends on the recording index."
+          },
+          {
+            "kind": "constraint",
+            "start_byte": 110,
+            "end_byte": 150,
+            "text": "Export files must be smaller than 20 MB."
+          },
+          {
+            "kind": "exclusion",
+            "start_byte": 151,
+            "end_byte": 181,
+            "text": "Never transmit raw recordings."
+          },
+          {
+            "kind": "optional",
+            "start_byte": 182,
+            "end_byte": 208,
+            "text": "A map preview is optional."
+          }
+        ],
+        "independently_verified": false,
+        "execution_authorized": false
+      },
+      "source_integrity": true,
+      "matched": [
+        {
+          "kind": "functional",
+          "anchor": "import recordings",
+          "indices": []
+        },
+        {
+          "kind": "functional",
+          "anchor": "annotate intervals",
+          "indices": []
+        },
+        {
+          "kind": "dependency",
+          "anchor": "depends on the recording index",
+          "indices": []
+        },
+        {
+          "kind": "constraint",
+          "anchor": "20 MB",
+          "indices": [
+            2
+          ]
+        },
+        {
+          "kind": "exclusion",
+          "anchor": "Never transmit raw recordings",
+          "indices": [
+            3
+          ]
+        },
+        {
+          "kind": "optional",
+          "anchor": "A map preview is optional",
+          "indices": [
+            4
+          ]
+        }
+      ],
+      "distinct_correct_atoms": 3,
+      "passed": false,
+      "elapsed_seconds": 21.485
+    }
+  ]
+}

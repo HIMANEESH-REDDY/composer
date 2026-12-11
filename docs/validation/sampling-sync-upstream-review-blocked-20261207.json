@@ -1,0 +1,631 @@
+{
+  "scope": "Live public discovery, exact Git/source and static manifest review, first-party runtime boundary controls; no new upstream execution or construction",
+  "status": "blocked_no_admissible_pair",
+  "source_commit": "338e1cb922ebf070f493c6707258f598cea826e4",
+  "executor_sha256": "a08f6e3e843cddd47997a23bbb69e743c395fabc4c782b23b9f211fdc8f27ac4",
+  "discovery_sha256": "6c91e2390143606ff908e56a97619053f2e2bde94784b0ec73ab7590edd75229",
+  "discovery_request_sha256": "43dae2e3f3fdbe0e1250cc934e14444c9245c835ee79769e7f54d2b2b04b3680",
+  "fixture_sha256": "382209465f9f8cb54f97a84cc7973aa057308c3115fef3d12094e4399a00d745",
+  "discovery_only": true,
+  "candidate_counts": {
+    "python": 6,
+    "javascript": 22,
+    "entrypoints_retrieved": 28,
+    "exact_git_reviews": 2,
+    "admitted": 0
+  },
+  "discovery_diagnostics": [
+    {
+      "slot": 0,
+      "queries_attempted": 4,
+      "attempted_queries": [
+        {
+          "description_search": false,
+          "query": "euclidean algorithm gcd"
+        },
+        {
+          "description_search": false,
+          "query": "compute greatest"
+        },
+        {
+          "description_search": false,
+          "query": "positive integers"
+        },
+        {
+          "description_search": false,
+          "query": "compute positive"
+        }
+      ],
+      "eligible_candidates": 6,
+      "distinct_repositories": 5,
+      "search_failures": 0,
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": false,
+        "decision": "resolve_discovery_uncertainty",
+        "dependency_blocked": false,
+        "eligible_remaining": 0,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      }
+    },
+    {
+      "slot": 1,
+      "queries_attempted": 8,
+      "attempted_queries": [
+        {
+          "description_search": false,
+          "query": "check if number is power of two"
+        },
+        {
+          "description_search": false,
+          "query": "determine if integer is exact power of two"
+        },
+        {
+          "description_search": false,
+          "query": "check whether"
+        },
+        {
+          "description_search": false,
+          "query": "including one"
+        },
+        {
+          "description_search": false,
+          "query": "check including"
+        },
+        {
+          "description_search": false,
+          "query": "one"
+        },
+        {
+          "description_search": false,
+          "query": "including"
+        },
+        {
+          "description_search": false,
+          "query": "two"
+        }
+      ],
+      "eligible_candidates": 22,
+      "distinct_repositories": 20,
+      "search_failures": 0,
+      "capability_gap": {
+        "bounded_search_complete": false,
+        "component_preflight_verified": false,
+        "decision": "resolve_discovery_uncertainty",
+        "dependency_blocked": false,
+        "eligible_remaining": 0,
+        "execution_uncertain": false,
+        "generation_authorized": false,
+        "global_absence_proven": false,
+        "search_uncertain": true,
+        "source_review_blocked": true
+      }
+    }
+  ],
+  "entrypoints": [
+    {
+      "slot": 0,
+      "repository": "https://github.com/LambdaDrive/SimpleNumericalBaseConverter.git",
+      "commit": "a3caf1f4b0a87ee4afa70f42e23c46b3a519513c",
+      "entrypoint": "functions.py",
+      "bytes": 2873,
+      "sha256": "12a2d5a51b8216ca01f12e3d23d5d82fda5c6b014bdd5d532659622a30f53d1c",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 0,
+      "repository": "https://github.com/volkan5311/big_integer_logarithm_lib.git",
+      "commit": "44b40e195c68f3bda947762d5ebb016d770581fe",
+      "entrypoint": "src/big_integer_logarithm_lib/core.py",
+      "bytes": 4065,
+      "sha256": "5c00d07b09bd3cecdb6f0a6e808b8da4e895f455bf714d2959c27180a362999d",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 0,
+      "repository": "https://github.com/inspire-group/BGP-age-false-positive-study.git",
+      "commit": "b4111d7182b1ff4e5dcf41561a9ec08cf2c7cd9f",
+      "entrypoint": "bgp_stream_read.py",
+      "bytes": 7355,
+      "sha256": "42e572c7c3f9af0d9e2575786e5e9a79dbd71d19c739b2c77f68245418eb5e68",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 0,
+      "repository": "https://github.com/ShrohanMohapatra/matrix_multiply_quadratic.git",
+      "commit": "1f92a7030d08a79573dccfc63075f61042769a5b",
+      "entrypoint": "camatrix_mult.py",
+      "bytes": 2100,
+      "sha256": "d996c22fd79ae17cb878ef3a4654e272d0e7092f6415953c3af7890df5a63c83",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 0,
+      "repository": "https://github.com/ShrohanMohapatra/matrix_multiply_quadratic.git",
+      "commit": "1f92a7030d08a79573dccfc63075f61042769a5b",
+      "entrypoint": "matrix_multiply_quadratic.py",
+      "bytes": 1904,
+      "sha256": "723368a2c7202765017d3f71e6da2be02f26a4c537ad508b534cf2e0a09bbcec",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 0,
+      "repository": "https://github.com/lapets/egcd.git",
+      "commit": "05855f73934727eb7707185cc75ef380738e768a",
+      "entrypoint": "src/egcd/egcd.py",
+      "bytes": 6243,
+      "sha256": "7a198776be1fe11392b68e07955e0c9f5816c1677e5b415da9072a0e1be39275",
+      "disposition": "tuple result incompatible with scalar bridge"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/mattdesl/next-power-of-two.git",
+      "commit": "1e8ea8ee15645fd6d943dce0f1331c1c3abeb797",
+      "entrypoint": "index.js",
+      "bytes": 178,
+      "sha256": "1767ce787cad899b8abf8fa3a9271788f88cb2d56afc1679971dacb98d5dc7e8",
+      "disposition": "returns numeric next power rather than Boolean predicate"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/ahmerhabib/math-functions.git",
+      "commit": "f91735076c268e1373383ac23967bb73008d5cb4",
+      "entrypoint": "src/index.js",
+      "bytes": 2038,
+      "sha256": "ccf560d80bcb9a10551ea518e463daa27d0d1b0439391901288cac9f07026f96",
+      "disposition": "32-bit coercion counterexample and unverified source packaging"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/3rd-Eden/one-time.git",
+      "commit": "aa7ced4ad6c65b1f5433b4c9fefb3b809adee5fc",
+      "entrypoint": "index.js",
+      "bytes": 1027,
+      "sha256": "4c4027899cc60ecb1b5bc4f82945adf83925b0f53f07871a93ad9e0197875269",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/segmentio/is-url.git",
+      "commit": "d20482833e861b9a0c5bb3712dfe232efa75c87c",
+      "entrypoint": "index.js",
+      "bytes": 856,
+      "sha256": "c7cb9f56300321d104c9772c054144d75e3bf280d184d547fab525f9fbf16e5c",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/sindresorhus/is-retry-allowed.git",
+      "commit": "6f5ef8c4b28d9d333f9a796d31ec68377a0c826e",
+      "entrypoint": "index.js",
+      "bytes": 1097,
+      "sha256": "5b4fea2c622ff3bc2d2b0b2b5ea866d7c20782bc787c187796c2c47fdb7c9d7f",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/mattphillips/deep-object-diff.git",
+      "commit": "a24d61fea6d6d644fc3e32a853f685953d6d5b41",
+      "entrypoint": "src/added.js",
+      "bytes": 567,
+      "sha256": "65a1fb873274ae8c25a8564b2307755a754506fcedb1617b1a6be1c1f38056cc",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/mattphillips/deep-object-diff.git",
+      "commit": "a24d61fea6d6d644fc3e32a853f685953d6d5b41",
+      "entrypoint": "src/arrayDiff.js",
+      "bytes": 1628,
+      "sha256": "d60c2fe543cd375bff5dda71920ce9a4fe4032b36e3b49f943392fb1cef9b852",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/mattphillips/deep-object-diff.git",
+      "commit": "a24d61fea6d6d644fc3e32a853f685953d6d5b41",
+      "entrypoint": "src/deleted.js",
+      "bytes": 572,
+      "sha256": "063abaad28349341534ab1c264f8d9d626840f0ab3374444495b2040a2fb99c9",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/power-assert-js/power-assert-formatter.git",
+      "commit": "0230ea9c3c7119be28b9bdab64afd82e47cb139f",
+      "entrypoint": "index.js",
+      "bytes": 358,
+      "sha256": "a7f044adcfa36099f09901c43f9a09bbabbd6711648af43f3d3e1c0ac394c75d",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/DavyJonesLocker/ember-one-way-controls.git",
+      "commit": "93763685704ce5b21bd6703ac091f61c6ac7df20",
+      "entrypoint": "index.js",
+      "bytes": 92,
+      "sha256": "4bab48790bce222b29ed2626aa68ddd187cc047b64a8c33940dcd10fbf5263ff",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/czizzy/two.git",
+      "commit": "281e01547da19f9cae70cdf2b472500b03c91844",
+      "entrypoint": "index.js",
+      "bytes": 147,
+      "sha256": "7614ef43dcd4b9150dd56e703ae288a112f9d2e58ccc53c37f7aad5da3a4cb64",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/xuho/react-native-select-two.git",
+      "commit": "5c8cb027c270fb32e82da4a66b0fce84ad88c1ab",
+      "entrypoint": "index.js",
+      "bytes": 13699,
+      "sha256": "88117302aa4e789fb946cb92cc158d81820c267c31b00184683d3bd7dfb4f204",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/sindresorhus/binary-version-check.git",
+      "commit": "7aef4a6120c1d45b80414e50742fa22a769aa91d",
+      "entrypoint": "index.js",
+      "bytes": 740,
+      "sha256": "71e731cccd86245de30f5d11665eeebe69a0d51a2e63834b610000736d46f8dd",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/ianstormtaylor/is-hotkey.git",
+      "commit": "ab22a8954764da71b32a46ffabbb7666ed6c38ee",
+      "entrypoint": "src/index.js",
+      "bytes": 3811,
+      "sha256": "0d69f7bc0d9cf2c6a85b7777337a6226dcf805fd74f3ee1dcfe57782063d2eb9",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/sindresorhus/all-keys.git",
+      "commit": "3fe87563e92cdbaaaa05185a9d9bcfd6caa1634e",
+      "entrypoint": "index.js",
+      "bytes": 509,
+      "sha256": "6ab3e869fc74c53119c225977ace24626bb57f7879a3c3310ef4f383d14abe94",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/oprogramador/deep-equal-in-any-order.git",
+      "commit": "db7b5d078becac3326eb2b230b91c01c89ddf421",
+      "entrypoint": "src/index.js",
+      "bytes": 1038,
+      "sha256": "e0d4344b3e65fe3777d3505d267c380314babb916d5d1825036cb2bd18604bd0",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/ljharb/own-keys.git",
+      "commit": "20620ebfd195d384d85fc134e29cc4916297a92f",
+      "entrypoint": "index.js",
+      "bytes": 2480,
+      "sha256": "c7ca06deb3509419e9562913c39db9a53bf2414f7ddc8506d88bbf51866bda89",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/bem/html-differ.git",
+      "commit": "b3e83da780b2b2dad9c4b886e362acfe986e38be",
+      "entrypoint": "lib/HtmlDiff.js",
+      "bytes": 747,
+      "sha256": "9c3078f6150a797cab54b44d806c360b86535bb22b1be0a46be3c1486b0e4725",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/lydell/json-stringify-pretty-compact.git",
+      "commit": "4001a1217b358f1d2aff2654fe1593d62d131195",
+      "entrypoint": "index.js",
+      "bytes": 2601,
+      "sha256": "943f97ae7bef446e257e3ec640b193d1f001dc054cc4f7e62634b8ea503476d8",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/sindresorhus/is-absolute-url.git",
+      "commit": "76c6aff8bd56c55977f37ec71a5d9562bd55ea64",
+      "entrypoint": "index.js",
+      "bytes": 890,
+      "sha256": "a156e085306458f654a495306a369a0eb493dce885c9a41b04f34a44a738a834",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/sindresorhus/path-type.git",
+      "commit": "e772400aa20cc9371fd70943e731a36b30cf8950",
+      "entrypoint": "index.js",
+      "bytes": 1225,
+      "sha256": "31fb0257c2fc67cddd0cce2be6c1b8a3d1a0ce843457a58d202f14cfe981ea5f",
+      "disposition": "no matching interface established from inspected entrypoint"
+    },
+    {
+      "slot": 1,
+      "repository": "https://github.com/sindresorhus/environment.git",
+      "commit": "102e1c7e34f9d77791d323bed8c5ff79c71b1348",
+      "entrypoint": "index.js",
+      "bytes": 2228,
+      "sha256": "ba4a061e5324f6b7a78d82c9d28da7fe466631d32ba6a341ef8ca8655146bf05",
+      "disposition": "no matching interface established from inspected entrypoint"
+    }
+  ],
+  "exact_source_reviews": [
+    {
+      "repository": "https://github.com/lapets/egcd.git",
+      "commit": "05855f73934727eb7707185cc75ef380738e768a",
+      "tree": "82edd0f152d8e5960b34765cf06c312fe6cb400c",
+      "entrypoint": "src/egcd/egcd.py",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "dbe1c257bec28aec37efb566611a7bd448b7c8057ed1623801e783c68facbb3a",
+          "git_blob": "6a1fb55bc85b5bd3571465deadcd8d437d706520",
+          "bytes": 1070
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "5e96f1a9995bec0e0623e35f69f25437396d2c058e39f47a4ea76dfd03aa83aa",
+          "git_blob": "29aec07674935b590ad4067525c0fc56a0611226",
+          "bytes": 942
+        },
+        {
+          "path": "src/egcd/__init__.py",
+          "sha256": "b76b5230ede3b695f847f6eb122d8f46ab2bc7e25fab2d83c94909d5a34d2e83",
+          "git_blob": "846324861aeee63d3ed99c2230ee8cc1f054911b",
+          "bytes": 78
+        },
+        {
+          "path": "src/egcd/egcd.py",
+          "sha256": "7a198776be1fe11392b68e07955e0c9f5816c1677e5b415da9072a0e1be39275",
+          "git_blob": "661800f7449c7aae67847177accda2ac1b547601",
+          "bytes": 6243
+        }
+      ],
+      "all_paths": [
+        ".github/workflows/build-publish-sign-release.yml",
+        ".github/workflows/lint-test-cover-docs.yml",
+        ".gitignore",
+        ".pylintrc",
+        ".readthedocs.yaml",
+        "LICENSE",
+        "README.rst",
+        "docs/Makefile",
+        "docs/_source/egcd.rst",
+        "docs/_templates/module.rst_t",
+        "docs/_templates/package.rst_t",
+        "docs/_templates/toc.rst_t",
+        "docs/conf.py",
+        "docs/index.rst",
+        "docs/make.bat",
+        "docs/toc.rst",
+        "pyproject.toml",
+        "src/egcd/__init__.py",
+        "src/egcd/egcd.py"
+      ],
+      "runtime_imports": [
+        "__future__",
+        "typing",
+        "doctest"
+      ],
+      "return_shape": "Tuple[int, ...]",
+      "runtime_version_constraint": ">=3.9",
+      "build_dependencies_not_executed": [
+        "setuptools>=77.0"
+      ],
+      "static_blocker": "Extended GCD returns a tuple; existing scalar bridge does not project the first element. Source also references adapted algorithms; attribution review not independently certified.",
+      "declared_runtime_dependencies": {},
+      "manifest_evidence": {
+        "path": "pyproject.toml",
+        "sha256": "5e96f1a9995bec0e0623e35f69f25437396d2c058e39f47a4ea76dfd03aa83aa"
+      },
+      "empty_cache_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "base_runtime_image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+      "license": "MIT",
+      "source_executed": false,
+      "execution_authorized": false,
+      "disposition": "not_admitted"
+    },
+    {
+      "repository": "https://github.com/ahmerhabib/math-functions.git",
+      "commit": "f91735076c268e1373383ac23967bb73008d5cb4",
+      "tree": "e5fd67679069839eca8cd2dc45afaef23eba6d45",
+      "entrypoint": "src/index.js",
+      "files": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "424b359597ef740ea17ca9afb5000fd5517d75f905de472d9928b36747d73b6d",
+          "git_blob": "b2015db3e124806f7f3e8fd18033b9dd11e35735",
+          "bytes": 1062
+        },
+        {
+          "path": "package.json",
+          "sha256": "32d6ccb18525ad6c75ce3b56385854545b7b18e23adda7d8acaed47132847ffe",
+          "git_blob": "11e71bcc7090fa584cb238d73703e4d149f00e5f",
+          "bytes": 939
+        },
+        {
+          "path": "src/index.js",
+          "sha256": "ccf560d80bcb9a10551ea518e463daa27d0d1b0439391901288cac9f07026f96",
+          "git_blob": "a3eef82a915f9287d618ea6df83901d42c68d01b",
+          "bytes": 2038
+        }
+      ],
+      "all_paths": [
+        ".babelrc",
+        ".gitignore",
+        ".npmignore",
+        ".travis.yml",
+        "LICENSE.md",
+        "README.md",
+        "package.json",
+        "src/index.js",
+        "test/index.js"
+      ],
+      "runtime_imports": [],
+      "runtime_version_constraint": null,
+      "build_dependencies_not_executed": {
+        "babel-cli": "^6.4.0",
+        "babel-preset-es2015": "^6.3.13",
+        "babel-register": "^6.4.3",
+        "is-integer": "^1.0.6",
+        "tap-spec": "^4.1.1",
+        "tape": "^4.4.0"
+      },
+      "package_main": "dist/index.js",
+      "module_type": null,
+      "static_blocker": "32-bit bitwise coercion violates positive safe-integer contract outside small range. Distribution main is absent from Git tree; source uses ESM syntax; packaging compatibility not established.",
+      "declared_runtime_dependencies": {},
+      "manifest_evidence": {
+        "path": "package.json",
+        "sha256": "32d6ccb18525ad6c75ce3b56385854545b7b18e23adda7d8acaed47132847ffe"
+      },
+      "empty_cache_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "base_runtime_image": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+      "license": "MIT",
+      "source_executed": false,
+      "execution_authorized": false,
+      "disposition": "not_admitted"
+    }
+  ],
+  "runtime_versions": {
+    "python": "Python 3.13.18",
+    "node": "v22.23.5"
+  },
+  "scalar_adapter_control": {
+    "scope": "Exact previously generated first-party adapter bytes, synthetic scalar and tuple-return module; no original upstream code imported",
+    "adapter_sha256": "c4000838b60ec6538f332f6d51dfb669daebb51e8892fe12cd7905751c429dda",
+    "synthetic_module_sha256": "84c287aaae38db8de0b34e65c7e4d5b24dabcd4851b1a21a6c6062ef2c58f9ff",
+    "scalar": {
+      "exit": 0,
+      "seconds": 7.1961,
+      "stdout_sha256": "80c998b25a9d407373eee40841bfb95f4fe43952783633d082093538b120126b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output": {
+        "number": 16
+      }
+    },
+    "tuple": {
+      "exit": 1,
+      "seconds": 0.9189,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5adb645408ba50df30db09150c82844795c3ecba69c9556303bad4093cb666c7"
+    }
+  },
+  "numeric_coercion_control": {
+    "scope": "Authored JavaScript unsigned coercion and intersection diagnostic; not execution of upstream predicate",
+    "observations": [
+      {
+        "n": 1,
+        "safe": true,
+        "lo": 1,
+        "prev": 0,
+        "intersection": 0,
+        "reference_power_of_two": true,
+        "bitwise_zero_intersection": true,
+        "agrees": true
+      },
+      {
+        "n": 16,
+        "safe": true,
+        "lo": 16,
+        "prev": 15,
+        "intersection": 0,
+        "reference_power_of_two": true,
+        "bitwise_zero_intersection": true,
+        "agrees": true
+      },
+      {
+        "n": 15,
+        "safe": true,
+        "lo": 15,
+        "prev": 14,
+        "intersection": 14,
+        "reference_power_of_two": false,
+        "bitwise_zero_intersection": false,
+        "agrees": true
+      },
+      {
+        "n": 2147483648,
+        "safe": true,
+        "lo": 2147483648,
+        "prev": 2147483647,
+        "intersection": 0,
+        "reference_power_of_two": true,
+        "bitwise_zero_intersection": true,
+        "agrees": true
+      },
+      {
+        "n": 4294967296,
+        "safe": true,
+        "lo": 0,
+        "prev": 4294967295,
+        "intersection": 0,
+        "reference_power_of_two": true,
+        "bitwise_zero_intersection": true,
+        "agrees": true
+      },
+      {
+        "n": 4294967297,
+        "safe": true,
+        "lo": 1,
+        "prev": 0,
+        "intersection": 0,
+        "reference_power_of_two": false,
+        "bitwise_zero_intersection": true,
+        "agrees": false
+      },
+      {
+        "n": 4294967298,
+        "safe": true,
+        "lo": 2,
+        "prev": 1,
+        "intersection": 0,
+        "reference_power_of_two": false,
+        "bitwise_zero_intersection": true,
+        "agrees": false
+      },
+      {
+        "n": 4294967299,
+        "safe": true,
+        "lo": 3,
+        "prev": 2,
+        "intersection": 2,
+        "reference_power_of_two": false,
+        "bitwise_zero_intersection": false,
+        "agrees": true
+      },
+      {
+        "n": 9007199254740991,
+        "safe": true,
+        "lo": 4294967295,
+        "prev": 4294967294,
+        "intersection": -2,
+        "reference_power_of_two": false,
+        "bitwise_zero_intersection": false,
+        "agrees": true
+      }
+    ],
+    "counterexample_count": 2
+  },
+  "execution_authorized": false,
+  "new_upstream_constructions": 0,
+  "independent_release_certified": false,
+  "limitations": [
+    "Entry-point suitability review is not a whole-repository security audit.",
+    "Exact Git revisions and declared runtime dependency closures checked for two plausible candidates; package registry correspondence and independent security certification remain open.",
+    "No authorization requested because neither candidate is compatible with the unchanged contract.",
+    "Discovery is bounded, not proof of global absence.",
+    "First-party controls do not count as unfamiliar-source acceptance."
+  ]
+}

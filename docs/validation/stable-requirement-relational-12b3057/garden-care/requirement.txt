@@ -1,0 +1,1 @@
+Build a small garden-care tracker. A plant record has an integer id, a text name and a boolean watered value. Staff need to add a plant, retrieve it by id, edit its name and watered value, and remove it. Reject duplicate identifiers. Keep records across requests. Call the resource plants. No other features are required.

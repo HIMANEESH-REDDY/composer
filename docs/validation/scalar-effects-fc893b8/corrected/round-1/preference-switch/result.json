@@ -1,0 +1,22 @@
+{
+  "app": "preference-switch",
+  "round": 1,
+  "family": "scalar-state",
+  "model": "gemma3:4b",
+  "binary_sha256": "5e1e9c5fb0fe3a055233f52836bb0a4a4b0bf47073a73a92dea81b98af0b55eb",
+  "input_sha256": {
+    "requirement.txt": "cc0e4a76b20bea27f8c4a7690e37ad7bbf6c227cc4de638ddedba03f461c6a01",
+    "initial.json": "5acf3ff77b4420677b5923071f303facaba7a9273a346284a667a275df325146",
+    "oracle.json": "0d87ee6edf408b0a9bca695ab4df69ceeedb65654613963c8acb6f28787b7abe"
+  },
+  "published": true,
+  "exit_code": 0,
+  "verification": {
+    "all_operations_exercised": true,
+    "database_verified": true,
+    "http_cases": 6,
+    "restart_verified": true
+  },
+  "bundle_exists": true,
+  "elapsed_seconds": 32.75
+}

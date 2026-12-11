@@ -1,0 +1,83 @@
+{
+  "scope": "native unary bridge integration with authored two-package checkout fixture; real isolated Docker contracts, not autonomous application discovery",
+  "base_commit": "269c2980a8f7c4e3a6b2e820ba8d814e6a4d5d37",
+  "source_sha256": {
+    "library_process.rs": "132a57c084c7291b6a882befd01b68987178df7d4424a0d7573281430e0521d9",
+    "unary_library_process.rs": "b1115f25a39344b1f37b5143d0b18b8ff5c7d8816ef9b8295f934f5fafe15f40"
+  },
+  "red": {
+    "exit": 101,
+    "reason": "verified regular package initializers required"
+  },
+  "green": {
+    "exit": 0,
+    "seconds": 14.1
+  },
+  "python_runtime_image": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+  "actual_contract_outputs": [
+    {
+      "input": 0,
+      "output": 0,
+      "output_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "input": 1,
+      "output": 110,
+      "output_sha256": "e00e6031fc5e7ef95c526573343419859e112cebd550f10e2089bf393f5ed2bd"
+    },
+    {
+      "input": 2,
+      "output": 220,
+      "output_sha256": "cbdd19a3980a0d492694d4805af33ac243c847017d8a73a1c02ed1d88c45cb3e"
+    },
+    {
+      "input": 3,
+      "output": 275,
+      "output_sha256": "357069575c5f247d2a84a756314a3383d601591ee1691bd0baf26af74d0cf2fc"
+    },
+    {
+      "input": 10,
+      "output": 1045,
+      "output_sha256": "6930b0e0d2202e940726dcd6233c5b02c38bcae06db650a9ddc70ba9d3a98cf0"
+    }
+  ],
+  "detected_roots": [
+    "modules/cart/src",
+    "modules/rates"
+  ],
+  "bridge_spec": {
+    "entry": "modules/cart/src/cart/entry.py",
+    "input": "integer",
+    "module": "cart.entry",
+    "output": "integer",
+    "roots": [
+      "modules/cart/src",
+      "modules/rates"
+    ],
+    "symbol": "total"
+  },
+  "wrapper_sha256": "14f6d926db41a041e66b03d9d067a45b38fea6be902f59080956364dac6c6712",
+  "wrong_oracle_rejected": true,
+  "orchestration_suite": {
+    "passed": 212,
+    "failed": 0,
+    "ignored": 61,
+    "exit": 0
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "number_to_words_third_trial": {
+    "status": "not_started_memory_precheck",
+    "last_available_kib": 905712,
+    "minimum_kib": 3145728,
+    "previous_successful_trials": 2
+  },
+  "limitations": [
+    "First-party fixture and deterministic callable selection; no autonomous repository discovery credit.",
+    "Nested PEP 621 projects limited to dependency-free metadata; nested dependency provisioning remains separately restricted.",
+    "Existing dependency-bearing Python/Rust live unary pipeline not rerun; full workspace and independent security certification not performed.",
+    "Updated full CLI not rebuilt in this turn. Manual diff review, no independent review subagents."
+  ],
+  "independent_release_certified": false,
+  "unfamiliar_source_acceptance_credit": 0
+}

@@ -1,0 +1,156 @@
+﻿{
+    "base_revision":  "f5f949645bb1a1dcbe186379ab842cca5c243751",
+    "mechanism":  "Private non-inheritable Windows job object with kill-on-close; attachment immediately after process start",
+    "pre_assignment_race_remains":  true,
+    "hostile_code_sandbox":  false,
+    "direct_timeout_passed":  true,
+    "direct_timeout_seconds":  5.034,
+    "root_stalls_descendant_cleanup_passed":  true,
+    "root_stalls_seconds":  5.037,
+    "root_exits_descendant_cleanup_passed":  true,
+    "root_exits_seconds":  5.015,
+    "false_success_evidence_absent":  true,
+    "windows_powershell_5_1_passed":  true,
+    "powershell_7_not_tested":  true,
+    "regression_log_sha256":  "da684de7dd48c7baa4d8d27a1f2a5d6b5fa1b72ff245696fe95f38c9a23b7897",
+    "debug_startup":  {
+                          "schema_version":  1,
+                          "commit_sha":  "42225af756f14b787ac98ca4bcc590f2a250d2cd",
+                          "runner_os":  "Windows",
+                          "runner_arch":  "X64",
+                          "os_version":  "Microsoft Windows NT 10.0.26340.0",
+                          "processor_count":  16,
+                          "executable":  "composer.exe",
+                          "executable_sha256":  "c597976ca2fc4c7055ea68e0d16f8fdb669779c91ff1c2e9a51df7a61f742db2",
+                          "executable_size_bytes":  30119936,
+                          "executable_size_mib":  28.725,
+                          "probe_arguments":  "--version",
+                          "probe_timeout_seconds":  30,
+                          "warmup_runs":  3,
+                          "measured_runs":  25,
+                          "median_elapsed_ms":  46.272,
+                          "p95_elapsed_ms":  63.738,
+                          "peak_working_set_mib":  8.809,
+                          "thresholds":  {
+                                             "max_median_elapsed_ms":  250,
+                                             "max_p95_elapsed_ms":  750,
+                                             "max_peak_working_set_mib":  256,
+                                             "max_executable_size_mib":  32
+                                         },
+                          "checks":  {
+                                         "median_elapsed_ms":  true,
+                                         "p95_elapsed_ms":  true,
+                                         "peak_working_set_mib":  true,
+                                         "executable_size_mib":  true
+                                     },
+                          "passed":  true,
+                          "samples":  [
+                                          {
+                                              "elapsed_ms":  47.007,
+                                              "peak_working_set_mib":  8.75
+                                          },
+                                          {
+                                              "elapsed_ms":  38.566,
+                                              "peak_working_set_mib":  3.105
+                                          },
+                                          {
+                                              "elapsed_ms":  34.925,
+                                              "peak_working_set_mib":  2.566
+                                          },
+                                          {
+                                              "elapsed_ms":  43.269,
+                                              "peak_working_set_mib":  3.246
+                                          },
+                                          {
+                                              "elapsed_ms":  55.434,
+                                              "peak_working_set_mib":  8.703
+                                          },
+                                          {
+                                              "elapsed_ms":  42.943,
+                                              "peak_working_set_mib":  2.57
+                                          },
+                                          {
+                                              "elapsed_ms":  57.161,
+                                              "peak_working_set_mib":  4.938
+                                          },
+                                          {
+                                              "elapsed_ms":  61.741,
+                                              "peak_working_set_mib":  8.742
+                                          },
+                                          {
+                                              "elapsed_ms":  49.435,
+                                              "peak_working_set_mib":  8.809
+                                          },
+                                          {
+                                              "elapsed_ms":  45.018,
+                                              "peak_working_set_mib":  4.539
+                                          },
+                                          {
+                                              "elapsed_ms":  55.758,
+                                              "peak_working_set_mib":  2.566
+                                          },
+                                          {
+                                              "elapsed_ms":  56.132,
+                                              "peak_working_set_mib":  2.566
+                                          },
+                                          {
+                                              "elapsed_ms":  63.738,
+                                              "peak_working_set_mib":  4.371
+                                          },
+                                          {
+                                              "elapsed_ms":  55.573,
+                                              "peak_working_set_mib":  8.793
+                                          },
+                                          {
+                                              "elapsed_ms":  70.551,
+                                              "peak_working_set_mib":  8.777
+                                          },
+                                          {
+                                              "elapsed_ms":  55.239,
+                                              "peak_working_set_mib":  8.703
+                                          },
+                                          {
+                                              "elapsed_ms":  47.754,
+                                              "peak_working_set_mib":  2.566
+                                          },
+                                          {
+                                              "elapsed_ms":  41.619,
+                                              "peak_working_set_mib":  4.891
+                                          },
+                                          {
+                                              "elapsed_ms":  39.217,
+                                              "peak_working_set_mib":  2.57
+                                          },
+                                          {
+                                              "elapsed_ms":  41.291,
+                                              "peak_working_set_mib":  2.57
+                                          },
+                                          {
+                                              "elapsed_ms":  37.048,
+                                              "peak_working_set_mib":  2.566
+                                          },
+                                          {
+                                              "elapsed_ms":  42.838,
+                                              "peak_working_set_mib":  2.57
+                                          },
+                                          {
+                                              "elapsed_ms":  46.272,
+                                              "peak_working_set_mib":  2.566
+                                          },
+                                          {
+                                              "elapsed_ms":  43.902,
+                                              "peak_working_set_mib":  3.855
+                                          },
+                                          {
+                                              "elapsed_ms":  43.113,
+                                              "peak_working_set_mib":  4.27
+                                          }
+                                      ]
+                      },
+    "debug_only":  true,
+    "full_workspace_suite_verified":  false,
+    "release_installer_verified":  false,
+    "new_upstream_trials":  0,
+    "dependency_pins_changed":  false,
+    "deployment":  false
+}

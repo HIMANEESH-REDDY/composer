@@ -1,0 +1,92 @@
+{
+  "scope": "Narrow Windows long-path capsule provenance fix. Real pinned source extraction plus automated regression; no new upstream application execution or production certification.",
+  "base_commit": "1e106f7cf5c2ad6cb182797378274b2a4fa77a0d",
+  "root_cause": {
+    "path": "crates/intelligence/src/capsule.rs",
+    "function": "git_output",
+    "observed": "Plain Git lookup of loose commit/tree objects at construction-depth Windows path returns filename-too-long, so source_commit_sha and source_tree_sha are null. Capsule file integrity verification alone can still pass.",
+    "short_checkout_chars": 117,
+    "construction_layout_chars": 214,
+    "old_git_exit": 128,
+    "process_local_longpaths_git_exit": 0,
+    "old_provenance_predicates": {
+      "commit": false,
+      "tree": false,
+      "repository": true,
+      "license": true,
+      "entry": true
+    },
+    "longer_than_max_path_probe": "Separate overlong root experiment failed at Git checkout; not claimed fixed."
+  },
+  "change": "Enable core.longpaths=true process-locally on Windows capsule Git metadata commands, matching repository acquisition. No global config edits, no weakened validation, no upstream source changes.",
+  "authored_regression": {
+    "test": "windows_long_checkout_keeps_pinned_git_provenance",
+    "red_exit": 101,
+    "red_assertion": "source_commit_sha None instead of fixture commit",
+    "green_exit": 0,
+    "green_passed": 1,
+    "green_test_seconds": 1.22,
+    "red_log_sha256": "035d41f105d10051d1822f451fd34f88be182a03f8c64383373d2c18b5ebde1b",
+    "green_log_sha256": "8d936c067672add60c557da392c16855f0a54eecd8b49fc1c4234765af7b25db"
+  },
+  "upstream_regression": {
+    "test": "pinned_wordcount_capsule_matches_git_objects",
+    "repo": "https://github.com/tenheadedlion/eleventy-plugin-wordcount-extended.git",
+    "commit": "8aaf74859a8d7546c12d6d3ede226781d17ac195",
+    "tree": "f5ce7d2eabb55e2da9182e910f511e16a2ca64a4",
+    "red_exit": 101,
+    "red_manifest_commit": null,
+    "red_manifest_tree": null,
+    "green_exit": 0,
+    "green_passed": 1,
+    "green_test_seconds": 0.68,
+    "manifest_sha256": "31e426cfc657f39ae7cc65db33d25883061bb92e7a27a134ca5b5d59310b7105",
+    "red_log_sha256": "11996878b090889875c8057e743e62058659e16309c5682258abcb635e22f2be",
+    "green_log_sha256": "6c9725eba63f6e29edb1cf5636a9e72b4ac5c6c7f4b9e204453af2b9e3040659",
+    "exact_git_blob_matches": 3,
+    "files": [
+      {
+        "path": "package.json",
+        "bytes": 538,
+        "sha256": "6d126c974816bb7f44c9ba9a0cee11b68cf5673062f0c48b484e6cb5c613697f"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "2658d96237a0919f8d98c185d73957a8cd1650a8ea05c682d2af8fd509fc6779"
+      },
+      {
+        "path": "src/wordcount.js",
+        "bytes": 1993,
+        "sha256": "c2e839bfe37a588df966406ff59c2e4bce11afec46a0dcccedf3135f908dac06"
+      }
+    ],
+    "unresolved_imports": 0,
+    "reproduce": "Use an exact pinned checkout with loose Git objects and byte-preserving checkout in a native construction-depth path (~214 chars), set COMPOSER_PINNED_WORDCOUNT_CHECKOUT to its path, run cargo test -p composer-intelligence --test live_long_provenance_probe --locked --offline -- --ignored --nocapture. The test reads and compares original Git blobs; does not execute upstream."
+  },
+  "crate_suite": {
+    "command": "cargo test -p composer-intelligence --locked --offline -j 1",
+    "exit": 0,
+    "passed": 36,
+    "failed": 0,
+    "ignored": 7,
+    "log_sha256": "42b7cfd44872ffedf76674d3332a21348b24e7e087289645606a9e20d28040c3"
+  },
+  "format_exit": 0,
+  "diff_check_exit": 0,
+  "workspace_suite": {
+    "command": "cargo test --workspace --locked --offline -j 1",
+    "exit": 0,
+    "passed": 491,
+    "failed": 0,
+    "ignored": 104,
+    "log_sha256": "0588aae8e5ebca88be2a05786486de4521f3458a98ef52bc451abaccfa17a8f4",
+    "elapsed_seconds_including_setup": 513.24
+  },
+  "limitations": [
+    "Static native extraction and provenance corrected; no live full materialization or publication in this session.",
+    "No new construction trial authorized; previous trial budget consumed.",
+    "Independent human certification absent; semantic ranking and minimum package initializer boundary remain open.",
+    "No general claim that all Windows path lengths or Git environment configurations are supported."
+  ]
+}

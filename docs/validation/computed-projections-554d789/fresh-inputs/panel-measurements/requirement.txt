@@ -1,0 +1,1 @@
+Build a panel measurements register. Manage panels (integer id, integer width, integer height). Create, retrieve by id, update and remove records. Compute area for panels as width times height. Call the resource panels.

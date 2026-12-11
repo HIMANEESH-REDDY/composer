@@ -1,0 +1,40 @@
+﻿{
+    "base_revision":  "1315357bf3730d5148617d19bc61a2fe15d893cf",
+    "scope":  "Windows private Job Object cleanup of trusted Git commands after spawn",
+    "repository_tests_passed":  28,
+    "failed":  0,
+    "ignored":  3,
+    "strict_repository_clippy_exit":  0,
+    "standalone_tests_passed":  5,
+    "standalone_tests_overlap":  true,
+    "descendant_timeout_cases":  3,
+    "descendant_termination_confirmed":  true,
+    "successful_return_with_surviving_descendant_verified":  false,
+    "fixture_initial_failures":  [
+                                     "Root-exits descendant was not yet signaled on immediate poll; subsequent tests use bounded two-second OS termination wait",
+                                     "Redirected descendant streams did not prevent inherited pipe timeout; final test explicitly records timeout and verifies termination"
+                                 ],
+    "fixture_lint_expectation":  "Intentional delegation of owned fixture descendant cleanup to supervisor, scoped to test spawn",
+    "test_log_sha256":  "38505eac1953ee04b241be66b89c8e174a1afed7bd7a0c4237b2cc70b35792af",
+    "initial_failure_log_sha256":  "f01752e924e2bc804c000344972a21219bbc3bc6e15ce14871408d3cbd334d65",
+    "second_failure_log_sha256":  "a5a9a4b8f21100f7fbd20d9f9031bcde54724f32e170cfa6aaee19c4076623b0",
+    "source_sha256":  {
+                          "crates/repository/src/git_process.rs":  "ecbf33535fbe84dd5736426136817bc93f728fc2e69849109df28ec825cb7c7f",
+                          "crates/repository/src/git_process_windows.rs":  "b4d56dd1575a0d40272a012d911724f89f72f3ce638346d4dadae992600a82a1"
+                      },
+    "full_workspace_rerun":  false,
+    "pre_assignment_race_eliminated":  false,
+    "linux_descendant_containment_verified":  false,
+    "decompression_resource_limits_verified":  false,
+    "additional_construction_attempts":  0,
+    "upstream_execution":  false,
+    "authorization_consumed":  false,
+    "dependency_changes":  false,
+    "deployment":  false,
+    "limitations":  [
+                        "Windows assignment follows spawn; descendants created before assignment are not guaranteed to be contained",
+                        "Job accounting can precede final process signaling; tests independently allow a bounded synchronization wait",
+                        "All three descendant fixtures timed out, including redirected streams; successful return with surviving descendant not independently qualified",
+                        "No decompression memory bound, cross-platform containment or full workspace qualification"
+                    ]
+}

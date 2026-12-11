@@ -1,0 +1,175 @@
+{
+  "previous_cross_repository_trials": 3,
+  "previous_cross_repository_suite_exit": 0,
+  "unit_tests_passed_before_final_doc_fix": 76,
+  "live_cases": [
+    {
+      "kind": "scalar",
+      "query": "jaro similarity",
+      "selected": "jaro_winkler",
+      "attempts": [
+        {
+          "package": "strsim",
+          "version": "0.11.1",
+          "public_symbol": "jaro",
+          "isolated_dependency": false,
+          "status": "rejected",
+          "explanation": "docker_verification: behavioral_failure_reported: test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | assertion failed: ported_similarity(\"MARTHA\", \"MARHTA\") > 0.96"
+        },
+        {
+          "package": "strsim",
+          "version": "0.11.1",
+          "public_symbol": "jaro_winkler",
+          "isolated_dependency": false,
+          "status": "verified",
+          "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+        }
+      ],
+      "discovery_candidates": 5,
+      "unreviewed_candidates": 4,
+      "reviewed_candidates": [
+        {
+          "package": "strsim",
+          "version_requirement": "0.11.1",
+          "public_symbol": "jaro",
+          "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+          "upstream_commit": "76c5a900e6e12cfc605eee5ab6e36300384c8682"
+        },
+        {
+          "package": "strsim",
+          "version_requirement": "0.11.1",
+          "public_symbol": "jaro_winkler",
+          "upstream_repository": "https://github.com/rapidfuzz/strsim-rs",
+          "upstream_commit": "76c5a900e6e12cfc605eee5ab6e36300384c8682"
+        }
+      ],
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "review_gate": true,
+      "original_preserved": true,
+      "reviewed_archive_verified": true,
+      "matched_files": 13
+    },
+    {
+      "kind": "macro",
+      "query": "hex-literal",
+      "selected": "hex",
+      "attempts": [
+        {
+          "package": "hex-literal",
+          "version": "1.1.0",
+          "public_symbol": "hex",
+          "isolated_dependency": false,
+          "status": "verified",
+          "explanation": "Independent target tests and Cargo lockfile verified in offline Docker"
+        }
+      ],
+      "discovery_candidates": 2,
+      "unreviewed_candidates": 1,
+      "reviewed_candidates": [
+        {
+          "package": "hex-literal",
+          "version_requirement": "1.1.0",
+          "public_symbol": "hex",
+          "upstream_repository": "https://github.com/RustCrypto/utils",
+          "upstream_commit": "5c88fe4aa935251bb8285b9e8f8c7433c464e833"
+        }
+      ],
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "review_gate": true,
+      "original_preserved": true,
+      "reviewed_archive_verified": true,
+      "matched_files": 10
+    }
+  ],
+  "live_suite_exit": 0,
+  "audited_source_releases": [
+    {
+      "package": "strsim",
+      "version": "0.11.1",
+      "claimed_commit": "76c5a900e6e12cfc605eee5ab6e36300384c8682",
+      "archive_sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+      "byte_matching_files": 11,
+      "rust_files_matching": 3,
+      "generated_or_normalized_files": [
+        ".cargo_vcs_info.json",
+        "Cargo.toml"
+      ],
+      "source_match": true,
+      "scope": "All regular archive entries except listed Cargo-generated files; not cryptographic publisher identity or complete Git tree equality."
+    },
+    {
+      "package": "textdistance",
+      "version": "1.1.1",
+      "claimed_commit": "0f92088dfc84a99a7652b3f6d7e268afd98dbaa6",
+      "archive_sha256": "aa672c55ab69f787dbc9126cc387dbe57fdd595f585e4524cf89018fa44ab819",
+      "byte_matching_files": 43,
+      "rust_files_matching": 34,
+      "generated_or_normalized_files": [
+        ".cargo_vcs_info.json",
+        "Cargo.toml"
+      ],
+      "source_match": true,
+      "scope": "All regular archive entries except listed Cargo-generated files; not cryptographic publisher identity or complete Git tree equality."
+    },
+    {
+      "package": "itertools",
+      "version": "0.15.0",
+      "claimed_commit": "37bd72aa6d58e594711d127b52418ca5e58b6091",
+      "archive_sha256": "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc",
+      "byte_matching_files": 88,
+      "rust_files_matching": 76,
+      "generated_or_normalized_files": [
+        ".cargo_vcs_info.json",
+        "Cargo.lock",
+        "Cargo.toml"
+      ],
+      "source_match": true,
+      "scope": "All regular archive entries except listed Cargo-generated files; not cryptographic publisher identity or complete Git tree equality."
+    },
+    {
+      "package": "hex-literal",
+      "version": "1.1.0",
+      "claimed_commit": "5c88fe4aa935251bb8285b9e8f8c7433c464e833",
+      "archive_sha256": "e712f64ec3850b98572bffac52e2c6f282b29fe6c5fa6d42334b30be438d95c1",
+      "byte_matching_files": 7,
+      "rust_files_matching": 2,
+      "generated_or_normalized_files": [
+        ".cargo_vcs_info.json",
+        "Cargo.lock",
+        "Cargo.toml"
+      ],
+      "source_match": true,
+      "scope": "All regular archive entries except listed Cargo-generated files; not cryptographic publisher identity or complete Git tree equality."
+    }
+  ],
+  "initial_failures": [
+    "The first live typed wrapper failed compilation on cfg-if, whose original lib denies missing_docs. Added actual documentation, retained lint and all targets; corrected live suite passed.",
+    "The first four-release source audit failed on hex-literal because the package is stored under hex-literal/ in its repository; corrected exact subdirectory audit passed."
+  ],
+  "limitations": [
+    "Mandatory exact reviewed SHA-256 pins and byte comparison apply to compose-discovered-rust schema 2; older explicit commands retain compatibility.",
+    "Source comparison covers selected direct release, not every transitive package; read-only Docker mounts cannot prevent a concurrent host mutation between checks.",
+    "Pinned Git blob audit is separate; it is not cryptographic publisher identity, a reproducible package attestation or mandatory runtime Git comparison.",
+    "Compiler checks explicit bounded target signatures, but discovery/ranking remains lexical and reviewed. General semantic selection is not solved."
+  ],
+  "final_unit_tests_passed": 76,
+  "multicapability": {
+    "target": "https://github.com/rust-lang/rustc-hash.git",
+    "target_sha": "fdfe9e6ebea0f0bd3de95d5af849f5d03f4b7fbb",
+    "typed_api": "ported_similarity(&str,&str)->f64",
+    "first_package": "strsim",
+    "second_package": "hex-literal",
+    "both_contracts_passed": true,
+    "digest_mismatch_rejected": true,
+    "compiler_type_mismatch_rejected": true,
+    "both_archive_pins_verified": true,
+    "original_preserved": true,
+    "lock_packages": 19,
+    "seconds": [
+      6.8492751,
+      7.3101714
+    ],
+    "scope": "Two staged invocations, not a single atomic batch. Explicit types and reviewed inventory required."
+  },
+  "multicapability_exit": 0
+}

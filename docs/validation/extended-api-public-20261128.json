@@ -1,0 +1,79 @@
+{
+  "cases": [
+    {
+      "kind": "generic",
+      "package": "itertools",
+      "version": "0.15.0",
+      "symbol": "equal",
+      "target": "https://github.com/rust-lang/cfg-if.git",
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "source_release_sha_claimed": "37bd72aa6d58e594711d127b52418ca5e58b6091",
+      "offline_tests": true,
+      "no_std_attribute_preserved": true,
+      "default_features_disabled": true,
+      "negative_behavior_rejected": true,
+      "lock_package_count": 4,
+      "elapsed_seconds": 5.6510332,
+      "candidate_count": 1
+    },
+    {
+      "kind": "macro",
+      "package": "hex-literal",
+      "version": "1.1.0",
+      "symbol": "hex",
+      "target": "https://github.com/rust-lang/cfg-if.git",
+      "target_sha": "14432a28e180ec717933714aed7828fc7ed2fd29",
+      "source_release_sha_claimed": "5c88fe4aa935251bb8285b9e8f8c7433c464e833",
+      "offline_tests": true,
+      "no_std_attribute_preserved": true,
+      "default_features_disabled": true,
+      "negative_behavior_rejected": true,
+      "lock_package_count": 3,
+      "elapsed_seconds": 1.8721349,
+      "candidate_count": 2
+    }
+  ],
+  "limits": "Host Linux test scope, not freestanding target verification; reviewed pinned sources only; no macro-generated function expansion discovery.",
+  "discovery_records": [
+    {
+      "kind": "generic",
+      "candidates": [
+        {
+          "package": "itertools",
+          "version_requirement": "0.15.0",
+          "public_symbol": "equal",
+          "upstream_repository": "https://github.com/rust-itertools/itertools",
+          "upstream_commit": "e8fbc6ee2f8ca178867a93f7512c5f483ebc8f3f"
+        }
+      ]
+    },
+    {
+      "kind": "macro",
+      "candidates": [
+        {
+          "package": "hex-literal",
+          "version_requirement": "1.1.0",
+          "public_symbol": "hex",
+          "upstream_repository": "https://github.com/RustCrypto/utils",
+          "upstream_commit": "0feca06cf87e61567033a333feb79ecf3c427fea"
+        },
+        {
+          "package": "hex_lit",
+          "version_requirement": "0.1.1",
+          "public_symbol": "hex_impl",
+          "upstream_repository": "https://github.com/Kixunil/hex_lit",
+          "upstream_commit": "fad6e885b8bb4e80fd7c29fb24f1c6d8f173bb82"
+        }
+      ]
+    }
+  ],
+  "integration_regression_tests_passed": 71,
+  "cli_cargo_check_passed": true,
+  "limitations": [
+    "Reviewed exact releases only; source-release Git correspondence unproven.",
+    "Generic API test requested the exact name equal; macro discovery was query-based.",
+    "Host Linux compiler/tests with a preserved no_std declaration and disabled upstream default features do not establish freestanding compatibility.",
+    "Macro_rules exports only; generated function expansion and general semantic analysis remain unsupported.",
+    "Cargo lock graph captures resolved packages, not target-specific enabled features."
+  ]
+}

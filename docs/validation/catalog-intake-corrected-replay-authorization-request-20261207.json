@@ -1,0 +1,52 @@
+{
+  "scope": "Request explicit owner approval for corrected held-out behavioral replay fixture only; no additional construction trials or production deployment. Applies to retained applications from trial 6 and, only if successful, already authorized trial 7.",
+  "execution_authorized": false,
+  "original_construction_authorization_sha256": "22e646b836099791d703a82fb6f0913ec7ab834c6bd148953989fc81c3d2ecb1",
+  "original_repeatability_packet_sha256": "24fecc917521d03b0c0855a856ecef106d85288ea1cd1b349281cfe0c175f490",
+  "executor_sha256": "a08f6e3e843cddd47997a23bbb69e743c395fabc4c782b23b9f211fdc8f27ac4",
+  "frozen_construction_fixture_sha256": "064cfafa44359a5d0b0fd162954a5026054c6141f6854ba35fa28abc79fad32a",
+  "retained_replay_helper_sha256": "4c311dde47bea03cdce93a2ca94f64fb8c4485eb11c0b4441b312dd7854bcfba",
+  "original_fresh_fixture_sha256": "6c68414d56b01a627fe24644aad478daf3e9e243afa3f7f8df68a04d05460df8",
+  "corrected_fresh_fixture_sha256": "6ea4db376a8eee65b290a624d6cb3d9094c27185bd723f481f56f7bd15a20aba",
+  "corrected_fresh_fixture_path": "tests/catalog_intake_repeatability_fresh_cases_unicode_corrected.json",
+  "changes": [
+    {
+      "path": [
+        "cases",
+        1,
+        "expected_output",
+        "0",
+        "decoded"
+      ],
+      "old": "  Cr?me   Br?l?e ",
+      "corrected": "  Cr\u00e8me   Br\u00fbl\u00e9e "
+    },
+    {
+      "path": [
+        "cases",
+        1,
+        "expected_output",
+        "1",
+        "trimmed"
+      ],
+      "old": "Cr?me   Br?l?e",
+      "corrected": "Cr\u00e8me   Br\u00fbl\u00e9e"
+    }
+  ],
+  "reference_method": "Python stdlib html.unescape, str.strip, NFKD ASCII transliteration and lowercase separator collapse, whitespace split; bounded to six Latin/ASCII cases. No upstream implementation executed.",
+  "reference_checks": {
+    "cases": 6,
+    "node_outputs": 24,
+    "passed": 24
+  },
+  "original_trial_6_replay": {
+    "cases_passed": 5,
+    "cases": 6,
+    "node_outputs_passed": 22,
+    "node_outputs": 24,
+    "evidence_commit": "553ed3336bd88a71ff2323808cc8c7c159307665"
+  },
+  "construction_trial_7_authorization_unchanged": true,
+  "additional_construction_attempts_requested": 0,
+  "independent_release_certified": false
+}

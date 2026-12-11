@@ -1,0 +1,172 @@
+{
+  "base_commit": "cecf94a00989e4ba79eded0ed0d3969fa22e3a35",
+  "production_code_changed": false,
+  "upstream_execution_attempted": false,
+  "docker": {
+    "initial_backend_available": false,
+    "initial_free_physical_kib": 1293644,
+    "startup_free_physical_kib": 5794980,
+    "server_version": "29.10.1",
+    "startup_probe_seconds": 12.33,
+    "python": {
+      "image_id": "sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+      "stdout": "42",
+      "exit": 0
+    },
+    "node": {
+      "image_id": "sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694",
+      "stdout": "42",
+      "exit": 0
+    },
+    "isolated_smoke_only": true,
+    "post_smoke_free_physical_kib": 2203580,
+    "native_pkg_config": {
+      "libpng": false,
+      "libjpeg": false,
+      "sqlite3": false,
+      "liblzma": false
+    }
+  },
+  "roman": {
+    "packet_commit": "42188dd698825d39f97ea5bcd68e0a6678283c48",
+    "packet_sha256": "ab38ca62a1948fae5b3ca39c14ed1dda18b6a4d7ae7672fd199b98e25343835f",
+    "exe_sha256": "2d799e83d7d103490313452077a430bdf1769ea38d69a932b6245e83a2945633",
+    "check_only_exit": 0,
+    "verdict": "EXACT_PACKET_PREFLIGHT_OK; no execution",
+    "output_exists": false,
+    "authorization_received": false
+  },
+  "ci": {
+    "main_run": 48107771680,
+    "main_conclusion": "success",
+    "previous_bridge_run": 48103788863,
+    "previous_bridge_conclusion": "failure",
+    "two_language_failure": "reviewed package admission exhausted for JS IDNA length checking",
+    "five_language_failure": "reviewed Rust package admission exhausted"
+  },
+  "gzip_probe": {
+    "base": "cecf94a00989e4ba79eded0ed0d3969fa22e3a35",
+    "scope": "read-only replay of serial public registry retrieval phase after variant confirmation",
+    "source_sha256": "79bbcb2c4de28ead1aa8f57de76eb4bf5befa1248adb299e831c8321210b28c6",
+    "prior_case_status": "timeout",
+    "prior_variant_metadata_confirmed": true,
+    "requests": [
+      {
+        "kind": "exact",
+        "term": "gzip-decompress",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "404",
+        "elapsed_seconds": 1.375,
+        "body_sha256": "b1ac9a85a5a81ff9f0168cfb782c3180d12c75171a378afe5aaf13387cc15cae"
+      },
+      {
+        "kind": "exact",
+        "term": "gziptool",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "404",
+        "elapsed_seconds": 1.281,
+        "body_sha256": "1b9324e4bda768e355ebd3cbbbf2a8029e5dd3a2c4ceecd405bc0d0c158ec0cf"
+      },
+      {
+        "kind": "exact",
+        "term": "deflate-decode",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "404",
+        "elapsed_seconds": 1.125,
+        "body_sha256": "e1b58a47f1d0fa44b8827fe0def3fc2dfc0a8f0c6ae3cc689e4553250fa44393"
+      },
+      {
+        "kind": "exact",
+        "term": "gzip",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 1.125,
+        "body_sha256": "402c390f85479680eb457dee7efae27b2f14640b7af4ae74174208306b11c726"
+      },
+      {
+        "kind": "exact",
+        "term": "decompress",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 1.391,
+        "body_sha256": "f0d3b7483f7dc49a447337d6001dee107a73629792715e424015c7e272aede21"
+      },
+      {
+        "kind": "exact",
+        "term": "deflate",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 1.656,
+        "body_sha256": "f17ee6b1599fdffde43e7e923222218cd08278b92ffe99499d05c0eeaea6060d"
+      },
+      {
+        "kind": "exact",
+        "term": "decode",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 1.094,
+        "body_sha256": "4e4a031fa0c196c68582554aac154b0eb6fcf287714c5d5a67bc7b538e17b092"
+      },
+      {
+        "kind": "exact",
+        "term": "stage",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 1.125,
+        "body_sha256": "f776d3cf02993329b3c09fe3b49371dae88d404e312f35d86cd364c45501fa71"
+      },
+      {
+        "kind": "search",
+        "term": "gzip-decompress",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 0.437,
+        "body_sha256": "f8cbe791065c8626a2c89a264dd3100fa65b089928935ada6e3db38715b49816"
+      },
+      {
+        "kind": "search",
+        "term": "gziptool",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 1.094,
+        "body_sha256": "d7387f5dcd24fdc0d26627015f545d5af97cdb03e877a77bc41ab9e0514ef98c"
+      },
+      {
+        "kind": "search",
+        "term": "deflate-decode",
+        "attempt": 1,
+        "curl_exit": 0,
+        "http": "200",
+        "elapsed_seconds": 1.109,
+        "body_sha256": "d7387f5dcd24fdc0d26627015f545d5af97cdb03e877a77bc41ab9e0514ef98c"
+      }
+    ],
+    "elapsed_seconds": 12.812,
+    "requested_exact_probes": [
+      "gzip-decompress",
+      "gziptool",
+      "deflate-decode",
+      "gzip",
+      "decompress",
+      "deflate",
+      "decode",
+      "stage"
+    ],
+    "requested_search_terms": [
+      "gzip-decompress",
+      "gziptool",
+      "deflate-decode"
+    ],
+    "all_logical_requests_attempted": true
+  }
+}
