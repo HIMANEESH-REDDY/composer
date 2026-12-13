@@ -1,0 +1,123 @@
+name: Build and export pinned Syn offline verifier
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+  artifact-metadata: write
+
+concurrency:
+  group: syn-verifier-export-main
+  cancel-in-progress: false
+
+jobs:
+  export:
+    if: github.repository == 'HIMANEESH-REDDY/composer' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+      artifact-metadata: write
+    steps:
+      - name: Checkout exact source without persisted credentials
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned upstream
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+
+      - name: Install pinned Cargo for dependency-only prefetch
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # pinned upstream
+        with:
+          toolchain: 1.100.1
+
+      - name: Verify immutable workflow inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "HIMANEESH-REDDY/composer"
+          test "$GITHUB_REF" = "refs/heads/main"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+          python3 -c 'import tomllib; print("PASS Python TOML support")'
+          test "$(cargo --version | cut -d' ' -f2)" = "1.100.1"
+          docker info >/dev/null
+          echo "PASS exact repository, main ref, source commit, pinned Cargo and Docker engine"
+
+      - name: Build the exact-date nightly rustc-dev verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash scripts/prefetch-extended-rust-verifier.sh nightly-rustc-dev-2026-11-25
+
+      - name: Prefetch and freeze the exact Syn Cargo/Git dependency closure
+        shell: bash
+        env:
+          CARGO_BUILD_JOBS: '1'
+          CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
+          CARGO_NET_RETRY: '3'
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/composer-syn-dependencies"
+          python3 -u scripts/prepare_syn_verifier_dependencies.py \
+            --output-dir "$RUNNER_TEMP/composer-syn-dependencies" \
+            --cargo-home "$RUNNER_TEMP/composer-syn-cargo-home" \
+            --lockfile-seed tests/fixtures/syn-verifier.Cargo.lock
+
+      - name: Export immutable image, lockfile, source checkouts and cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -u scripts/create_syn_verifier_export.py \
+            --output-dir "$RUNNER_TEMP/composer-syn-export" \
+            --dependency-archive "$RUNNER_TEMP/composer-syn-dependencies/syn-dependencies.tar.gz" \
+            --dependency-summary "$RUNNER_TEMP/composer-syn-dependencies/syn-dependencies.summary.json"
+          python3 -u scripts/verify_syn_verifier_export.py \
+            --bundle "$RUNNER_TEMP/syn-verifier-export.tar.gz" \
+            --expected-commit "$GITHUB_SHA" \
+            --expected-run-id "$GITHUB_RUN_ID" \
+            --expected-run-attempt "$GITHUB_RUN_ATTEMPT"
+
+      - name: Create GitHub Sigstore build provenance attestation
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # pinned upstream
+        with:
+          subject-path: ${{ runner.temp }}/syn-verifier-export.tar.gz
+
+      - name: Verify exact signer, workflow, run, source and bundle digest
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh attestation verify "$RUNNER_TEMP/syn-verifier-export.tar.gz" \
+            --repo "$GITHUB_REPOSITORY" \
+            --signer-workflow "$GITHUB_REPOSITORY/.github/workflows/heldout30-syn-verifier-export.yml" \
+            --signer-digest "$GITHUB_SHA" \
+            --source-digest "$GITHUB_SHA" \
+            --source-ref "$GITHUB_REF" \
+            --deny-self-hosted-runners \
+            --predicate-type 'https://slsa.dev/provenance/v1' \
+            --format json > "$RUNNER_TEMP/syn-verifier-attestation.json"
+          python3 -u scripts/verify_syn_verifier_export.py \
+            --bundle "$RUNNER_TEMP/syn-verifier-export.tar.gz" \
+            --attestation-json "$RUNNER_TEMP/syn-verifier-attestation.json" \
+            --expected-commit "$GITHUB_SHA" \
+            --expected-run-id "$GITHUB_RUN_ID" \
+            --expected-run-attempt "$GITHUB_RUN_ATTEMPT"
+
+      - name: Publish attested export as a workflow artifact only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # pinned upstream
+        with:
+          name: composer-syn-verifier-offline-export
+          path: |
+            ${{ runner.temp }}/syn-verifier-export.tar.gz
+            ${{ runner.temp }}/syn-verifier-export.tar.gz.sha256
+            ${{ runner.temp }}/syn-verifier-attestation.json
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30

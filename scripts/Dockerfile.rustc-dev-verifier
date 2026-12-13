@@ -1,22 +1,48 @@
 # Frozen upstream nightly compiler + exact-date compiler-development components.
-# rustup checks signed distribution manifests and component checksums.
+# The base is content-addressed; never replace it with a floating tag.
 FROM docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab
-RUN rustup component add rustc-dev llvm-tools-preview \
-    && test -n "$(rustc --print sysroot)" \
-    && rustc --version
 
-# Syn's upstream tests parse the actual Rust compiler source tree. Prefetch
-# that exact public Git revision during image construction; the verifier still
-# runs with Docker --network=none, no runtime fetch or hidden test exclusions.
+ARG COMPOSER_SOURCE_COMMIT
+ARG COMPOSER_DOCKERFILE_SHA256
 ARG SYN_RUST_REV=b6839f4d0e2bd63b960bbff8619c6fdea27d81e5
+
+LABEL org.opencontainers.image.source="https://github.com/HIMANEESH-REDDY/composer" \
+      org.opencontainers.image.revision="${COMPOSER_SOURCE_COMMIT}" \
+      org.composer.verifier.profile="nightly-rustc-dev-2026-11-25" \
+      org.composer.verifier.base="docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab" \
+      org.composer.verifier.dockerfile.sha256="${COMPOSER_DOCKERFILE_SHA256}" \
+      org.composer.verifier.rust-source.commit="${SYN_RUST_REV}"
+
 RUN set -eux; \
+    printf '%s' "${COMPOSER_SOURCE_COMMIT}" | grep -Eq '^[0-9a-f]{40}$'; \
+    printf '%s' "${COMPOSER_DOCKERFILE_SHA256}" | grep -Eq '^[0-9a-f]{64}$'; \
+    test "${SYN_RUST_REV}" = "b6839f4d0e2bd63b960bbff8619c6fdea27d81e5"; \
+    rustup component add rustc-dev llvm-tools-preview; \
+    test -n "$(rustc --print sysroot)"; \
+    rustc_version="$(rustc --version)"; \
+    test "$rustc_version" = "rustc 1.102.0-nightly (739adecd4 2026-11-24)"
+
+# Fetch and verify the actual Git commit rather than trusting a source archive
+# whose contents are only labelled with a commit. Runtime remains network-free.
+RUN set -eux; \
+    git --version; \
     mkdir -p /opt/composer-syn-rust-source; \
-    curl --proto '=https' --tlsv1.2 --fail --location --retry 5 \
-      --output /tmp/composer-pinned-rust-source.tar.gz \
-      "https://codeload.github.com/rust-lang/rust/tar.gz/${SYN_RUST_REV}"; \
-    tar --no-same-owner --no-same-permissions -xzf /tmp/composer-pinned-rust-source.tar.gz \
-      --strip-components=1 -C /opt/composer-syn-rust-source; \
+    git -C /opt/composer-syn-rust-source init; \
+    git -C /opt/composer-syn-rust-source remote add origin https://github.com/rust-lang/rust.git; \
+    GIT_TERMINAL_PROMPT=0 git -C /opt/composer-syn-rust-source fetch --quiet --depth=1 origin "${SYN_RUST_REV}"; \
+    git -C /opt/composer-syn-rust-source checkout --quiet --detach FETCH_HEAD; \
+    actual_commit="$(git -C /opt/composer-syn-rust-source rev-parse HEAD)"; \
+    test "$actual_commit" = "${SYN_RUST_REV}"; \
+    test -z "$(git -C /opt/composer-syn-rust-source status --porcelain --untracked-files=all)"; \
+    source_tree_oid="$(git -C /opt/composer-syn-rust-source rev-parse 'HEAD^{tree}')"; \
     printf '%s\n' "${SYN_RUST_REV}" > /opt/composer-syn-rust-source/COMMIT; \
     test -f /opt/composer-syn-rust-source/compiler/rustc_ast/src/lib.rs; \
     test -d /opt/composer-syn-rust-source/tests/ui; \
-    rm -f /tmp/composer-pinned-rust-source.tar.gz
+    source_tree_sha256="$(cd /opt/composer-syn-rust-source && find . -type f ! -path './.git/*' -print0 | LC_ALL=C sort -z | xargs -0 sha256sum | sha256sum | cut -d' ' -f1)"; \
+    symlink_tree_sha256="$(cd /opt/composer-syn-rust-source && find . -type l ! -path './.git/*' -printf '%p -> %l\n' | LC_ALL=C sort | sha256sum | cut -d' ' -f1)"; \
+    rm -rf /opt/composer-syn-rust-source/.git; \
+    rustc_version="$(rustc --version)"; \
+    printf '{"schema_version":1,"repository":"HIMANEESH-REDDY/composer","source_commit":"%s","profile":"nightly-rustc-dev-2026-11-25","base_image":"docker.io/rustlang/rust@sha256:eb59a92b7f3abf22b62141998ad2f2b477425ccd2f796a1dd87e79bc78beccab","dockerfile_sha256":"%s","rust_source_commit":"%s","rust_source_tree_oid":"%s","rust_source_tree_sha256":"%s","rust_source_symlink_tree_sha256":"%s","rustc_version":"%s"}\n' \
+      "${COMPOSER_SOURCE_COMMIT}" "${COMPOSER_DOCKERFILE_SHA256}" "${SYN_RUST_REV}" \
+      "${source_tree_oid}" "${source_tree_sha256}" "${symlink_tree_sha256}" "${rustc_version}" \
+      > /opt/composer-verifier-provenance.json
